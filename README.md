@@ -34,6 +34,7 @@
 | [AIsouler/GKD_subscription](https://github.com/AIsouler/GKD_subscription) | 历史订阅 | 已归档 | 仓库已归档，且 README 声明禁止在国内平台传播；不提供导入直链 |
 | [Adpro-Team/GKD_subscription](https://github.com/Adpro-Team/GKD_subscription) | 历史订阅 | 停止维护 | 第三方汇总页标注停止维护 |
 | [lisrain/GKD_subscription](https://github.com/lisrain/GKD_subscription) | 个人补充订阅 | 已核验入口 | 作者公开 GitHub Raw 与 Fastly jsDelivr 地址；无固定更新周期，仓库未见明确许可证 |
+| [xiaobaiba999/skip-ad-subscription](https://github.com/xiaobaiba999/skip-ad-subscription) | 专项订阅 | 已核验入口 | Skip-Ad 官方 GKD 兼容订阅；MIT；注意与其他开屏规则重复 |
 | [LenorEric/GK-Lemon-D](https://github.com/LenorEric/GK-Lemon-D) | 个人订阅 | 待核验 | 地址与维护状态待复核 |
 | [yandongxu0821/gkd_subscription_rules](https://github.com/yandongxu0821/gkd_subscription_rules) | 补充规则 | 待核验 | 暂无已核验的导入地址 |
 | [Ym-wei/GKD](https://github.com/Ym-wei/GKD) | 个人订阅 | 已核验入口 | README 给出 GitHub Raw 地址；仓库未声明许可证 |
@@ -63,7 +64,7 @@
 
 ## 自动发现候选
 
-GitHub Actions 每周从 `gkd-subscription` Topic 搜索新的公开仓库，并生成 [status/candidates.json](status/candidates.json) 候选清单。候选仅供人工审核，需检查 README、订阅地址、许可证和作者传播限制；脚本不会自动将候选写入正式目录，也不会抓取或托管规则文件。
+GitHub Actions 每周从 `gkd-subscription` Topic 搜索新的公开仓库，并生成 [status/candidates.json](status/candidates.json) 候选清单；可在[候选审核页](https://yunyu614.github.io/GKD-Subscription-Hub/candidates.html)浏览。候选仅供人工审核，需检查 README、订阅地址、许可证和作者传播限制；脚本不会自动将候选写入正式目录，也不会抓取或托管规则文件。
 
 ## 自动检查
 
