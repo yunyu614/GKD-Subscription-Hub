@@ -39,7 +39,7 @@
 | [yandongxu0821/gkd_subscription_rules](https://github.com/yandongxu0821/gkd_subscription_rules) | 补充规则 | 待核验 | 暂无已核验的导入地址 |
 | [Ym-wei/GKD](https://github.com/Ym-wei/GKD) | 个人订阅 | 已核验入口 | README 给出 GitHub Raw 地址；仓库未声明许可证 |
 | [oklazeno/gkd-subscription](https://github.com/oklazeno/gkd-subscription) | 整合订阅 | 待复核 | 混合来源含未明确授权及传播限制内容，暂不提供直链 |
-| [Antiwall/gkd-subs](https://github.com/Antiwall/gkd-subs) | 个人订阅 | 已核验入口 | 上游 README 提供 npmmirror 与 jsDelivr 入口 |
+| [Antiwall/gkd-subs](https://github.com/Antiwall/gkd-subs) | 个人订阅 | 部分线路可用 | npmmirror 连续 3 次返回 HTTP 404，暂移除；保留 jsDelivr 入口 |
 | [cjy0812/Ling033_GKD_Rules](https://github.com/cjy0812/Ling033_GKD_Rules) | 个人订阅 | 传播受限 | 作者禁止在国内平台传播，不提供导入直链 |
 
 完整结构化索引见 [data/sources.json](data/sources.json)。
@@ -74,7 +74,7 @@ GitHub Actions 每周从 `gkd-subscription` Topic 搜索新的公开仓库，并
 python scripts/check_sources.py
 ```
 
-GitHub Actions 每日运行，也支持手动触发。脚本只检查明确登记的仓库页和订阅 URL 的 HTTP 可用性，不下载或解析规则文件，也不判断规则质量。检测结果见 [status/status.json](status/status.json)。
+GitHub Actions 每日运行，也支持手动触发。脚本只检查明确登记的仓库页和订阅 URL 的 HTTP 可用性，不下载或解析规则文件，也不判断规则质量。检测结果见 [status/status.json](status/status.json)。同时通过 GitHub API 记录上游仓库归档状态、最近推送时间、Star 数等元数据；超过 180 天未推送仅作为维护观察提示，不自动判定停止维护。对订阅地址记录连续失败次数，连续故障需人工复核后再调整正式目录。
 
 ## 贡献新订阅
 
