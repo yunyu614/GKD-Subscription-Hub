@@ -68,6 +68,38 @@ def check(url):
     except (URLError, TimeoutError, OSError) as error:
         return {"ok": False, "error": str(error)}
 
+def check_endpoint_metadata(url, previous=None):
+    """Read response headers only; never download or store subscription content."""
+    request = Request(url, headers={"User-Agent": "GKD-Subscription-Hub-Header-Monitor/1.0"}, method="HEAD")
+    tracked = ("etag", "last_modified", "content_length")
+    try:
+        with urlopen(request, timeout=18) as response:
+            current = {"ok": True, "http_status": response.status,
+                       "etag": response.headers.get("ETag"),
+                       "last_modified": response.headers.get("Last-Modified"),
+                       "content_length": response.headers.get("Content-Length"),
+                       "checked_at": datetime.now(timezone.utc).isoformat()}
+    except HTTPError as error:
+        headers = error.headers or {}
+        current = {"ok": False, "http_status": error.code,
+                   "etag": headers.get("ETag"), "last_modified": headers.get("Last-Modified"),
+                   "content_length": headers.get("Content-Length"), "error": str(error),
+                   "checked_at": datetime.now(timezone.utc).isoformat()}
+    except (URLError, TimeoutError, OSError) as error:
+        return {"ok": False, "available": False, "change_state": "unavailable",
+                "error": str(error), "checked_at": datetime.now(timezone.utc).isoformat()}
+    if not any(current.get(key) for key in tracked):
+        current.update({"available": False, "changed": None, "change_state": "unavailable"})
+    elif not previous or not any(previous.get(key) for key in tracked):
+        current.update({"available": True, "changed": None, "change_state": "baseline"})
+    elif any(current.get(key) and previous.get(key) and current[key] != previous[key] for key in tracked):
+        current.update({"available": True, "changed": True, "change_state": "changed"})
+    elif any(current.get(key) and previous.get(key) for key in tracked):
+        current.update({"available": True, "changed": False, "change_state": "unchanged"})
+    else:
+        current.update({"available": True, "changed": None, "change_state": "partial"})
+    return current
+
 def main():
     sources = load_sources()
     previous = {}
@@ -95,6 +127,9 @@ def main():
         for item in urls:
             current = {**item, **check(item["url"])}
             old = previous.get((source["id"], item["url"]), {})
+            if item["type"] == "subscription":
+                current["endpoint_metadata"] = check_endpoint_metadata(item["url"], old.get("endpoint_metadata"))
+                time.sleep(0.15)
             if current["ok"]:
                 current["failure_streak"] = 0
                 current["first_failed_at"] = None
@@ -113,7 +148,7 @@ def main():
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps({
         "checked_at": checked_at,
-        "note": "GitHub repository metadata tracks archive state and maintenance timestamps. HTTP availability checks do not test rule safety, correctness, or compatibility. failure_streak counts consecutive failed checks; first_failed_at and last_success_at are historical markers.",
+        "note": "GitHub repository metadata tracks archive state and maintenance timestamps. Subscription endpoint monitoring uses HEAD response headers only (ETag, Last-Modified, Content-Length); it does not download, parse, or store subscription content. Header changes indicate possible upstream changes, not rule counts or safety. HTTP availability checks do not test rule correctness or compatibility. failure_streak counts consecutive failed checks.",
         "results": results
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Validated {len(sources)} sources; checked {sum(len(x['checks']) for x in results)} URLs.")
