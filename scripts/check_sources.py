@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Validate source metadata and check declared HTTP endpoints only."""
 import json
+import os
+import re
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -35,6 +37,25 @@ def load_sources():
                 raise ValueError(f"{item['id']}: subscription URL must use HTTPS")
     return sources
 
+def check_repository_metadata(repository, previous=None):
+    match = re.match(r"^https://github\\.com/([^/]+)/([^/]+)/?$", repository)
+    if not match:
+        return {"ok": False, "error": "Invalid GitHub repository URL"}
+    owner, name = match.groups()
+    headers = {"Accept": "application/vnd.github+json", "User-Agent": "GKD-Subscription-Hub-Metadata/1.0", "X-GitHub-Api-Version": "2022-11-28"}
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    request = Request(f"https://api.github.com/repos/{owner}/{name}", headers=headers)
+    try:
+        with urlopen(request, timeout=18) as response:
+            data = json.load(response)
+        return {"ok": True, "archived": bool(data.get("archived")), "pushed_at": data.get("pushed_at"), "updated_at": data.get("updated_at"), "created_at": data.get("created_at"), "default_branch": data.get("default_branch"), "stars": data.get("stargazers_count", 0), "forks": data.get("forks_count", 0), "open_issues": data.get("open_issues_count", 0), "checked_at": datetime.now(timezone.utc).isoformat()}
+    except HTTPError as error:
+        return {"ok": False, "http_status": error.code, "error": str(error), "previous": previous}
+    except (URLError, TimeoutError, OSError) as error:
+        return {"ok": False, "error": str(error), "previous": previous}
+
 def check(url):
     request = Request(url, headers={"User-Agent": "GKD-Subscription-Hub-LinkChecker/1.1"})
     try:
@@ -60,7 +81,11 @@ def main():
             previous = {}
     checked_at = datetime.now(timezone.utc).isoformat()
     results = []
+    old_by_id = {x.get("id"): x for x in old_data.get("results", [])} if "old_data" in locals() else {}
     for source in sources:
+        old_source = old_by_id.get(source["id"], {})
+        repo_metadata = check_repository_metadata(source["repository"], old_source.get("repo_metadata"))
+        time.sleep(0.15)
         urls = []
         if source["status"] not in {"restricted", "archived"}:
             urls.append({"label": "repository", "type": "repository", "url": source["repository"]})
@@ -82,12 +107,13 @@ def main():
             checks.append(current)
             time.sleep(0.15)
         results.append({"id": source["id"], "declared_status": source["status"],
+                        "repo_metadata": repo_metadata,
                         "checks": checks,
                         "all_checks_ok": all(item["ok"] for item in checks) if checks else None})
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps({
         "checked_at": checked_at,
-        "note": "HTTP availability only; not a rule safety, correctness, or compatibility test. failure_streak counts consecutive failed checks; first_failed_at and last_success_at are historical markers.",
+        "note": "GitHub repository metadata tracks archive state and maintenance timestamps. HTTP availability checks do not test rule safety, correctness, or compatibility. failure_streak counts consecutive failed checks; first_failed_at and last_success_at are historical markers.",
         "results": results
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Validated {len(sources)} sources; checked {sum(len(x['checks']) for x in results)} URLs.")
