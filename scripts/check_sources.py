@@ -168,7 +168,7 @@ def main():
                            "new": {"pushed_at": new_repo.get("pushed_at")}})
         if old_repo.get("archived") is not None and new_repo.get("archived") is not None and old_repo.get("archived") != new_repo.get("archived"):
             events.append({"at": checked_at, "type": "repository_archive", "source_id": result["id"],
-                           "source_name": source.get("name), "repository": source.get("repository"),
+                           "source_name": source.get("name"), "repository": source.get("repository"),
                            "summary": "GitHub 仓库归档状态发生变化",
                            "old": {"archived": old_repo.get("archived")},
                            "new": {"archived": new_repo.get("archived")}})
