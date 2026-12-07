@@ -2,6 +2,12 @@ name: Discover GKD subscription candidates
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/discover_candidates.py"
+      - ".github/workflows/discover-candidates.yml"
+      - "data/sources.json"
   schedule:
     - cron: "41 3 * * 1"
 
