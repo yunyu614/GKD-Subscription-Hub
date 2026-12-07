@@ -38,18 +38,34 @@ def main():
         url = repo.get("html_url", "").rstrip("/")
         if not url or url.lower() in known or repo.get("archived"):
             continue
+        description = repo.get("description") or ""
+        topics = repo.get("topics", [])
+        haystack = (repo.get("name", "") + " " + description + " " + " ".join(topics)).lower()
+        strong_terms = ("订阅", "规则", "subscription", "gkd rule", "gkd rules")
+        tool_terms = ("工具", "tool", "template", "模板", "editor", "辅助")
+        if any(term in haystack for term in strong_terms) and ("gkd-subscription" in topics or "gkd-rules" in topics or "订阅" in description or "subscription" in haystack):
+            relevance = "likely_subscription"
+            relevance_note = "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。"
+        elif any(term in haystack for term in tool_terms):
+            relevance = "tool_or_template"
+            relevance_note = "可能是工具、模板或辅助项目，不应直接当作可导入订阅。"
+        else:
+            relevance = "unclear"
+            relevance_note = "仅凭仓库元数据无法确认是否为可导入订阅。"
         candidates.append({
             "full_name": repo.get("full_name"),
             "repository": url,
-            "description": repo.get("description") or "",
+            "description": description,
             "stars": repo.get("stargazers_count", 0),
             "forks": repo.get("forks_count", 0),
             "pushed_at": repo.get("pushed_at"),
             "updated_at": repo.get("updated_at"),
             "language": repo.get("language"),
-            "topics": repo.get("topics", []),
+            "topics": topics,
             "default_branch": repo.get("default_branch"),
             "review_status": "needs_review",
+            "relevance": relevance,
+            "relevance_note": relevance_note,
             "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。",
         })
 
