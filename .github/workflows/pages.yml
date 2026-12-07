@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "index.html"
+      - "source.html"
       - "history.html"
       - "candidates.html"
       - "README.md"
