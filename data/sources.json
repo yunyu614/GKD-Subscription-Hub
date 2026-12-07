@@ -296,5 +296,26 @@
     "notes": "作者明确声明禁止在国内平台传播；虽提供 Cloudflare、GitHub Raw 等订阅入口，本目录尊重其传播限制，不复制导入直链。README 标注 v16、适配 12 个应用和 41 个规则组。",
     "verified_from": "上游 README",
     "verified_at": "2026-12-07"
+  },
+  {
+    "id": "skip-ad",
+    "name": "Skip-Ad 官方 GKD 兼容订阅",
+    "repository": "https://github.com/xiaobaiba999/skip-ad-subscription",
+    "category": "专项订阅",
+    "kind": "independent",
+    "status": "listed",
+    "subscription_urls": [
+      {
+        "label": "jsDelivr",
+        "url": "https://cdn.jsdelivr.net/gh/xiaobaiba999/skip-ad-subscription@main/dist/gkd.json5"
+      },
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/xiaobaiba999/skip-ad-subscription/main/dist/gkd.json5"
+      }
+    ],
+    "notes": "Skip-Ad（开屏卫士）官方远程订阅，README 声明 GKD 兼容，当前介绍为 113 款应用、121 条规则；MIT。属于专项开屏广告订阅，启用前请确认与现有订阅是否重复。",
+    "verified_from": "上游 README 与 LICENSE",
+    "verified_at": "2026-12-07"
   }
 ]
