@@ -1,7 +1,7 @@
 {
-  "discovered_at": "2026-12-07T07:08:57.449700+00:00",
+  "discovered_at": "2026-12-07T07:10:25.438813+00:00",
   "source": "https://api.github.com/search/repositories?q=topic:gkd-subscription&sort=updated&order=desc&per_page=100",
-  "total_candidates": 31,
+  "total_candidates": 30,
   "note": "候选清单，不代表已审核或推荐；不会自动写入 data/sources.json。",
   "candidates": [
     {
@@ -129,27 +129,6 @@
         "gkd",
         "gkd-rules",
         "gkd-subscription",
-        "subscription"
-      ],
-      "default_branch": "main",
-      "review_status": "needs_review",
-      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
-    },
-    {
-      "full_name": "xiaobaiba999/skip-ad-subscription",
-      "repository": "https://github.com/xiaobaiba999/skip-ad-subscription",
-      "description": "Skip-Ad 官方订阅 · GKD 兼容 · 与内置规则库同源同步（subscription-template 结构）",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-11-18T09:30:06Z",
-      "updated_at": "2026-11-18T09:30:12Z",
-      "language": "Java",
-      "topics": [
-        "ad-skip",
-        "gkd",
-        "gkd-subscription",
-        "open-source",
-        "skip-ad",
         "subscription"
       ],
       "default_branch": "main",
