@@ -49,6 +49,16 @@ def check(url):
 
 def main():
     sources = load_sources()
+    previous = {}
+    if OUTPUT.exists():
+        try:
+            old_data = json.loads(OUTPUT.read_text(encoding="utf-8"))
+            for source in old_data.get("results", []):
+                for item in source.get("checks", []):
+                    previous[(source.get("id"), item.get("url"))] = item
+        except (OSError, json.JSONDecodeError):
+            previous = {}
+    checked_at = datetime.now(timezone.utc).isoformat()
     results = []
     for source in sources:
         urls = []
@@ -58,15 +68,26 @@ def main():
                         for item in source["subscription_urls"])
         checks = []
         for item in urls:
-            checks.append({**item, **check(item["url"])})
+            current = {**item, **check(item["url"])}
+            old = previous.get((source["id"], item["url"]), {})
+            if current["ok"]:
+                current["failure_streak"] = 0
+                current["first_failed_at"] = None
+                current["last_success_at"] = checked_at
+            else:
+                current["failure_streak"] = int(old.get("failure_streak", 0)) + 1
+                current["first_failed_at"] = old.get("first_failed_at") or checked_at
+                current["last_success_at"] = old.get("last_success_at")
+            current["checked_at"] = checked_at
+            checks.append(current)
             time.sleep(0.15)
         results.append({"id": source["id"], "declared_status": source["status"],
                         "checks": checks,
                         "all_checks_ok": all(item["ok"] for item in checks) if checks else None})
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps({
-        "checked_at": datetime.now(timezone.utc).isoformat(),
-        "note": "HTTP availability only; not a rule safety, correctness, or compatibility test.",
+        "checked_at": checked_at,
+        "note": "HTTP availability only; not a rule safety, correctness, or compatibility test. failure_streak counts consecutive failed checks; first_failed_at and last_success_at are historical markers.",
         "results": results
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Validated {len(sources)} sources; checked {sum(len(x['checks']) for x in results)} URLs.")
