@@ -32,8 +32,8 @@ jobs:
         run: python scripts/check_sources.py
       - name: Commit status
         run: |
-          git add status/status.json
-          if git diff --cached --quiet -- status/status.json; then
+          git add status/status.json status/history.json
+          if git diff --cached --quiet -- status/status.json status/history.json; then
             echo "No status changes."
             exit 0
           fi
