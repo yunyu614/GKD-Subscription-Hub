@@ -117,10 +117,19 @@
     "repository": "https://github.com/lisrain/GKD_subscription",
     "category": "个人订阅",
     "kind": "personal",
-    "status": "needs_review",
-    "subscription_urls": [],
-    "notes": "订阅地址、当前维护状态和作者声明待复核。",
-    "verified_from": "GitHub repository listing",
+    "status": "listed",
+    "subscription_urls": [
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/lisrain/GKD_subscription/main/dist/gkd.json5"
+      },
+      {
+        "label": "Fastly jsDelivr",
+        "url": "https://fastly.jsdelivr.net/gh/lisrain/GKD_subscription@main/dist/gkd.json5"
+      }
+    ],
+    "notes": "作者 README 明确提供 GitHub Raw 与 Fastly jsDelivr 入口；定位为个人自用补充规则，作者未承诺固定更新周期。仓库未见明确许可证声明，仅整理作者公开链接，不转载规则内容。",
+    "verified_from": "上游 README",
     "verified_at": "2026-12-07"
   },
   {
