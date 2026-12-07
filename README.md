@@ -8,7 +8,7 @@
 
 ## 在线导航
 
-在线导航：[https://yunyu614.github.io/GKD-Subscription-Hub/](https://yunyu614.github.io/GKD-Subscription-Hub/)。页面支持搜索、分类筛选、维护状态筛选和链接状态展示，并提示订阅线路响应头是否发生变化；每条可导入订阅均提供「➕ 复制订阅地址」按钮，可直接复制到剪贴板，无需先打开上游页面再手动复制。页面顶部也提供「🌟 给导航项目点 Star」入口。数据源为 [data/sources.json](data/sources.json)。
+在线导航：[https://yunyu614.github.io/GKD-Subscription-Hub/](https://yunyu614.github.io/GKD-Subscription-Hub/)。页面支持搜索、分类筛选、维护状态筛选和链接状态展示，并提示订阅线路响应头是否发生变化；新增[维护历史页](https://yunyu614.github.io/GKD-Subscription-Hub/history.html)，可追踪线路状态及上游仓库元数据变化；每条可导入订阅均提供「➕ 复制订阅地址」按钮，可直接复制到剪贴板，无需先打开上游页面再手动复制。页面顶部也提供「🌟 给导航项目点 Star」入口。数据源为 [data/sources.json](data/sources.json)。
 
 ## 项目原则
 
@@ -74,7 +74,7 @@ GitHub Actions 每周从 `gkd-subscription` Topic 搜索新的公开仓库，并
 python scripts/check_sources.py
 ```
 
-GitHub Actions 每日运行，也支持手动触发。脚本只检查明确登记的仓库页和订阅 URL 的 HTTP 可用性，不下载或解析规则文件，也不判断规则质量。检测结果见 [status/status.json](status/status.json)。同时通过 GitHub API 记录上游仓库归档状态、最近推送时间、Star 数等元数据；超过 180 天未推送仅作为维护观察提示，不自动判定停止维护。对订阅地址记录连续失败次数，连续故障需人工复核后再调整正式目录。 对订阅 URL 额外发送 HTTP HEAD 请求，只记录 ETag、Last-Modified、Content-Length 等响应头并与上次结果比较，用于提示上游可能发生变化；不会读取、下载、解析或保存订阅规则内容。部分 CDN 不支持 HEAD 或不返回这些字段时会显示不可用，不能据此认定订阅没有更新。在线导航可按线路正常、上游可能有更新、线路故障、长期未推送和仓库已归档筛选。
+GitHub Actions 每日运行，也支持手动触发。脚本只检查明确登记的仓库页和订阅 URL 的 HTTP 可用性，不下载或解析规则文件，也不判断规则质量。检测结果见 [status/status.json](status/status.json)，元数据变化记录见 [status/history.json](status/history.json) 与[在线维护历史页](https://yunyu614.github.io/GKD-Subscription-Hub/history.html)。历史最多保留最近 500 条变化事件，仅记录仓库维护元数据、HTTP 状态及 HEAD 响应头，不保存规则文件内容。同时通过 GitHub API 记录上游仓库归档状态、最近推送时间、Star 数等元数据；超过 180 天未推送仅作为维护观察提示，不自动判定停止维护。对订阅地址记录连续失败次数，连续故障需人工复核后再调整正式目录。 对订阅 URL 额外发送 HTTP HEAD 请求，只记录 ETag、Last-Modified、Content-Length 等响应头并与上次结果比较，用于提示上游可能发生变化；不会读取、下载、解析或保存订阅规则内容。部分 CDN 不支持 HEAD 或不返回这些字段时会显示不可用，不能据此认定订阅没有更新。在线导航可按线路正常、上游可能有更新、线路故障、长期未推送和仓库已归档筛选。
 
 ## 贡献新订阅
 
