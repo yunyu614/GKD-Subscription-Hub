@@ -197,7 +197,7 @@ def main():
         "retained_events": min(len(events), HISTORY_LIMIT),
         "note": "仅记录仓库维护元数据、订阅 URL 的 HTTP 状态和 HEAD 响应头变化；不保存订阅规则文件内容。",
         "events": events[:HISTORY_LIMIT]
-    }, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    }, ensure_ascii=False, indent=2) + chr(10), encoding="utf-8")
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps({
         "checked_at": checked_at,
