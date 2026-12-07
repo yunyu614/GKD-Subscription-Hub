@@ -1,10 +1,14 @@
 {
-  "checked_at": "2026-12-07T07:19:51.226157+00:00",
-  "note": "HTTP availability only; not a rule safety, correctness, or compatibility test. failure_streak counts consecutive failed checks; first_failed_at and last_success_at are historical markers.",
+  "checked_at": "2026-12-07T07:23:53.790717+00:00",
+  "note": "GitHub repository metadata tracks archive state and maintenance timestamps. HTTP availability checks do not test rule safety, correctness, or compatibility. failure_streak counts consecutive failed checks; first_failed_at and last_success_at are historical markers.",
   "results": [
     {
       "id": "aoguai",
       "declared_status": "listed",
+      "repo_metadata": {
+        "ok": false,
+        "error": "Invalid GitHub repository URL"
+      },
       "checks": [
         {
           "label": "repository",
@@ -16,8 +20,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         },
         {
           "label": "GitHub Raw",
@@ -29,8 +33,8 @@
           "content_type": "text/plain; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         },
         {
           "label": "jsDelivr",
@@ -42,8 +46,8 @@
           "content_type": "application/json5",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         }
       ],
       "all_checks_ok": true
@@ -51,6 +55,10 @@
     {
       "id": "ganlinte",
       "declared_status": "listed",
+      "repo_metadata": {
+        "ok": false,
+        "error": "Invalid GitHub repository URL"
+      },
       "checks": [
         {
           "label": "repository",
@@ -62,8 +70,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         },
         {
           "label": "GitHub Raw",
@@ -75,8 +83,8 @@
           "content_type": "text/plain; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         },
         {
           "label": "jsDelivr",
@@ -88,8 +96,8 @@
           "content_type": "application/json5",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         }
       ],
       "all_checks_ok": true
@@ -97,6 +105,10 @@
     {
       "id": "mengnianxiaoyao",
       "declared_status": "listed",
+      "repo_metadata": {
+        "ok": false,
+        "error": "Invalid GitHub repository URL"
+      },
       "checks": [
         {
           "label": "repository",
@@ -108,8 +120,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         },
         {
           "label": "npmmirror",
@@ -121,8 +133,8 @@
           "content_type": "application/json5",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         },
         {
           "label": "jsDelivr",
@@ -134,8 +146,8 @@
           "content_type": "application/json5",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         }
       ],
       "all_checks_ok": true
@@ -143,6 +155,10 @@
     {
       "id": "adpro-ths-list",
       "declared_status": "listed",
+      "repo_metadata": {
+        "ok": false,
+        "error": "Invalid GitHub repository URL"
+      },
       "checks": [
         {
           "label": "repository",
@@ -154,8 +170,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         }
       ],
       "all_checks_ok": true
@@ -163,24 +179,40 @@
     {
       "id": "lin-arm",
       "declared_status": "restricted",
+      "repo_metadata": {
+        "ok": false,
+        "error": "Invalid GitHub repository URL"
+      },
       "checks": [],
       "all_checks_ok": null
     },
     {
       "id": "aisouler",
       "declared_status": "archived",
+      "repo_metadata": {
+        "ok": false,
+        "error": "Invalid GitHub repository URL"
+      },
       "checks": [],
       "all_checks_ok": null
     },
     {
       "id": "adpro-team",
       "declared_status": "archived",
+      "repo_metadata": {
+        "ok": false,
+        "error": "Invalid GitHub repository URL"
+      },
       "checks": [],
       "all_checks_ok": null
     },
     {
       "id": "lisrain",
       "declared_status": "listed",
+      "repo_metadata": {
+        "ok": false,
+        "error": "Invalid GitHub repository URL"
+      },
       "checks": [
         {
           "label": "repository",
@@ -192,8 +224,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         },
         {
           "label": "GitHub Raw",
@@ -205,8 +237,8 @@
           "content_type": "text/plain; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         },
         {
           "label": "Fastly jsDelivr",
@@ -218,8 +250,8 @@
           "content_type": "application/json5",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         }
       ],
       "all_checks_ok": true
@@ -227,12 +259,20 @@
     {
       "id": "yanmuq",
       "declared_status": "restricted",
+      "repo_metadata": {
+        "ok": false,
+        "error": "Invalid GitHub repository URL"
+      },
       "checks": [],
       "all_checks_ok": null
     },
     {
       "id": "lemon-d",
       "declared_status": "needs_review",
+      "repo_metadata": {
+        "ok": false,
+        "error": "Invalid GitHub repository URL"
+      },
       "checks": [
         {
           "label": "repository",
@@ -244,8 +284,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         }
       ],
       "all_checks_ok": true
@@ -253,6 +293,10 @@
     {
       "id": "ckylin-extras",
       "declared_status": "listed",
+      "repo_metadata": {
+        "ok": false,
+        "error": "Invalid GitHub repository URL"
+      },
       "checks": [
         {
           "label": "repository",
@@ -264,8 +308,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         },
         {
           "label": "Fastly jsDelivr",
@@ -277,8 +321,8 @@
           "content_type": "application/json; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         },
         {
           "label": "GitHub",
@@ -290,8 +334,8 @@
           "content_type": "text/plain; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         }
       ],
       "all_checks_ok": true
@@ -299,6 +343,10 @@
     {
       "id": "yandongxu",
       "declared_status": "needs_review",
+      "repo_metadata": {
+        "ok": false,
+        "error": "Invalid GitHub repository URL"
+      },
       "checks": [
         {
           "label": "repository",
@@ -310,8 +358,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         }
       ],
       "all_checks_ok": true
@@ -319,6 +367,10 @@
     {
       "id": "lin-arm-rules",
       "declared_status": "listed",
+      "repo_metadata": {
+        "ok": false,
+        "error": "Invalid GitHub repository URL"
+      },
       "checks": [
         {
           "label": "repository",
@@ -330,8 +382,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         },
         {
           "label": "Cloudflare Pages",
@@ -343,8 +395,8 @@
           "content_type": "application/json5",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         },
         {
           "label": "GitHub Raw",
@@ -356,8 +408,8 @@
           "content_type": "text/plain; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         },
         {
           "label": "Fastly jsDelivr",
@@ -369,8 +421,8 @@
           "content_type": "application/json5",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         }
       ],
       "all_checks_ok": true
@@ -378,6 +430,10 @@
     {
       "id": "volcano",
       "declared_status": "listed",
+      "repo_metadata": {
+        "ok": false,
+        "error": "Invalid GitHub repository URL"
+      },
       "checks": [
         {
           "label": "repository",
@@ -389,8 +445,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         },
         {
           "label": "GitHub Raw",
@@ -402,8 +458,8 @@
           "content_type": "text/plain; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         },
         {
           "label": "Fastly jsDelivr",
@@ -415,8 +471,8 @@
           "content_type": "application/json5",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         }
       ],
       "all_checks_ok": true
@@ -424,6 +480,10 @@
     {
       "id": "ym-wei",
       "declared_status": "listed",
+      "repo_metadata": {
+        "ok": false,
+        "error": "Invalid GitHub repository URL"
+      },
       "checks": [
         {
           "label": "repository",
@@ -435,8 +495,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         },
         {
           "label": "GitHub Raw",
@@ -448,8 +508,8 @@
           "content_type": "text/plain; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         }
       ],
       "all_checks_ok": true
@@ -457,6 +517,10 @@
     {
       "id": "oklazeno",
       "declared_status": "needs_review",
+      "repo_metadata": {
+        "ok": false,
+        "error": "Invalid GitHub repository URL"
+      },
       "checks": [
         {
           "label": "repository",
@@ -468,8 +532,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         }
       ],
       "all_checks_ok": true
@@ -477,6 +541,10 @@
     {
       "id": "antiwall",
       "declared_status": "listed",
+      "repo_metadata": {
+        "ok": false,
+        "error": "Invalid GitHub repository URL"
+      },
       "checks": [
         {
           "label": "repository",
@@ -488,8 +556,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         },
         {
           "label": "npmmirror",
@@ -498,10 +566,10 @@
           "ok": false,
           "http_status": 404,
           "error": "HTTP Error 404: Not Found",
-          "failure_streak": 1,
+          "failure_streak": 2,
           "first_failed_at": "2026-12-07T07:19:51.226157+00:00",
           "last_success_at": null,
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         },
         {
           "label": "jsDelivr",
@@ -513,8 +581,8 @@
           "content_type": "application/json5",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         }
       ],
       "all_checks_ok": false
@@ -522,12 +590,20 @@
     {
       "id": "ling033",
       "declared_status": "restricted",
+      "repo_metadata": {
+        "ok": false,
+        "error": "Invalid GitHub repository URL"
+      },
       "checks": [],
       "all_checks_ok": null
     },
     {
       "id": "skip-ad",
       "declared_status": "listed",
+      "repo_metadata": {
+        "ok": false,
+        "error": "Invalid GitHub repository URL"
+      },
       "checks": [
         {
           "label": "repository",
@@ -539,8 +615,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         },
         {
           "label": "jsDelivr",
@@ -552,8 +628,8 @@
           "content_type": "application/json5",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         },
         {
           "label": "GitHub Raw",
@@ -565,8 +641,8 @@
           "content_type": "text/plain; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         }
       ],
       "all_checks_ok": true
@@ -574,6 +650,10 @@
     {
       "id": "search-history-cleaner",
       "declared_status": "listed",
+      "repo_metadata": {
+        "ok": false,
+        "error": "Invalid GitHub repository URL"
+      },
       "checks": [
         {
           "label": "repository",
@@ -585,8 +665,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         },
         {
           "label": "GitHub Raw",
@@ -598,8 +678,8 @@
           "content_type": "text/plain; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         },
         {
           "label": "Fastly jsDelivr",
@@ -611,8 +691,8 @@
           "content_type": "application/json5",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
-          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+          "last_success_at": "2026-12-07T07:23:53.790717+00:00",
+          "checked_at": "2026-12-07T07:23:53.790717+00:00"
         }
       ],
       "all_checks_ok": true
