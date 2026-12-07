@@ -18,7 +18,18 @@
     ],
     "notes": "上游 README 明确给出以上订阅入口；使用前必须阅读 LICENSE 与 LEGAL.md。",
     "verified_from": "上游 README",
-    "verified_at": "2026-12-07"
+    "verified_at": "2026-12-07",
+    "review": {
+      "license_status": "declared_review_required",
+      "license_label": "有许可证/法律说明需阅读",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [],
+      "risk_flags": [
+        "使用前需阅读 LICENSE 与 LEGAL.md"
+      ],
+      "evidence_note": "目录现有核验记录要求同时阅读上游 LICENSE 与 LEGAL.md；本目录不代替法律文本解释。"
+    }
   },
   {
     "id": "ganlinte",
@@ -39,7 +50,18 @@
     ],
     "notes": "上游 README 明确给出订阅入口；默认仅启用开屏广告类规则，其它规则需手动开启。",
     "verified_from": "上游 README",
-    "verified_at": "2026-12-07"
+    "verified_at": "2026-12-07",
+    "review": {
+      "license_status": "unknown",
+      "license_label": "许可证信息待核验",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [],
+      "risk_flags": [
+        "默认仅启用部分规则"
+      ],
+      "evidence_note": "上游说明称默认仅启用开屏广告类规则，其它规则需手动开启。"
+    }
   },
   {
     "id": "mengnianxiaoyao",
@@ -60,7 +82,18 @@
     ],
     "notes": "作者说明为本人自用精简规则；默认仅启用开屏广告类规则。",
     "verified_from": "上游 README",
-    "verified_at": "2026-12-07"
+    "verified_at": "2026-12-07",
+    "review": {
+      "license_status": "unknown",
+      "license_label": "许可证信息待核验",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [],
+      "risk_flags": [
+        "个人自用精简规则"
+      ],
+      "evidence_note": "作者定位为本人自用精简规则；导入前应核对具体规则启用范围。"
+    }
   },
   {
     "id": "adpro-ths-list",
@@ -72,7 +105,18 @@
     "subscription_urls": [],
     "notes": "第三方订阅导航目录，不是单一可导入订阅；其维护状态说明可作为交叉参考。",
     "verified_from": "上游 README",
-    "verified_at": "2026-12-07"
+    "verified_at": "2026-12-07",
+    "review": {
+      "license_status": "not_applicable",
+      "license_label": "目录项目，非订阅文件",
+      "author_restriction": "unknown",
+      "source_transparency": "directory_only",
+      "behavior_flags": [],
+      "risk_flags": [
+        "这是导航目录，不是单一可导入订阅"
+      ],
+      "evidence_note": "该项目在本目录中作为第三方导航目录索引，不提供订阅导入地址。"
+    }
   },
   {
     "id": "lin-arm",
@@ -85,7 +129,19 @@
     "upstream": "AIsouler/GKD_subscription",
     "notes": "这是 AIsouler 原仓库停止维护后的社区续更 Fork，当前仍在更新；上游明确禁止在中国境内平台传播。本目录仅保留仓库线索，不提供导入直链。",
     "verified_from": "上游 README / topic listing",
-    "verified_at": "2026-12-07"
+    "verified_at": "2026-12-07",
+    "review": {
+      "license_status": "restricted",
+      "license_label": "传播受限",
+      "author_restriction": "restricted",
+      "source_transparency": "author_statement",
+      "behavior_flags": [],
+      "risk_flags": [
+        "作者明确限制传播",
+        "不提供导入直链"
+      ],
+      "evidence_note": "上游 README 声明禁止在中国境内平台传播；本目录仅保留仓库线索。"
+    }
   },
   {
     "id": "aisouler",
@@ -97,7 +153,20 @@
     "subscription_urls": [],
     "notes": "GitHub 仓库已归档（2026-02-13）；README 声明禁止在国内平台传播。保留历史索引，不提供订阅直链。",
     "verified_from": "GitHub 仓库归档状态与上游 README",
-    "verified_at": "2026-12-07"
+    "verified_at": "2026-12-07",
+    "review": {
+      "license_status": "restricted",
+      "license_label": "传播受限",
+      "author_restriction": "restricted",
+      "source_transparency": "author_statement",
+      "behavior_flags": [],
+      "risk_flags": [
+        "作者明确限制传播",
+        "仓库已归档",
+        "不提供导入直链"
+      ],
+      "evidence_note": "上游 README 声明禁止在国内平台传播，GitHub 仓库已归档。"
+    }
   },
   {
     "id": "adpro-team",
@@ -109,7 +178,18 @@
     "subscription_urls": [],
     "notes": "第三方汇总页标注为停止维护；不作为活跃推荐源。",
     "verified_from": "Adpro-Team/GKD_THS_List",
-    "verified_at": "2026-12-07"
+    "verified_at": "2026-12-07",
+    "review": {
+      "license_status": "unknown",
+      "license_label": "许可证信息待核验",
+      "author_restriction": "unknown",
+      "source_transparency": "third_party_status",
+      "behavior_flags": [],
+      "risk_flags": [
+        "第三方目录标注停止维护"
+      ],
+      "evidence_note": "停止维护信息来自第三方汇总页，不等同于仓库所有者的正式声明。"
+    }
   },
   {
     "id": "lisrain",
@@ -130,7 +210,19 @@
     ],
     "notes": "作者 README 明确提供 GitHub Raw 与 Fastly jsDelivr 入口；定位为个人自用补充规则，作者未承诺固定更新周期。仓库未见明确许可证声明，仅整理作者公开链接，不转载规则内容。",
     "verified_from": "上游 README",
-    "verified_at": "2026-12-07"
+    "verified_at": "2026-12-07",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [],
+      "risk_flags": [
+        "未找到明确许可证",
+        "作者未承诺固定更新周期"
+      ],
+      "evidence_note": "现有核验记录未发现明确许可证；作者公开提供订阅入口，但未承诺固定更新周期。未声明许可证不等于违法，仅表示授权范围不明确。"
+    }
   },
   {
     "id": "yanmuq",
@@ -142,7 +234,19 @@
     "subscription_urls": [],
     "notes": "作者声明禁止在中国境内平台传播；不在本目录公开订阅直链。作者说明其为无全局规则的附加订阅。",
     "verified_from": "上游 README",
-    "verified_at": "2026-12-07"
+    "verified_at": "2026-12-07",
+    "review": {
+      "license_status": "restricted",
+      "license_label": "传播受限",
+      "author_restriction": "restricted",
+      "source_transparency": "author_statement",
+      "behavior_flags": [],
+      "risk_flags": [
+        "作者明确限制传播",
+        "不提供导入直链"
+      ],
+      "evidence_note": "作者声明禁止在中国境内平台传播；本目录不公开订阅直链。"
+    }
   },
   {
     "id": "lemon-d",
@@ -154,7 +258,18 @@
     "subscription_urls": [],
     "notes": "订阅文件、当前维护状态和作者声明待复核。",
     "verified_from": "GitHub topic listing",
-    "verified_at": "2026-12-07"
+    "verified_at": "2026-12-07",
+    "review": {
+      "license_status": "unknown",
+      "license_label": "许可证信息待核验",
+      "author_restriction": "unknown",
+      "source_transparency": "needs_review",
+      "behavior_flags": [],
+      "risk_flags": [
+        "订阅地址与作者声明待核验"
+      ],
+      "evidence_note": "当前缺少足够核验信息，暂不提供订阅直链。"
+    }
   },
   {
     "id": "ckylin-extras",
@@ -175,7 +290,18 @@
     ],
     "notes": "作者 README 明确给出订阅入口；属于补充规则，不替代综合订阅。README 显示最近一次版本标记为 2026-06-01。",
     "verified_from": "上游 README",
-    "verified_at": "2026-12-07"
+    "verified_at": "2026-12-07",
+    "review": {
+      "license_status": "unknown",
+      "license_label": "许可证信息待核验",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [],
+      "risk_flags": [
+        "补充规则，不替代综合订阅"
+      ],
+      "evidence_note": "作者 README 提供订阅入口；本目录将其归类为补充规则。"
+    }
   },
   {
     "id": "yandongxu",
@@ -187,7 +313,18 @@
     "subscription_urls": [],
     "notes": "曾发现该仓库线索，但本轮未能核验其 README 中的订阅地址；暂不发布直链。",
     "verified_from": "GitHub topic listing",
-    "verified_at": "2026-12-07"
+    "verified_at": "2026-12-07",
+    "review": {
+      "license_status": "unknown",
+      "license_label": "许可证信息待核验",
+      "author_restriction": "unknown",
+      "source_transparency": "needs_review",
+      "behavior_flags": [],
+      "risk_flags": [
+        "订阅地址尚未核验"
+      ],
+      "evidence_note": "当前未能核验 README 中的订阅地址，因此不提供导入直链。"
+    }
   },
   {
     "id": "lin-arm-rules",
@@ -212,7 +349,21 @@
     ],
     "notes": "作者 README 明确给出以上入口；个人自用取向，规则默认启用范围较广，导入后建议逐项检查开关。该仓库与 Lin-arm/GKD_subscription 是不同项目。",
     "verified_from": "上游 README",
-    "verified_at": "2026-12-07"
+    "verified_at": "2026-12-07",
+    "review": {
+      "license_status": "unknown",
+      "license_label": "许可证信息待核验",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [
+        "broad_default_scope"
+      ],
+      "risk_flags": [
+        "默认启用范围较广",
+        "建议逐项检查规则开关"
+      ],
+      "evidence_note": "现有核验记录提示规则默认启用范围较广；与 Lin-arm/GKD_subscription 是不同项目。"
+    }
   },
   {
     "id": "volcano",
@@ -233,7 +384,18 @@
     ],
     "notes": "上游 README 明确给出 GitHub Raw 与 Fastly jsDelivr 入口；其它维护信息待持续观察。",
     "verified_from": "上游 README",
-    "verified_at": "2026-12-07"
+    "verified_at": "2026-12-07",
+    "review": {
+      "license_status": "unknown",
+      "license_label": "许可证信息待核验",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [],
+      "risk_flags": [
+        "持续维护情况需观察"
+      ],
+      "evidence_note": "作者 README 提供订阅入口；其它维护信息以持续检测为准。"
+    }
   },
   {
     "id": "ym-wei",
@@ -250,7 +412,18 @@
     ],
     "notes": "作者 README 明确给出订阅入口；README 标注 v48、适配 11 个应用和 21 个规则组。仓库未声明许可证，目录仅链接上游，不转载规则内容。",
     "verified_from": "上游 README 与 GitHub 仓库元数据",
-    "verified_at": "2026-12-07"
+    "verified_at": "2026-12-07",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [],
+      "risk_flags": [
+        "未找到明确许可证"
+      ],
+      "evidence_note": "README 提供 Raw 订阅地址，但仓库未声明许可证。未声明许可证不等于违法，仅表示授权范围不明确。"
+    }
   },
   {
     "id": "oklazeno",
@@ -262,7 +435,20 @@
     "subscription_urls": [],
     "notes": "README 提供公开订阅地址，但明确整合了多个上游来源，其中包含未声明许可证的规则及标注禁止在中国境内平台传播的 Lin-arm 来源；作者声明仅供个人学习交流。授权范围及再传播许可未充分厘清，因此暂不提供导入直链。",
     "verified_from": "上游 README（来源与开源协议章节）",
-    "verified_at": "2026-12-07"
+    "verified_at": "2026-12-07",
+    "review": {
+      "license_status": "unclear",
+      "license_label": "整合来源授权不明确",
+      "author_restriction": "unclear",
+      "source_transparency": "mixed_sources",
+      "behavior_flags": [],
+      "risk_flags": [
+        "整合来源授权范围不清",
+        "包含有传播限制的来源",
+        "暂不提供导入直链"
+      ],
+      "evidence_note": "现有核验记录显示整合来源包含未明确授权及有传播限制的内容；作者称仅供个人学习交流。"
+    }
   },
   {
     "id": "antiwall",
@@ -279,7 +465,20 @@
     ],
     "notes": "上游 README 提供 npmmirror 与 jsDelivr 入口；npmmirror 地址连续 3 次检测返回 HTTP 404，暂从可复制线路中移除，保留 jsDelivr。作者声明仅供个人学习使用，精力有限随缘更新。README 标注 v1、适配 731 个应用、1711 个应用规则组和 3 个全局规则组。",
     "verified_from": "上游 README",
-    "verified_at": "2026-12-07"
+    "verified_at": "2026-12-07",
+    "review": {
+      "license_status": "unknown",
+      "license_label": "许可证信息待核验",
+      "author_restriction": "personal_use_notice",
+      "source_transparency": "readme_links",
+      "behavior_flags": [],
+      "risk_flags": [
+        "作者声明仅供个人学习",
+        "更新频率不固定",
+        "一条镜像曾连续返回 404"
+      ],
+      "evidence_note": "作者声明仅供个人学习、随缘更新；npmmirror 线路连续 3 次返回 HTTP 404，已从可复制入口移除。"
+    }
   },
   {
     "id": "ling033",
@@ -291,7 +490,19 @@
     "subscription_urls": [],
     "notes": "作者明确声明禁止在国内平台传播；虽提供 Cloudflare、GitHub Raw 等订阅入口，本目录尊重其传播限制，不复制导入直链。README 标注 v16、适配 12 个应用和 41 个规则组。",
     "verified_from": "上游 README",
-    "verified_at": "2026-12-07"
+    "verified_at": "2026-12-07",
+    "review": {
+      "license_status": "restricted",
+      "license_label": "传播受限",
+      "author_restriction": "restricted",
+      "source_transparency": "author_statement",
+      "behavior_flags": [],
+      "risk_flags": [
+        "作者明确限制传播",
+        "不提供导入直链"
+      ],
+      "evidence_note": "作者明确声明禁止在国内平台传播；本目录尊重其限制，不提供订阅直链。"
+    }
   },
   {
     "id": "skip-ad",
@@ -312,7 +523,19 @@
     ],
     "notes": "Skip-Ad（开屏卫士）官方远程订阅，README 声明 GKD 兼容，当前介绍为 113 款应用、121 条规则；MIT。属于专项开屏广告订阅，启用前请确认与现有订阅是否重复。",
     "verified_from": "上游 README 与 LICENSE",
-    "verified_at": "2026-12-07"
+    "verified_at": "2026-12-07",
+    "review": {
+      "license_status": "declared",
+      "license_label": "MIT",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_and_license",
+      "behavior_flags": [],
+      "risk_flags": [
+        "专项开屏广告规则",
+        "注意与现有订阅重复"
+      ],
+      "evidence_note": "上游 README 与 LICENSE 标注 MIT；专项订阅可能与综合订阅中的开屏规则重复。"
+    }
   },
   {
     "id": "search-history-cleaner",
@@ -333,6 +556,21 @@
     ],
     "notes": "作者 README 明确提供两条订阅入口，覆盖 27 款应用的搜索历史清理。属于功能自动化规则而非广告拦截；夸克网盘规则使用实验性坐标点击且默认关闭。仓库未见明确许可证，谨慎使用并留意误触。",
     "verified_from": "上游 README",
-    "verified_at": "2026-12-07"
+    "verified_at": "2026-12-07",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [
+        "experimental_coordinate_click"
+      ],
+      "risk_flags": [
+        "存在实验性坐标点击规则",
+        "部分坐标规则默认关闭",
+        "未找到明确许可证"
+      ],
+      "evidence_note": "现有核验记录指出夸克网盘规则使用实验性坐标点击且默认关闭；未发现明确许可证。坐标操作可能因界面变化误触。"
+    }
   }
 ]
