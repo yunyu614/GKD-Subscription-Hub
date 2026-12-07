@@ -16,12 +16,13 @@
         "url": "https://cdn.jsdelivr.net/gh/aoguai/subscription@custom/dist/aoguai_gkd.json5"
       }
     ],
-    "notes": "使用前阅读上游 LICENSE 与 LEGAL.md；订阅路径以作者 README 当前说明为准。",
-    "verified_from": "上游 README"
+    "notes": "上游 README 明确给出以上订阅入口；使用前必须阅读 LICENSE 与 LEGAL.md。",
+    "verified_from": "上游 README",
+    "verified_at": "2026-12-07"
   },
   {
     "id": "ganlinte",
-    "name": "ganlinte GKD 订阅",
+    "name": "甘霖 GKD 订阅",
     "repository": "https://github.com/ganlinte/GKD-subscription",
     "category": "综合订阅",
     "kind": "independent",
@@ -36,24 +37,30 @@
         "url": "https://cdn.jsdelivr.net/npm/@ganlinte/gkd-subscription@latest/dist/ganlin_gkd.json5"
       }
     ],
-    "notes": "以作者仓库当前发布信息为准。",
-    "verified_from": "上游 README"
+    "notes": "上游 README 明确给出订阅入口；默认仅启用开屏广告类规则，其它规则需手动开启。",
+    "verified_from": "上游 README",
+    "verified_at": "2026-12-07"
   },
   {
     "id": "mengnianxiaoyao",
     "name": "梦念逍遥 GKD 订阅",
     "repository": "https://github.com/MengNianxiaoyao/gkd-subscription",
-    "category": "个人订阅",
+    "category": "个人精简订阅",
     "kind": "personal",
     "status": "listed",
     "subscription_urls": [
+      {
+        "label": "npmmirror",
+        "url": "https://registry.npmmirror.com/gkd-subscription/latest/files/dist/gkd.json5"
+      },
       {
         "label": "jsDelivr",
         "url": "https://cdn.jsdelivr.net/npm/gkd-subscription@latest/dist/gkd.json5"
       }
     ],
-    "notes": "个人自用精简规则，覆盖范围与作者使用习惯有关。",
-    "verified_from": "上游 README"
+    "notes": "作者说明为本人自用精简规则；默认仅启用开屏广告类规则。",
+    "verified_from": "上游 README",
+    "verified_at": "2026-12-07"
   },
   {
     "id": "adpro-ths-list",
@@ -63,101 +70,160 @@
     "kind": "directory",
     "status": "listed",
     "subscription_urls": [],
-    "notes": "第三方订阅导航目录，不是单一可导入订阅。",
-    "verified_from": "上游 README"
+    "notes": "第三方订阅导航目录，不是单一可导入订阅；其维护状态说明可作为交叉参考。",
+    "verified_from": "上游 README",
+    "verified_at": "2026-12-07"
   },
   {
     "id": "lin-arm",
-    "name": "Lin-arm 社区续更项目",
+    "name": "Lin-arm 社区续更订阅",
     "repository": "https://github.com/Lin-arm/GKD_subscription",
     "category": "综合订阅",
     "kind": "fork",
     "status": "restricted",
     "subscription_urls": [],
     "upstream": "AIsouler/GKD_subscription",
-    "notes": "上游 README 存在传播限制声明；本目录暂不提供订阅直链。收录前请再次核对作者要求。",
-    "verified_from": "上游 README"
+    "notes": "上游明确禁止在中国境内平台传播；本目录仅保留仓库线索，不提供导入直链。",
+    "verified_from": "上游 README / topic listing",
+    "verified_at": "2026-12-07"
   },
   {
-    "id": "aisouler-legacy",
-    "name": "AIsouler 历史订阅",
+    "id": "aisouler",
+    "name": "AIsouler GKD 订阅",
     "repository": "https://github.com/AIsouler/GKD_subscription",
-    "category": "历史项目",
+    "category": "综合订阅",
     "kind": "upstream",
-    "status": "archived",
+    "status": "needs_review",
     "subscription_urls": [],
-    "notes": "历史上游项目，不作为活跃推荐源；注意核对原作者传播声明。",
-    "verified_from": "上游 README"
+    "notes": "被社区续更项目引用为上游；当前仓库维护状态、授权及可传播性需重新核验，不提供导入直链。",
+    "verified_from": "GitHub topic / 上游引用",
+    "verified_at": "2026-12-07"
   },
   {
     "id": "adpro-team",
     "name": "Adpro-Team GKD 订阅",
     "repository": "https://github.com/Adpro-Team/GKD_subscription",
-    "category": "历史项目",
+    "category": "历史订阅",
     "kind": "independent",
-    "status": "needs_review",
+    "status": "archived",
     "subscription_urls": [],
-    "notes": "需复核仓库当前维护状态、许可证及作者声明。",
-    "verified_from": "仓库页面"
+    "notes": "第三方汇总页标注为停止维护；不作为活跃推荐源。",
+    "verified_from": "Adpro-Team/GKD_THS_List",
+    "verified_at": "2026-12-07"
   },
   {
     "id": "lisrain",
-    "name": "lisrain GKD 个人订阅",
+    "name": "lisrain GKD 订阅",
     "repository": "https://github.com/lisrain/GKD_subscription",
-    "category": "补充订阅",
+    "category": "个人订阅",
     "kind": "personal",
     "status": "needs_review",
     "subscription_urls": [],
-    "notes": "个人补充规则；订阅地址与仓库维护状态待复核。",
-    "verified_from": "上游 README"
+    "notes": "订阅地址、当前维护状态和作者声明待复核。",
+    "verified_from": "GitHub repository listing",
+    "verified_at": "2026-12-07"
   },
   {
     "id": "yanmuq",
     "name": "yanmuq muqi_gkd",
     "repository": "https://github.com/yanmuq/muqi_gkd",
-    "category": "补充订阅",
+    "category": "附加订阅",
     "kind": "personal",
-    "status": "needs_review",
+    "status": "restricted",
     "subscription_urls": [],
-    "notes": "无全局规则的附加订阅线索，需核实当前发布地址。",
-    "verified_from": "GitHub topic"
+    "notes": "作者声明禁止在中国境内平台传播；不在本目录公开订阅直链。作者说明其为无全局规则的附加订阅。",
+    "verified_from": "上游 README",
+    "verified_at": "2026-12-07"
   },
   {
     "id": "lemon-d",
     "name": "GK-Lemon-D",
     "repository": "https://github.com/LenorEric/GK-Lemon-D",
-    "category": "补充订阅",
+    "category": "个人订阅",
     "kind": "personal",
     "status": "needs_review",
     "subscription_urls": [],
-    "notes": "个人补充规则项目，需核实当前订阅文件和维护状态。",
-    "verified_from": "GitHub topic"
+    "notes": "订阅文件、当前维护状态和作者声明待复核。",
+    "verified_from": "GitHub topic listing",
+    "verified_at": "2026-12-07"
   },
   {
     "id": "ckylin-extras",
-    "name": "gkd-rule-extras",
+    "name": "CKylin GKD 补充规则",
     "repository": "https://github.com/CKylinMC/gkd-rule-extras",
-    "category": "规则补充",
+    "category": "补充规则",
     "kind": "personal",
-    "status": "needs_review",
-    "subscription_urls": [],
-    "notes": "额外规则项目，需确认是否提供 GKD 可导入订阅。",
-    "verified_from": "GitHub topic"
+    "status": "listed",
+    "subscription_urls": [
+      {
+        "label": "Fastly jsDelivr",
+        "url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/CKylinMC/gkd-rule-extras/raw/main/dist/cky-gkd-rules.json"
+      }
+    ],
+    "notes": "作者 README 明确给出订阅入口；属于补充规则，不替代综合订阅。README 显示最近一次版本标记为 2026-06-01。",
+    "verified_from": "上游 README",
+    "verified_at": "2026-12-07"
   },
   {
     "id": "yandongxu",
-    "name": "gkd_subscription_rules",
+    "name": "yandongxu GKD rules",
     "repository": "https://github.com/yandongxu0821/gkd_subscription_rules",
-    "category": "轻量补充订阅",
+    "category": "补充规则",
     "kind": "personal",
     "status": "needs_review",
+    "subscription_urls": [],
+    "notes": "曾发现该仓库线索，但本轮未能核验其 README 中的订阅地址；暂不发布直链。",
+    "verified_from": "GitHub topic listing",
+    "verified_at": "2026-12-07"
+  },
+  {
+    "id": "lin-arm-rules",
+    "name": "Lin-arm 个人 GKD Rules",
+    "repository": "https://github.com/Lin-arm/gkd-Rules",
+    "category": "个人订阅",
+    "kind": "personal",
+    "status": "listed",
+    "subscription_urls": [
+      {
+        "label": "Cloudflare Pages",
+        "url": "https://gkd-rules-777.pages.dev/gkd.json5"
+      },
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/Lin-arm/gkd-Rules/main/dist/gkd.json5"
+      },
+      {
+        "label": "Fastly jsDelivr",
+        "url": "https://fastly.jsdelivr.net/gh/Lin-arm/gkd-Rules@main/dist/gkd.json5"
+      }
+    ],
+    "notes": "作者 README 明确给出以上入口；个人自用取向，规则默认启用范围较广，导入后建议逐项检查开关。该仓库与 Lin-arm/GKD_subscription 是不同项目。",
+    "verified_from": "上游 README",
+    "verified_at": "2026-12-07"
+  },
+  {
+    "id": "volcano",
+    "name": "VolcanoSAhrimp GKD 订阅",
+    "repository": "https://github.com/VolcanoSAhrimp/gkd-rule",
+    "category": "个人订阅",
+    "kind": "personal",
+    "status": "listed",
     "subscription_urls": [
       {
         "label": "GitHub Raw",
-        "url": "https://raw.githubusercontent.com/yandongxu0821/gkd_subscription_rules/main/dist/gkd.json5"
+        "url": "https://raw.githubusercontent.com/VolcanoSAhrimp/gkd-rule/main/dist/gkd.json5"
+      },
+      {
+        "label": "Fastly jsDelivr",
+        "url": "https://fastly.jsdelivr.net/gh/VolcanoSAhrimp/gkd-rule@main/dist/gkd.json5"
       }
     ],
-    "notes": "作者说明为轻量补充规则；使用前查看上游 README。",
-    "verified_from": "上游 README"
+    "notes": "上游 README 明确给出 GitHub Raw 与 Fastly jsDelivr 入口；其它维护信息待持续观察。",
+    "verified_from": "上游 README",
+    "verified_at": "2026-12-07"
   }
 ]
