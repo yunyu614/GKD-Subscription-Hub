@@ -74,7 +74,7 @@ GitHub Actions 每周从 `gkd-subscription` Topic 搜索新的公开仓库，并
 python scripts/check_sources.py
 ```
 
-GitHub Actions 每日运行，也支持手动触发。脚本只检查明确登记的仓库页和订阅 URL 的 HTTP 可用性，不下载或解析规则文件，也不判断规则质量。检测结果见 [status/status.json](status/status.json)。同时通过 GitHub API 记录上游仓库归档状态、最近推送时间、Star 数等元数据；超过 180 天未推送仅作为维护观察提示，不自动判定停止维护。对订阅地址记录连续失败次数，连续故障需人工复核后再调整正式目录。
+GitHub Actions 每日运行，也支持手动触发。脚本只检查明确登记的仓库页和订阅 URL 的 HTTP 可用性，不下载或解析规则文件，也不判断规则质量。检测结果见 [status/status.json](status/status.json)。同时通过 GitHub API 记录上游仓库归档状态、最近推送时间、Star 数等元数据；超过 180 天未推送仅作为维护观察提示，不自动判定停止维护。对订阅地址记录连续失败次数，连续故障需人工复核后再调整正式目录。 对订阅 URL 额外发送 HTTP HEAD 请求，只记录 ETag、Last-Modified、Content-Length 等响应头并与上次结果比较，用于提示上游可能发生变化；不会读取、下载、解析或保存订阅规则内容。部分 CDN 不支持 HEAD 或不返回这些字段时会显示不可用，不能据此认定订阅没有更新。在线导航可按线路正常、上游可能有更新、线路故障、长期未推送和仓库已归档筛选。
 
 ## 贡献新订阅
 
