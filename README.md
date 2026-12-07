@@ -31,13 +31,15 @@
 | [Adpro-Team/GKD_THS_List](https://github.com/Adpro-Team/GKD_THS_List) | 订阅目录 | 导航目录 | 用于继续发现其他作者 |
 | [Lin-arm/GKD_subscription](https://github.com/Lin-arm/GKD_subscription) | 社区续更项目 | 传播受限 | 作者禁止在中国境内平台传播，不提供导入直链 |
 | [yanmuq/muqi_gkd](https://github.com/yanmuq/muqi_gkd) | 附加订阅 | 传播受限 | 作者禁止在中国境内平台传播，不提供导入直链 |
-| [AIsouler/GKD_subscription](https://github.com/AIsouler/GKD_subscription) | 综合订阅 | 待复核 | 上游授权、维护状态与可传播性待核实 |
+| [AIsouler/GKD_subscription](https://github.com/AIsouler/GKD_subscription) | 历史订阅 | 已归档 | 仓库已归档，且 README 声明禁止在国内平台传播；不提供导入直链 |
 | [Adpro-Team/GKD_subscription](https://github.com/Adpro-Team/GKD_subscription) | 历史订阅 | 停止维护 | 第三方汇总页标注停止维护 |
 | [lisrain/GKD_subscription](https://github.com/lisrain/GKD_subscription) | 个人订阅 | 待核验 | 地址与维护状态待复核 |
 | [LenorEric/GK-Lemon-D](https://github.com/LenorEric/GK-Lemon-D) | 个人订阅 | 待核验 | 地址与维护状态待复核 |
 | [yandongxu0821/gkd_subscription_rules](https://github.com/yandongxu0821/gkd_subscription_rules) | 补充规则 | 待核验 | 暂无已核验的导入地址 |
 | [Ym-wei/GKD](https://github.com/Ym-wei/GKD) | 个人订阅 | 已核验入口 | README 给出 GitHub Raw 地址；仓库未声明许可证 |
 | [oklazeno/gkd-subscription](https://github.com/oklazeno/gkd-subscription) | 整合订阅 | 待复核 | 混合来源含未明确授权及传播限制内容，暂不提供直链 |
+| [Antiwall/gkd-subs](https://github.com/Antiwall/gkd-subs) | 个人订阅 | 已核验入口 | 上游 README 提供 npmmirror 与 jsDelivr 入口 |
+| [cjy0812/Ling033_GKD_Rules](https://github.com/cjy0812/Ling033_GKD_Rules) | 个人订阅 | 传播受限 | 作者禁止在国内平台传播，不提供导入直链 |
 
 完整结构化索引见 [data/sources.json](data/sources.json)。
 
