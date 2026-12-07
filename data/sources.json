@@ -273,15 +273,11 @@
     "status": "listed",
     "subscription_urls": [
       {
-        "label": "npmmirror",
-        "url": "https://registry.npmmirror.com/@antiwall/gkd-subs/latest/files/dist/gkd_subs.json5"
-      },
-      {
         "label": "jsDelivr",
         "url": "https://cdn.jsdelivr.net/gh/Antiwall/gkd-subs@main/dist/gkd_subs.json5"
       }
     ],
-    "notes": "上游 README 明确给出订阅入口；作者声明仅供个人学习使用，精力有限随缘更新。README 标注 v1、适配 731 个应用、1711 个应用规则组和 3 个全局规则组。",
+    "notes": "上游 README 提供 npmmirror 与 jsDelivr 入口；npmmirror 地址连续 3 次检测返回 HTTP 404，暂从可复制线路中移除，保留 jsDelivr。作者声明仅供个人学习使用，精力有限随缘更新。README 标注 v1、适配 731 个应用、1711 个应用规则组和 3 个全局规则组。",
     "verified_from": "上游 README",
     "verified_at": "2026-12-07"
   },
