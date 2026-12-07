@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-07T07:13:58.633649+00:00",
+  "discovered_at": "2026-12-07T07:14:22.365644+00:00",
   "source": "https://api.github.com/search/repositories?q=topic:gkd-subscription&sort=updated&order=desc&per_page=100",
   "total_candidates": 29,
   "note": "候选清单，不代表已审核或推荐；不会自动写入 data/sources.json。",
@@ -10,7 +10,7 @@
       "description": "安卓开屏广告秒跳引擎（无障碍代点「跳过」）· v7.15.14 后台丢功能根治：死透快档闹钟+keepOn 解耦+营销 vid 证据（挂后台长时间不再丢功能/断日志）· JVM 4540 断言 + 服务级 54 项全绿 · APK 870KB 零明文凭据 · 更新链 SHA-256 校验（使用前请阅 README 免责声明）",
       "stars": 17,
       "forks": 3,
-      "pushed_at": "2026-12-07T07:08:05Z",
+      "pushed_at": "2026-12-07T07:14:20Z",
       "updated_at": "2026-12-07T04:49:33Z",
       "language": "Kotlin",
       "topics": [
@@ -29,6 +29,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -47,6 +49,8 @@
       ],
       "default_branch": "master",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -63,6 +67,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -82,6 +88,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -98,6 +106,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -114,6 +124,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -133,6 +145,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -151,6 +165,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -172,6 +188,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -193,6 +211,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -220,6 +240,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -237,6 +259,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -253,6 +277,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -269,6 +295,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -285,6 +313,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -301,6 +331,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -317,6 +349,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -333,6 +367,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -349,6 +385,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -365,6 +403,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -381,6 +421,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -397,6 +439,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -413,6 +457,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -429,6 +475,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -445,6 +493,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -461,6 +511,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -477,6 +529,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -493,6 +547,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -509,6 +565,8 @@
       ],
       "default_branch": "master",
       "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     }
   ]
