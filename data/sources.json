@@ -225,5 +225,34 @@
     "notes": "上游 README 明确给出 GitHub Raw 与 Fastly jsDelivr 入口；其它维护信息待持续观察。",
     "verified_from": "上游 README",
     "verified_at": "2026-12-07"
+  },
+  {
+    "id": "ym-wei",
+    "name": "Ym-wei GKD 个人规则",
+    "repository": "https://github.com/Ym-wei/GKD",
+    "category": "个人订阅",
+    "kind": "personal",
+    "status": "listed",
+    "subscription_urls": [
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/Ym-wei/GKD/main/dist/ym.json5"
+      }
+    ],
+    "notes": "作者 README 明确给出订阅入口；README 标注 v48、适配 11 个应用和 21 个规则组。仓库未声明许可证，目录仅链接上游，不转载规则内容。",
+    "verified_from": "上游 README 与 GitHub 仓库元数据",
+    "verified_at": "2026-12-07"
+  },
+  {
+    "id": "oklazeno",
+    "name": "oklazeno 懒人 GKD 整合订阅",
+    "repository": "https://github.com/oklazeno/gkd-subscription",
+    "category": "整合订阅",
+    "kind": "integrated",
+    "status": "needs_review",
+    "subscription_urls": [],
+    "notes": "README 提供公开订阅地址，但明确整合了多个上游来源，其中包含未声明许可证的规则及标注禁止在中国境内平台传播的 Lin-arm 来源；作者声明仅供个人学习交流。授权范围及再传播许可未充分厘清，因此暂不提供导入直链。",
+    "verified_from": "上游 README（来源与开源协议章节）",
+    "verified_at": "2026-12-07"
   }
 ]
