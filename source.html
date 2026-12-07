@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10141c"><meta name="description" content="GKD 第三方订阅源详情、授权说明、风险提示与维护记录">
+<title>订阅源详情 · GKD Subscription Hub</title>
+<style>
+:root{color-scheme:dark;--bg:#0c1119;--panel:#151d29;--line:#273447;--text:#e8eef7;--muted:#9eacbf;--accent:#8ab4ff;--green:#8dd9ae;--amber:#f0c674;--red:#f28c8c}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#1b2b42 0,transparent 38%),var(--bg);color:var(--text);font:15px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:980px;margin:auto;padding:28px 18px 60px}header{padding:12px 0 20px}h1{font-size:clamp(26px,5vw,38px);line-height:1.25;margin:0 0 8px}.muted,.hint{color:var(--muted)}.nav{display:flex;gap:14px;flex-wrap:wrap;margin:12px 0 20px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:17px;margin:12px 0}.eyebrow{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}.meta{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}.pill,.tag{font-size:12px;border-radius:99px;padding:3px 9px;background:#24344a;color:#c9d9ef}.pill.listed{background:#173328;color:var(--green)}.pill.restricted,.pill.archived,.pill.broken{background:#3a2026;color:var(--red)}.pill.needs_review{background:#3b301b;color:var(--amber)}
+h2{font-size:17px;margin:0 0 10px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.row{padding:8px 0;border-bottom:1px solid var(--line)}.row:last-child{border:0}.key{display:block;font-size:12px;color:var(--muted)}.value{overflow-wrap:anywhere}.flag{display:inline-block;margin:4px 5px 3px 0;padding:4px 8px;border-radius:8px;background:#3a3020;color:#f1d59a;font-size:12px}.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid #315b4a;background:#173328;color:#a9edc5;border-radius:9px;padding:8px 11px;font:inherit;font-size:13px;cursor:pointer}.btn.secondary{border-color:#34465f;background:#202d40;color:#dce8f8}.url{padding:12px 0;border-bottom:1px solid var(--line)}.url:last-child{border:0}.url code{display:block;font-size:12px;overflow-wrap:anywhere;color:#d5e1f0;margin:5px 0 8px}.event{padding:12px 0;border-bottom:1px solid var(--line)}.event:last-child{border:0}.event strong{font-size:14px}.event small{display:block;color:var(--muted)}.notice{border-left:3px solid var(--amber);padding:10px 12px;background:#211d17;color:#e9d9b6;border-radius:5px;font-size:13px}.empty{padding:24px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:12px}.footer{font-size:12px;color:var(--muted);margin-top:24px;border-top:1px solid var(--line);padding-top:15px}
+@media(max-width:680px){.grid{grid-template-columns:1fr}.wrap{padding:20px 13px 45px}.panel{padding:14px}}
+</style></head>
+<body><main class="wrap">
+<header><div class="eyebrow">GKD Subscription Hub / Source profile</div><h1 id="name">正在加载订阅源…</h1><div id="description" class="muted">读取来源元数据与维护记录</div>
+<nav class="nav"><a href="./">← 返回订阅导航</a><a href="./history.html">🕘 完整维护历史</a><a href="https://github.com/yunyu614/GKD-Subscription-Hub">导航仓库 ↗</a></nav></header>
+<div id="content"><div class="empty">正在加载…</div></div>
+<footer class="footer">本页展示目录已核验的公开元数据、作者声明线索和 HTTP 维护检测结果，不构成规则安全审计、有效性或兼容性保证。不会下载、解析或保存第三方订阅规则内容。</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id),params=new URLSearchParams(location.search),id=params.get("id");
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const date=v=>v?String(v).replace("T"," ").replace("Z"," UTC").slice(0,19):"未知";
+const statusLabels={listed:"已收录",needs_review:"待核验",archived:"已归档",restricted:"传播受限",broken:"链接异常"};
+const authorLabels={restricted:"作者明确限制传播",not_stated:"当前未发现明确传播限制",unknown:"传播限制待核验",unclear:"传播限制不明确",personal_use_notice:"作者声明仅供个人使用"};
+const behaviorLabels={experimental_coordinate_click:"实验性坐标点击",broad_default_scope:"默认启用范围较广"};
+function row(k,v){return '<div class="row"><span class="key">'+k+'</span><div class="value">'+v+'</div></div>'}
+function render(source,status,history){
+const r=source.review||{},meta=status?.repo_metadata||{},flags=r.risk_flags||[],behavior=r.behavior_flags||[];
+$("name").textContent=source.name;$("description").textContent=source.category+" · "+source.repository;
+let out='<section class="panel"><div class="eyebrow">项目概览</div><div class="meta"><span class="pill '+esc(source.status)+'">'+esc(statusLabels[source.status]||source.status)+'</span><span class="pill">'+esc(source.category)+'</span><span class="pill">'+esc(source.kind||"未分类")+'</span></div>';
+out+=row("上游仓库",'<a href="'+esc(source.repository)+'" target="_blank" rel="noopener">'+esc(source.repository)+' ↗</a>');
+if(source.upstream)out+=row("上游来源",esc(source.upstream));
+out+=row("目录核验来源",esc(source.verified_from||"未记录"))+row("目录核验日期",esc(source.verified_at||"未记录"))+row("目录说明",esc(source.notes||"暂无说明"))+'</section>';
+out+='<div class="grid"><section class="panel"><h2>授权与作者声明</h2>'+row("许可证状态",esc(r.license_label||"待核验"))+row("作者传播限制",esc(authorLabels[r.author_restriction]||"待核验"))+row("来源透明度",esc(r.source_transparency||"待核验"))+row("核验说明",esc(r.evidence_note||"暂无具体说明"))+'<p><a href="'+esc(source.repository)+'#readme" target="_blank" rel="noopener">查看上游 README ↗</a></p><p><a href="'+esc(source.repository)+'" target="_blank" rel="noopener">进入上游仓库查看 LICENSE / 版权声明 ↗</a></p></section>';
+out+='<section class="panel"><h2>导入前风险提示</h2>'+(flags.length?flags.map(x=>'<span class="flag">'+esc(x)+'</span>').join(""):'<div class="muted">当前目录没有记录额外风险提示；这不代表规则已通过安全检测。</div>')+(behavior.length?'<div class="row"><span class="key">已知自动化行为提示</span>'+behavior.map(x=>'<span class="flag">'+esc(behaviorLabels[x]||x)+'</span>').join("")+'</div>':'')+'<div class="notice" style="margin-top:12px">风险提示来自公开说明和人工整理记录，不是规则内容审计。未找到许可证不等于违法，也不代表允许转载或再分发。</div></section></div>';
+out+='<section class="panel"><h2>订阅入口</h2>';
+const urls=source.subscription_urls||[];
+if(urls.length){out+=urls.map((u,i)=>'<div class="url"><b>'+esc(u.label)+'</b><code>'+esc(u.url)+'</code><button class="btn copy" data-url="'+esc(u.url)+'" type="button">➕ 复制订阅地址</button></div>').join("")}else{out+='<div class="notice">该条目当前没有公开可复制的导入地址。若标记为传播受限或待核验，请以作者原始声明为准。</div>'}
+out+='</section>';
+out+='<section class="panel"><h2>最近维护状态</h2>';
+if(status){const checks=status.checks||[],repoCheck=checks.find(x=>x.type==="repository");out+=row("最近检测时间",date(status.checked_at))+row("仓库页面",repoCheck?(repoCheck.ok?"HTTP "+repoCheck.http_status+" · 可访问":"不可访问 · 连续失败 "+(repoCheck.failure_streak||0)+" 次"):"暂无仓库检测");if(meta.ok||meta.previous){const m=meta.ok?meta:meta.previous;out+=row("最近推送",date(m.pushed_at))+row("GitHub Star",Number(m.stars||0).toLocaleString())+row("GitHub 归档状态",m.archived?"已归档":"未归档")}else out+=row("仓库元数据","暂不可用")}
+const endpoints=(status?.checks||[]).filter(x=>x.type==="subscription");
+if(endpoints.length){out+='<h2 style="margin-top:15px">订阅线路检测</h2>'+endpoints.map(x=>'<div class="url"><b>'+esc(x.label)+'</b><span class="pill">'+(x.ok?"可访问":"不可访问")+'</span><small class="muted"> HTTP '+esc(x.http_status??"未知")+' · 连续失败 '+esc(x.failure_streak||0)+' 次 · '+esc(date(x.checked_at))+'</small><code>'+esc(x.url)+'</code></div>').join("")}else if(!urls.length){out+='<div class="muted">该项目没有登记公开订阅线路。</div>'}
+out+='</section><section class="panel"><h2>该项目的维护历史</h2>';
+const events=(history?.events||[]).filter(e=>e.source_id===source.id);
+if(events.length){out+=events.slice(0,30).map(e=>'<div class="event"><strong>'+esc(e.summary||e.type)+'</strong><small>'+esc(date(e.at))+' · '+esc(e.type)+'</small>'+(e.url?'<div class="muted">'+esc(e.url)+'</div>':'')+'</div>').join("")+'<a href="./history.html">查看完整维护历史 ↗</a>'}else out+='<div class="muted">当前没有该项目的历史变化事件。首次检测建立基线不会生成事件。</div>';
+out+='</section>';$("content").innerHTML=out;
+}
+$("content").addEventListener("click",async e=>{const b=e.target.closest("button[data-url]");if(!b)return;const url=b.dataset.url;try{if(navigator.clipboard&&window.isSecureContext)await navigator.clipboard.writeText(url);else{const t=document.createElement("textarea");t.value=url;t.style.position="fixed";t.style.opacity="0";document.body.appendChild(t);t.select();const ok=document.execCommand("copy");t.remove();if(!ok)throw Error("copy failed")}const old=b.textContent;b.textContent="✓ 已复制";setTimeout(()=>b.textContent=old,1600)}catch{b.textContent="复制失败，请手动复制";}});
+async function init(){if(!id){$("name").textContent="未指定订阅源";$("content").innerHTML='<div class="empty">请从导航首页打开具体项目详情。</div>';return}try{const [a,b,c]=await Promise.all([fetch("./data/sources.json"),fetch("./status/status.json").catch(()=>null),fetch("./status/history.json").catch(()=>null)]);if(!a.ok)throw Error("订阅索引加载失败");const sources=await a.json(),source=sources.find(x=>x.id===id);if(!source)throw Error("未找到该订阅源");const st=b&&b.ok?await b.json():null,h=c&&c.ok?await c.json():null;render(source,(st?.results||[]).find(x=>x.id===id),h)}catch(e){$("name").textContent="详情加载失败";$("content").innerHTML='<div class="empty">'+esc(e.message)+'</div>'}}
+init();
+</script></body></html>
