@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10141c"><meta name="description" content="GKD 第三方订阅源导航、检索与可用性监测">
+<title>GKD Subscription Hub</title>
+<style>
+:root{color-scheme:dark;--bg:#0c1119;--panel:#151d29;--line:#273447;--text:#e8eef7;--muted:#9eacbf;--accent:#8ab4ff;--green:#8dd9ae;--amber:#f0c674;--red:#f28c8c}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#1b2b42 0,transparent 38%),var(--bg);color:var(--text);font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}.wrap{max-width:1120px;margin:auto;padding:34px 20px 70px}
+header{padding:34px 0 26px}h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:0 0 12px;letter-spacing:-1.5px}.sub{color:var(--muted);max-width:720px}.toplinks{display:flex;gap:16px;flex-wrap:wrap;margin-top:18px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0}.stat,.card,.toolbar{background:color-mix(in srgb,var(--panel) 94%,transparent);border:1px solid var(--line);border-radius:16px}.stat{padding:15px 18px}.stat strong{display:block;font-size:25px}.stat span{color:var(--muted);font-size:13px}
+.toolbar{padding:14px;display:grid;grid-template-columns:1fr 190px;gap:10px;margin:18px 0}input,select{width:100%;background:#0e1520;border:1px solid var(--line);border-radius:10px;padding:12px 13px;color:var(--text);font:inherit;outline:none}input:focus,select:focus{border-color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.card{padding:17px;min-width:0}.card h2{font-size:18px;margin:0 0 5px}.meta{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}.pill{font-size:12px;border-radius:99px;padding:3px 9px;background:#233146;color:#c9d9ef}.pill.listed{color:var(--green);background:#173328}.pill.needs_review{color:var(--amber);background:#3b301b}.pill.restricted,.pill.archived,.pill.broken{color:var(--red);background:#3a2026}.note{color:var(--muted);font-size:13px;min-height:42px}.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px;font-size:13px}.repo{color:var(--muted);font-size:12px;overflow-wrap:anywhere}.empty{color:var(--muted);padding:32px;text-align:center;border:1px dashed var(--line);border-radius:14px;grid-column:1/-1}footer{color:var(--muted);font-size:12px;margin-top:30px;border-top:1px solid var(--line);padding-top:18px}
+@media(max-width:680px){.stats{grid-template-columns:repeat(3,1fr)}.toolbar{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.wrap{padding:22px 14px 48px}.stat{padding:12px}.stat strong{font-size:21px}}
+</style></head>
+<body><main class="wrap">
+<header><h1>GKD Subscription Hub</h1><div class="sub">第三方订阅源导航 · 分类检索 · 链接状态检查<br>只收录作者公开发布的项目与入口，不复制或托管第三方规则。</div>
+<div class="toplinks"><a href="https://github.com/yunyu614/GKD-Subscription-Hub">GitHub 仓库 ↗</a><a href="https://github.com/topics/gkd-subscription">发现更多 GKD 订阅 ↗</a><a href="https://gkd.li/">GKD 官网 ↗</a></div></header>
+<section class="stats"><div class="stat"><strong id="total">—</strong><span>收录项目</span></div><div class="stat"><strong id="active">—</strong><span>已公开导入入口</span></div><div class="stat"><strong id="checked">—</strong><span>链接检测结果</span></div></section>
+<section class="toolbar"><input id="search" type="search" placeholder="搜索名称、作者、分类或说明…"><select id="category"><option value="">全部分类</option></select></section>
+<section id="list" class="grid"><div class="empty">正在加载订阅索引…</div></section>
+<footer>状态仅反映目录整理和 HTTP 可访问性，不构成规则安全、有效性或兼容性保证。导入前请阅读上游说明，并谨慎启用规则。<br><span id="updated">数据加载中</span></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);let sources=[],checks={};
+const labels={listed:"已收录",needs_review:"待核验",archived:"停止维护",restricted:"传播受限",broken:"链接异常"};
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function render(){const q=$("search").value.trim().toLowerCase(),cat=$("category").value;const rows=sources.filter(x=>(!cat||x.category===cat)&&(!q||[x.name,x.repository,x.category,x.notes,x.kind].join(" ").toLowerCase().includes(q)));$("list").innerHTML=rows.length?rows.map(x=>{const links=(x.subscription_urls||[]).map(u=>'<a href="'+esc(u.url)+'" target="_blank" rel="noopener">导入入口：'+esc(u.label)+' ↗</a>').join("");const c=checks[x.id];const checkText=c?(c.all_checks_ok===true?"链接检测通过":c.all_checks_ok===false?"部分链接不可用":"尚无链接检测数据"):"尚无检测数据";return '<article class="card"><h2>'+esc(x.name)+'</h2><div class="repo"><a href="'+esc(x.repository)+'" target="_blank" rel="noopener">'+esc(x.repository.replace("https://github.com/",""))+' ↗</a></div><div class="meta"><span class="pill">'+esc(x.category)+'</span><span class="pill '+esc(x.status)+'">'+esc(labels[x.status]||x.status)+'</span></div><div class="note">'+esc(x.notes||"")+'</div><div class="links">'+links+'<span class="repo">'+esc(checkText)+'</span></div></article>'}).join(""):'<div class="empty">没有找到匹配的订阅源。</div>'}
+async function init(){try{const [a,b]=await Promise.all([fetch("./data/sources.json"),fetch("./status/status.json").catch(()=>null)]);if(!a.ok)throw Error("索引文件加载失败");sources=await a.json();if(b&&b.ok){const s=await b.json();checks=Object.fromEntries((s.results||[]).map(x=>[x.id,x]));$("updated").textContent="最近检测："+(s.checked_at||"未知")+" · "+s.note}else $("updated").textContent="链接检测结果尚未生成；可在 GitHub Actions 手动运行检测。";$("total").textContent=sources.length;$("active").textContent=sources.filter(x=>(x.subscription_urls||[]).length>0).length;$("checked").textContent=Object.keys(checks).length;const cats=[...new Set(sources.map(x=>x.category))].sort();$("category").innerHTML='<option value="">全部分类</option>'+cats.map(x=>'<option value="'+esc(x)+'">'+esc(x)+'</option>').join("");render()}catch(e){$("list").innerHTML='<div class="empty">'+esc(e.message)+'</div>'}}
+$("search").addEventListener("input",render);$("category").addEventListener("change",render);init();
+</script></body></html>
