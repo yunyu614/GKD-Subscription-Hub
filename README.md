@@ -33,7 +33,7 @@
 | [yanmuq/muqi_gkd](https://github.com/yanmuq/muqi_gkd) | 附加订阅 | 传播受限 | 作者禁止在中国境内平台传播，不提供导入直链 |
 | [AIsouler/GKD_subscription](https://github.com/AIsouler/GKD_subscription) | 历史订阅 | 已归档 | 仓库已归档，且 README 声明禁止在国内平台传播；不提供导入直链 |
 | [Adpro-Team/GKD_subscription](https://github.com/Adpro-Team/GKD_subscription) | 历史订阅 | 停止维护 | 第三方汇总页标注停止维护 |
-| [lisrain/GKD_subscription](https://github.com/lisrain/GKD_subscription) | 个人订阅 | 待核验 | 地址与维护状态待复核 |
+| [lisrain/GKD_subscription](https://github.com/lisrain/GKD_subscription) | 个人补充订阅 | 已核验入口 | 作者公开 GitHub Raw 与 Fastly jsDelivr 地址；无固定更新周期，仓库未见明确许可证 |
 | [LenorEric/GK-Lemon-D](https://github.com/LenorEric/GK-Lemon-D) | 个人订阅 | 待核验 | 地址与维护状态待复核 |
 | [yandongxu0821/gkd_subscription_rules](https://github.com/yandongxu0821/gkd_subscription_rules) | 补充规则 | 待核验 | 暂无已核验的导入地址 |
 | [Ym-wei/GKD](https://github.com/Ym-wei/GKD) | 个人订阅 | 已核验入口 | README 给出 GitHub Raw 地址；仓库未声明许可证 |
