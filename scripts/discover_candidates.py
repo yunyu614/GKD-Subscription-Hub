@@ -14,6 +14,16 @@ SOURCES = ROOT / "data" / "sources.json"
 OUTPUT = ROOT / "status" / "candidates.json"
 API = "https://api.github.com/search/repositories?q=topic:gkd-subscription&sort=updated&order=desc&per_page=100"
 
+# Repositories with explicit no-redistribution/no-public-display terms, or
+# aggregations known to contain rules from restricted upstreams. Keep these
+# out of the public candidate index; do not expose their links here.
+POLICY_EXCLUSIONS = {
+    "mrlctate/gkd-mrlc",
+    "xiake910/gdk-rules",
+    "nisconder/nisconder-gkd-subscription",
+    "dlzbm/gkd-merged-subscription",
+}
+
 
 def main():
     known = set()
@@ -34,9 +44,14 @@ def main():
         payload = json.load(response)
 
     candidates = []
+    excluded_count = 0
     for repo in payload.get("items", []):
         url = repo.get("html_url", "").rstrip("/")
         if not url or url.lower() in known or repo.get("archived"):
+            continue
+        full_name = (repo.get("full_name") or "").lower()
+        if full_name in POLICY_EXCLUSIONS:
+            excluded_count += 1
             continue
         description = repo.get("description") or ""
         topics = repo.get("topics", [])
@@ -77,7 +92,8 @@ def main():
         "discovered_at": datetime.now(timezone.utc).isoformat(),
         "source": API,
         "total_candidates": len(candidates),
-        "note": "候选清单，不代表已审核或推荐；不会自动写入 data/sources.json。",
+        "excluded_by_policy": excluded_count,
+        "note": "候选清单不代表已审核或推荐；明确禁止公开展示/传播或含受限上游来源的项目会被过滤，不会自动写入 data/sources.json。",
         "candidates": candidates,
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Found {len(candidates)} review-only candidates.")
