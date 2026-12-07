@@ -38,7 +38,7 @@ def load_sources():
     return sources
 
 def check_repository_metadata(repository, previous=None):
-    match = re.match(r"^https://github\\.com/([^/]+)/([^/]+)/?$", repository)
+    match = re.match(r"^https://github\.com/([^/]+)/([^/]+)/?$", repository)
     if not match:
         return {"ok": False, "error": "Invalid GitHub repository URL"}
     owner, name = match.groups()
