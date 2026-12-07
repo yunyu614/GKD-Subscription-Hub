@@ -1,0 +1,621 @@
+{
+  "checked_at": "2026-12-07T07:19:51.226157+00:00",
+  "note": "HTTP availability only; not a rule safety, correctness, or compatibility test. failure_streak counts consecutive failed checks; first_failed_at and last_success_at are historical markers.",
+  "results": [
+    {
+      "id": "aoguai",
+      "declared_status": "listed",
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/aoguai/subscription",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://github.com/aoguai/subscription",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        },
+        {
+          "label": "GitHub Raw",
+          "type": "subscription",
+          "url": "https://raw.githubusercontent.com/aoguai/subscription/custom/dist/aoguai_gkd.json5",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/aoguai/subscription/custom/dist/aoguai_gkd.json5",
+          "content_type": "text/plain; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        },
+        {
+          "label": "jsDelivr",
+          "type": "subscription",
+          "url": "https://cdn.jsdelivr.net/gh/aoguai/subscription@custom/dist/aoguai_gkd.json5",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://cdn.jsdelivr.net/gh/aoguai/subscription@custom/dist/aoguai_gkd.json5",
+          "content_type": "application/json5",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        }
+      ],
+      "all_checks_ok": true
+    },
+    {
+      "id": "ganlinte",
+      "declared_status": "listed",
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/ganlinte/GKD-subscription",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://github.com/ganlinte/GKD-subscription",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        },
+        {
+          "label": "GitHub Raw",
+          "type": "subscription",
+          "url": "https://raw.githubusercontent.com/ganlinte/GKD-subscription/main/dist/ganlin_gkd.json5",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/ganlinte/GKD-subscription/main/dist/ganlin_gkd.json5",
+          "content_type": "text/plain; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        },
+        {
+          "label": "jsDelivr",
+          "type": "subscription",
+          "url": "https://cdn.jsdelivr.net/npm/@ganlinte/gkd-subscription@latest/dist/ganlin_gkd.json5",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://cdn.jsdelivr.net/npm/@ganlinte/gkd-subscription@latest/dist/ganlin_gkd.json5",
+          "content_type": "application/json5",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        }
+      ],
+      "all_checks_ok": true
+    },
+    {
+      "id": "mengnianxiaoyao",
+      "declared_status": "listed",
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/MengNianxiaoyao/gkd-subscription",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://github.com/MengNianxiaoyao/gkd-subscription",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        },
+        {
+          "label": "npmmirror",
+          "type": "subscription",
+          "url": "https://registry.npmmirror.com/gkd-subscription/latest/files/dist/gkd.json5",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://registry.npmmirror.com/gkd-subscription/2.0.79/files/dist/gkd.json5",
+          "content_type": "application/json5",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        },
+        {
+          "label": "jsDelivr",
+          "type": "subscription",
+          "url": "https://cdn.jsdelivr.net/npm/gkd-subscription@latest/dist/gkd.json5",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://cdn.jsdelivr.net/npm/gkd-subscription@latest/dist/gkd.json5",
+          "content_type": "application/json5",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        }
+      ],
+      "all_checks_ok": true
+    },
+    {
+      "id": "adpro-ths-list",
+      "declared_status": "listed",
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/Adpro-Team/GKD_THS_List",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://github.com/Adpro-Team/GKD_THS_List",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        }
+      ],
+      "all_checks_ok": true
+    },
+    {
+      "id": "lin-arm",
+      "declared_status": "restricted",
+      "checks": [],
+      "all_checks_ok": null
+    },
+    {
+      "id": "aisouler",
+      "declared_status": "archived",
+      "checks": [],
+      "all_checks_ok": null
+    },
+    {
+      "id": "adpro-team",
+      "declared_status": "archived",
+      "checks": [],
+      "all_checks_ok": null
+    },
+    {
+      "id": "lisrain",
+      "declared_status": "listed",
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/lisrain/GKD_subscription",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://github.com/lisrain/GKD_subscription",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        },
+        {
+          "label": "GitHub Raw",
+          "type": "subscription",
+          "url": "https://raw.githubusercontent.com/lisrain/GKD_subscription/main/dist/gkd.json5",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/lisrain/GKD_subscription/main/dist/gkd.json5",
+          "content_type": "text/plain; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        },
+        {
+          "label": "Fastly jsDelivr",
+          "type": "subscription",
+          "url": "https://fastly.jsdelivr.net/gh/lisrain/GKD_subscription@main/dist/gkd.json5",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://fastly.jsdelivr.net/gh/lisrain/GKD_subscription@main/dist/gkd.json5",
+          "content_type": "application/json5",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        }
+      ],
+      "all_checks_ok": true
+    },
+    {
+      "id": "yanmuq",
+      "declared_status": "restricted",
+      "checks": [],
+      "all_checks_ok": null
+    },
+    {
+      "id": "lemon-d",
+      "declared_status": "needs_review",
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/LenorEric/GK-Lemon-D",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://github.com/LenorEric/GK-Lemon-D",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        }
+      ],
+      "all_checks_ok": true
+    },
+    {
+      "id": "ckylin-extras",
+      "declared_status": "listed",
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/CKylinMC/gkd-rule-extras",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://github.com/CKylinMC/gkd-rule-extras",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        },
+        {
+          "label": "Fastly jsDelivr",
+          "type": "subscription",
+          "url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
+          "content_type": "application/json; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        },
+        {
+          "label": "GitHub",
+          "type": "subscription",
+          "url": "https://github.com/CKylinMC/gkd-rule-extras/raw/main/dist/cky-gkd-rules.json",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/CKylinMC/gkd-rule-extras/main/dist/cky-gkd-rules.json",
+          "content_type": "text/plain; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        }
+      ],
+      "all_checks_ok": true
+    },
+    {
+      "id": "yandongxu",
+      "declared_status": "needs_review",
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/yandongxu0821/gkd_subscription_rules",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://github.com/yandongxu0821/gkd_subscription_rules",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        }
+      ],
+      "all_checks_ok": true
+    },
+    {
+      "id": "lin-arm-rules",
+      "declared_status": "listed",
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/Lin-arm/gkd-Rules",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://github.com/Lin-arm/gkd-Rules",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        },
+        {
+          "label": "Cloudflare Pages",
+          "type": "subscription",
+          "url": "https://gkd-rules-777.pages.dev/gkd.json5",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://gkd-rules-777.pages.dev/gkd.json5",
+          "content_type": "application/json5",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        },
+        {
+          "label": "GitHub Raw",
+          "type": "subscription",
+          "url": "https://raw.githubusercontent.com/Lin-arm/gkd-Rules/main/dist/gkd.json5",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/Lin-arm/gkd-Rules/main/dist/gkd.json5",
+          "content_type": "text/plain; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        },
+        {
+          "label": "Fastly jsDelivr",
+          "type": "subscription",
+          "url": "https://fastly.jsdelivr.net/gh/Lin-arm/gkd-Rules@main/dist/gkd.json5",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://fastly.jsdelivr.net/gh/Lin-arm/gkd-Rules@main/dist/gkd.json5",
+          "content_type": "application/json5",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        }
+      ],
+      "all_checks_ok": true
+    },
+    {
+      "id": "volcano",
+      "declared_status": "listed",
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/VolcanoSAhrimp/gkd-rule",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://github.com/VolcanoSAhrimp/gkd-rule",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        },
+        {
+          "label": "GitHub Raw",
+          "type": "subscription",
+          "url": "https://raw.githubusercontent.com/VolcanoSAhrimp/gkd-rule/main/dist/gkd.json5",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/VolcanoSAhrimp/gkd-rule/main/dist/gkd.json5",
+          "content_type": "text/plain; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        },
+        {
+          "label": "Fastly jsDelivr",
+          "type": "subscription",
+          "url": "https://fastly.jsdelivr.net/gh/VolcanoSAhrimp/gkd-rule@main/dist/gkd.json5",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://fastly.jsdelivr.net/gh/VolcanoSAhrimp/gkd-rule@main/dist/gkd.json5",
+          "content_type": "application/json5",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        }
+      ],
+      "all_checks_ok": true
+    },
+    {
+      "id": "ym-wei",
+      "declared_status": "listed",
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/Ym-wei/GKD",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://github.com/Ym-wei/GKD",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        },
+        {
+          "label": "GitHub Raw",
+          "type": "subscription",
+          "url": "https://raw.githubusercontent.com/Ym-wei/GKD/main/dist/ym.json5",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/Ym-wei/GKD/main/dist/ym.json5",
+          "content_type": "text/plain; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        }
+      ],
+      "all_checks_ok": true
+    },
+    {
+      "id": "oklazeno",
+      "declared_status": "needs_review",
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/oklazeno/gkd-subscription",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://github.com/oklazeno/gkd-subscription",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        }
+      ],
+      "all_checks_ok": true
+    },
+    {
+      "id": "antiwall",
+      "declared_status": "listed",
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/Antiwall/gkd-subs",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://github.com/Antiwall/gkd-subs",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        },
+        {
+          "label": "npmmirror",
+          "type": "subscription",
+          "url": "https://registry.npmmirror.com/@antiwall/gkd-subs/latest/files/dist/gkd_subs.json5",
+          "ok": false,
+          "http_status": 404,
+          "error": "HTTP Error 404: Not Found",
+          "failure_streak": 1,
+          "first_failed_at": "2026-12-07T07:19:51.226157+00:00",
+          "last_success_at": null,
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        },
+        {
+          "label": "jsDelivr",
+          "type": "subscription",
+          "url": "https://cdn.jsdelivr.net/gh/Antiwall/gkd-subs@main/dist/gkd_subs.json5",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://cdn.jsdelivr.net/gh/Antiwall/gkd-subs@main/dist/gkd_subs.json5",
+          "content_type": "application/json5",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        }
+      ],
+      "all_checks_ok": false
+    },
+    {
+      "id": "ling033",
+      "declared_status": "restricted",
+      "checks": [],
+      "all_checks_ok": null
+    },
+    {
+      "id": "skip-ad",
+      "declared_status": "listed",
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/xiaobaiba999/skip-ad-subscription",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://github.com/xiaobaiba999/skip-ad-subscription",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        },
+        {
+          "label": "jsDelivr",
+          "type": "subscription",
+          "url": "https://cdn.jsdelivr.net/gh/xiaobaiba999/skip-ad-subscription@main/dist/gkd.json5",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://cdn.jsdelivr.net/gh/xiaobaiba999/skip-ad-subscription@main/dist/gkd.json5",
+          "content_type": "application/json5",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        },
+        {
+          "label": "GitHub Raw",
+          "type": "subscription",
+          "url": "https://raw.githubusercontent.com/xiaobaiba999/skip-ad-subscription/main/dist/gkd.json5",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/xiaobaiba999/skip-ad-subscription/main/dist/gkd.json5",
+          "content_type": "text/plain; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        }
+      ],
+      "all_checks_ok": true
+    },
+    {
+      "id": "search-history-cleaner",
+      "declared_status": "listed",
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/37-7/GKD-FuckSearchHistory",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://github.com/37-7/GKD-FuckSearchHistory",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        },
+        {
+          "label": "GitHub Raw",
+          "type": "subscription",
+          "url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
+          "content_type": "text/plain; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        },
+        {
+          "label": "Fastly jsDelivr",
+          "type": "subscription",
+          "url": "https://fastly.jsdelivr.net/gh/37-7/GKD-FuckSearchHistory@main/gkd.json5",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://fastly.jsdelivr.net/gh/37-7/GKD-FuckSearchHistory@main/gkd.json5",
+          "content_type": "application/json5",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-07T07:19:51.226157+00:00",
+          "checked_at": "2026-12-07T07:19:51.226157+00:00"
+        }
+      ],
+      "all_checks_ok": true
+    }
+  ]
+}
