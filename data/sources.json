@@ -83,7 +83,7 @@
     "status": "restricted",
     "subscription_urls": [],
     "upstream": "AIsouler/GKD_subscription",
-    "notes": "上游明确禁止在中国境内平台传播；本目录仅保留仓库线索，不提供导入直链。",
+    "notes": "这是 AIsouler 原仓库停止维护后的社区续更 Fork，当前仍在更新；上游明确禁止在中国境内平台传播。本目录仅保留仓库线索，不提供导入直链。",
     "verified_from": "上游 README / topic listing",
     "verified_at": "2026-12-07"
   },
@@ -93,10 +93,10 @@
     "repository": "https://github.com/AIsouler/GKD_subscription",
     "category": "综合订阅",
     "kind": "upstream",
-    "status": "needs_review",
+    "status": "archived",
     "subscription_urls": [],
-    "notes": "被社区续更项目引用为上游；当前仓库维护状态、授权及可传播性需重新核验，不提供导入直链。",
-    "verified_from": "GitHub topic / 上游引用",
+    "notes": "GitHub 仓库已归档（2026-02-13）；README 声明禁止在国内平台传播。保留历史索引，不提供订阅直链。",
+    "verified_from": "GitHub 仓库归档状态与上游 README",
     "verified_at": "2026-12-07"
   },
   {
@@ -253,6 +253,39 @@
     "subscription_urls": [],
     "notes": "README 提供公开订阅地址，但明确整合了多个上游来源，其中包含未声明许可证的规则及标注禁止在中国境内平台传播的 Lin-arm 来源；作者声明仅供个人学习交流。授权范围及再传播许可未充分厘清，因此暂不提供导入直链。",
     "verified_from": "上游 README（来源与开源协议章节）",
+    "verified_at": "2026-12-07"
+  },
+  {
+    "id": "antiwall",
+    "name": "Antiwall GKD 补充订阅",
+    "repository": "https://github.com/Antiwall/gkd-subs",
+    "category": "个人订阅",
+    "kind": "personal",
+    "status": "listed",
+    "subscription_urls": [
+      {
+        "label": "npmmirror",
+        "url": "https://registry.npmmirror.com/@antiwall/gkd-subs/latest/files/dist/gkd_subs.json5"
+      },
+      {
+        "label": "jsDelivr",
+        "url": "https://cdn.jsdelivr.net/gh/Antiwall/gkd-subs@main/dist/gkd_subs.json5"
+      }
+    ],
+    "notes": "上游 README 明确给出订阅入口；作者声明仅供个人学习使用，精力有限随缘更新。README 标注 v1、适配 731 个应用、1711 个应用规则组和 3 个全局规则组。",
+    "verified_from": "上游 README",
+    "verified_at": "2026-12-07"
+  },
+  {
+    "id": "ling033",
+    "name": "Ling033 个人 GKD 规则",
+    "repository": "https://github.com/cjy0812/Ling033_GKD_Rules",
+    "category": "个人订阅",
+    "kind": "personal",
+    "status": "restricted",
+    "subscription_urls": [],
+    "notes": "作者明确声明禁止在国内平台传播；虽提供 Cloudflare、GitHub Raw 等订阅入口，本目录尊重其传播限制，不复制导入直链。README 标注 v16、适配 12 个应用和 41 个规则组。",
+    "verified_from": "上游 README",
     "verified_at": "2026-12-07"
   }
 ]
