@@ -2,11 +2,21 @@ name: Check subscription links
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "data/sources.json"
+      - "scripts/check_sources.py"
+      - ".github/workflows/check-links.yml"
   schedule:
     - cron: "17 2 * * *"
 
 permissions:
   contents: write
+
+concurrency:
+  group: check-subscription-links
+  cancel-in-progress: false
 
 jobs:
   check:
