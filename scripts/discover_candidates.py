@@ -41,17 +41,19 @@ def main():
         description = repo.get("description") or ""
         topics = repo.get("topics", [])
         haystack = (repo.get("name", "") + " " + description + " " + " ".join(topics)).lower()
-        strong_terms = ("订阅", "规则", "subscription", "gkd rule", "gkd rules")
-        tool_terms = ("工具", "tool", "template", "模板", "editor", "辅助")
-        if any(term in haystack for term in strong_terms) and ("gkd-subscription" in topics or "gkd-rules" in topics or "订阅" in description or "subscription" in haystack):
+        name_and_description = (repo.get("name", "") + " " + description).lower()
+        has_gkd_context = "gkd" in name_and_description or "gkd" in topics or "gkd-rules" in topics
+        has_subscription_signal = any(term in name_and_description for term in ("订阅", "规则", "subscription", "rule"))
+        tool_terms = ("工具", "tool", "template", "模板", "editor", "辅助", "lab")
+        if has_gkd_context and has_subscription_signal and any(term in name_and_description for term in ("订阅", "规则", "subscription", "rule")):
             relevance = "likely_subscription"
-            relevance_note = "元数据与 GKD 订阅/规则高度相关；仍需人工核验 README、文件和授权。"
-        elif any(term in haystack for term in tool_terms):
+            relevance_note = "仓库名称或描述明确涉及 GKD 与订阅/规则；仍需人工核验 README、文件和授权。"
+        elif has_gkd_context and any(term in haystack for term in tool_terms):
             relevance = "tool_or_template"
-            relevance_note = "可能是工具、模板或辅助项目，不应直接当作可导入订阅。"
+            relevance_note = "更像 GKD 工具、模板或辅助项目，不应直接当作可导入订阅。"
         else:
             relevance = "unclear"
-            relevance_note = "仅凭仓库元数据无法确认是否为可导入订阅。"
+            relevance_note = "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic。"
         candidates.append({
             "full_name": repo.get("full_name"),
             "repository": url,
