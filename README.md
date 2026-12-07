@@ -61,6 +61,10 @@
 - `restricted`：上游存在传播限制，不提供订阅直链。
 - `broken`：登记链接经多次检查仍不可用，需人工复核。
 
+## 自动发现候选
+
+GitHub Actions 每周从 `gkd-subscription` Topic 搜索新的公开仓库，并生成 [status/candidates.json](status/candidates.json) 候选清单。候选仅供人工审核，需检查 README、订阅地址、许可证和作者传播限制；脚本不会自动将候选写入正式目录，也不会抓取或托管规则文件。
+
 ## 自动检查
 
 本仓库包含轻量链接检测脚本：
