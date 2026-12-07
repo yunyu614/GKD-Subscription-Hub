@@ -8,7 +8,7 @@
 
 ## 在线导航
 
-GitHub Pages 页面部署完成后，可通过仓库的 Pages 地址浏览、搜索和筛选订阅源。数据源为 [data/sources.json](data/sources.json)。
+在线导航：[https://yunyu614.github.io/GKD-Subscription-Hub/](https://yunyu614.github.io/GKD-Subscription-Hub/)。页面支持搜索、分类筛选和链接状态展示；数据源为 [data/sources.json](data/sources.json)。
 
 ## 项目原则
 
@@ -36,6 +36,8 @@ GitHub Pages 页面部署完成后，可通过仓库的 Pages 地址浏览、搜
 | [lisrain/GKD_subscription](https://github.com/lisrain/GKD_subscription) | 个人订阅 | 待核验 | 地址与维护状态待复核 |
 | [LenorEric/GK-Lemon-D](https://github.com/LenorEric/GK-Lemon-D) | 个人订阅 | 待核验 | 地址与维护状态待复核 |
 | [yandongxu0821/gkd_subscription_rules](https://github.com/yandongxu0821/gkd_subscription_rules) | 补充规则 | 待核验 | 暂无已核验的导入地址 |
+| [Ym-wei/GKD](https://github.com/Ym-wei/GKD) | 个人订阅 | 已核验入口 | README 给出 GitHub Raw 地址；仓库未声明许可证 |
+| [oklazeno/gkd-subscription](https://github.com/oklazeno/gkd-subscription) | 整合订阅 | 待复核 | 混合来源含未明确授权及传播限制内容，暂不提供直链 |
 
 完整结构化索引见 [data/sources.json](data/sources.json)。
 
