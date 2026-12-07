@@ -12,6 +12,8 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = ROOT / "data" / "sources.json"
 OUTPUT = ROOT / "status" / "status.json"
+HISTORY = ROOT / "status" / "history.json"
+HISTORY_LIMIT = 500
 VALID_STATUS = {"listed", "needs_review", "archived", "restricted", "broken"}
 
 def load_sources():
@@ -145,6 +147,57 @@ def main():
                         "repo_metadata": repo_metadata,
                         "checks": checks,
                         "all_checks_ok": all(item["ok"] for item in checks) if checks else None})
+    # Append metadata-only change events. Never fetch or store subscription bodies.
+    history = {"events": []}
+    if HISTORY.exists():
+        try:
+            history = json.loads(HISTORY.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            history = {"events": []}
+    events = list(history.get("events", []))
+    for result in results:
+        source = next((item for item in sources if item["id"] == result["id"]), {})
+        old_source = old_by_id.get(result["id"], {})
+        old_repo = old_source.get("repo_metadata") or {}
+        new_repo = result.get("repo_metadata") or {}
+        if old_repo.get("pushed_at") and new_repo.get("pushed_at") and old_repo["pushed_at"] != new_repo["pushed_at"]:
+            events.append({"at": checked_at, "type": "repository_push", "source_id": result["id"],
+                           "source_name": source.get("name"), "repository": source.get("repository"),
+                           "summary": "上游仓库最近推送时间发生变化",
+                           "old": {"pushed_at": old_repo.get("pushed_at")},
+                           "new": {"pushed_at": new_repo.get("pushed_at")}})
+        if old_repo.get("archived") is not None and new_repo.get("archived") is not None and old_repo.get("archived") != new_repo.get("archived"):
+            events.append({"at": checked_at, "type": "repository_archive", "source_id": result["id"],
+                           "source_name": source.get("name), "repository": source.get("repository"),
+                           "summary": "GitHub 仓库归档状态发生变化",
+                           "old": {"archived": old_repo.get("archived")},
+                           "new": {"archived": new_repo.get("archived")}})
+        for current in result.get("checks", []):
+            if current.get("type") != "subscription":
+                continue
+            old = previous.get((result["id"], current.get("url")), {})
+            old_meta = old.get("endpoint_metadata") or {}
+            new_meta = current.get("endpoint_metadata") or {}
+            if new_meta.get("change_state") == "changed":
+                events.append({"at": checked_at, "type": "endpoint_headers", "source_id": result["id"],
+                               "source_name": source.get("name"), "repository": source.get("repository"),
+                               "url": current.get("url"), "summary": "订阅线路响应头发生变化（可能有上游更新）",
+                               "old": {key: old_meta.get(key) for key in ("etag", "last_modified", "content_length")},
+                               "new": {key: new_meta.get(key) for key in ("etag", "last_modified", "content_length")}})
+            if old.get("ok") is not None and current.get("ok") is not None and old["ok"] != current["ok"]:
+                events.append({"at": checked_at, "type": "endpoint_availability", "source_id": result["id"],
+                               "source_name": source.get("name"), "repository": source.get("repository"),
+                               "url": current.get("url"), "summary": "订阅线路 HTTP 可用状态发生变化",
+                               "old": {"ok": old.get("ok"), "http_status": old.get("http_status")},
+                               "new": {"ok": current.get("ok"), "http_status": current.get("http_status")}})
+    events.sort(key=lambda item: item.get("at", ""), reverse=True)
+    HISTORY.parent.mkdir(parents=True, exist_ok=True)
+    HISTORY.write_text(json.dumps({
+        "generated_at": checked_at,
+        "retained_events": min(len(events), HISTORY_LIMIT),
+        "note": "仅记录仓库维护元数据、订阅 URL 的 HTTP 状态和 HEAD 响应头变化；不保存订阅规则文件内容。",
+        "events": events[:HISTORY_LIMIT]
+    }, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps({
         "checked_at": checked_at,
