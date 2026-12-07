@@ -1,7 +1,7 @@
 {
-  "discovered_at": "2026-12-07T07:10:25.438813+00:00",
+  "discovered_at": "2026-12-07T07:13:58.633649+00:00",
   "source": "https://api.github.com/search/repositories?q=topic:gkd-subscription&sort=updated&order=desc&per_page=100",
-  "total_candidates": 30,
+  "total_candidates": 29,
   "note": "候选清单，不代表已审核或推荐；不会自动写入 data/sources.json。",
   "candidates": [
     {
@@ -217,28 +217,6 @@
         "json5",
         "pdd",
         "pinduoduo"
-      ],
-      "default_branch": "main",
-      "review_status": "needs_review",
-      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
-    },
-    {
-      "full_name": "37-7/GKD-FuckSearchHistory",
-      "repository": "https://github.com/37-7/GKD-FuckSearchHistory",
-      "description": "自动清理 Android 应用搜索历史的 GKD 订阅 | A GKD subscription for automatically clearing search history in Android apps.",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-08-27T10:58:50Z",
-      "updated_at": "2026-08-27T11:02:03Z",
-      "language": null,
-      "topics": [
-        "advertisement",
-        "advertising",
-        "gkd",
-        "gkd-rules",
-        "gkd-subscription",
-        "subscription",
-        "typescript"
       ],
       "default_branch": "main",
       "review_status": "needs_review",
