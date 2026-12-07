@@ -8,7 +8,7 @@
 
 ## 在线导航
 
-在线导航：[https://yunyu614.github.io/GKD-Subscription-Hub/](https://yunyu614.github.io/GKD-Subscription-Hub/)。页面支持搜索、分类筛选和链接状态展示；每条可导入订阅均提供「➕ 复制订阅地址」按钮，可直接复制到剪贴板，无需先打开上游页面再手动复制。页面顶部也提供「🌟 给导航项目点 Star」入口。数据源为 [data/sources.json](data/sources.json)。
+在线导航：[https://yunyu614.github.io/GKD-Subscription-Hub/](https://yunyu614.github.io/GKD-Subscription-Hub/)。页面支持搜索、分类筛选、维护状态筛选和链接状态展示，并提示订阅线路响应头是否发生变化；每条可导入订阅均提供「➕ 复制订阅地址」按钮，可直接复制到剪贴板，无需先打开上游页面再手动复制。页面顶部也提供「🌟 给导航项目点 Star」入口。数据源为 [data/sources.json](data/sources.json)。
 
 ## 项目原则
 
