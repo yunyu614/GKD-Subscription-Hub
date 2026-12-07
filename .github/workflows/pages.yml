@@ -12,6 +12,8 @@ on:
       - "status/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
+  schedule:
+    - cron: "47 3 * * *"
 
 permissions:
   contents: read
