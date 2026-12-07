@@ -107,3 +107,6 @@ GitHub Actions 每日运行，也支持手动触发。脚本只检查明确登�
 - **来源/维护待核验**：表示来源链、订阅地址或维护信息仍需人工确认。
 
 风险提示不是安全评分。项目不会下载、解析或托管第三方规则文件，也不会宣称任何订阅“安全认证”或“绝对安全”。结构化审核信息保存在 [data/sources.json](data/sources.json) 的 `review` 字段中。
+
+
+首页已重新设计为响应式目录布局，并提供独立订阅源详情页：每个项目可查看授权状态、作者声明、风险提示、订阅线路、最近检测和该项目的维护历史。详情页示例入口：[source.html](https://yunyu614.github.io/GKD-Subscription-Hub/source.html?id=aoguai)。
