@@ -1,0 +1,558 @@
+{
+  "discovered_at": "2026-12-07T07:08:57.449700+00:00",
+  "source": "https://api.github.com/search/repositories?q=topic:gkd-subscription&sort=updated&order=desc&per_page=100",
+  "total_candidates": 31,
+  "note": "候选清单，不代表已审核或推荐；不会自动写入 data/sources.json。",
+  "candidates": [
+    {
+      "full_name": "xiaobaiba999/Skip-Ad",
+      "repository": "https://github.com/xiaobaiba999/Skip-Ad",
+      "description": "安卓开屏广告秒跳引擎（无障碍代点「跳过」）· v7.15.14 后台丢功能根治：死透快档闹钟+keepOn 解耦+营销 vid 证据（挂后台长时间不再丢功能/断日志）· JVM 4540 断言 + 服务级 54 项全绿 · APK 870KB 零明文凭据 · 更新链 SHA-256 校验（使用前请阅 README 免责声明）",
+      "stars": 17,
+      "forks": 3,
+      "pushed_at": "2026-12-07T07:08:05Z",
+      "updated_at": "2026-12-07T04:49:33Z",
+      "language": "Kotlin",
+      "topics": [
+        "accessibility",
+        "accessibility-service",
+        "ad-blocker",
+        "ad-skip",
+        "adblock",
+        "android",
+        "android-app",
+        "gkd",
+        "gkd-subscription",
+        "open-source",
+        "skip-ad",
+        "splash-ad"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "lhj1618GitHub/GGKD",
+      "repository": "https://github.com/lhj1618GitHub/GGKD",
+      "description": "GKD辅助工具和手动action构建简易的订阅文件",
+      "stars": 4,
+      "forks": 0,
+      "pushed_at": "2026-12-07T04:55:25Z",
+      "updated_at": "2026-12-07T05:21:07Z",
+      "language": "Batchfile",
+      "topics": [
+        "gkd",
+        "gkd-rules",
+        "gkd-subscription"
+      ],
+      "default_branch": "master",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "lancy69/gkd-subscription",
+      "repository": "https://github.com/lancy69/gkd-subscription",
+      "description": "",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-06T09:07:30Z",
+      "updated_at": "2026-12-06T09:09:42Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "cjy0812/gkd-subscription-hub",
+      "repository": "https://github.com/cjy0812/gkd-subscription-hub",
+      "description": "GKD订阅源分发部署",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-29T02:23:27Z",
+      "updated_at": "2026-11-21T16:18:19Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd",
+        "gkd-rules",
+        "gkd-subscription",
+        "gkd-web-tool"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "Malhotravansh26/ERL-HUB",
+      "repository": "https://github.com/Malhotravansh26/ERL-HUB",
+      "description": "A C++ disaster relief logistics management system featuring OOP, STL, priority-based mission dispatch, vehicle management and binary file persistence.",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-23T18:13:46Z",
+      "updated_at": "2026-11-23T18:16:00Z",
+      "language": "C++",
+      "topics": [
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "ywt1539/gkd-subscription",
+      "repository": "https://github.com/ywt1539/gkd-subscription",
+      "description": "",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-22T23:47:29Z",
+      "updated_at": "2026-11-22T23:47:57Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "yxgooo/sample-app",
+      "repository": "https://github.com/yxgooo/sample-app",
+      "description": "Explore CI/CD with GitHub and Jenkins",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-11-18T13:31:13Z",
+      "updated_at": "2026-11-12T04:29:28Z",
+      "language": "Shell",
+      "topics": [
+        "gkd",
+        "gkd-rules",
+        "gkd-subscription",
+        "subscription"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "xiaobaiba999/skip-ad-subscription",
+      "repository": "https://github.com/xiaobaiba999/skip-ad-subscription",
+      "description": "Skip-Ad 官方订阅 · GKD 兼容 · 与内置规则库同源同步（subscription-template 结构）",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-18T09:30:06Z",
+      "updated_at": "2026-11-18T09:30:12Z",
+      "language": "Java",
+      "topics": [
+        "ad-skip",
+        "gkd",
+        "gkd-subscription",
+        "open-source",
+        "skip-ad",
+        "subscription"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "nisconder/Nisconder-GKD-Subscription",
+      "repository": "https://github.com/nisconder/Nisconder-GKD-Subscription",
+      "description": "Nisconder的GKD订阅",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-11-13T11:57:07Z",
+      "updated_at": "2026-11-13T11:58:23Z",
+      "language": "Python",
+      "topics": [
+        "android",
+        "gkd",
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "xiake910/gdk-rules",
+      "repository": "https://github.com/xiake910/gdk-rules",
+      "description": "GDK 订阅规则（AI 辅助制作）：1056 App / 3509 组 / 5432 条规则，三个版本自选 —— 极简版只屏蔽开屏+弹出广告(1367组)、精简版广告类全开(2146组)、全量版全开(3509组)。地址见 README（用 @v12 标签）。",
+      "stars": 9,
+      "forks": 1,
+      "pushed_at": "2026-11-11T10:47:24Z",
+      "updated_at": "2026-12-01T04:03:55Z",
+      "language": "TypeScript",
+      "topics": [
+        "ad-skip",
+        "android",
+        "automation",
+        "gkd",
+        "gkd-rules",
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "dlzbm/gkd-merged-subscription",
+      "repository": "https://github.com/dlzbm/gkd-merged-subscription",
+      "description": "GKD 整合订阅规则 · 10 份第三方订阅去重合并 + 官方 APK 下载",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-10-23T03:51:39Z",
+      "updated_at": "2026-11-21T10:33:10Z",
+      "language": "Python",
+      "topics": [
+        "adblock",
+        "android",
+        "automation",
+        "gkd",
+        "gkd-subscription",
+        "subscription"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "MarsGao/GkAndroidLabGKDCoupon",
+      "repository": "https://github.com/MarsGao/GkAndroidLabGKDCoupon",
+      "description": "GKD订阅 / GKD规则 / GKD第三方订阅。MarsGao薅羊毛领券：拼多多领券、百亿补贴打卡、无门槛券、自动签到。非广告拦截。导入 dist/gkd.json5。GKD App无官方规则市场。",
+      "stars": 11,
+      "forks": 0,
+      "pushed_at": "2026-10-16T15:34:09Z",
+      "updated_at": "2026-12-07T03:37:22Z",
+      "language": "Python",
+      "topics": [
+        "accessibility",
+        "android",
+        "android-automation",
+        "auto-click",
+        "coupon",
+        "gkd",
+        "gkd-kit",
+        "gkd-rules",
+        "gkd-subscription",
+        "json5",
+        "pdd",
+        "pinduoduo"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "37-7/GKD-FuckSearchHistory",
+      "repository": "https://github.com/37-7/GKD-FuckSearchHistory",
+      "description": "自动清理 Android 应用搜索历史的 GKD 订阅 | A GKD subscription for automatically clearing search history in Android apps.",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-08-27T10:58:50Z",
+      "updated_at": "2026-08-27T11:02:03Z",
+      "language": null,
+      "topics": [
+        "advertisement",
+        "advertising",
+        "gkd",
+        "gkd-rules",
+        "gkd-subscription",
+        "subscription",
+        "typescript"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "mrlctate/gkd-mrlc",
+      "repository": "https://github.com/mrlctate/gkd-mrlc",
+      "description": "GKD 第三方订阅规则",
+      "stars": 154,
+      "forks": 8,
+      "pushed_at": "2026-08-20T09:30:40Z",
+      "updated_at": "2026-11-30T13:20:38Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd",
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "kira-kasum/AAA",
+      "repository": "https://github.com/kira-kasum/AAA",
+      "description": "",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-07-10T11:20:24Z",
+      "updated_at": "2026-07-10T11:21:33Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "ACGZOOM/subscription-template",
+      "repository": "https://github.com/ACGZOOM/subscription-template",
+      "description": "My  gkd-subscription",
+      "stars": 2,
+      "forks": 0,
+      "pushed_at": "2026-06-16T18:08:57Z",
+      "updated_at": "2026-09-21T15:33:04Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "Breathe0503/GKD_subscription",
+      "repository": "https://github.com/Breathe0503/GKD_subscription",
+      "description": "GKD_subscription",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-06-01T01:54:09Z",
+      "updated_at": "2026-05-28T01:52:51Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "wongchao-IG/subscription",
+      "repository": "https://github.com/wongchao-IG/subscription",
+      "description": "",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-04-18T14:06:28Z",
+      "updated_at": "2026-04-18T14:07:38Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "kkyoung2025/kkyoung",
+      "repository": "https://github.com/kkyoung2025/kkyoung",
+      "description": "",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-03-11T15:15:56Z",
+      "updated_at": "2026-03-11T15:16:00Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "Liangism/gkd",
+      "repository": "https://github.com/Liangism/gkd",
+      "description": "模版",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-02-27T13:59:10Z",
+      "updated_at": "2026-02-27T13:59:59Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "shixv/subscription-template",
+      "repository": "https://github.com/shixv/subscription-template",
+      "description": "",
+      "stars": 4,
+      "forks": 0,
+      "pushed_at": "2025-11-14T18:07:16Z",
+      "updated_at": "2026-10-31T07:59:40Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "panglw/gkd",
+      "repository": "https://github.com/panglw/gkd",
+      "description": "gkd规则",
+      "stars": 3,
+      "forks": 0,
+      "pushed_at": "2025-11-07T14:57:20Z",
+      "updated_at": "2026-09-21T15:32:56Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "QING-XIAO/subscription-template",
+      "repository": "https://github.com/QING-XIAO/subscription-template",
+      "description": "gkd远程订阅规则",
+      "stars": 4,
+      "forks": 0,
+      "pushed_at": "2025-10-05T07:14:22Z",
+      "updated_at": "2026-11-24T02:08:43Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "DevlMeIKraI/gkd-subscription",
+      "repository": "https://github.com/DevlMeIKraI/gkd-subscription",
+      "description": "",
+      "stars": 3,
+      "forks": 0,
+      "pushed_at": "2025-06-12T02:15:41Z",
+      "updated_at": "2026-09-21T15:33:02Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "Linjoeel/8417",
+      "repository": "https://github.com/Linjoeel/8417",
+      "description": "",
+      "stars": 3,
+      "forks": 0,
+      "pushed_at": "2025-04-10T04:18:42Z",
+      "updated_at": "2026-09-21T15:32:58Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "sinchan3001/gkd",
+      "repository": "https://github.com/sinchan3001/gkd",
+      "description": "",
+      "stars": 6,
+      "forks": 0,
+      "pushed_at": "2024-11-27T10:52:02Z",
+      "updated_at": "2026-11-24T02:09:07Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "MINIPuffer/GKD_subscription",
+      "repository": "https://github.com/MINIPuffer/GKD_subscription",
+      "description": "",
+      "stars": 15,
+      "forks": 0,
+      "pushed_at": "2024-11-08T08:48:09Z",
+      "updated_at": "2026-11-24T02:09:50Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "0123z/gkd-subscription",
+      "repository": "https://github.com/0123z/gkd-subscription",
+      "description": "GKD 订阅模板",
+      "stars": 11,
+      "forks": 0,
+      "pushed_at": "2024-10-12T05:03:11Z",
+      "updated_at": "2026-11-24T02:09:35Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "xedmondy/gkd",
+      "repository": "https://github.com/xedmondy/gkd",
+      "description": "gkd-kit/subscription-template",
+      "stars": 10,
+      "forks": 0,
+      "pushed_at": "2024-09-27T00:38:14Z",
+      "updated_at": "2026-11-24T02:09:25Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "fifizy/gkd",
+      "repository": "https://github.com/fifizy/gkd",
+      "description": "",
+      "stars": 18,
+      "forks": 0,
+      "pushed_at": "2024-07-09T15:44:16Z",
+      "updated_at": "2026-11-24T02:09:54Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    },
+    {
+      "full_name": "fatherest/joker",
+      "repository": "https://github.com/fatherest/joker",
+      "description": "",
+      "stars": 3,
+      "forks": 0,
+      "pushed_at": "2022-12-28T07:01:00Z",
+      "updated_at": "2026-09-21T15:33:03Z",
+      "language": null,
+      "topics": [
+        "gkd-subscription"
+      ],
+      "default_branch": "master",
+      "review_status": "needs_review",
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+    }
+  ]
+}
