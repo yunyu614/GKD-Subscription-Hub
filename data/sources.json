@@ -317,5 +317,26 @@
     "notes": "Skip-Ad（开屏卫士）官方远程订阅，README 声明 GKD 兼容，当前介绍为 113 款应用、121 条规则；MIT。属于专项开屏广告订阅，启用前请确认与现有订阅是否重复。",
     "verified_from": "上游 README 与 LICENSE",
     "verified_at": "2026-12-07"
+  },
+  {
+    "id": "search-history-cleaner",
+    "name": "GKD 搜索历史自动清理规则",
+    "repository": "https://github.com/37-7/GKD-FuckSearchHistory",
+    "category": "专项功能订阅",
+    "kind": "independent",
+    "status": "listed",
+    "subscription_urls": [
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5"
+      },
+      {
+        "label": "Fastly jsDelivr",
+        "url": "https://fastly.jsdelivr.net/gh/37-7/GKD-FuckSearchHistory@main/gkd.json5"
+      }
+    ],
+    "notes": "作者 README 明确提供两条订阅入口，覆盖 27 款应用的搜索历史清理。属于功能自动化规则而非广告拦截；夸克网盘规则使用实验性坐标点击且默认关闭。仓库未见明确许可证，谨慎使用并留意误触。",
+    "verified_from": "上游 README",
+    "verified_at": "2026-12-07"
   }
 ]
