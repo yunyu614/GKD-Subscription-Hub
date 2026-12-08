@@ -20,17 +20,19 @@
     "verified_from": "上游 README",
     "verified_at": "2026-12-07",
     "review": {
-      "license_status": "unknown",
-      "license_label": "许可证信息待核验",
+      "license_status": "declared",
+      "license_label": "MIT",
       "author_restriction": "not_stated",
       "source_transparency": "readme_links",
       "behavior_flags": [],
       "risk_flags": [
         "默认仅启用部分规则"
       ],
-      "evidence_note": "上游说明称默认仅启用开屏广告类规则，其它规则需手动开启。"
+      "evidence_note": "已核验上游根目录 LICENSE，内容为 MIT License。该许可证说明适用于其授权范围内的仓库内容；本目录不代替对规则来源及第三方内容的逐项核验。"
     },
-    "author_statement_url": "https://github.com/ganlinte/GKD-subscription#readme"
+    "author_statement_url": "https://github.com/ganlinte/GKD-subscription#readme",
+    "license_url": "https://github.com/ganlinte/GKD-subscription/blob/main/LICENSE",
+    "license_link_label": "MIT（上游 LICENSE 文件）"
   },
   {
     "id": "mengnianxiaoyao",
@@ -77,17 +79,19 @@
     "verified_from": "上游 README",
     "verified_at": "2026-12-07",
     "review": {
-      "license_status": "not_applicable",
-      "license_label": "目录项目，非订阅文件",
+      "license_status": "declared",
+      "license_label": "CC BY-NC-SA 4.0（目录内容）",
       "author_restriction": "unknown",
       "source_transparency": "directory_only",
       "behavior_flags": [],
       "risk_flags": [
         "这是导航目录，不是单一可导入订阅"
       ],
-      "evidence_note": "该项目在本目录中作为第三方导航目录索引，不提供订阅导入地址。"
+      "evidence_note": "已核验上游根目录 LICENSE，标注 CC BY-NC-SA 4.0。该条目是第三方导航目录，不是单一可导入订阅；许可证仅按上游文件展示，不推定其列出的每个外部订阅均采用同一许可。"
     },
-    "author_statement_url": "https://github.com/Adpro-Team/GKD_THS_List#readme"
+    "author_statement_url": "https://github.com/Adpro-Team/GKD_THS_List#readme",
+    "license_url": "https://github.com/Adpro-Team/GKD_THS_List/blob/main/LICENSE",
+    "license_link_label": "CC BY-NC-SA 4.0（目录内容）"
   },
   {
     "id": "lin-arm",
@@ -153,16 +157,18 @@
     "verified_from": "Adpro-Team/GKD_THS_List",
     "verified_at": "2026-12-07",
     "review": {
-      "license_status": "unknown",
-      "license_label": "许可证信息待核验",
+      "license_status": "declared",
+      "license_label": "SATA 2.0（历史仓库）",
       "author_restriction": "unknown",
       "source_transparency": "third_party_status",
       "behavior_flags": [],
       "risk_flags": [
         "第三方目录标注停止维护"
       ],
-      "evidence_note": "停止维护信息来自第三方汇总页，不等同于仓库所有者的正式声明。"
-    }
+      "evidence_note": "已核验上游根目录 LICENSE，标注 Star And Thank Author License 2.0。该项目已归档，保留历史索引；请查看许可证原文中的署名、Star 与致谢要求。"
+    },
+    "license_url": "https://github.com/Adpro-Team/GKD_subscription/blob/main/LICENSE",
+    "license_link_label": "SATA 2.0（历史仓库）"
   },
   {
     "id": "lisrain",
@@ -211,7 +217,7 @@
     "verified_at": "2026-12-07",
     "review": {
       "license_status": "restricted",
-      "license_label": "传播受限",
+      "license_label": "GPL-3.0 文件存在；作者另有限制传播声明",
       "author_restriction": "restricted",
       "source_transparency": "author_statement",
       "behavior_flags": [],
@@ -219,9 +225,11 @@
         "作者明确限制传播",
         "不提供导入直链"
       ],
-      "evidence_note": "作者声明禁止在中国境内平台传播；本目录不公开订阅直链。"
+      "evidence_note": "已核验上游根目录 LICENSE 为 GPL-3.0；同时作者 README 声明禁止在中国境内平台传播。本目录继续尊重作者公开限制，不提供订阅导入直链。许可证文件与作者声明应一并阅读，不在此对二者法律关系作扩张解释。"
     },
-    "author_statement_url": "https://github.com/yanmuq/muqi_gkd#readme"
+    "author_statement_url": "https://github.com/yanmuq/muqi_gkd#readme",
+    "license_url": "https://github.com/yanmuq/muqi_gkd/blob/main/LICENSE",
+    "license_link_label": "GPL-3.0（另有作者传播限制声明）"
   },
   {
     "id": "lemon-d",
@@ -417,7 +425,7 @@
     "verified_at": "2026-12-07",
     "review": {
       "license_status": "unclear",
-      "license_label": "整合来源授权不明确",
+      "license_label": "混合来源许可，整体授权范围不明确",
       "author_restriction": "unclear",
       "source_transparency": "mixed_sources",
       "behavior_flags": [],
@@ -426,9 +434,11 @@
         "包含有传播限制的来源",
         "暂不提供导入直链"
       ],
-      "evidence_note": "现有核验记录显示整合来源包含未明确授权及有传播限制的内容；作者称仅供个人学习交流。"
+      "evidence_note": "已核验上游 LICENSE.md。文件说明仓库是多来源规则整合，列出各来源各自许可，其中存在未声明许可来源；该说明不等于所有整合内容均获得统一再分发授权，因此本目录继续标记授权范围不明确且不提供导入直链。"
     },
-    "author_statement_url": "https://github.com/oklazeno/gkd-subscription#readme"
+    "author_statement_url": "https://github.com/oklazeno/gkd-subscription#readme",
+    "license_url": "https://github.com/oklazeno/gkd-subscription/blob/main/LICENSE.md",
+    "license_link_label": "来源与许可说明（混合来源）"
   },
   {
     "id": "antiwall",
@@ -519,7 +529,8 @@
       "evidence_note": "订阅仓库 README 的 License 部分声明 MIT，并说明规则内容沿用主仓库许可；当前订阅仓库根目录未发现独立 LICENSE 文件，具体许可范围请以作者说明及主仓库许可为准。"
     },
     "author_statement_url": "https://github.com/xiaobaiba999/skip-ad-subscription#readme",
-    "license_url": "https://github.com/xiaobaiba999/skip-ad-subscription#license"
+    "license_url": "https://github.com/xiaobaiba999/skip-ad-subscription#license",
+    "license_link_label": "README 中的 MIT 声明"
   },
   {
     "id": "search-history-cleaner",
