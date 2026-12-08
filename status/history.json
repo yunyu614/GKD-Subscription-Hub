@@ -1,8 +1,22 @@
 {
-  "generated_at": "2026-12-08T05:24:57.157494+00:00",
-  "retained_events": 1,
+  "generated_at": "2026-12-08T13:25:11.081360+00:00",
+  "retained_events": 2,
   "note": "仅记录仓库维护元数据、订阅 URL 的 HTTP 状态和 HEAD 响应头变化；不保存订阅规则文件内容。",
   "events": [
+    {
+      "at": "2026-12-08T13:25:11.081360+00:00",
+      "type": "repository_push",
+      "source_id": "lin-arm",
+      "source_name": "Lin-arm 社区续更订阅",
+      "repository": "https://github.com/Lin-arm/GKD_subscription",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-08T03:50:02Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-08T12:41:30Z"
+      }
+    },
     {
       "at": "2026-12-08T05:16:09.705870+00:00",
       "type": "repository_push",
