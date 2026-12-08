@@ -1,37 +1,5 @@
 [
   {
-    "id": "aoguai",
-    "name": "aoguai 第三方订阅",
-    "repository": "https://github.com/aoguai/subscription",
-    "category": "综合订阅",
-    "kind": "independent",
-    "status": "listed",
-    "subscription_urls": [
-      {
-        "label": "GitHub Raw",
-        "url": "https://raw.githubusercontent.com/aoguai/subscription/custom/dist/aoguai_gkd.json5"
-      },
-      {
-        "label": "jsDelivr",
-        "url": "https://cdn.jsdelivr.net/gh/aoguai/subscription@custom/dist/aoguai_gkd.json5"
-      }
-    ],
-    "notes": "上游 README 明确给出以上订阅入口；使用前必须阅读 LICENSE 与 LEGAL.md。",
-    "verified_from": "上游 README",
-    "verified_at": "2026-12-07",
-    "review": {
-      "license_status": "declared_review_required",
-      "license_label": "有许可证/法律说明需阅读",
-      "author_restriction": "not_stated",
-      "source_transparency": "readme_links",
-      "behavior_flags": [],
-      "risk_flags": [
-        "使用前需阅读 LICENSE 与 LEGAL.md"
-      ],
-      "evidence_note": "目录现有核验记录要求同时阅读上游 LICENSE 与 LEGAL.md；本目录不代替法律文本解释。"
-    }
-  },
-  {
     "id": "ganlinte",
     "name": "甘霖 GKD 订阅",
     "repository": "https://github.com/ganlinte/GKD-subscription",
@@ -61,7 +29,8 @@
         "默认仅启用部分规则"
       ],
       "evidence_note": "上游说明称默认仅启用开屏广告类规则，其它规则需手动开启。"
-    }
+    },
+    "author_statement_url": "https://github.com/ganlinte/GKD-subscription#readme"
   },
   {
     "id": "mengnianxiaoyao",
@@ -93,7 +62,8 @@
         "个人自用精简规则"
       ],
       "evidence_note": "作者定位为本人自用精简规则；导入前应核对具体规则启用范围。"
-    }
+    },
+    "author_statement_url": "https://github.com/MengNianxiaoyao/gkd-subscription#readme"
   },
   {
     "id": "adpro-ths-list",
@@ -116,7 +86,8 @@
         "这是导航目录，不是单一可导入订阅"
       ],
       "evidence_note": "该项目在本目录中作为第三方导航目录索引，不提供订阅导入地址。"
-    }
+    },
+    "author_statement_url": "https://github.com/Adpro-Team/GKD_THS_List#readme"
   },
   {
     "id": "lin-arm",
@@ -141,7 +112,8 @@
         "不提供导入直链"
       ],
       "evidence_note": "上游 README 声明禁止在中国境内平台传播；本目录仅保留仓库线索。"
-    }
+    },
+    "author_statement_url": "https://github.com/Lin-arm/GKD_subscription#readme"
   },
   {
     "id": "aisouler",
@@ -166,7 +138,8 @@
         "不提供导入直链"
       ],
       "evidence_note": "上游 README 声明禁止在国内平台传播，GitHub 仓库已归档。"
-    }
+    },
+    "author_statement_url": "https://github.com/AIsouler/GKD_subscription#readme"
   },
   {
     "id": "adpro-team",
@@ -222,7 +195,8 @@
         "作者未承诺固定更新周期"
       ],
       "evidence_note": "现有核验记录未发现明确许可证；作者公开提供订阅入口，但未承诺固定更新周期。未声明许可证不等于违法，仅表示授权范围不明确。"
-    }
+    },
+    "author_statement_url": "https://github.com/lisrain/GKD_subscription#readme"
   },
   {
     "id": "yanmuq",
@@ -246,7 +220,8 @@
         "不提供导入直链"
       ],
       "evidence_note": "作者声明禁止在中国境内平台传播；本目录不公开订阅直链。"
-    }
+    },
+    "author_statement_url": "https://github.com/yanmuq/muqi_gkd#readme"
   },
   {
     "id": "lemon-d",
@@ -301,7 +276,8 @@
         "补充规则，不替代综合订阅"
       ],
       "evidence_note": "作者 README 提供订阅入口；本目录将其归类为补充规则。"
-    }
+    },
+    "author_statement_url": "https://github.com/CKylinMC/gkd-rule-extras#readme"
   },
   {
     "id": "yandongxu",
@@ -363,7 +339,8 @@
         "建议逐项检查规则开关"
       ],
       "evidence_note": "现有核验记录提示规则默认启用范围较广；与 Lin-arm/GKD_subscription 是不同项目。"
-    }
+    },
+    "author_statement_url": "https://github.com/Lin-arm/gkd-Rules#readme"
   },
   {
     "id": "volcano",
@@ -395,7 +372,8 @@
         "持续维护情况需观察"
       ],
       "evidence_note": "作者 README 提供订阅入口；其它维护信息以持续检测为准。"
-    }
+    },
+    "author_statement_url": "https://github.com/VolcanoSAhrimp/gkd-rule#readme"
   },
   {
     "id": "ym-wei",
@@ -423,7 +401,8 @@
         "未找到明确许可证"
       ],
       "evidence_note": "README 提供 Raw 订阅地址，但仓库未声明许可证。未声明许可证不等于违法，仅表示授权范围不明确。"
-    }
+    },
+    "author_statement_url": "https://github.com/Ym-wei/GKD#readme"
   },
   {
     "id": "oklazeno",
@@ -448,7 +427,8 @@
         "暂不提供导入直链"
       ],
       "evidence_note": "现有核验记录显示整合来源包含未明确授权及有传播限制的内容；作者称仅供个人学习交流。"
-    }
+    },
+    "author_statement_url": "https://github.com/oklazeno/gkd-subscription#readme"
   },
   {
     "id": "antiwall",
@@ -478,7 +458,8 @@
         "一条镜像曾连续返回 404"
       ],
       "evidence_note": "作者声明仅供个人学习、随缘更新；npmmirror 线路连续 3 次返回 HTTP 404，已从可复制入口移除。"
-    }
+    },
+    "author_statement_url": "https://github.com/Antiwall/gkd-subs#readme"
   },
   {
     "id": "ling033",
@@ -502,7 +483,8 @@
         "不提供导入直链"
       ],
       "evidence_note": "作者明确声明禁止在国内平台传播；本目录尊重其限制，不提供订阅直链。"
-    }
+    },
+    "author_statement_url": "https://github.com/cjy0812/Ling033_GKD_Rules#readme"
   },
   {
     "id": "skip-ad",
@@ -525,8 +507,8 @@
     "verified_from": "上游 README 与 LICENSE",
     "verified_at": "2026-12-07",
     "review": {
-      "license_status": "declared",
-      "license_label": "MIT",
+      "license_status": "declared_readme",
+      "license_label": "README 声明 MIT（规则许可沿用主仓库）",
       "author_restriction": "not_stated",
       "source_transparency": "readme_and_license",
       "behavior_flags": [],
@@ -534,8 +516,10 @@
         "专项开屏广告规则",
         "注意与现有订阅重复"
       ],
-      "evidence_note": "上游 README 与 LICENSE 标注 MIT；专项订阅可能与综合订阅中的开屏规则重复。"
-    }
+      "evidence_note": "订阅仓库 README 的 License 部分声明 MIT，并说明规则内容沿用主仓库许可；当前订阅仓库根目录未发现独立 LICENSE 文件，具体许可范围请以作者说明及主仓库许可为准。"
+    },
+    "author_statement_url": "https://github.com/xiaobaiba999/skip-ad-subscription#readme",
+    "license_url": "https://github.com/xiaobaiba999/skip-ad-subscription#license"
   },
   {
     "id": "search-history-cleaner",
@@ -571,6 +555,7 @@
         "未找到明确许可证"
       ],
       "evidence_note": "现有核验记录指出夸克网盘规则使用实验性坐标点击且默认关闭；未发现明确许可证。坐标操作可能因界面变化误触。"
-    }
+    },
+    "author_statement_url": "https://github.com/37-7/GKD-FuckSearchHistory#readme"
   }
 ]
