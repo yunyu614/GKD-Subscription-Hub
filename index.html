@@ -68,7 +68,7 @@ function render(){
   const subs=all.filter(v=>v.type==="subscription"),pass=subs.filter(v=>v.ok).length,fail=subs.filter(v=>!v.ok).length;
   const chips=(r.risk_flags||[]).slice(0,2).map(v=>'<span class="chip warn">'+esc(v)+'</span>').join("");
   const behavior=(r.behavior_flags||[]).length?'<span class="chip warn">自动化行为提示</span>':"";
-  const status=x.status==="restricted"?'<span class="badge restricted">传播受限</span>':x.status==="archived"?'<span class="badge archived">已归档</span>':x.status==="needs_review"?'<span class="badge review">待核验</span>':x.status==="broken"?'<span class="badge restricted">链接异常</span>":'<span class="badge">已收录</span>';
+  const status=x.status==="restricted"?'<span class="badge restricted">传播受限</span>':x.status==="archived"?'<span class="badge archived">已归档</span>':x.status==="needs_review"?'<span class="badge review">待核验</span>':x.status==="broken"?'<span class="badge restricted">链接异常</span>':'<span class="badge">已收录</span>';
   const repoDate=m.pushed_at?"最近推送 "+dateOnly(m.pushed_at):"维护数据待更新";
   const healthText=subs.length?("线路 "+pass+"/"+subs.length+" 可访问"+(fail?" · "+fail+" 条异常":"")):"暂无公开导入线路";
   const buttons=urls.length?urls.map(u=>'<button class="btn copy" type="button" data-copy="'+esc(u.url)+'">＋ 复制 '+esc(u.label)+'</button>').join(""):'<span class="chip">暂无公开导入地址</span>';
