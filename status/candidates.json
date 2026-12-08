@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-08T05:16:11.282741+00:00",
+  "discovered_at": "2026-12-08T05:25:05.595491+00:00",
   "source": "https://api.github.com/search/repositories?q=topic:gkd-subscription&sort=updated&order=desc&per_page=100",
   "total_candidates": 25,
   "excluded_by_policy": 4,
