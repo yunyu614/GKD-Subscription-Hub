@@ -91,8 +91,8 @@ async function init(){
  }catch(e){$("list").innerHTML='<div class="empty">订阅索引暂时无法加载：'+esc(e.message)+'。请稍后刷新。</div>';$("resultCount").textContent="加载失败"}
 }
 $("list").addEventListener("click",e=>{const b=e.target.closest("button[data-copy]");if(b)copyUrl(b.dataset.copy,b)});
-$("search").addEventListener("input",render);$("category").addEventListener("change",render);$("health").addEventListener("change",render);
-$("quicknav").addEventListener("click",e=>{const b=e.target.closest("button[data-group]");if(!b)return;activeGroup=b.dataset.group;render()});
+$("search").addEventListener("input",render);$("category").addEventListener("change",()=>{activeGroup="";render()});$("health").addEventListener("change",render);
+$("quicknav").addEventListener("click",e=>{const b=e.target.closest("button[data-group]");if(!b)return;activeGroup=b.dataset.group;$("category").value="";render()});
 $("riskFilters").addEventListener("click",e=>{const b=e.target.closest("button[data-risk]");if(!b)return;activeRisk=b.dataset.risk;$("riskFilters").querySelectorAll(".filter").forEach(x=>x.classList.toggle("active",x===b));render()});
 init();
 </script>
