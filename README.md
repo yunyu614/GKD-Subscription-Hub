@@ -22,7 +22,6 @@
 
 | 项目 | 类型 | 状态 | 说明 |
 |---|---|---|---|
-| [aoguai/subscription](https://github.com/aoguai/subscription) | 综合订阅 | 已核验入口 | 使用前必须阅读 LICENSE 与 LEGAL.md |
 | [ganlinte/GKD-subscription](https://github.com/ganlinte/GKD-subscription) | 综合订阅 | 已核验入口 | 默认仅启用开屏广告类规则 |
 | [MengNianxiaoyao/gkd-subscription](https://github.com/MengNianxiaoyao/gkd-subscription) | 个人精简订阅 | 已核验入口 | 自用精简规则 |
 | [CKylinMC/gkd-rule-extras](https://github.com/CKylinMC/gkd-rule-extras) | 补充规则 | 已核验入口 | 不替代综合订阅 |
