@@ -32,7 +32,23 @@
     },
     "author_statement_url": "https://github.com/ganlinte/GKD-subscription#readme",
     "license_url": "https://github.com/ganlinte/GKD-subscription/blob/main/LICENSE",
-    "license_link_label": "MIT（上游 LICENSE 文件）"
+    "license_link_label": "MIT（上游 LICENSE 文件）",
+    "source_chain_review": {
+      "checked_at": "2026-12-08",
+      "status": "no_external_rule_merge_disclosed",
+      "summary": "已检查上游 README：公开订阅入口由作者提供；致谢指向 GKD 官方订阅项目及订阅模板，未见其声明将其他第三方完整订阅合并进本项目。此结论仅限已检查的公开说明，不代表对规则文件逐条溯源。",
+      "sources": [
+        {
+          "name": "GKD 官方订阅项目",
+          "repository": "https://github.com/gkd-kit/subscription",
+          "role": "README 致谢/模板生态参考",
+          "license": "该上游项目自身许可",
+          "author_notice": "README 致谢项目",
+          "handling": "未发现将其作为整份规则数据来源的明确声明",
+          "evidence_url": "https://github.com/ganlinte/GKD-subscription#readme"
+        }
+      ]
+    }
   },
   {
     "id": "mengnianxiaoyao",
@@ -65,7 +81,23 @@
       ],
       "evidence_note": "作者定位为本人自用精简规则；导入前应核对具体规则启用范围。"
     },
-    "author_statement_url": "https://github.com/MengNianxiaoyao/gkd-subscription#readme"
+    "author_statement_url": "https://github.com/MengNianxiaoyao/gkd-subscription#readme",
+    "source_chain_review": {
+      "checked_at": "2026-12-08",
+      "status": "no_external_rule_merge_disclosed",
+      "summary": "已检查上游 README：作者将其定位为本人自用精简规则，并链接第三方订阅目录作为用户参考；未见其声明将目录中的其他订阅合并进本项目。仓库未声明许可证，仍不推定允许再分发。",
+      "sources": [
+        {
+          "name": "第三方订阅目录",
+          "repository": "https://github.com/Adpro-Team/GKD_THS_List",
+          "role": "用户参考目录",
+          "license": "目录自身 CC BY-NC-SA 4.0",
+          "author_notice": "README 将其作为第三方规则汇总入口",
+          "handling": "仅为参考链接，不构成该目录中项目被合并进本订阅的证据",
+          "evidence_url": "https://github.com/MengNianxiaoyao/gkd-subscription#readme"
+        }
+      ]
+    }
   },
   {
     "id": "adpro-ths-list",
@@ -91,7 +123,32 @@
     },
     "author_statement_url": "https://github.com/Adpro-Team/GKD_THS_List#readme",
     "license_url": "https://github.com/Adpro-Team/GKD_THS_List/blob/main/LICENSE",
-    "license_link_label": "CC BY-NC-SA 4.0（目录内容）"
+    "license_link_label": "CC BY-NC-SA 4.0（目录内容）",
+    "source_chain_review": {
+      "checked_at": "2026-12-08",
+      "status": "third_party_index_only",
+      "summary": "该仓库是第三方订阅目录，README 明确说明表内链接并非导入链接。目录列出多个独立上游项目，其中包括另有传播限制或已停止维护的项目。CC BY-NC-SA 4.0 仅按该目录自身内容的许可证展示，不延伸授权其列出的外部订阅。",
+      "sources": [
+        {
+          "name": "目录性质",
+          "repository": "https://github.com/Adpro-Team/GKD_THS_List",
+          "role": "第三方订阅索引，不合并规则",
+          "license": "CC BY-NC-SA 4.0（目录内容）",
+          "author_notice": "README 明确提示链接栏为查看链接，并非导入链接",
+          "handling": "仅作为目录与维护状态交叉参考，不把目录许可证套用到外部项目",
+          "evidence_url": "https://github.com/Adpro-Team/GKD_THS_List#readme"
+        },
+        {
+          "name": "目录中列出的受限/历史来源",
+          "repository": "",
+          "role": "外部项目索引",
+          "license": "各项目分别适用其自身许可",
+          "author_notice": "目录包含 AIsouler、奥怪等独立项目；各项目声明和状态不同",
+          "handling": "不从该目录复制或推导任何外部订阅直链",
+          "evidence_url": "https://github.com/Adpro-Team/GKD_THS_List/blob/main/list.ts"
+        }
+      ]
+    }
   },
   {
     "id": "lin-arm",
@@ -438,7 +495,50 @@
     },
     "author_statement_url": "https://github.com/oklazeno/gkd-subscription#readme",
     "license_url": "https://github.com/oklazeno/gkd-subscription/blob/main/LICENSE.md",
-    "license_link_label": "来源与许可说明（混合来源）"
+    "license_link_label": "来源与许可说明（混合来源）",
+    "source_chain_review": {
+      "checked_at": "2026-12-08",
+      "status": "mixed_sources_with_restrictions",
+      "summary": "作者 README 与 LICENSE.md 明确列出四个规则来源；其中包含传播限制来源及未声明许可证来源。作者的个人学习交流声明与来源清单不能证明已取得所有上游规则的统一再分发授权，因此本目录不提供导入直链，继续待审核。",
+      "sources": [
+        {
+          "name": "Lin-arm 社区续更订阅",
+          "repository": "https://github.com/Lin-arm/GKD_subscription",
+          "role": "整合骨架",
+          "license": "未声明许可证",
+          "author_notice": "README 声明禁止在国内平台传播，并称仅供学习交流",
+          "handling": "存在明确传播限制；本目录不提供该来源或整合包的导入直链",
+          "evidence_url": "https://github.com/Lin-arm/GKD_subscription#readme"
+        },
+        {
+          "name": "甘霖 GKD 订阅",
+          "repository": "https://github.com/ganlinte/GKD-subscription",
+          "role": "并入独有规则",
+          "license": "MIT（上游 LICENSE）",
+          "author_notice": "README 声明仅为学习研究成果",
+          "handling": "按 MIT 声明记录；不据此推定其他来源规则也采用 MIT",
+          "evidence_url": "https://github.com/ganlinte/GKD-subscription"
+        },
+        {
+          "name": "梦念逍遥 GKD 订阅",
+          "repository": "https://github.com/MengNianxiaoyao/gkd-subscription",
+          "role": "并入独有规则",
+          "license": "未声明许可证",
+          "author_notice": "README 定位为本人自用规则",
+          "handling": "授权范围未明确；不推定允许再分发",
+          "evidence_url": "https://github.com/MengNianxiaoyao/gkd-subscription#readme"
+        },
+        {
+          "name": "奥怪 GKD 订阅",
+          "repository": "",
+          "role": "并入独有规则",
+          "license": "整合作者标注 GPL-3.0；仍须结合原项目文件核验",
+          "author_notice": "原项目 LEGAL.md 明确禁止推广、宣传或公开推荐；其文本另说明该限制不构成对 LICENSE 的补充授权条件",
+          "handling": "本目录不单独收录或链接该来源；该来源出现在整合作者的来源清单中，需由整合作者处理其公开整合与传播边界",
+          "evidence_url": "https://github.com/oklazeno/gkd-subscription/blob/main/README.md"
+        }
+      ]
+    }
   },
   {
     "id": "antiwall",
@@ -469,7 +569,32 @@
       ],
       "evidence_note": "作者声明仅供个人学习、随缘更新；npmmirror 线路连续 3 次返回 HTTP 404，已从可复制入口移除。"
     },
-    "author_statement_url": "https://github.com/Antiwall/gkd-subs#readme"
+    "author_statement_url": "https://github.com/Antiwall/gkd-subs#readme",
+    "source_chain_review": {
+      "checked_at": "2026-12-08",
+      "status": "no_external_rule_merge_disclosed",
+      "summary": "已检查上游 README：感谢列表指向 GKD 官方订阅项目，并链接第三方订阅目录供用户查看；未见其声明将目录内其他订阅合并为本项目规则来源。作者另声明仓库仅供本人学习使用。",
+      "sources": [
+        {
+          "name": "GKD 官方订阅项目",
+          "repository": "https://github.com/gkd-kit/subscription",
+          "role": "README 致谢",
+          "license": "该上游项目自身许可",
+          "author_notice": "README 致谢项目",
+          "handling": "未发现将其作为整份规则数据来源的明确声明",
+          "evidence_url": "https://github.com/Antiwall/gkd-subs#readme"
+        },
+        {
+          "name": "Adpro 第三方订阅目录",
+          "repository": "https://github.com/Adpro-Team/GKD_THS_List",
+          "role": "用户参考链接",
+          "license": "目录自身 CC BY-NC-SA 4.0",
+          "author_notice": "README 提供第三方订阅汇总链接",
+          "handling": "仅为导航参考，不构成被合并规则的来源证明",
+          "evidence_url": "https://github.com/Antiwall/gkd-subs#readme"
+        }
+      ]
+    }
   },
   {
     "id": "ling033",
