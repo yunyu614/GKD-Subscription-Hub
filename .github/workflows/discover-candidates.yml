@@ -40,5 +40,14 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore: refresh GKD discovery candidates"
-          git pull --rebase origin main
-          git push
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git rebase origin/main || { git rebase --abort; exit 1; }
+            if git push; then
+              exit 0
+            fi
+            echo "Push raced with another workflow; retrying ($attempt/5)..."
+            sleep 3
+          done
+          echo "Unable to push candidate index after 5 attempts."
+          exit 1
