@@ -30,13 +30,16 @@ const behaviorLabels={experimental_coordinate_click:"实验性坐标点击",broa
 function row(k,v){return '<div class="row"><span class="key">'+k+'</span><div class="value">'+v+'</div></div>'}
 function render(source,status,history){
 const r=source.review||{},meta=status?.repo_metadata||{},flags=r.risk_flags||[],behavior=r.behavior_flags||[];
-const entryVerified=source.status==="listed"&&(source.subscription_urls||[]).length>0&&source.verification_status!=="pending";
+const entryVerified=source.status==="listed"&&(source.subscription_urls||[]).length>0&&source.verification_status==="verified";
 const recommendation=source.recommendation_status==="recommended";
 $("name").textContent=source.name;$("description").textContent=source.category+" · "+source.repository;
 let out='<section class="panel"><div class="eyebrow">项目概览</div><div class="meta"><span class="pill '+esc(source.status)+'">'+esc(statusLabels[source.status]||source.status)+'</span>'+(entryVerified?'<span class="pill">订阅入口已核验</span>':source.status==="listed"?'<span class="pill">目录信息已核验</span>':'')+(recommendation?'<span class="pill listed">推荐</span>':'')+'<span class="pill">'+esc(source.category)+'</span><span class="pill">'+esc(source.kind||"未分类")+'</span></div>';
 out+=row("上游仓库",'<a href="'+esc(source.repository)+'" target="_blank" rel="noopener">'+esc(source.repository)+' ↗</a>');
 if(source.upstream)out+=row("上游来源",esc(source.upstream));
-out+=row("项目类型",esc(kindLabels[source.kind]||source.kind||"未分类"))+row("目录核验来源",esc(source.verified_from||"未记录"))+row("目录核验日期",esc(source.verified_at||"未记录"))+row("目录说明",esc(source.notes||"暂无说明"))+'</section>';
+out+=row("项目类型",esc(kindLabels[source.kind]||source.kind||"未分类"))+row("目录核验来源",esc(source.verified_from||"未记录"))+row("目录核验日期",esc(source.verified_at||"未记录"))+row("目录说明",esc(source.notes||"暂无说明"));
+if(entryVerified&&source.verification_note)out+=row("入口核验说明",esc(source.verification_note));
+if(recommendation&&source.recommendation_note)out+=row("推荐依据",esc(source.recommendation_note));
+out+='</section>';
 const chain=source.source_chain_review;
 if(chain){
 const chainRows=(chain.sources||[]).map(item=>'<div class="event"><strong>'+esc(item.name)+'</strong><small>'+esc(item.role||"来源")+' · '+esc(item.license||"许可信息未记录")+'</small>'+(item.repository?'<div class="muted"><a href="'+esc(item.repository)+'" target="_blank" rel="noopener">上游仓库 ↗</a></div>':'')+(item.author_notice?'<p>'+esc(item.author_notice)+'</p>':'')+(item.handling?'<p>'+esc(item.handling)+'</p>':'')+(item.evidence_url?'<a href="'+esc(item.evidence_url)+'" target="_blank" rel="noopener">查看核验依据 ↗</a>':'')+'</div>').join("");
@@ -46,7 +49,7 @@ out+='<div class="grid"><section class="panel"><h2>授权与作者声明</h2>'+r
 out+='<section class="panel"><h2>导入前风险提示</h2>'+(flags.length?flags.map(x=>'<span class="flag">'+esc(x)+'</span>').join(""):'<div class="muted">当前目录没有记录额外风险提示；这不代表规则已通过安全检测。</div>')+(behavior.length?'<div class="row"><span class="key">已知自动化行为提示</span>'+behavior.map(x=>'<span class="flag">'+esc(behaviorLabels[x]||x)+'</span>').join("")+'</div>':'')+'<div class="notice" style="margin-top:12px">风险提示来自公开说明和人工整理记录，不是规则内容审计。未找到许可证不等于违法，也不代表允许转载或再分发。</div></section></div>';
 out+='<section class="panel"><h2>订阅入口</h2>';
 const urls=source.subscription_urls||[];
-const canCopy=source.status==="listed"&&urls.length>0&&source.verification_status!=="pending";
+const canCopy=source.status==="listed"&&urls.length>0&&source.verification_status==="verified";
 if(canCopy){out+=urls.map((u,i)=>'<div class="url"><b>'+esc(u.label)+'</b><code>'+esc(u.url)+'</code><button class="btn copy" data-url="'+esc(u.url)+'" type="button">➕ 复制订阅地址</button></div>').join("")}else{out+='<div class="notice">该条目当前不提供站内复制功能。请通过上方上游仓库或作者说明页面自行查看；待核验、传播受限及来源边界不明的项目不会提供导入直链。</div>'}
 out+='</section>';
 out+='<section class="panel"><h2>最近维护状态</h2>';
