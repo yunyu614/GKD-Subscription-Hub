@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-09T07:57:08.712068+00:00",
+  "discovered_at": "2026-12-09T07:59:19.117909+00:00",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
@@ -65,7 +65,7 @@
         "topic:gkd",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
-      "review_status": "needs_review",
+      "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是 GKD 内核融合的 Android 广告跳过应用，README 说明内置社区 id667 订阅；不是独立订阅源，不纳入订阅候选。"
@@ -109,7 +109,7 @@
         "GKD 规则 in:readme",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
@@ -132,7 +132,7 @@
         "GKD rules in:readme",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
-      "review_status": "needs_review",
+      "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
@@ -183,7 +183,7 @@
         "topic:gkd",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
-      "review_status": "needs_review",
+      "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
@@ -206,7 +206,7 @@
         "GKD rules in:readme",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
-      "review_status": "needs_review",
+      "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
@@ -239,7 +239,7 @@
         "topic:gkd",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
-      "review_status": "needs_review",
+      "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
@@ -282,7 +282,7 @@
         "GKD 规则 in:readme",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
@@ -326,7 +326,7 @@
         "GKD 规则 in:readme",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
@@ -371,7 +371,7 @@
         "GKD rules in:readme",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
-      "review_status": "needs_review",
+      "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
@@ -393,7 +393,7 @@
         "GKD 规则 in:readme",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
@@ -428,7 +428,7 @@
         "topic:gkd",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
-      "review_status": "needs_review",
+      "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
@@ -449,7 +449,7 @@
         "GKD 规则 in:readme",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
-      "review_status": "needs_review",
+      "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是 gkd-kit/gkd 客户端源码与 APK 镜像仓库，不是独立第三方订阅源。"
@@ -469,7 +469,7 @@
         "GKD 订阅 in:readme",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
-      "review_status": "needs_review",
+      "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是 GKD-Plus 客户端增强分支，提供 AI 规则生成等应用功能，不是独立订阅源。"
@@ -490,7 +490,7 @@
         "GKD rules in:readme",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
-      "review_status": "needs_review",
+      "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
@@ -511,7 +511,7 @@
         "GKD 订阅 in:readme",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
@@ -573,7 +573,7 @@
         "GKD 订阅 in:readme",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
@@ -611,7 +611,7 @@
       "discovery_sources": [
         "GKD subscription in:readme"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
@@ -630,7 +630,7 @@
       "discovery_sources": [
         "GKD subscription in:readme"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
@@ -649,7 +649,7 @@
       "discovery_sources": [
         "GKD subscription in:readme"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
@@ -668,7 +668,7 @@
       "discovery_sources": [
         "GKD subscription in:readme"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
@@ -687,7 +687,7 @@
       "discovery_sources": [
         "GKD subscription in:readme"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
@@ -728,7 +728,7 @@
         "GKD subscription in:readme",
         "topic:gkd"
       ],
-      "review_status": "needs_review",
+      "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
@@ -747,7 +747,7 @@
       "discovery_sources": [
         "GKD subscription in:readme"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
@@ -766,7 +766,7 @@
       "discovery_sources": [
         "GKD subscription in:readme"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
@@ -822,7 +822,7 @@
         "topic:gkd-rules",
         "topic:gkd"
       ],
-      "review_status": "needs_review",
+      "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
@@ -862,7 +862,7 @@
       "discovery_sources": [
         "topic:gkd-subscription"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
@@ -1164,7 +1164,7 @@
       "discovery_sources": [
         "topic:gkd-subscription"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
@@ -1185,7 +1185,7 @@
       "discovery_sources": [
         "topic:gkd-subscription"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
@@ -1206,7 +1206,7 @@
       "discovery_sources": [
         "topic:gkd-subscription"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
@@ -1246,7 +1246,7 @@
       "discovery_sources": [
         "topic:gkd-subscription"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
@@ -1288,7 +1288,7 @@
       "discovery_sources": [
         "topic:gkd-subscription"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
@@ -1309,7 +1309,7 @@
       "discovery_sources": [
         "topic:gkd-subscription"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
@@ -1330,7 +1330,7 @@
       "discovery_sources": [
         "topic:gkd-subscription"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
@@ -1351,7 +1351,7 @@
       "discovery_sources": [
         "topic:gkd-subscription"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
@@ -1372,7 +1372,7 @@
       "discovery_sources": [
         "topic:gkd-subscription"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
@@ -1393,7 +1393,7 @@
       "discovery_sources": [
         "topic:gkd-subscription"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
@@ -1433,7 +1433,7 @@
       "discovery_sources": [
         "topic:gkd-subscription"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
@@ -1454,7 +1454,7 @@
       "discovery_sources": [
         "topic:gkd-subscription"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
@@ -1475,7 +1475,7 @@
       "discovery_sources": [
         "topic:gkd-subscription"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
@@ -1496,7 +1496,7 @@
       "discovery_sources": [
         "topic:gkd-subscription"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
@@ -1517,7 +1517,7 @@
       "discovery_sources": [
         "topic:gkd-subscription"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
