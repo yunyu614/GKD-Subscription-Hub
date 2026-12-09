@@ -50,7 +50,7 @@ POLICY_EXCLUSIONS = {
     # Aggregators that ingest sources with explicit redistribution restrictions
     # or whose source set includes restricted upstream rules without clear permission.
     "2186748980/gkd-merged", "mmvsboy/gkd-merged",
-    "briamafo/gkd-merge", "assassin002/gkd-sub",
+    "briamafo/gkd-merge", "assassin002/gkd-sub", "deguuuu/gkd_subscription",
 }
 TEMPLATE_FORKS = {
     "breathe0503/gkd_subscription", "wongchao-ig/subscription",
@@ -107,6 +107,7 @@ MANUAL_RELEVANCE = {
     "acg-q/gkd-rules": "unclear",
     "fengxuewu-gif/gkd-rules": "unclear",
     "175cc/my-gkd-rules": "unclear",
+    "zxmjq/gkd-rules": "unclear",
 }
 MANUAL_REVIEW_STATUS = {
     "hancard/sportscampus-gkd-rules": "pending_metadata",
@@ -127,6 +128,7 @@ MANUAL_REVIEW_STATUS = {
     "acg-q/gkd-rules": "pending_license_id",
     "fengxuewu-gif/gkd-rules": "pending_license_id",
     "175cc/my-gkd-rules": "no_remote_entry",
+    "zxmjq/gkd-rules": "no_remote_entry",
     "84593320z/gkd-xa": "not_subscription",
     "bingguang1/gkd-tetiao": "not_subscription",
     "kunkai2002/splash-clean": "not_subscription",
@@ -178,6 +180,7 @@ MANUAL_REVIEW_NOTES = {
     "kunkai2002/splash-clean": "这是集成 GKD 规则与 OCR 的 Android 广告跳过应用，不是独立订阅源。",
     "yzxr123/qunideguanggao": "这是本地广告识别与自动跳过 Android 应用，使用打包的第三方规则子集，不是独立订阅源。",
     "ricklisfdsdf/phone-ad-cleanup": "这是通过 ADB 清理 Android 广告的 Claude Code 插件，可配置 GKD 订阅，但不是独立订阅源。",
+    "zxmjq/gkd-rules": "仓库刚创建，README 只有项目名，没有可确认的规则说明、远程订阅入口、订阅 ID 或许可证；保留观察，不作为可导入订阅候选。",
 }
 
 
