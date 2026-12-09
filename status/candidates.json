@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-09T19:48:13.972329+00:00",
+  "discovered_at": "2026-12-09T19:49:41.022068+00:00",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
@@ -24,13 +24,13 @@
     "GKD 订阅 in:readme pushed:>=2026-01-01"
   ],
   "search_errors": [],
-  "total_candidates": 97,
-  "unique_repositories_found": 227,
+  "total_candidates": 100,
+  "unique_repositories_found": 230,
   "excluded_known": 17,
   "excluded_archived": 1,
   "excluded_low_signal": 112,
   "excluded_by_policy": 0,
-  "included_policy_limited": 30,
+  "included_policy_limited": 33,
   "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。传播限制或来源授权边界不清的项目会保留仓库线索供用户自行查看，但不提供订阅直链、不自动写入 data/sources.json，也不代表获得作者授权。",
   "candidates": [
     {
@@ -132,7 +132,8 @@
         "GKD subscription in:readme",
         "GKD 订阅 in:readme",
         "GKD 规则 in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
+        "GKD 订阅 in:readme pushed:>=2026-01-01",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
@@ -155,7 +156,8 @@
         "GKD 订阅 in:readme",
         "GKD 规则 in:readme",
         "GKD rules in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
+        "GKD 订阅 in:readme pushed:>=2026-01-01",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
@@ -199,7 +201,8 @@
         "GKD 订阅 in:readme",
         "GKD 规则 in:readme",
         "GKD rules in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
+        "GKD 订阅 in:readme pushed:>=2026-01-01",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "unclear",
@@ -220,7 +223,8 @@
       "discovery_sources": [
         "GKD 订阅 in:readme",
         "GKD 规则 in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
+        "GKD 订阅 in:readme pushed:>=2026-01-01",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "unclear",
@@ -242,7 +246,8 @@
         "GKD subscription in:readme",
         "GKD 订阅 in:readme",
         "GKD 规则 in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
+        "GKD 订阅 in:readme pushed:>=2026-01-01",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
@@ -265,7 +270,8 @@
         "GKD 订阅 in:readme",
         "GKD 规则 in:readme",
         "GKD rules in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
+        "GKD 订阅 in:readme pushed:>=2026-01-01",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "unclear",
@@ -306,7 +312,8 @@
         "GKD subscription in:readme",
         "GKD 订阅 in:readme",
         "GKD 规则 in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
+        "GKD 订阅 in:readme pushed:>=2026-01-01",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
@@ -373,7 +380,8 @@
         "GKD 订阅 in:readme",
         "GKD 规则 in:readme",
         "GKD rules in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
+        "GKD 订阅 in:readme pushed:>=2026-01-01",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
@@ -395,7 +403,8 @@
         "GKD subscription in:readme",
         "GKD 订阅 in:readme",
         "GKD 规则 in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
+        "GKD 订阅 in:readme pushed:>=2026-01-01",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
@@ -417,7 +426,8 @@
         "GKD subscription in:readme",
         "GKD 订阅 in:readme",
         "GKD 规则 in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
+        "GKD 订阅 in:readme pushed:>=2026-01-01",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
@@ -436,7 +446,8 @@
       "topics": [],
       "default_branch": "main",
       "discovery_sources": [
-        "GKD subscription in:readme"
+        "GKD subscription in:readme",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
@@ -458,7 +469,8 @@
         "GKD subscription in:readme",
         "GKD 订阅 in:readme",
         "GKD 规则 in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
+        "GKD 订阅 in:readme pushed:>=2026-01-01",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
@@ -481,7 +493,8 @@
         "GKD 订阅 in:readme",
         "GKD 规则 in:readme",
         "GKD rules in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
+        "GKD 订阅 in:readme pushed:>=2026-01-01",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
@@ -547,7 +560,8 @@
         "GKD subscription in:readme",
         "GKD 订阅 in:readme",
         "GKD 规则 in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
+        "GKD 订阅 in:readme pushed:>=2026-01-01",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
@@ -569,7 +583,8 @@
         "GKD 订阅 in:readme",
         "GKD 规则 in:readme",
         "GKD rules in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
+        "GKD 订阅 in:readme pushed:>=2026-01-01",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
@@ -592,7 +607,8 @@
         "GKD 订阅 in:readme",
         "GKD 规则 in:readme",
         "GKD rules in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
+        "GKD 订阅 in:readme pushed:>=2026-01-01",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
@@ -719,7 +735,8 @@
         "GKD subscription in:readme",
         "GKD 订阅 in:readme",
         "GKD 规则 in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
+        "GKD 订阅 in:readme pushed:>=2026-01-01",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "unclear",
@@ -741,7 +758,8 @@
         "GKD subscription in:readme",
         "GKD 订阅 in:readme",
         "GKD 规则 in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
+        "GKD 订阅 in:readme pushed:>=2026-01-01",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
@@ -786,7 +804,8 @@
         "GKD 订阅 in:readme",
         "GKD 规则 in:readme",
         "GKD rules in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
+        "GKD 订阅 in:readme pushed:>=2026-01-01",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
@@ -830,7 +849,8 @@
       "discovery_sources": [
         "GKD 订阅 in:readme",
         "GKD 规则 in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
+        "GKD 订阅 in:readme pushed:>=2026-01-01",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
@@ -896,7 +916,8 @@
         "GKD subscription in:readme",
         "GKD 订阅 in:readme",
         "GKD 规则 in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
+        "GKD 订阅 in:readme pushed:>=2026-01-01",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
@@ -951,7 +972,8 @@
       "discovery_sources": [
         "GKD subscription in:readme",
         "GKD 订阅 in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
+        "GKD 订阅 in:readme pushed:>=2026-01-01",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
@@ -1095,7 +1117,8 @@
       "discovery_sources": [
         "GKD subscription in:readme",
         "GKD 订阅 in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
+        "GKD 订阅 in:readme pushed:>=2026-01-01",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
@@ -1135,7 +1158,8 @@
       "topics": [],
       "default_branch": "main",
       "discovery_sources": [
-        "GKD subscription in:readme"
+        "GKD subscription in:readme",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
@@ -1174,7 +1198,8 @@
       "default_branch": "main",
       "discovery_sources": [
         "GKD subscription in:readme",
-        "GKD rules in:readme"
+        "GKD rules in:readme",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
@@ -1433,6 +1458,25 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
+      "full_name": "shichunlai/gkd-rules",
+      "repository": "https://github.com/shichunlai/gkd-rules",
+      "description": "gkd 去广告规则",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-11-19T21:40:36Z",
+      "updated_at": "2026-06-18T01:39:14Z",
+      "language": "TypeScript",
+      "topics": [],
+      "default_branch": "main",
+      "discovery_sources": [
+        "policy_review_seed"
+      ],
+      "review_status": "policy_limited",
+      "relevance": "likely_subscription",
+      "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+    },
+    {
       "full_name": "yxgooo/sample-app",
       "repository": "https://github.com/yxgooo/sample-app",
       "description": "Explore CI/CD with GitHub and Jenkins",
@@ -1451,7 +1495,8 @@
       "discovery_sources": [
         "topic:gkd-subscription",
         "topic:gkd-rules",
-        "topic:gkd"
+        "topic:gkd",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "unclear",
@@ -1475,7 +1520,8 @@
       "default_branch": "main",
       "discovery_sources": [
         "topic:gkd-subscription",
-        "topic:gkd"
+        "topic:gkd",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
@@ -1503,7 +1549,33 @@
       "discovery_sources": [
         "topic:gkd-subscription",
         "topic:gkd-rules",
-        "topic:gkd"
+        "topic:gkd",
+        "policy_review_seed"
+      ],
+      "review_status": "policy_limited",
+      "relevance": "likely_subscription",
+      "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+    },
+    {
+      "full_name": "aoguai/subscription",
+      "repository": "https://github.com/aoguai/subscription",
+      "description": "由 aoguai 维护的 GKD 第三方订阅规则",
+      "stars": 1181,
+      "forks": 16,
+      "pushed_at": "2026-11-08T09:52:21Z",
+      "updated_at": "2026-12-09T17:35:07Z",
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "gkd",
+        "gkd-subscription",
+        "nodejs",
+        "typescript"
+      ],
+      "default_branch": "custom",
+      "discovery_sources": [
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
@@ -1620,7 +1692,8 @@
       "default_branch": "main",
       "discovery_sources": [
         "topic:gkd-subscription",
-        "topic:gkd"
+        "topic:gkd",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
@@ -1798,7 +1871,8 @@
       "default_branch": "main",
       "discovery_sources": [
         "topic:gkd-subscription",
-        "topic:gkd"
+        "topic:gkd",
+        "policy_review_seed"
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
@@ -1966,6 +2040,25 @@
       "relevance": "unclear",
       "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 仓库仍使用 GKD 官方模板 README，未找到作者明确给出的订阅导入说明或许可证；虽有自定义构建产物，仍需作者说明后再考虑收录。"
+    },
+    {
+      "full_name": "AliusCode/GKD-subscription",
+      "repository": "https://github.com/AliusCode/GKD-subscription",
+      "description": "继承自@AIsouler的GKD 第三方订阅规则（自用删减留存版）",
+      "stars": 14,
+      "forks": 0,
+      "pushed_at": "2026-03-09T06:00:11Z",
+      "updated_at": "2026-11-06T02:29:10Z",
+      "language": "TypeScript",
+      "topics": [],
+      "default_branch": "main",
+      "discovery_sources": [
+        "policy_review_seed"
+      ],
+      "review_status": "policy_limited",
+      "relevance": "likely_subscription",
+      "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
     },
     {
       "full_name": "Liangism/gkd",
