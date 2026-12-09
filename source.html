@@ -44,7 +44,8 @@ out+='<div class="grid"><section class="panel"><h2>授权与作者声明</h2>'+r
 out+='<section class="panel"><h2>导入前风险提示</h2>'+(flags.length?flags.map(x=>'<span class="flag">'+esc(x)+'</span>').join(""):'<div class="muted">当前目录没有记录额外风险提示；这不代表规则已通过安全检测。</div>')+(behavior.length?'<div class="row"><span class="key">已知自动化行为提示</span>'+behavior.map(x=>'<span class="flag">'+esc(behaviorLabels[x]||x)+'</span>').join("")+'</div>':'')+'<div class="notice" style="margin-top:12px">风险提示来自公开说明和人工整理记录，不是规则内容审计。未找到许可证不等于违法，也不代表允许转载或再分发。</div></section></div>';
 out+='<section class="panel"><h2>订阅入口</h2>';
 const urls=source.subscription_urls||[];
-if(urls.length){out+=urls.map((u,i)=>'<div class="url"><b>'+esc(u.label)+'</b><code>'+esc(u.url)+'</code><button class="btn copy" data-url="'+esc(u.url)+'" type="button">➕ 复制订阅地址</button></div>').join("")}else{out+='<div class="notice">该条目当前没有公开可复制的导入地址。若标记为传播受限或待核验，请以作者原始声明为准。</div>'}
+const canCopy=source.status==="listed"&&urls.length>0&&source.verification_status!=="pending";
+if(canCopy){out+=urls.map((u,i)=>'<div class="url"><b>'+esc(u.label)+'</b><code>'+esc(u.url)+'</code><button class="btn copy" data-url="'+esc(u.url)+'" type="button">➕ 复制订阅地址</button></div>').join("")}else{out+='<div class="notice">该条目当前不提供站内复制功能。请通过上方上游仓库或作者说明页面自行查看；待核验、传播受限及来源边界不明的项目不会提供导入直链。</div>'}
 out+='</section>';
 out+='<section class="panel"><h2>最近维护状态</h2>';
 if(status){const checks=status.checks||[],repoCheck=checks.find(x=>x.type==="repository");out+=row("最近检测时间",date(status.checked_at))+row("仓库页面",repoCheck?(repoCheck.ok?"HTTP "+repoCheck.http_status+" · 可访问":"不可访问 · 连续失败 "+(repoCheck.failure_streak||0)+" 次"):"暂无仓库检测");if(meta.ok||meta.previous){const m=meta.ok?meta:meta.previous;out+=row("最近推送",date(m.pushed_at))+row("GitHub Star",Number(m.stars||0).toLocaleString())+row("GitHub 归档状态",m.archived?"已归档":"未归档")}else out+=row("仓库元数据","暂不可用")}
