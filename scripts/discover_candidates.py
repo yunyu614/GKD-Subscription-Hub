@@ -44,6 +44,7 @@ POLICY_EXCLUSIONS = {
     # Aggregators that ingest sources with explicit redistribution restrictions
     # or whose source set includes restricted upstream rules without clear permission.
     "2186748980/gkd-merged", "mmvsboy/gkd-merged",
+    "briamafo/gkd-merge", "assassin002/gkd-sub",
 }
 TEMPLATE_FORKS = {
     "breathe0503/gkd_subscription", "wongchao-ig/subscription",
@@ -65,7 +66,7 @@ TOOL_PROJECTS = {
     "zhaodebing/shunqi", "zhaodebing/lingxi-jump", "jjjj31/gkd-rule-studio",
     "wapython/gkd_rule_private", "farley-chen/gkd-rule-companion",
     "cjy0812/gkd-subscription-hub", "xiaobaiba999/skip-ad",
-    "hopol/gkd-mirror",
+    "hopol/gkd-mirror", "finchcode-sudo/gkd",
 }
 MANUAL_RELEVANCE = {
     "clear3939/gkd_subscription_for_quzhi_campus_wechat_mini_program": "unclear",
