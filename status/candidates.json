@@ -1,17 +1,19 @@
 {
-  "discovered_at": "2026-12-09T07:37:53.889895+00:00",
+  "discovered_at": "2026-12-09T07:38:18.930668+00:00",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
     "topic:gkd-rules",
     "GKD subscription in:readme",
-    "GKD 订阅 in:readme"
+    "GKD 订阅 in:readme",
+    "GKD coupon"
   ],
   "successful_queries": [
     "topic:gkd-subscription",
     "topic:gkd-rules",
     "GKD subscription in:readme",
-    "GKD 订阅 in:readme"
+    "GKD 订阅 in:readme",
+    "GKD coupon"
   ],
   "search_errors": [],
   "total_candidates": 54,
