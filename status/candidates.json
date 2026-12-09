@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-09T07:52:24.093731+00:00",
+  "discovered_at": "2026-12-09T07:53:58.932024+00:00",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
@@ -797,8 +797,8 @@
         "topic:gkd"
       ],
       "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
+      "relevance": "tool_or_template",
+      "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
@@ -948,8 +948,8 @@
         "topic:gkd"
       ],
       "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
+      "relevance": "tool_or_template",
+      "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
@@ -975,8 +975,8 @@
         "topic:gkd"
       ],
       "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
+      "relevance": "tool_or_template",
+      "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
@@ -1001,8 +1001,8 @@
         "topic:gkd"
       ],
       "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
+      "relevance": "tool_or_template",
+      "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
@@ -1067,8 +1067,8 @@
         "topic:gkd"
       ],
       "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
+      "relevance": "tool_or_template",
+      "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
