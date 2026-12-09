@@ -83,6 +83,16 @@ MANUAL_RELEVANCE = {
     "assassin002/gkd-sub": "unclear",
     "marsgao/gkandroidlabgkdcoupon": "likely_subscription",
 }
+MANUAL_REVIEW_STATUS = {
+    "hancard/sportscampus-gkd-rules": "pending_metadata",
+    "tgmzo/gkd-one-link": "pending_authorization",
+    "youhunmo/gkd-wechat-hongbao": "no_remote_entry",
+    "iluvboi/gkd_subscription": "pending_entry_authorization",
+    "lancy69/gkd-subscription": "id_conflict",
+    "clear3939/gkd_subscription_for_quzhi_campus_wechat_mini_program": "no_remote_entry",
+    "hastur0451/gkdself": "pending_license_id",
+    "kkyoung2025/kkyoung": "template_fork",
+}
 MANUAL_REVIEW_NOTES = {
     "kkyoung2025/kkyoung": "仓库仍使用 GKD 官方模板 README，未找到作者明确给出的订阅导入说明或许可证；虽有自定义构建产物，仍需作者说明后再考虑收录。",
     "hancard/sportscampus-gkd-rules": "README 提供公开 Raw 订阅地址并声明 MIT，但项目仅覆盖运动世界校园单一应用；README 未展示订阅 ID。作为专项候选保留，正式收录前仍需核实订阅元数据 ID 与当前维护状态。",
@@ -236,7 +246,7 @@ def main():
             "topics": repo.get("topics") or [],
             "default_branch": repo.get("default_branch"),
             "discovery_sources": repo.get("_discovery_sources", []),
-            "review_status": "needs_review",
+            "review_status": MANUAL_REVIEW_STATUS.get(full_name, "needs_review"),
             "relevance": relevance,
             "relevance_note": relevance_note,
             "review_note": review_note,
