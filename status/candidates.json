@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-09T07:38:41.488680+00:00",
+  "discovered_at": "2026-12-09T07:39:03.049758+00:00",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
@@ -16,12 +16,12 @@
     "GKD coupon"
   ],
   "search_errors": [],
-  "total_candidates": 53,
+  "total_candidates": 51,
   "unique_repositories_found": 161,
   "excluded_known": 16,
   "excluded_archived": 0,
   "excluded_low_signal": 65,
-  "excluded_by_policy": 27,
+  "excluded_by_policy": 29,
   "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。明确禁止传播、仅供个人自用且上游授权边界不清，或含受限上游来源的项目会被过滤，不会自动写入 data/sources.json。",
   "candidates": [
     {
@@ -214,25 +214,6 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
-      "full_name": "briamafo/gkd-merge",
-      "repository": "https://github.com/briamafo/gkd-merge",
-      "description": "",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-08T19:20:11Z",
-      "updated_at": "2026-11-11T08:30:21Z",
-      "language": "JavaScript",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "已人工核对 README：目前缺少明确可公开收录的完整条件（如远程订阅入口、可确认的订阅元数据或授权边界）；暂列待核验，不视为可导入来源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 项目定位为本地 / Actions 多源订阅合并工具，不是独立规则维护者；同时配置含授权边界待核验的上游来源。"
-    },
-    {
       "full_name": "youhunmo/gkd-wechat-hongbao",
       "repository": "https://github.com/youhunmo/gkd-wechat-hongbao",
       "description": "GKD 本地订阅：微信 8.0.80 红包自动领取规则",
@@ -270,25 +251,6 @@
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "assassin002/gkd-sub",
-      "repository": "https://github.com/assassin002/gkd-sub",
-      "description": "",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-08T11:45:38Z",
-      "updated_at": "2026-11-29T16:40:00Z",
-      "language": "JavaScript",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "已人工核对 README：目前缺少明确可公开收录的完整条件（如远程订阅入口、可确认的订阅元数据或授权边界）；暂列待核验，不视为可导入来源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确为多上游合并并提供 CDN 产物；构建脚本拉取 Lin-arm(id667)、甘霖和梦念逍遥，但未见 Lin-arm 授权依据或独立许可证声明；已从候选清单过滤，待补齐授权证据再评估。"
     },
     {
       "full_name": "iluvboi/GKD_subscription",
@@ -457,8 +419,8 @@
         "GKD 订阅 in:readme"
       ],
       "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
+      "relevance": "tool_or_template",
+      "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是 GKD-Plus 客户端增强分支，提供 AI 规则生成等应用功能，不是独立订阅源。"
     },
     {
