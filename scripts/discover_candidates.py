@@ -68,6 +68,10 @@ TOOL_PROJECTS = {
     "cjy0812/gkd-subscription-hub", "xiaobaiba999/skip-ad",
     "hopol/gkd-mirror", "finchcode-sudo/gkd",
 }
+MANUAL_REPOSITORY_SEEDS = {
+    # Manually discovered niche source whose name does not reliably match GitHub search terms.
+    "marsgao/gkandroidlabgkcoupon",
+}
 MANUAL_RELEVANCE = {
     "clear3939/gkd_subscription_for_quzhi_campus_wechat_mini_program": "unclear",
     "youhunmo/gkd-wechat-hongbao": "unclear",
@@ -114,6 +118,12 @@ MANUAL_REVIEW_NOTES = {
 def search(query, headers):
     params = urlencode({"q": query, "sort": "updated", "order": "desc", "per_page": 100})
     request = Request(f"{API}?{params}", headers=headers)
+    with urlopen(request, timeout=30) as response:
+        return json.load(response)
+
+
+def fetch_repository(full_name, headers):
+    request = Request(f"https://api.github.com/repos/{full_name}", headers=headers)
     with urlopen(request, timeout=30) as response:
         return json.load(response)
 
@@ -182,6 +192,16 @@ def main():
 
     if not successful_queries:
         raise RuntimeError("All GitHub discovery searches failed: " + json.dumps(search_errors, ensure_ascii=False))
+
+    # Include explicitly reviewed repositories even when GitHub search indexing misses them.
+    for full_name in MANUAL_REPOSITORY_SEEDS:
+        if full_name not in merged:
+            try:
+                repo = fetch_repository(full_name, headers)
+                repo["_discovery_sources"] = ["manual_review_seed"]
+                merged[full_name] = repo
+            except (HTTPError, URLError, TimeoutError, json.JSONDecodeError) as exc:
+                search_errors.append({"query": f"manual_seed:{full_name}", "error": str(exc)[:300]})
 
     candidates = []
     excluded_count = 0
