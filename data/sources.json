@@ -563,16 +563,11 @@
     "repository": "https://github.com/Antiwall/gkd-subs",
     "category": "个人订阅",
     "kind": "personal",
-    "status": "listed",
-    "subscription_urls": [
-      {
-        "label": "jsDelivr",
-        "url": "https://cdn.jsdelivr.net/gh/Antiwall/gkd-subs@main/dist/gkd_subs.json5"
-      }
-    ],
-    "notes": "上游 README 提供 npmmirror 与 jsDelivr 入口；npmmirror 地址连续 3 次检测返回 HTTP 404，暂从可复制线路中移除，保留 jsDelivr。作者声明仅供个人学习使用，精力有限随缘更新。README 标注 v1、适配 731 个应用、1711 个应用规则组和 3 个全局规则组。",
+    "status": "restricted",
+    "subscription_urls": [],
+    "notes": "作者 README 明确声明仓库仅供本人学习使用；未见允许第三方目录公开分发或推广的授权说明。本目录尊重该使用限制，仅保留仓库索引，不展示订阅导入直链。",
     "verified_from": "上游 README",
-    "verified_at": "2026-12-07",
+    "verified_at": "2026-12-09",
     "review": {
       "license_status": "unknown",
       "license_label": "许可证信息待核验",
@@ -581,16 +576,16 @@
       "behavior_flags": [],
       "risk_flags": [
         "作者声明仅供个人学习",
-        "更新频率不固定",
-        "一条镜像曾连续返回 404"
+        "未见第三方公开收录授权",
+        "更新频率不固定"
       ],
-      "evidence_note": "作者声明仅供个人学习、随缘更新；npmmirror 线路连续 3 次返回 HTTP 404，已从可复制入口移除。"
+      "evidence_note": "作者 README 明确写明“本仓库仅供本人学习使用”，并说明精力有限、随缘更新。未见作者授权第三方目录公开分发或推广的说明，因此本目录移除导入直链，仅保留仓库索引。"
     },
     "author_statement_url": "https://github.com/Antiwall/gkd-subs#readme",
     "source_chain_review": {
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-09",
       "status": "no_external_rule_merge_disclosed",
-      "summary": "已检查上游 README：感谢列表指向 GKD 官方订阅项目，并链接第三方订阅目录供用户查看；未见其声明将目录内其他订阅合并为本项目规则来源。作者另声明仓库仅供本人学习使用。",
+      "summary": "已检查上游 README：感谢列表指向 GKD 官方订阅项目，并链接第三方订阅目录供用户参考；未见其声明将目录内其他订阅合并为本项目规则来源。README 明确声明仓库仅供本人学习使用，因此本目录不再公开订阅导入直链。",
       "sources": [
         {
           "name": "GKD 官方订阅项目",
