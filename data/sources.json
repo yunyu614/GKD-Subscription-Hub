@@ -301,7 +301,7 @@
         "url": "https://raw.githubusercontent.com/LenorEric/GK-Lemon-D/refs/heads/main/dist/GK-LEMON-D.json5"
       }
     ],
-    "notes": "作者 README 明确提供 GitHub Raw 订阅地址。README 目前仅包含订阅入口，缺少规则用途、默认启用范围等说明；仓库未找到明确许可证，建议导入前先查看规则详情并谨慎启用。",
+    "notes": "作者项目说明将其定位为 id667 规则的补充，部分策略更新更快或更激进；README 提供 GitHub Raw 订阅地址。用途和默认启用范围说明较少，未找到明确许可证。若同时使用 id667 系列订阅，应留意重复规则和更激进策略带来的误触风险。",
     "verified_from": "上游 README",
     "verified_at": "2026-12-09",
     "review": {
@@ -311,16 +311,18 @@
       "source_transparency": "readme_links",
       "behavior_flags": [],
       "risk_flags": [
-        "README 仅提供订阅链接，规则用途说明较少",
+        "作者说明定位为 id667 规则补充",
+        "部分策略可能更激进",
+        "README 未说明默认启用范围",
         "未找到明确许可证"
       ],
-      "evidence_note": "已核验 README 明确给出 GitHub Raw 订阅地址；当前 README 未说明规则覆盖范围和默认开关，根目录未发现 LICENSE，package.json 也未声明 license。未声明许可证不等于违法，但授权范围不明确，不应推定允许转载或再分发。"
+      "evidence_note": "作者项目说明称其为 id667 规则补充，部分策略更新更快或更激进；README 明确给出 GitHub Raw 订阅地址。当前 README 未说明规则覆盖范围和默认开关，根目录未发现 LICENSE，package.json 也未声明 license。未声明许可证不等于违法，但授权范围不明确，不应推定允许转载或再分发。"
     },
     "author_statement_url": "https://github.com/LenorEric/GK-Lemon-D#readme",
     "source_chain_review": {
       "checked_at": "2026-12-09",
       "status": "limited_public_metadata",
-      "summary": "当前 README 仅提供订阅链接和作者名称，没有披露规则来源链、用途范围或默认启用情况；未找到 LICENSE 文件，package.json 未声明 license。目录仅链接作者公开入口，不复制规则内容；建议用户导入前自行检查规则详情。",
+      "summary": "作者项目说明将其定位为 id667 规则的补充，并称部分策略更新更快或更激进；未披露其将 id667 订阅内容复制或整份合并进本项目，因此不推定存在规则整合关系。README 仅提供订阅入口，未说明规则覆盖范围和默认启用情况；未找到 LICENSE 文件，package.json 未声明 license。",
       "sources": [
         {
           "name": "LenorEric/GK-Lemon-D",
