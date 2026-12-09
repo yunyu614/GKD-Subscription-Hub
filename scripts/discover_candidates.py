@@ -266,7 +266,7 @@ def main():
         raise RuntimeError("All GitHub discovery searches failed: " + json.dumps(search_errors, ensure_ascii=False))
 
     # Curated seeds cover niche repositories that search ranking may omit.
-    for full_name in sorted(MANUAL_REPOSITORY_SEEDS):
+    for full_name in sorted(MANUAL_REPOSITORY_SEEDS | POLICY_EXCLUSIONS):
         try:
             endpoint = API.rsplit("/search/repositories", 1)[0] + "/repos/" + full_name
             request = Request(endpoint, headers=headers)
@@ -276,7 +276,9 @@ def main():
             if key not in merged:
                 merged[key] = repo
                 merged[key]["_discovery_sources"] = []
-            merged[key]["_discovery_sources"].append("manual_review_seed")
+            merged[key]["_discovery_sources"].append(
+                "policy_review_seed" if full_name in POLICY_EXCLUSIONS else "manual_review_seed"
+            )
         except (HTTPError, URLError, TimeoutError, json.JSONDecodeError) as exc:
             search_errors.append({"query": "manual_seed:" + full_name, "error": str(exc)[:300]})
         time.sleep(0.2)
