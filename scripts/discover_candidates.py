@@ -123,12 +123,6 @@ def search(query, headers):
         return json.load(response)
 
 
-def fetch_repository(full_name, headers):
-    request = Request(f"https://api.github.com/repos/{full_name}", headers=headers)
-    with urlopen(request, timeout=30) as response:
-        return json.load(response)
-
-
 def classify(repo):
     full_name = (repo.get("full_name") or "").lower()
     description = repo.get("description") or ""
@@ -193,16 +187,6 @@ def main():
 
     if not successful_queries:
         raise RuntimeError("All GitHub discovery searches failed: " + json.dumps(search_errors, ensure_ascii=False))
-
-    # Include explicitly reviewed repositories even when GitHub search indexing misses them.
-    for full_name in MANUAL_REPOSITORY_SEEDS:
-        if full_name not in merged:
-            try:
-                repo = fetch_repository(full_name, headers)
-                repo["_discovery_sources"] = ["manual_review_seed"]
-                merged[full_name] = repo
-            except (HTTPError, URLError, TimeoutError, json.JSONDecodeError) as exc:
-                search_errors.append({"query": f"manual_seed:{full_name}", "error": str(exc)[:300]})
 
     candidates = []
     excluded_count = 0
