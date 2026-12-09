@@ -276,54 +276,6 @@
           "first_failed_at": null,
           "last_success_at": "2026-12-09T05:01:49.279053+00:00",
           "checked_at": "2026-12-09T05:01:49.279053+00:00"
-        },
-        {
-          "label": "GitHub Raw",
-          "type": "subscription",
-          "url": "https://raw.githubusercontent.com/lisrain/GKD_subscription/main/dist/gkd.json5",
-          "ok": true,
-          "http_status": 200,
-          "final_url": "https://raw.githubusercontent.com/lisrain/GKD_subscription/main/dist/gkd.json5",
-          "content_type": "text/plain; charset=utf-8",
-          "endpoint_metadata": {
-            "ok": true,
-            "http_status": 200,
-            "etag": "\"df2a776e34e5c6fc9a3c68d3c4016e9948f469d4b2c6ae177b54fbfccecf452e\"",
-            "last_modified": null,
-            "content_length": "26150",
-            "checked_at": "2026-12-09T05:02:00.336408+00:00",
-            "available": true,
-            "changed": false,
-            "change_state": "unchanged"
-          },
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-09T05:01:49.279053+00:00",
-          "checked_at": "2026-12-09T05:01:49.279053+00:00"
-        },
-        {
-          "label": "Fastly jsDelivr",
-          "type": "subscription",
-          "url": "https://fastly.jsdelivr.net/gh/lisrain/GKD_subscription@main/dist/gkd.json5",
-          "ok": true,
-          "http_status": 200,
-          "final_url": "https://fastly.jsdelivr.net/gh/lisrain/GKD_subscription@main/dist/gkd.json5",
-          "content_type": "application/json5",
-          "endpoint_metadata": {
-            "ok": true,
-            "http_status": 200,
-            "etag": "W/\"6626-d4769c9e037ac42c\"",
-            "last_modified": null,
-            "content_length": "26150",
-            "checked_at": "2026-12-09T05:02:01.147162+00:00",
-            "available": true,
-            "changed": false,
-            "change_state": "unchanged"
-          },
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-09T05:01:49.279053+00:00",
-          "checked_at": "2026-12-09T05:01:49.279053+00:00"
         }
       ],
       "all_checks_ok": true
