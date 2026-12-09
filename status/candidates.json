@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-09T07:24:35.115377+00:00",
+  "discovered_at": "2026-12-09T07:25:13.061831+00:00",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
@@ -265,8 +265,8 @@
         "GKD 订阅 in:readme"
       ],
       "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
+      "relevance": "unclear",
+      "relevance_note": "已人工核对 README：目前缺少明确可公开收录的完整条件（如远程订阅入口、可确认的订阅元数据或授权边界）；暂列待核验，不视为可导入来源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 定位为微信红包自动领取的本地规则，但未提供可直接导入的远程订阅 URL；不作为正式远程订阅源。"
     },
     {
@@ -324,8 +324,8 @@
         "GKD 订阅 in:readme"
       ],
       "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
+      "relevance": "unclear",
+      "relevance_note": "已人工核对 README：目前缺少明确可公开收录的完整条件（如远程订阅入口、可确认的订阅元数据或授权边界）；暂列待核验，不视为可导入来源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 定位为跟踪 Lin-arm 上游并维护独立订阅，但未提供清晰的公开导入 URL，且未声明许可证；需作者明确订阅入口、授权范围及上游规则来源。"
     },
     {
@@ -386,8 +386,8 @@
         "GKD subscription in:readme"
       ],
       "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
+      "relevance": "unclear",
+      "relevance_note": "已人工核对 README：目前缺少明确可公开收录的完整条件（如远程订阅入口、可确认的订阅元数据或授权边界）；暂列待核验，不视为可导入来源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 该仓库公开订阅文件 id=0，可能与 GKD 内置默认订阅冲突；待确认前不建议导入。"
     },
     {
@@ -553,8 +553,8 @@
         "GKD subscription in:readme"
       ],
       "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
+      "relevance": "unclear",
+      "relevance_note": "已人工核对 README：目前缺少明确可公开收录的完整条件（如远程订阅入口、可确认的订阅元数据或授权边界）；暂列待核验，不视为可导入来源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 仅说明针对趣智校园小程序的单一规则，未提供远程订阅导入 URL；虽然仓库元数据标注 MIT，仍需作者提供正式订阅入口及 ID 后再考虑收录。"
     },
     {
