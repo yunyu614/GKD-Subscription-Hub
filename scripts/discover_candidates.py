@@ -56,6 +56,12 @@ TOOL_PROJECTS = {
     "wapython/gkd_rule_private", "farley-chen/gkd-rule-companion",
     "cjy0812/gkd-subscription-hub",
 }
+MANUAL_RELEVANCE = {
+    "clear3939/gkd_subscription_for_quzhi_campus_wechat_mini_program": "unclear",
+    "youhunmo/gkd-wechat-hongbao": "unclear",
+    "iluvboi/gkd_subscription": "unclear",
+    "lancy69/gkd-subscription": "unclear",
+}
 MANUAL_REVIEW_NOTES = {
     "kkyoung2025/kkyoung": "仓库仍使用 GKD 官方模板 README，未找到作者明确给出的订阅导入说明或许可证；虽有自定义构建产物，仍需作者说明后再考虑收录。",
     "hancard/sportscampus-gkd-rules": "README 提供公开 Raw 订阅地址并声明 MIT，但项目仅覆盖运动世界校园单一应用；README 未展示订阅 ID。作为专项候选保留，正式收录前仍需核实订阅元数据 ID 与当前维护状态。",
@@ -161,6 +167,9 @@ def main():
             continue
 
         relevance, relevance_note = classify(repo)
+        if full_name in MANUAL_RELEVANCE:
+            relevance = MANUAL_RELEVANCE[full_name]
+            relevance_note = "已人工核对 README：目前缺少明确可公开收录的完整条件（如远程订阅入口、可确认的订阅元数据或授权边界）；暂列待核验，不视为可导入来源。"
         review_note = "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
         if full_name == "lancy69/gkd-subscription":
             review_note += " 该仓库公开订阅文件 id=0，可能与 GKD 内置默认订阅冲突；待确认前不建议导入。"
