@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-09T07:39:03.049758+00:00",
+  "discovered_at": "2026-12-09T07:39:25.350936+00:00",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
@@ -15,7 +15,12 @@
     "GKD 订阅 in:readme",
     "GKD coupon"
   ],
-  "search_errors": [],
+  "search_errors": [
+    {
+      "query": "manual_seed:marsgao/gkandroidlabgkcoupon",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
   "total_candidates": 51,
   "unique_repositories_found": 161,
   "excluded_known": 16,
