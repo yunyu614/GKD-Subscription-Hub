@@ -23,6 +23,10 @@ SEARCH_QUERIES = [
     "GKD subscription in:readme",
     "GKD 订阅 in:readme",
     "GKD coupon",
+    "GKD 规则 in:readme",
+    "GKD rules in:readme",
+    "topic:gkd",
+    "GKD 订阅 in:readme pushed:>=2026-01-01",
 ]
 
 POLICY_EXCLUSIONS = {
@@ -41,6 +45,7 @@ POLICY_EXCLUSIONS = {
     "san333-san/gkd-mirror", "angussleeping/gkd-subscription-watch",
     "hopol/gkd-sub-mirror", "a39908646/gkd-subscription",
     "zkj124578963/gkd_subscription_zkj",
+    "shichunlai/gkd-rules", "yandongxu0821/gkd_subscription_rules",
     # Aggregators that ingest sources with explicit redistribution restrictions
     # or whose source set includes restricted upstream rules without clear permission.
     "2186748980/gkd-merged", "mmvsboy/gkd-merged",
@@ -69,10 +74,6 @@ TOOL_PROJECTS = {
     "cjy0812/gkd-subscription-hub", "xiaobaiba999/skip-ad",
     "hopol/gkd-mirror", "finchcode-sudo/gkd",
 }
-MANUAL_REPOSITORY_SEEDS = {
-    # Manually discovered niche source whose name does not reliably match GitHub search terms.
-    "marsgao/gkandroidlabgkcoupon",
-}
 MANUAL_RELEVANCE = {
     "clear3939/gkd_subscription_for_quzhi_campus_wechat_mini_program": "unclear",
     "youhunmo/gkd-wechat-hongbao": "unclear",
@@ -82,6 +83,15 @@ MANUAL_RELEVANCE = {
     "briamafo/gkd-merge": "unclear",
     "assassin002/gkd-sub": "unclear",
     "marsgao/gkandroidlabgkdcoupon": "likely_subscription",
+    "daze0515/my-gkd-rules": "likely_subscription",
+    "xchhhh22222/qingping-gkd-rules": "likely_subscription",
+    "trrrrw/gkd_subscription": "unclear",
+    "ghosttsm/gkd-rules": "unclear",
+    "winter-icecoke/gkd-subscription": "unclear",
+    "wjz983/gkd-subscription": "unclear",
+    "yuukias/gkd_rules": "unclear",
+    "acg-q/gkd-rules": "unclear",
+    "fengxuewu-gif/gkd-rules": "unclear",
 }
 MANUAL_REVIEW_STATUS = {
     "hancard/sportscampus-gkd-rules": "pending_metadata",
@@ -92,6 +102,15 @@ MANUAL_REVIEW_STATUS = {
     "clear3939/gkd_subscription_for_quzhi_campus_wechat_mini_program": "no_remote_entry",
     "hastur0451/gkdself": "pending_license_id",
     "kkyoung2025/kkyoung": "template_fork",
+    "daze0515/my-gkd-rules": "pending_metadata",
+    "xchhhh22222/qingping-gkd-rules": "pending_source_chain",
+    "trrrrw/gkd_subscription": "pending_license_id",
+    "ghosttsm/gkd-rules": "pending_license",
+    "winter-icecoke/gkd-subscription": "pending_license",
+    "wjz983/gkd-subscription": "pending_license",
+    "yuukias/gkd_rules": "pending_license_id",
+    "acg-q/gkd-rules": "pending_license_id",
+    "fengxuewu-gif/gkd-rules": "pending_license_id",
 }
 MANUAL_REVIEW_NOTES = {
     "kkyoung2025/kkyoung": "仓库仍使用 GKD 官方模板 README，未找到作者明确给出的订阅导入说明或许可证；虽有自定义构建产物，仍需作者说明后再考虑收录。",
@@ -123,6 +142,15 @@ MANUAL_REVIEW_NOTES = {
     "clear3939/gkd_subscription_for_quzhi_campus_wechat_mini_program": "README 仅说明针对趣智校园小程序的单一规则，未提供远程订阅导入 URL；虽然仓库元数据标注 MIT，仍需作者提供正式订阅入口及 ID 后再考虑收录。",
     "youhunmo/gkd-wechat-hongbao": "README 定位为微信红包自动领取的本地规则，但未提供可直接导入的远程订阅 URL；不作为正式远程订阅源。",
     "iluvboi/gkd_subscription": "README 定位为跟踪 Lin-arm 上游并维护独立订阅，但未提供清晰的公开导入 URL，且未声明许可证；需作者明确订阅入口、授权范围及上游规则来源。",
+    "daze0515/my-gkd-rules": "README 提供标准 GKD 订阅入口 subscription.json，声明 MIT 许可证，并说明使用官方选择器解析器进行 CI 校验；README 未展示订阅元数据 ID，需进一步核对 ID 与当前维护状态。",
+    "xchhhh22222/qingping-gkd-rules": "README 提供 Raw / jsDelivr 订阅入口，明示 ID 20261023，并声明 MIT；作者说明规则整理自 ganlinte/GKD-subscription 的 MIT 许可版本。需核对 THIRD_PARTY_LICENSE.txt 的完整归属与保留情况，确认来源链后再决定是否收录。",
+    "trrrrw/gkd_subscription": "README 提供 Raw / jsDelivr 订阅入口，项目为个人订阅构建流程；未见明确许可证或 README 中的订阅 ID。公开入口不等于授权目录转载或再分发，暂待补证。",
+    "ghosttsm/gkd-rules": "README 提供公开订阅入口并声明订阅 ID 860412，但未找到明确许可证；暂时只确认作者公开提供 GKD 导入入口，不推定允许转载或再分发。",
+    "winter-icecoke/gkd-subscription": "README 提供公开 Raw / jsDelivr 入口并声明订阅 ID 123321256，但定位为自用规则且未见明确许可证；需确认作者是否允许公开目录收录及当前维护状态。",
+    "wjz983/gkd-subscription": "README 提供 Gitee 主源和 GitHub 备份导入入口，但未见明确许可证或订阅元数据 ID；需补充授权与元数据证据。",
+    "yuukias/gkd_rules": "README 提供 JD / 美团专项订阅 JSON 入口，但未见明确许可证或订阅 ID；需确认订阅元数据、维护状态和公开收录边界。",
+    "acg-q/gkd-rules": "README 提供 Raw 订阅入口，但仓库最后推送时间较早，且未见明确许可证或订阅 ID；暂列低优先级待核验。",
+    "fengxuewu-gif/gkd-rules": "README 提供个人自动打卡订阅 Raw 地址，但未见明确许可证或订阅 ID；专项自动化规则需进一步核实作者授权与维护状态。",
 }
 
 
@@ -227,7 +255,7 @@ def main():
         relevance, relevance_note = classify(repo)
         if full_name in MANUAL_RELEVANCE:
             relevance = MANUAL_RELEVANCE[full_name]
-            relevance_note = "已人工核对 README：目前缺少明确可公开收录的完整条件（如远程订阅入口、可确认的订阅元数据或授权边界）；暂列待核验，不视为可导入来源。"
+            relevance_note = "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。"
         review_note = "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
         if full_name == "lancy69/gkd-subscription":
             review_note += " 该仓库公开订阅文件 id=0，可能与 GKD 内置默认订阅冲突；待确认前不建议导入。"
