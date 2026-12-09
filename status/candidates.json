@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-09T19:49:41.022068+00:00",
+  "discovered_at": "2026-12-09T19:50:43.300838+00:00",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
@@ -207,7 +207,7 @@
       "review_status": "policy_limited",
       "relevance": "unclear",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确为多上游合并并提供 CDN 产物；构建脚本拉取 Lin-arm(id667)、甘霖和梦念逍遥，但未见 Lin-arm 授权依据或独立许可证声明；已从候选清单过滤，待补齐授权证据再评估。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确为多上游合并并提供 CDN 产物；构建脚本拉取 Lin-arm(id667)、甘霖和梦念逍遥，但未见 Lin-arm 授权依据或独立许可证声明。仅保留仓库索引，不提供导入直链；待补齐授权证据再评估。"
     },
     {
       "full_name": "briamafo/gkd-merge",
@@ -276,7 +276,7 @@
       "review_status": "policy_limited",
       "relevance": "unclear",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与 docs/sources.md 明确聚合 Lin-arm、甘霖、AIsouler、Adpro 等上游；未见 Lin-arm 公开再分发授权依据。已过滤，不将聚合产物作为可推荐订阅源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与 docs/sources.md 明确聚合 Lin-arm、甘霖、AIsouler、Adpro 等上游；未见 Lin-arm 公开再分发授权依据。仅保留仓库索引，不提供聚合产物直链，也不作为推荐订阅源。"
     },
     {
       "full_name": "zxMjQ/gkd-rules",
@@ -318,7 +318,7 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 作者 README 明确声明禁止在中国境内平台传播；本导航仅保留仓库索引供用户查看作者原始说明，不提供订阅直链，也不将其标记为推荐。"
     },
     {
       "full_name": "iluvboi/GKD_subscription",
@@ -741,7 +741,7 @@
       "review_status": "policy_limited",
       "relevance": "unclear",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确聚合 Lin-arm、梦念逍遥、甘霖、奥怪等来源；未见 Lin-arm 公开再分发授权依据。已过滤，不将聚合产物作为可推荐订阅源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确聚合 Lin-arm、梦念逍遥、甘霖、奥怪等来源；未见 Lin-arm 公开再分发授权依据。仅保留仓库索引，不提供聚合产物直链，也不作为推荐订阅源。"
     },
     {
       "full_name": "san333-SAN/gkd-mirror",
@@ -1501,7 +1501,7 @@
       "review_status": "policy_limited",
       "relevance": "unclear",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确称规则内容来自 Lin-arm id667，并进行结构修复和再分发；未见上游作者公开授权依据。已过滤，不将衍生分发项目纳入目录。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确称规则内容来自 Lin-arm id667，并进行结构修复和再分发；未见上游作者公开授权依据。仅保留项目仓库线索供用户核对，不提供衍生规则直链。"
     },
     {
       "full_name": "nisconder/Nisconder-GKD-Subscription",
