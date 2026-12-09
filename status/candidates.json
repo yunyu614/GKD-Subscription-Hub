@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-09T07:13:38.892383+00:00",
+  "discovered_at": "2026-12-09T07:14:18.049639+00:00",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
@@ -14,33 +14,14 @@
     "GKD 订阅 in:readme"
   ],
   "search_errors": [],
-  "total_candidates": 141,
+  "total_candidates": 75,
   "unique_repositories_found": 161,
-  "excluded_known": 15,
+  "excluded_known": 16,
   "excluded_archived": 0,
+  "excluded_low_signal": 65,
   "excluded_by_policy": 5,
   "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。明确禁止公开展示/传播或含受限上游来源的项目会被过滤，不会自动写入 data/sources.json。",
   "candidates": [
-    {
-      "full_name": "yunyu614/GKD-Subscription-Hub",
-      "repository": "https://github.com/yunyu614/GKD-Subscription-Hub",
-      "description": "GKD 第三方订阅源导航与索引，收录综合订阅、个人规则及补充订阅，提供分类检索、订阅地址整理与自动可用性检测。",
-      "stars": 5,
-      "forks": 0,
-      "pushed_at": "2026-12-09T07:13:23Z",
-      "updated_at": "2026-12-09T03:52:03Z",
-      "language": "HTML",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
     {
       "full_name": "xiaobaiba999/Skip-Ad",
       "repository": "https://github.com/xiaobaiba999/Skip-Ad",
@@ -96,25 +77,6 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
-      "full_name": "liangrk/blockads-skip-rules",
-      "repository": "https://github.com/liangrk/blockads-skip-rules",
-      "description": "",
-      "stars": 1,
-      "forks": 0,
-      "pushed_at": "2026-12-09T06:02:37Z",
-      "updated_at": "2026-11-12T03:27:41Z",
-      "language": "Python",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
       "full_name": "ltt2077/gkd-merged",
       "repository": "https://github.com/ltt2077/gkd-merged",
       "description": "gkd subscription",
@@ -151,46 +113,6 @@
       "review_status": "needs_review",
       "relevance": "likely_subscription",
       "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "zhongyuan689/0628iptv",
-      "repository": "https://github.com/zhongyuan689/0628iptv",
-      "description": "",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-09T04:45:23Z",
-      "updated_at": "2026-11-12T02:46:09Z",
-      "language": "Python",
-      "topics": [],
-      "default_branch": "master",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "azad4ever2nd/subscription",
-      "repository": "https://github.com/azad4ever2nd/subscription",
-      "description": "",
-      "stars": 3,
-      "forks": 1,
-      "pushed_at": "2026-12-09T04:44:19Z",
-      "updated_at": "2026-11-14T16:41:47Z",
-      "language": "TypeScript",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
@@ -274,33 +196,6 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
-      "full_name": "EvanLi/Github-Ranking",
-      "repository": "https://github.com/EvanLi/Github-Ranking",
-      "description": ":star:Github Ranking:star: Github stars and forks ranking list. Github Top100 stars list of different languages. Automatically update daily. | Github仓库排名，每日自动更新",
-      "stars": 13309,
-      "forks": 761,
-      "pushed_at": "2026-12-09T04:07:59Z",
-      "updated_at": "2026-12-09T04:39:42Z",
-      "language": "Python",
-      "topics": [
-        "forks",
-        "github-rank",
-        "github-stars",
-        "python",
-        "ranking",
-        "stars"
-      ],
-      "default_branch": "master",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
       "full_name": "endlesswxk/gkd-ad-clean",
       "repository": "https://github.com/endlesswxk/gkd-ad-clean",
       "description": "GKD 纯净去广告订阅（自用 fork，已剔除所有安全相关点击）",
@@ -340,46 +235,6 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
-      "full_name": "krishna3163/best_shizuku_apps_for_android_no_root",
-      "repository": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root",
-      "description": "Curated Shizuku and no-root Android apps, wireless ADB tools, debloat utilities, privacy tools, and root alternatives.",
-      "stars": 197,
-      "forks": 9,
-      "pushed_at": "2026-12-09T03:36:44Z",
-      "updated_at": "2026-12-09T01:24:12Z",
-      "language": "Python",
-      "topics": [
-        "adb",
-        "android",
-        "android-app",
-        "android-application",
-        "android-apps",
-        "android-tools",
-        "debloating",
-        "no-root",
-        "privacy",
-        "privacy-first",
-        "privacy-focused",
-        "privacy-protection",
-        "privacy-tools",
-        "root-alternative",
-        "shizuku",
-        "shizuku-adb",
-        "shizuku-android",
-        "shizuku-api",
-        "shizuku-start",
-        "wireless-adb"
-      ],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
       "full_name": "yf9571341941-cmd/My-GKD-Subscription",
       "repository": "https://github.com/yf9571341941-cmd/My-GKD-Subscription",
       "description": "",
@@ -397,83 +252,6 @@
       "review_status": "needs_review",
       "relevance": "likely_subscription",
       "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "bolucat/rules",
-      "repository": "https://github.com/bolucat/rules",
-      "description": "my rules for some trifles",
-      "stars": 11,
-      "forks": 3,
-      "pushed_at": "2026-12-09T03:23:34Z",
-      "updated_at": "2026-11-12T01:08:16Z",
-      "language": "JavaScript",
-      "topics": [],
-      "default_branch": "master",
-      "discovery_sources": [
-        "GKD subscription in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "krishna3163/best-root-apps-for-android",
-      "repository": "https://github.com/krishna3163/best-root-apps-for-android",
-      "description": "Curated directory of Android root apps, Magisk, KernelSU, LSPosed modules, system tools, privacy utilities, and no-root Shizuku apps.",
-      "stars": 72,
-      "forks": 4,
-      "pushed_at": "2026-12-09T03:21:47Z",
-      "updated_at": "2026-12-07T18:57:47Z",
-      "language": "Python",
-      "topics": [
-        "android",
-        "android-modules",
-        "android-root",
-        "android-tools",
-        "kernelsu",
-        "kernelsu-module",
-        "kernelsu-modules",
-        "lsposed",
-        "lsposed-module",
-        "magisk",
-        "magisk-manager",
-        "magisk-module",
-        "magisk-module-repo",
-        "magisk-modules",
-        "root-apps",
-        "shizuku",
-        "shizuku-android",
-        "zygisk",
-        "zygisk-module"
-      ],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "lhj3432/Android-play",
-      "repository": "https://github.com/lhj3432/Android-play",
-      "description": "Android端日常玩机",
-      "stars": 3,
-      "forks": 0,
-      "pushed_at": "2026-12-09T03:13:30Z",
-      "updated_at": "2026-12-08T16:09:37Z",
-      "language": "JavaScript",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
@@ -497,68 +275,6 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
-      "full_name": "tsonbo/china-adblock",
-      "repository": "https://github.com/tsonbo/china-adblock",
-      "description": "China-focused ad-block aggregation, rebuilt hourly",
-      "stars": 1,
-      "forks": 0,
-      "pushed_at": "2026-12-09T02:26:06Z",
-      "updated_at": "2026-11-12T10:39:14Z",
-      "language": "Python",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "qm103724-dot/xiaojing-skip",
-      "repository": "https://github.com/qm103724-dot/xiaojing-skip",
-      "description": "小鲸跳过 · Android 开屏广告跳过工具（仅供学习测试）",
-      "stars": 2,
-      "forks": 0,
-      "pushed_at": "2026-12-09T02:09:32Z",
-      "updated_at": "2026-12-08T15:16:40Z",
-      "language": null,
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "yangxiaoge/tvbox_cust",
-      "repository": "https://github.com/yangxiaoge/tvbox_cust",
-      "description": "仅自用，有问题概不负责⚠️📢",
-      "stars": 662,
-      "forks": 92,
-      "pushed_at": "2026-12-09T01:48:11Z",
-      "updated_at": "2026-12-08T14:26:14Z",
-      "language": "Python",
-      "topics": [
-        "android-tv",
-        "tvbox",
-        "yingshi"
-      ],
-      "default_branch": "master",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
       "full_name": "Hancard/SportsCampus-GKD-Rules",
       "repository": "https://github.com/Hancard/SportsCampus-GKD-Rules",
       "description": "GKD local rules for 7.3.93. Rules only: no APK, no mod, no patch.",
@@ -576,30 +292,6 @@
       "review_status": "needs_review",
       "relevance": "likely_subscription",
       "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "erbanku/awesome",
-      "repository": "https://github.com/erbanku/awesome",
-      "description": "🌟 My Awesome Repositories List. Automatically updates by GitHub Actions on UTC 00:00 & 16:00",
-      "stars": 89,
-      "forks": 8,
-      "pushed_at": "2026-12-09T01:38:47Z",
-      "updated_at": "2026-12-09T03:14:48Z",
-      "language": null,
-      "topics": [
-        "awesome",
-        "awesome-list",
-        "awesome-stars"
-      ],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
@@ -648,114 +340,6 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
-      "full_name": "erbanku/stars",
-      "repository": "https://github.com/erbanku/stars",
-      "description": "GitHub stars grouped by month",
-      "stars": 1,
-      "forks": 0,
-      "pushed_at": "2026-12-09T01:33:29Z",
-      "updated_at": "2026-11-12T17:04:31Z",
-      "language": "Python",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "P0w3rD1n8/github-cn-finder",
-      "repository": "https://github.com/P0w3rD1n8/github-cn-finder",
-      "description": "不懂英文也能轻松逛 GitHub，百个精选项目全中文介绍 + 实时热榜 + 中文搜索。联系/合作：11589839@qq.com",
-      "stars": 4,
-      "forks": 0,
-      "pushed_at": "2026-12-09T00:47:01Z",
-      "updated_at": "2026-12-01T20:01:14Z",
-      "language": "HTML",
-      "topics": [
-        "chinese",
-        "discovery",
-        "github-trending",
-        "opensource",
-        "pwa"
-      ],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "Z9wind/LyricCard",
-      "repository": "https://github.com/Z9wind/LyricCard",
-      "description": "ColorOS 桌面歌词小组件：在桌面显示逐行歌词。",
-      "stars": 4,
-      "forks": 0,
-      "pushed_at": "2026-12-08T23:25:47Z",
-      "updated_at": "2026-12-05T14:16:56Z",
-      "language": "Java",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "johe123qwe/github-trending",
-      "repository": "https://github.com/johe123qwe/github-trending",
-      "description": "定时抓取 Github Trending",
-      "stars": 62,
-      "forks": 12,
-      "pushed_at": "2026-12-08T23:17:47Z",
-      "updated_at": "2026-11-13T14:35:37Z",
-      "language": "Python",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "Easyllls/AppList",
-      "repository": "https://github.com/Easyllls/AppList",
-      "description": "一个持续维护更新的综合软件资源列表，收集整理各类 Android、Android TV 和 Windows 平台的实用工具与优秀软件，包含 Root 管理器、LSPosed、免 Root 框架、Magisk、KernelSU、Xposed 等 Root 生态相关模块。",
-      "stars": 197,
-      "forks": 22,
-      "pushed_at": "2026-12-08T22:50:12Z",
-      "updated_at": "2026-12-09T03:14:09Z",
-      "language": "HTML",
-      "topics": [
-        "android",
-        "lsposed",
-        "magisk",
-        "root"
-      ],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
       "full_name": "10268697/GKD-XAP",
       "repository": "https://github.com/10268697/GKD-XAP",
       "description": "GKD-XAP缝合怪，专注缝合各路上游MIUIX液态玻璃+Kotlin2.5+GKD-Plus的AI生成拦截规则，专注缝合十八年。",
@@ -783,46 +367,6 @@
       "review_status": "needs_review",
       "relevance": "likely_subscription",
       "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "journey-ad/star-list",
-      "repository": "https://github.com/journey-ad/star-list",
-      "description": "我的 Github Star 仓库列表",
-      "stars": 4,
-      "forks": 1,
-      "pushed_at": "2026-12-08T20:09:51Z",
-      "updated_at": "2026-11-11T16:59:23Z",
-      "language": "HTML",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "llxlr/star",
-      "repository": "https://github.com/llxlr/star",
-      "description": "My GitHub Star List",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-08T19:54:57Z",
-      "updated_at": "2026-11-11T16:43:28Z",
-      "language": "Shell",
-      "topics": [],
-      "default_branch": "master",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
@@ -885,44 +429,6 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
-      "full_name": "changshiyu12138/github-stars-map",
-      "repository": "https://github.com/changshiyu12138/github-stars-map",
-      "description": "我的 GitHub Star 地图：179 个收藏项目的分类索引与中文说明",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-08T18:21:01Z",
-      "updated_at": "2026-11-12T01:41:40Z",
-      "language": "Python",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "codeBennyLaw/AdsBanner",
-      "repository": "https://github.com/codeBennyLaw/AdsBanner",
-      "description": "重复造轮子...",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-08T17:46:40Z",
-      "updated_at": "2026-11-12T10:25:04Z",
-      "language": "Kotlin",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
       "full_name": "Sun-7706/gkd-merged-subscription",
       "repository": "https://github.com/Sun-7706/gkd-merged-subscription",
       "description": "整合订阅：Lin-arm + 清净 + oklazeno + 梦念逍遥，去重合并，重点优化开屏广告",
@@ -943,26 +449,6 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
-      "full_name": "abcdjk1998331-wq/1998",
-      "repository": "https://github.com/abcdjk1998331-wq/1998",
-      "description": "",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-08T16:58:29Z",
-      "updated_at": "2026-12-08T16:58:33Z",
-      "language": "TypeScript",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
       "full_name": "youhunmo/gkd-wechat-hongbao",
       "repository": "https://github.com/youhunmo/gkd-wechat-hongbao",
       "description": "GKD 本地订阅：微信 8.0.80 红包自动领取规则",
@@ -979,64 +465,6 @@
       "review_status": "needs_review",
       "relevance": "likely_subscription",
       "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "gaoleilei1994/LeiLei_skip_GG",
-      "repository": "https://github.com/gaoleilei1994/LeiLei_skip_GG",
-      "description": "",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-08T16:29:05Z",
-      "updated_at": "2026-12-08T16:20:36Z",
-      "language": "TypeScript",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "lhj3432/LiTT",
-      "repository": "https://github.com/lhj3432/LiTT",
-      "description": "李跳跳自定义规则辅助工具&apk备份",
-      "stars": 28,
-      "forks": 4,
-      "pushed_at": "2026-12-08T16:06:35Z",
-      "updated_at": "2026-12-08T10:06:11Z",
-      "language": "HTML",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "bowentown/somnacare",
-      "repository": "https://github.com/bowentown/somnacare",
-      "description": "",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-08T15:57:15Z",
-      "updated_at": "2026-11-08T05:06:38Z",
-      "language": "TypeScript",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
@@ -1060,114 +488,6 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
-      "full_name": "abcpeak/apps-and-sites-collection",
-      "repository": "https://github.com/abcpeak/apps-and-sites-collection",
-      "description": "Welcome to the Curated List of Best Awesome Apps & Sites Collection! Apps suggestion, Websites recommendation, Websites guide.",
-      "stars": 13,
-      "forks": 15,
-      "pushed_at": "2026-12-08T15:09:37Z",
-      "updated_at": "2026-11-29T00:19:34Z",
-      "language": "JavaScript",
-      "topics": [
-        "adblock",
-        "ai",
-        "android",
-        "apple",
-        "books",
-        "brave",
-        "browsers",
-        "firefox",
-        "games",
-        "ios",
-        "linux",
-        "macos",
-        "music",
-        "social",
-        "utilities",
-        "windows"
-      ],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "Mineocean/starred",
-      "repository": "https://github.com/Mineocean/starred",
-      "description": "⭐ 我的 GitHub 星标仓库分类清单：172 个仓库 / 21 个分类，中文简介，每天自动同步",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-08T14:25:05Z",
-      "updated_at": "2026-11-12T12:08:27Z",
-      "language": "Python",
-      "topics": [
-        "awesome-list",
-        "curated-list",
-        "github-stars",
-        "starred"
-      ],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "weiningwei/awesome-software",
-      "repository": "https://github.com/weiningwei/awesome-software",
-      "description": "A list of awesome softwares",
-      "stars": 0,
-      "forks": 1,
-      "pushed_at": "2026-12-08T13:18:56Z",
-      "updated_at": "2026-11-11T17:27:41Z",
-      "language": "Python",
-      "topics": [
-        "applications",
-        "awesome-list",
-        "cross-platform",
-        "free",
-        "open-source",
-        "software",
-        "tools"
-      ],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "vukiengiang2025-sys/android-ui-meta",
-      "repository": "https://github.com/vukiengiang2025-sys/android-ui-meta",
-      "description": "Tự động tổng hợp và phân loại các thư viện UI/UX Android chất lượng cao",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-08T12:55:49Z",
-      "updated_at": "2026-11-12T10:26:32Z",
-      "language": "Python",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
       "full_name": "assassin002/gkd-sub",
       "repository": "https://github.com/assassin002/gkd-sub",
       "description": "",
@@ -1179,213 +499,6 @@
       "topics": [],
       "default_branch": "main",
       "discovery_sources": [
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "maqibg/Stargazer",
-      "repository": "https://github.com/maqibg/Stargazer",
-      "description": "",
-      "stars": 3,
-      "forks": 0,
-      "pushed_at": "2026-12-08T11:39:05Z",
-      "updated_at": "2026-11-12T07:57:55Z",
-      "language": null,
-      "topics": [],
-      "default_branch": "master",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "wangjiezhe/awesome-stars",
-      "repository": "https://github.com/wangjiezhe/awesome-stars",
-      "description": "Awesome List of my own!",
-      "stars": 45,
-      "forks": 9,
-      "pushed_at": "2026-12-08T11:15:52Z",
-      "updated_at": "2026-11-12T07:39:36Z",
-      "language": null,
-      "topics": [
-        "awesome-list"
-      ],
-      "default_branch": "master",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "linzeliang1222/my-awesome-stars",
-      "repository": "https://github.com/linzeliang1222/my-awesome-stars",
-      "description": "",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-08T11:15:06Z",
-      "updated_at": "2026-11-11T07:01:07Z",
-      "language": null,
-      "topics": [],
-      "default_branch": "master",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "pingwcs/awsome-stars",
-      "repository": "https://github.com/pingwcs/awsome-stars",
-      "description": "star anything if it's awsome",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-08T11:11:07Z",
-      "updated_at": "2026-11-12T07:36:24Z",
-      "language": null,
-      "topics": [],
-      "default_branch": "master",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "Nanxzi/myGitStar",
-      "repository": "https://github.com/Nanxzi/myGitStar",
-      "description": "Auto-summarize your GitHub stars with AI and generate a categorized README that updates itself — locally or on a schedule via GitHub Actions. GitHub does not provide an API for the list of repositories in a watch list: https://github.com/orgs/community/discussions/8293",
-      "stars": 3,
-      "forks": 1,
-      "pushed_at": "2026-12-08T11:10:21Z",
-      "updated_at": "2026-11-12T08:22:14Z",
-      "language": "Python",
-      "topics": [
-        "github",
-        "md",
-        "star",
-        "workflow"
-      ],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "Izumiko/mystars",
-      "repository": "https://github.com/Izumiko/mystars",
-      "description": "",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-08T11:09:43Z",
-      "updated_at": "2026-11-12T07:33:59Z",
-      "language": null,
-      "topics": [],
-      "default_branch": "master",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "zhaojunliing/awesome-stars",
-      "repository": "https://github.com/zhaojunliing/awesome-stars",
-      "description": "",
-      "stars": 11,
-      "forks": 4,
-      "pushed_at": "2026-12-08T11:07:41Z",
-      "updated_at": "2026-11-12T07:31:44Z",
-      "language": null,
-      "topics": [],
-      "default_branch": "master",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "Beeta/starred",
-      "repository": "https://github.com/Beeta/starred",
-      "description": "我 star 的项目",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-08T11:07:34Z",
-      "updated_at": "2026-11-12T07:31:16Z",
-      "language": null,
-      "topics": [],
-      "default_branch": "master",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "Jrebel-i/awesome-stars",
-      "repository": "https://github.com/Jrebel-i/awesome-stars",
-      "description": "",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-08T11:04:12Z",
-      "updated_at": "2026-11-25T09:13:06Z",
-      "language": null,
-      "topics": [],
-      "default_branch": "master",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "dick318/awesome-stars",
-      "repository": "https://github.com/dick318/awesome-stars",
-      "description": "",
-      "stars": 8,
-      "forks": 3,
-      "pushed_at": "2026-12-08T10:08:03Z",
-      "updated_at": "2026-11-12T06:09:46Z",
-      "language": null,
-      "topics": [],
-      "default_branch": "master",
-      "discovery_sources": [
-        "GKD subscription in:readme",
         "GKD 订阅 in:readme"
       ],
       "review_status": "needs_review",
@@ -1414,68 +527,6 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
-      "full_name": "gududege/star-repository",
-      "repository": "https://github.com/gududege/star-repository",
-      "description": "Monitor user star repositories",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-08T09:35:35Z",
-      "updated_at": "2026-11-12T06:30:40Z",
-      "language": "HTML",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "alfchao/awesome-stars-alfchao",
-      "repository": "https://github.com/alfchao/awesome-stars-alfchao",
-      "description": "我的star列表，每天凌晨自动更新",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-08T09:34:25Z",
-      "updated_at": "2026-11-12T06:29:44Z",
-      "language": "JavaScript",
-      "topics": [
-        "github"
-      ],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "J1ezds/some-star",
-      "repository": "https://github.com/J1ezds/some-star",
-      "description": "github star 分类汇总",
-      "stars": 5,
-      "forks": 0,
-      "pushed_at": "2026-12-08T09:24:36Z",
-      "updated_at": "2026-12-07T08:07:44Z",
-      "language": "Python",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
       "full_name": "gekkxxlloxo/gkd-subscription-aggregator",
       "repository": "https://github.com/gekkxxlloxo/gkd-subscription-aggregator",
       "description": "GKD Subscription Aggregator - 自动聚合多个 GKD 订阅源",
@@ -1496,39 +547,6 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
-      "full_name": "Ccmra404/AdBlock-Pro",
-      "repository": "https://github.com/Ccmra404/AdBlock-Pro",
-      "description": "AdBlock Pro · Android Root DNS ad blocker powered by AdGuard Home for KernelSU, Magisk & APatch, with per-app filtering, VPN/TUN compatibility, domain observation & AI-assisted rules.｜Android Root 本地 DNS 去广告与规则分析模块",
-      "stars": 29,
-      "forks": 1,
-      "pushed_at": "2026-12-08T08:19:19Z",
-      "updated_at": "2026-12-06T14:47:53Z",
-      "language": "JavaScript",
-      "topics": [
-        "adblock",
-        "adguard-home",
-        "android",
-        "android-root",
-        "apatch",
-        "dns-adblock",
-        "dns-filtering",
-        "domain-observation",
-        "kernelsu",
-        "magisk",
-        "per-app-filtering",
-        "privacy",
-        "vpn-compatibility"
-      ],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
       "full_name": "mmvsboy/gkd-merged",
       "repository": "https://github.com/mmvsboy/gkd-merged",
       "description": "",
@@ -1541,69 +559,6 @@
       "default_branch": "main",
       "discovery_sources": [
         "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "yuyedaidao/StarsSearch",
-      "repository": "https://github.com/yuyedaidao/StarsSearch",
-      "description": "",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-08T00:31:44Z",
-      "updated_at": "2026-11-12T00:31:06Z",
-      "language": null,
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "Nanxzi/Github_starred",
-      "repository": "https://github.com/Nanxzi/Github_starred",
-      "description": "记录并更新我的Github收藏，采用starred. Record and update my Github collection, adopting starred.",
-      "stars": 5,
-      "forks": 0,
-      "pushed_at": "2026-12-07T14:47:18Z",
-      "updated_at": "2026-11-11T11:43:12Z",
-      "language": null,
-      "topics": [
-        "api",
-        "github-actions",
-        "github-stars"
-      ],
-      "default_branch": "master",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "dboy365/github-favorites",
-      "repository": "https://github.com/dboy365/github-favorites",
-      "description": "我的 GitHub 收藏夹：喜欢和常用的开源项目",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-07T14:26:52Z",
-      "updated_at": "2026-12-02T15:41:34Z",
-      "language": null,
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
         "GKD 订阅 in:readme"
       ],
       "review_status": "needs_review",
@@ -1672,66 +627,6 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
-      "full_name": "jxzzlfh/awesome-stars",
-      "repository": "https://github.com/jxzzlfh/awesome-stars",
-      "description": "",
-      "stars": 102,
-      "forks": 15,
-      "pushed_at": "2026-12-07T08:52:34Z",
-      "updated_at": "2026-12-04T01:35:58Z",
-      "language": null,
-      "topics": [],
-      "default_branch": "master",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "yuweiping/my-awesome-stars",
-      "repository": "https://github.com/yuweiping/my-awesome-stars",
-      "description": "",
-      "stars": 1,
-      "forks": 0,
-      "pushed_at": "2026-12-07T08:44:29Z",
-      "updated_at": "2026-11-12T07:30:44Z",
-      "language": null,
-      "topics": [],
-      "default_branch": "master",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "wfxr/awesome-stars",
-      "repository": "https://github.com/wfxr/awesome-stars",
-      "description": "A curated list of my GitHub stars!",
-      "stars": 18,
-      "forks": 3,
-      "pushed_at": "2026-12-07T08:43:01Z",
-      "updated_at": "2026-11-12T07:30:12Z",
-      "language": null,
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
       "full_name": "lancy69/gkd-subscription",
       "repository": "https://github.com/lancy69/gkd-subscription",
       "description": "",
@@ -1752,26 +647,6 @@
       "relevance": "likely_subscription",
       "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 该仓库公开订阅文件 id=0，可能与 GKD 内置默认订阅冲突；待确认前不建议导入。"
-    },
-    {
-      "full_name": "felixlu/awesome-stars",
-      "repository": "https://github.com/felixlu/awesome-stars",
-      "description": "",
-      "stars": 2,
-      "forks": 1,
-      "pushed_at": "2026-12-07T07:52:44Z",
-      "updated_at": "2026-11-08T05:54:15Z",
-      "language": null,
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
       "full_name": "Alone-show/gkd-douyin-playlet-ad-skip",
@@ -1809,45 +684,6 @@
       "review_status": "needs_review",
       "relevance": "likely_subscription",
       "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "azureservertop-cell/FKUB-Filter-and-Kill-Underpaid-Bids",
-      "repository": "https://github.com/azureservertop-cell/FKUB-Filter-and-Kill-Underpaid-Bids",
-      "description": "Help you avoid low bid trip",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-07T01:06:15Z",
-      "updated_at": "2026-11-30T02:03:44Z",
-      "language": "Kotlin",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "juscice/shadowrocket-subscription",
-      "repository": "https://github.com/juscice/shadowrocket-subscription",
-      "description": "Shadowrocket 国内常用 App 去广告与功能增强订阅，自动更新核心规则及远程脚本。",
-      "stars": 1,
-      "forks": 1,
-      "pushed_at": "2026-12-06T20:30:38Z",
-      "updated_at": "2026-11-12T13:16:15Z",
-      "language": "JavaScript",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
@@ -1962,25 +798,6 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
-      "full_name": "uyep/One",
-      "repository": "https://github.com/uyep/One",
-      "description": "",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-06T09:16:36Z",
-      "updated_at": "2026-10-09T01:00:27Z",
-      "language": null,
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
       "full_name": "finchcode-sudo/gkd",
       "repository": "https://github.com/finchcode-sudo/gkd",
       "description": "",
@@ -1992,51 +809,6 @@
       "topics": [],
       "default_branch": "main",
       "discovery_sources": [
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "SagXD/awesome-stars",
-      "repository": "https://github.com/SagXD/awesome-stars",
-      "description": "My Awesome List ",
-      "stars": 30,
-      "forks": 0,
-      "pushed_at": "2026-12-06T08:06:10Z",
-      "updated_at": "2026-11-07T06:37:39Z",
-      "language": null,
-      "topics": [
-        "awesome",
-        "awesome-list",
-        "awesome-stars",
-        "starred"
-      ],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "gzy-geizen/xuxutoolbox",
-      "repository": "https://github.com/gzy-geizen/xuxutoolbox",
-      "description": "",
-      "stars": 1,
-      "forks": 0,
-      "pushed_at": "2026-12-06T07:15:42Z",
-      "updated_at": "2026-12-06T05:54:02Z",
-      "language": "Kotlin",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
         "GKD 订阅 in:readme"
       ],
       "review_status": "needs_review",
@@ -2061,26 +833,6 @@
       "review_status": "needs_review",
       "relevance": "likely_subscription",
       "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "igugyj/ShiningStars",
-      "repository": "https://github.com/igugyj/ShiningStars",
-      "description": "Let your stars shine bright, always. 「Weekly Update」 ",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-06T04:33:52Z",
-      "updated_at": "2026-11-08T02:57:45Z",
-      "language": null,
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
@@ -2183,26 +935,6 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
-      "full_name": "TouchBugs/star_organize",
-      "repository": "https://github.com/TouchBugs/star_organize",
-      "description": "整理star仓库",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-05T01:04:35Z",
-      "updated_at": "2026-11-11T02:12:07Z",
-      "language": "HTML",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
       "full_name": "emptylight370/gkd-subscription",
       "repository": "https://github.com/emptylight370/gkd-subscription",
       "description": "",
@@ -2220,90 +952,6 @@
       "review_status": "needs_review",
       "relevance": "likely_subscription",
       "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "cnpm/unpkg-white-list",
-      "repository": "https://github.com/cnpm/unpkg-white-list",
-      "description": "npmmirror.com 允许开启 unpkg 功能的白名单列表，避免被当作网盘滥用",
-      "stars": 48,
-      "forks": 286,
-      "pushed_at": "2026-12-04T15:05:08Z",
-      "updated_at": "2026-11-13T08:25:18Z",
-      "language": "JavaScript",
-      "topics": [
-        "npm",
-        "npmmiror",
-        "unpkg"
-      ],
-      "default_branch": "master",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "luizvbo/kstars",
-      "repository": "https://github.com/luizvbo/kstars",
-      "description": "Top 1000 repositories on GitHub (with more stars)",
-      "stars": 51,
-      "forks": 5,
-      "pushed_at": "2026-12-04T12:49:44Z",
-      "updated_at": "2026-11-10T00:51:14Z",
-      "language": "Rust",
-      "topics": [
-        "github",
-        "starred-repositories"
-      ],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "khaijun0119-cmd/1",
-      "repository": "https://github.com/khaijun0119-cmd/1",
-      "description": "1",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-04T09:44:08Z",
-      "updated_at": "2026-12-04T09:44:12Z",
-      "language": "TypeScript",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "luke-opus/yinxing-assistant",
-      "repository": "https://github.com/luke-opus/yinxing-assistant",
-      "description": "银杏助手：面向长辈的 Android 广告跳过辅助工具，统一规则、官网与反馈服务源码。",
-      "stars": 1,
-      "forks": 0,
-      "pushed_at": "2026-12-04T03:15:01Z",
-      "updated_at": "2026-11-23T06:05:59Z",
-      "language": "Kotlin",
-      "topics": [],
-      "default_branch": "develop",
-      "discovery_sources": [
-        "GKD subscription in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
@@ -2335,55 +983,6 @@
       "updated_at": "2026-11-10T04:08:15Z",
       "language": "TypeScript",
       "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "jpacg/awesome-stars",
-      "repository": "https://github.com/jpacg/awesome-stars",
-      "description": "Awesome List of my own!",
-      "stars": 63,
-      "forks": 13,
-      "pushed_at": "2026-12-03T02:26:43Z",
-      "updated_at": "2026-11-25T03:32:07Z",
-      "language": null,
-      "topics": [],
-      "default_branch": "master",
-      "discovery_sources": [
-        "GKD subscription in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "xyzOvO/TimeLeak",
-      "repository": "https://github.com/xyzOvO/TimeLeak",
-      "description": "一款轻量、开源的 Android 广告拦截工具。通过本地 DNS 过滤拦截广告与追踪域名，结合无障碍服务自动跳过 App 开屏广告。无需 Root、无需账号、无数据上传、无广告统计，专注轻量、隐私与实用。",
-      "stars": 3,
-      "forks": 2,
-      "pushed_at": "2026-12-02T23:33:04Z",
-      "updated_at": "2026-11-30T10:25:36Z",
-      "language": "Kotlin",
-      "topics": [
-        "accessibility-service",
-        "ad-filter",
-        "adblock",
-        "android",
-        "dns-filtering",
-        "kotlin",
-        "open-source",
-        "privacy",
-        "skip-ads",
-        "vpnservice"
-      ],
       "default_branch": "main",
       "discovery_sources": [
         "GKD subscription in:readme"
@@ -2470,25 +1069,6 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
-      "full_name": "SuiBian040817/-",
-      "repository": "https://github.com/SuiBian040817/-",
-      "description": "",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-02T00:37:47Z",
-      "updated_at": "2026-12-02T00:37:51Z",
-      "language": "TypeScript",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
       "full_name": "zhaodebing/lingxi-jump",
       "repository": "https://github.com/zhaodebing/lingxi-jump",
       "description": "安卓开屏广告跳过工具｜内置词表开箱即用，兼容 GKD 订阅规则｜免 root、不联网、不采集数据｜Android 8+｜GPL-3.0",
@@ -2526,25 +1106,6 @@
       "review_status": "needs_review",
       "relevance": "likely_subscription",
       "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "robin080807/GDK",
-      "repository": "https://github.com/robin080807/GDK",
-      "description": "",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-01T16:14:34Z",
-      "updated_at": "2026-12-01T16:14:38Z",
-      "language": "TypeScript",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
