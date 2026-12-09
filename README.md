@@ -8,7 +8,7 @@
 
 ## 在线导航
 
-在线导航：[https://yunyu614.github.io/GKD-Subscription-Hub/](https://yunyu614.github.io/GKD-Subscription-Hub/)。页面支持搜索、分类筛选、维护状态筛选和链接状态展示，并提示订阅线路响应头是否发生变化；新增[维护历史页](https://yunyu614.github.io/GKD-Subscription-Hub/history.html)，可追踪线路状态及上游仓库元数据变化；每条可导入订阅均提供「➕ 复制订阅地址」按钮，可直接复制到剪贴板，无需先打开上游页面再手动复制。页面顶部也提供「🌟 给导航项目点 Star」入口。数据源为 [data/sources.json](data/sources.json)。
+在线导航：[https://yunyu614.github.io/GKD-Subscription-Hub/](https://yunyu614.github.io/GKD-Subscription-Hub/)。页面支持搜索、分类筛选、维护状态筛选和链接状态展示，并提示订阅线路响应头是否发生变化；新增[维护历史页](https://yunyu614.github.io/GKD-Subscription-Hub/history.html)，可追踪线路状态及上游仓库元数据变化；仅对已核验的公开订阅入口提供「➕ 复制订阅地址」按钮；待核验、传播受限、已归档或来源授权边界不明的条目只提供上游仓库入口。页面顶部也提供「🌟 给导航项目点 Star」入口。数据源为 [data/sources.json](data/sources.json)。
 
 ## 项目原则
 
@@ -58,7 +58,8 @@
 
 ## 状态定义
 
-- `listed`：订阅入口来自上游公开说明，已纳入导航；不代表安全评级。
+- `listed`：订阅入口来自上游公开说明，已核验其公开出处；仅此类且有登记订阅 URL 的条目提供站内复制，不代表安全评级。
+- `recommendation_status: recommended`：仅在人工审核后明确标记推荐；未标记推荐的条目不应理解为本站推荐。
 - `needs_review`：发现项目，但订阅地址、维护情况或授权尚未核实。
 - `archived`：项目已归档或被可靠目录标记为停止维护。
 - `restricted`：上游存在传播限制，不提供订阅直链。
@@ -66,7 +67,7 @@
 
 ## 自动发现候选
 
-GitHub Actions 每周运行多组 GitHub 仓库搜索，覆盖 `topic:gkd-subscription`、`topic:gkd-rules`、`topic:gkd`，以及 GKD 订阅 / 规则相关的中英文 README 关键词；另有少量人工补充种子，用于弥补搜索排序遗漏。结果按仓库去重，并在每条候选中保留 `discovery_sources`，可追溯命中的搜索条件或人工线索。自动流程会排除已收录、归档、低相关及已知存在传播限制的仓库，并标记疑似模板、工具或待核验项目。候选数据写入 [status/candidates.json](status/candidates.json)，可在[候选审核页](https://yunyu614.github.io/GKD-Subscription-Hub/candidates.html)检索查看。自动相关度只用于分流，不代表订阅有效、规则安全或获得转载授权；候选仍需人工核对 README、真实订阅入口、订阅 ID、许可证、作者声明和上游来源。脚本只检索仓库元数据，不下载或解析规则文件，不自动将候选写入正式目录。
+GitHub Actions 每周运行多组 GitHub 仓库搜索，覆盖 `topic:gkd-subscription`、`topic:gkd-rules`、`topic:gkd`，以及 GKD 订阅 / 规则相关的中英文 README 关键词；另有少量人工补充种子，用于弥补搜索排序遗漏。结果按仓库去重，并在每条候选中保留 `discovery_sources`，可追溯命中的搜索条件或人工线索。自动流程会排除已收录、归档和低相关仓库；传播限制或来源授权边界不清的项目保留为“传播 / 来源限制”候选，只提供上游仓库入口，不展示订阅直链。候选数据写入 [status/candidates.json](status/candidates.json)，可在[候选审核页](https://yunyu614.github.io/GKD-Subscription-Hub/candidates.html)检索查看。自动相关度只用于分流，不代表订阅有效、规则安全或获得转载授权；候选仍需人工核对 README、真实订阅入口、订阅 ID、许可证、作者声明和上游来源。脚本只检索仓库元数据，不下载或解析规则文件，不自动将候选写入正式目录。
 
 ## 自动检查
 
