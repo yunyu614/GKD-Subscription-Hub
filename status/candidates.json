@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-09T19:31:18.399001+00:00",
+  "discovered_at": "2026-12-09T19:33:21.677873+00:00",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
@@ -24,12 +24,12 @@
     "GKD 订阅 in:readme pushed:>=2026-01-01"
   ],
   "search_errors": [],
-  "total_candidates": 68,
+  "total_candidates": 67,
   "unique_repositories_found": 227,
   "excluded_known": 17,
   "excluded_archived": 1,
   "excluded_low_signal": 112,
-  "excluded_by_policy": 29,
+  "excluded_by_policy": 30,
   "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。明确禁止传播、仅供个人自用且上游授权边界不清，或含受限上游来源的项目会被过滤，不会自动写入 data/sources.json。",
   "candidates": [
     {
@@ -129,32 +129,10 @@
       "discovery_sources": [
         "GKD rules in:readme"
       ],
-      "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "deguuuu/GKD_subscription",
-      "repository": "https://github.com/deguuuu/GKD_subscription",
-      "description": "用于安卓 GKD 的第三方订阅规则 (👻Fork版)",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-09T11:08:48Z",
-      "updated_at": "2026-11-27T16:11:59Z",
-      "language": "TypeScript",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme",
-        "GKD 规则 in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
-      ],
-      "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_status": "no_remote_entry",
+      "relevance": "unclear",
+      "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 仓库刚创建，README 只有项目名，没有可确认的规则说明、远程订阅入口、订阅 ID 或许可证；保留观察，不作为可导入订阅候选。"
     },
     {
       "full_name": "iluvboi/GKD_subscription",
