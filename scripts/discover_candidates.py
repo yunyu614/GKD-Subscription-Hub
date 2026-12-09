@@ -47,7 +47,6 @@ POLICY_EXCLUSIONS = {
     "zkj124578963/gkd_subscription_zkj", "shichunlai/gkd-rules",
     "yandongxu0821/gkd_subscription_rules",
     "shichunlai/gkd-rules", "yandongxu0821/gkd_subscription_rules",
-    "shichunlai/gkd-rules", "yandongxu0821/gkd_subscription_rules",
     # Aggregators that ingest sources with explicit redistribution restrictions
     # or whose source set includes restricted upstream rules without clear permission.
     "2186748980/gkd-merged", "mmvsboy/gkd-merged",
@@ -68,7 +67,11 @@ TEMPLATE_FORKS = {
     "linjoeel/8417", "sinchan3001/gkd", "fifizy/gkd",
     "0123z/gkd-subscription", "ywt1539/gkd-subscription",
 }
-LOW_SIGNAL_EXCLUSIONS = {"fatherest/joker", "malhotravansh26/erl-hub"}
+LOW_SIGNAL_EXCLUSIONS = {
+    "fatherest/joker", "malhotravansh26/erl-hub",
+    "ninoh-fox/pixel2-rogue-os", "ninoh-fox/gme",
+    "mahsa91/gkd-miccai2021", "chrisliu298/awesome-on-policy-distillation",
+}
 TOOL_PROJECTS = {
     "topaltman/gkd-subscription", "lhj3432/ggkd", "10268697/gkd-xap",
     "zhaodebing/shunqi", "zhaodebing/lingxi-jump", "jjjj31/gkd-rule-studio",
