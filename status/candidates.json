@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-09T07:14:18.049639+00:00",
+  "discovered_at": "2026-12-09T07:15:45.460695+00:00",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
@@ -14,12 +14,12 @@
     "GKD 订阅 in:readme"
   ],
   "search_errors": [],
-  "total_candidates": 75,
+  "total_candidates": 60,
   "unique_repositories_found": 161,
   "excluded_known": 16,
   "excluded_archived": 0,
   "excluded_low_signal": 65,
-  "excluded_by_policy": 5,
+  "excluded_by_policy": 20,
   "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。明确禁止公开展示/传播或含受限上游来源的项目会被过滤，不会自动写入 data/sources.json。",
   "candidates": [
     {
@@ -54,105 +54,6 @@
       "review_status": "needs_review",
       "relevance": "unclear",
       "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "changeyao2/gkd-subscription",
-      "repository": "https://github.com/changeyao2/gkd-subscription",
-      "description": "GKD 精简广告跳过规则（自用）",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-09T06:22:42Z",
-      "updated_at": "2026-12-09T06:21:31Z",
-      "language": null,
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "ltt2077/gkd-merged",
-      "repository": "https://github.com/ltt2077/gkd-merged",
-      "description": "gkd subscription",
-      "stars": 2,
-      "forks": 0,
-      "pushed_at": "2026-12-09T04:54:28Z",
-      "updated_at": "2026-11-12T02:57:17Z",
-      "language": "Python",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "NikulausRui/gkd_subscription",
-      "repository": "https://github.com/NikulausRui/gkd_subscription",
-      "description": "",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-09T04:51:47Z",
-      "updated_at": "2026-11-12T02:55:48Z",
-      "language": "JavaScript",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "yuangr/gkd-subscription",
-      "repository": "https://github.com/yuangr/gkd-subscription",
-      "description": "",
-      "stars": 1,
-      "forks": 0,
-      "pushed_at": "2026-12-09T04:35:56Z",
-      "updated_at": "2026-11-11T01:27:54Z",
-      "language": "JavaScript",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "hkx521/gkd-custom-subscription",
-      "repository": "https://github.com/hkx521/gkd-custom-subscription",
-      "description": "My lightweight GKD subscription filtered strictly for open-screen ads",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-09T04:31:36Z",
-      "updated_at": "2026-11-11T01:24:20Z",
-      "language": "JavaScript",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
@@ -193,45 +94,6 @@
       "review_status": "needs_review",
       "relevance": "unclear",
       "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "endlesswxk/gkd-ad-clean",
-      "repository": "https://github.com/endlesswxk/gkd-ad-clean",
-      "description": "GKD 纯净去广告订阅（自用 fork，已剔除所有安全相关点击）",
-      "stars": 1,
-      "forks": 0,
-      "pushed_at": "2026-12-09T04:06:45Z",
-      "updated_at": "2026-11-27T04:47:11Z",
-      "language": "Python",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "LL8194/gkd-rules",
-      "repository": "https://github.com/LL8194/gkd-rules",
-      "description": "GKD rules for HyperOS install prompts / notifications",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-09T03:54:41Z",
-      "updated_at": "2026-11-16T10:31:10Z",
-      "language": null,
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
@@ -315,8 +177,8 @@
         "GKD 订阅 in:readme"
       ],
       "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
+      "relevance": "tool_or_template",
+      "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
@@ -335,8 +197,8 @@
         "GKD 订阅 in:readme"
       ],
       "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
+      "relevance": "tool_or_template",
+      "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
@@ -365,8 +227,8 @@
         "GKD 订阅 in:readme"
       ],
       "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
+      "relevance": "tool_or_template",
+      "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
@@ -389,26 +251,6 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
-      "full_name": "Reev3sX/gkd-personal-subscription",
-      "repository": "https://github.com/Reev3sX/gkd-personal-subscription",
-      "description": "个人使用的 GKD 多源聚合订阅，定时更新，补充规则按需开启",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-08T18:42:44Z",
-      "updated_at": "2026-11-11T07:39:39Z",
-      "language": "JavaScript",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
       "full_name": "2186748980/GKD-Merged",
       "repository": "https://github.com/2186748980/GKD-Merged",
       "description": "",
@@ -426,26 +268,6 @@
       "review_status": "needs_review",
       "relevance": "unclear",
       "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "Sun-7706/gkd-merged-subscription",
-      "repository": "https://github.com/Sun-7706/gkd-merged-subscription",
-      "description": "整合订阅：Lin-arm + 清净 + oklazeno + 梦念逍遥，去重合并，重点优化开屏广告",
-      "stars": 1,
-      "forks": 1,
-      "pushed_at": "2026-12-08T17:07:02Z",
-      "updated_at": "2026-12-06T02:49:04Z",
-      "language": "JavaScript",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
@@ -527,26 +349,6 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
-      "full_name": "gekkxxlloxo/gkd-subscription-aggregator",
-      "repository": "https://github.com/gekkxxlloxo/gkd-subscription-aggregator",
-      "description": "GKD Subscription Aggregator - 自动聚合多个 GKD 订阅源",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-08T08:57:10Z",
-      "updated_at": "2026-11-15T01:31:15Z",
-      "language": "Python",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
       "full_name": "mmvsboy/gkd-merged",
       "repository": "https://github.com/mmvsboy/gkd-merged",
       "description": "",
@@ -567,26 +369,6 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
-      "full_name": "san333-SAN/gkd-mirror",
-      "repository": "https://github.com/san333-SAN/gkd-mirror",
-      "description": "GKD 订阅镜像（改 id 避开同名冲突）",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-07T13:51:35Z",
-      "updated_at": "2026-12-07T13:48:09Z",
-      "language": null,
-      "topics": [],
-      "default_branch": "master",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
       "full_name": "Fugui0903/gkd-subscription",
       "repository": "https://github.com/Fugui0903/gkd-subscription",
       "description": "skip ads.",
@@ -595,26 +377,6 @@
       "pushed_at": "2026-12-07T12:25:14Z",
       "updated_at": "2026-12-07T12:58:57Z",
       "language": "TypeScript",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "angussleeping/gkd-subscription-watch",
-      "repository": "https://github.com/angussleeping/gkd-subscription-watch",
-      "description": "每周检测对比 Lin-arm/甘霖/奥怪 三个 GKD 订阅，生成去重规则与差异报告",
-      "stars": 1,
-      "forks": 1,
-      "pushed_at": "2026-12-07T09:31:15Z",
-      "updated_at": "2026-11-23T11:12:49Z",
-      "language": "JavaScript",
       "topics": [],
       "default_branch": "main",
       "discovery_sources": [
@@ -682,8 +444,8 @@
         "GKD 订阅 in:readme"
       ],
       "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
+      "relevance": "tool_or_template",
+      "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
@@ -704,26 +466,6 @@
       "review_status": "needs_review",
       "relevance": "unclear",
       "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "zkj124578963/GKD_subscription_zkj",
-      "repository": "https://github.com/zkj124578963/GKD_subscription_zkj",
-      "description": "GKD 第三方订阅规则_个人使用",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-06T11:36:31Z",
-      "updated_at": "2026-06-13T06:25:03Z",
-      "language": "TypeScript",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
@@ -754,28 +496,8 @@
         "GKD 订阅 in:readme"
       ],
       "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "hopol/gkd-sub-mirror",
-      "repository": "https://github.com/hopol/gkd-sub-mirror",
-      "description": "这是 【Lin-arm/GKD_subscription】 的自动镜像仓库。",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-06T10:49:42Z",
-      "updated_at": "2026-11-11T10:01:23Z",
-      "language": "TypeScript",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
+      "relevance": "tool_or_template",
+      "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
@@ -955,25 +677,6 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
-      "full_name": "a39908646/gkd-subscription",
-      "repository": "https://github.com/a39908646/gkd-subscription",
-      "description": "自用 GKD 订阅规则，包含京东规则与脱敏快照回归校验",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-04T02:23:49Z",
-      "updated_at": "2026-12-01T13:40:34Z",
-      "language": "JavaScript",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
       "full_name": "cooly0531-beep/gkdkukude",
       "repository": "https://github.com/cooly0531-beep/gkdkukude",
       "description": "",
@@ -1104,8 +807,8 @@
         "GKD subscription in:readme"
       ],
       "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
+      "relevance": "tool_or_template",
+      "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
