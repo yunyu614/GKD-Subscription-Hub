@@ -740,7 +740,7 @@
     },
     {
       "id": "antiwall",
-      "declared_status": "listed",
+      "declared_status": "restricted",
       "repo_metadata": {
         "ok": true,
         "archived": false,
@@ -766,33 +766,9 @@
           "first_failed_at": null,
           "last_success_at": "2026-12-09T05:01:49.279053+00:00",
           "checked_at": "2026-12-09T05:01:49.279053+00:00"
-        },
-        {
-          "label": "jsDelivr",
-          "type": "subscription",
-          "url": "https://cdn.jsdelivr.net/gh/Antiwall/gkd-subs@main/dist/gkd_subs.json5",
-          "ok": true,
-          "http_status": 200,
-          "final_url": "https://cdn.jsdelivr.net/gh/Antiwall/gkd-subs@main/dist/gkd_subs.json5",
-          "content_type": "application/json5",
-          "endpoint_metadata": {
-            "ok": true,
-            "http_status": 200,
-            "etag": "W/\"b665d-d6ec857f0ebbb7f7\"",
-            "last_modified": null,
-            "content_length": "747101",
-            "checked_at": "2026-12-09T05:02:21.123723+00:00",
-            "available": true,
-            "changed": false,
-            "change_state": "unchanged"
-          },
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-09T05:01:49.279053+00:00",
-          "checked_at": "2026-12-09T05:01:49.279053+00:00"
         }
       ],
-      "all_checks_ok": true
+      "all_checks_ok": null
     },
     {
       "id": "ling033",
