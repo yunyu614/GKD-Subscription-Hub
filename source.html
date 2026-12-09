@@ -26,7 +26,7 @@ const statusLabels={listed:"已收录",needs_review:"待核验",archived:"已归
 const kindLabels={independent:"独立订阅",personal:"个人维护",integrated:"整合订阅",fork:"社区 Fork",upstream:"上游项目",directory:"导航目录"};
 const authorLabels={restricted:"作者明确限制传播",not_stated:"当前未发现明确传播限制",unknown:"传播限制待核验",unclear:"传播限制不明确",personal_use_notice:"作者声明仅供个人使用"};
 const transparencyLabels={readme_links:"作者在 README 中提供订阅链接",directory_only:"仅提供订阅目录，非单一规则源",author_statement:"依据作者公开声明整理",third_party_status:"依据第三方维护信息整理",needs_review:"来源信息待核验",mixed_sources:"整合来源较多，授权关系待核验",readme_and_license:"README 与许可证信息均有记录"};
-const behaviorLabels={experimental_coordinate_click:"实验性坐标点击",broad_default_scope:"默认启用范围较广"};
+const behaviorLabels={experimental_coordinate_click:"实验性坐标点击",broad_default_scope:"默认启用范围较广",automated_coupon_claims:"领券/签到自动点击",default_enabled_clicks:"多项点击规则默认开启",mode_conflict:"脚本任务模式存在规则互斥要求"};
 function row(k,v){return '<div class="row"><span class="key">'+k+'</span><div class="value">'+v+'</div></div>'}
 function render(source,status,history){
 const r=source.review||{},meta=status?.repo_metadata||{},flags=r.risk_flags||[],behavior=r.behavior_flags||[];
