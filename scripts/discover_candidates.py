@@ -61,6 +61,7 @@ TEMPLATE_FORKS = {
     "linjoeel/8417", "sinchan3001/gkd", "fifizy/gkd",
     "0123z/gkd-subscription", "ywt1539/gkd-subscription",
 }
+LOW_SIGNAL_EXCLUSIONS = {"fatherest/joker"}
 TOOL_PROJECTS = {
     "topaltman/gkd-subscription", "lhj3432/ggkd", "10268697/gkd-xap",
     "zhaodebing/shunqi", "zhaodebing/lingxi-jump", "jjjj31/gkd-rule-studio",
@@ -220,6 +221,9 @@ def main():
             continue
         if full_name in POLICY_EXCLUSIONS:
             excluded_count += 1
+            continue
+        if full_name in LOW_SIGNAL_EXCLUSIONS:
+            low_signal_count += 1
             continue
         repo_identity = " ".join([repo.get("name") or "", repo.get("description") or "", " ".join(repo.get("topics") or [])]).lower()
         if "gkd" not in repo_identity:
