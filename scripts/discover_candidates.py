@@ -69,6 +69,9 @@ def main():
         else:
             relevance = "unclear"
             relevance_note = "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic。"
+        review_note = "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+        if full_name == "lancy69/gkd-subscription":
+            review_note += " 该仓库公开订阅文件 id=0，可能与 GKD 内置默认订阅冲突；待确认前不建议导入。"
         candidates.append({
             "full_name": repo.get("full_name"),
             "repository": url,
@@ -83,7 +86,7 @@ def main():
             "review_status": "needs_review",
             "relevance": relevance,
             "relevance_note": relevance_note,
-            "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。",
+            "review_note": review_note,
         })
 
     candidates.sort(key=lambda x: (x["pushed_at"] or "", x["stars"]), reverse=True)
