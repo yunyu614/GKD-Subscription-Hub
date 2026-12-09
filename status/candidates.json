@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-09T07:53:58.932024+00:00",
+  "discovered_at": "2026-12-09T07:54:38.239185+00:00",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
@@ -24,8 +24,8 @@
     "GKD 订阅 in:readme pushed:>=2026-01-01"
   ],
   "search_errors": [],
-  "total_candidates": 62,
-  "unique_repositories_found": 217,
+  "total_candidates": 70,
+  "unique_repositories_found": 225,
   "excluded_known": 17,
   "excluded_archived": 1,
   "excluded_low_signal": 108,
@@ -828,6 +828,25 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
+      "full_name": "xchhhh22222/QingPing-GKD-Rules",
+      "repository": "https://github.com/xchhhh22222/QingPing-GKD-Rules",
+      "description": "QingPing-GKD-Rules",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-28T12:11:58Z",
+      "updated_at": "2026-10-23T09:28:24Z",
+      "language": "JavaScript",
+      "topics": [],
+      "default_branch": "main",
+      "discovery_sources": [
+        "manual_review_seed"
+      ],
+      "review_status": "pending_source_chain",
+      "relevance": "likely_subscription",
+      "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供 Raw / jsDelivr 订阅入口，明示 ID 20261023，并声明 MIT；作者说明规则整理自 ganlinte/GKD-subscription 的 MIT 许可版本。需核对 THIRD_PARTY_LICENSE.txt 的完整归属与保留情况，确认来源链后再决定是否收录。"
+    },
+    {
       "full_name": "ywt1539/gkd-subscription",
       "repository": "https://github.com/ywt1539/gkd-subscription",
       "description": "",
@@ -847,6 +866,44 @@
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+    },
+    {
+      "full_name": "ghosttsm/gkd-rules",
+      "repository": "https://github.com/ghosttsm/gkd-rules",
+      "description": "自建 GKD 订阅规则，多设备共用",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-05T03:00:07Z",
+      "updated_at": "2026-11-05T03:00:12Z",
+      "language": null,
+      "topics": [],
+      "default_branch": "main",
+      "discovery_sources": [
+        "manual_review_seed"
+      ],
+      "review_status": "pending_license",
+      "relevance": "unclear",
+      "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供公开订阅入口并声明订阅 ID 860412，但未找到明确许可证；暂时只确认作者公开提供 GKD 导入入口，不推定允许转载或再分发。"
+    },
+    {
+      "full_name": "winter-icecoke/gkd-subscription",
+      "repository": "https://github.com/winter-icecoke/gkd-subscription",
+      "description": "自用 GKD 订阅规则",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-03T17:53:10Z",
+      "updated_at": "2026-11-03T17:53:15Z",
+      "language": "TypeScript",
+      "topics": [],
+      "default_branch": "main",
+      "discovery_sources": [
+        "manual_review_seed"
+      ],
+      "review_status": "pending_license",
+      "relevance": "unclear",
+      "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供公开 Raw / jsDelivr 入口并声明订阅 ID 123321256，但定位为自用规则且未见明确许可证；需确认作者是否允许公开目录收录及当前维护状态。"
     },
     {
       "full_name": "adproqwq/MikuMagicWand",
@@ -923,6 +980,25 @@
       "relevance": "likely_subscription",
       "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供标准 GKD 订阅入口 subscription.json，声明 MIT 许可证，并说明使用官方选择器解析器进行 CI 校验；README 未展示订阅元数据 ID，需进一步核对 ID 与当前维护状态。"
+    },
+    {
+      "full_name": "wjz983/gkd-subscription",
+      "repository": "https://github.com/wjz983/gkd-subscription",
+      "description": "我的 GKD 订阅规则（JSON5）",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-10-16T01:45:12Z",
+      "updated_at": "2026-10-16T01:45:16Z",
+      "language": "Shell",
+      "topics": [],
+      "default_branch": "main",
+      "discovery_sources": [
+        "manual_review_seed"
+      ],
+      "review_status": "pending_license",
+      "relevance": "unclear",
+      "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供 Gitee 主源和 GitHub 备份导入入口，但未见明确许可证或订阅元数据 ID；需补充授权与元数据证据。"
     },
     {
       "full_name": "RickLisfdsdf/phone-ad-cleanup",
@@ -1072,6 +1148,44 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
+      "full_name": "YuukiAS/GKD_Rules",
+      "repository": "https://github.com/YuukiAS/GKD_Rules",
+      "description": "",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-08-08T17:08:20Z",
+      "updated_at": "2026-08-08T17:08:23Z",
+      "language": null,
+      "topics": [],
+      "default_branch": "main",
+      "discovery_sources": [
+        "manual_review_seed"
+      ],
+      "review_status": "pending_license_id",
+      "relevance": "unclear",
+      "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供 JD / 美团专项订阅 JSON 入口，但未见明确许可证或订阅 ID；需确认订阅元数据、维护状态和公开收录边界。"
+    },
+    {
+      "full_name": "Trrrrw/GKD_subscription",
+      "repository": "https://github.com/Trrrrw/GKD_subscription",
+      "description": "",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-07-18T16:20:17Z",
+      "updated_at": "2026-07-18T16:20:21Z",
+      "language": "TypeScript",
+      "topics": [],
+      "default_branch": "main",
+      "discovery_sources": [
+        "manual_review_seed"
+      ],
+      "review_status": "pending_license_id",
+      "relevance": "unclear",
+      "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供 Raw / jsDelivr 订阅入口，项目为个人订阅构建流程；未见明确许可证或 README 中的订阅 ID。公开入口不等于授权目录转载或再分发，暂待补证。"
+    },
+    {
       "full_name": "kira-kasum/AAA",
       "repository": "https://github.com/kira-kasum/AAA",
       "description": "",
@@ -1133,6 +1247,25 @@
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+    },
+    {
+      "full_name": "fengxuewu-gif/GKD-rules",
+      "repository": "https://github.com/fengxuewu-gif/GKD-rules",
+      "description": "",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-04-30T08:15:05Z",
+      "updated_at": "2026-04-30T08:15:09Z",
+      "language": null,
+      "topics": [],
+      "default_branch": "main",
+      "discovery_sources": [
+        "manual_review_seed"
+      ],
+      "review_status": "pending_license_id",
+      "relevance": "unclear",
+      "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供个人自动打卡订阅 Raw 地址，但未见明确许可证或订阅 ID；专项自动化规则需进一步核实作者授权与维护状态。"
     },
     {
       "full_name": "wongchao-IG/subscription",
@@ -1359,6 +1492,25 @@
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
+    },
+    {
+      "full_name": "ACG-Q/gkd-rules",
+      "repository": "https://github.com/ACG-Q/gkd-rules",
+      "description": "个人的GKD规则",
+      "stars": 7,
+      "forks": 1,
+      "pushed_at": "2025-04-09T05:53:30Z",
+      "updated_at": "2026-06-03T12:22:15Z",
+      "language": "TypeScript",
+      "topics": [],
+      "default_branch": "main",
+      "discovery_sources": [
+        "manual_review_seed"
+      ],
+      "review_status": "pending_license_id",
+      "relevance": "unclear",
+      "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供 Raw 订阅入口，但仓库最后推送时间较早，且未见明确许可证或订阅 ID；暂列低优先级待核验。"
     },
     {
       "full_name": "sinchan3001/gkd",
