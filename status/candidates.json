@@ -1,26 +1,34 @@
 {
-  "discovered_at": "2026-12-09T07:41:25.161278+00:00",
+  "discovered_at": "2026-12-09T07:52:24.093731+00:00",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
     "topic:gkd-rules",
     "GKD subscription in:readme",
     "GKD 订阅 in:readme",
-    "GKD coupon"
+    "GKD coupon",
+    "GKD 规则 in:readme",
+    "GKD rules in:readme",
+    "topic:gkd",
+    "GKD 订阅 in:readme pushed:>=2026-01-01"
   ],
   "successful_queries": [
     "topic:gkd-subscription",
     "topic:gkd-rules",
     "GKD subscription in:readme",
     "GKD 订阅 in:readme",
-    "GKD coupon"
+    "GKD coupon",
+    "GKD 规则 in:readme",
+    "GKD rules in:readme",
+    "topic:gkd",
+    "GKD 订阅 in:readme pushed:>=2026-01-01"
   ],
   "search_errors": [],
-  "total_candidates": 49,
-  "unique_repositories_found": 161,
-  "excluded_known": 16,
-  "excluded_archived": 0,
-  "excluded_low_signal": 67,
+  "total_candidates": 62,
+  "unique_repositories_found": 217,
+  "excluded_known": 17,
+  "excluded_archived": 1,
+  "excluded_low_signal": 108,
   "excluded_by_policy": 29,
   "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。明确禁止传播、仅供个人自用且上游授权边界不清，或含受限上游来源的项目会被过滤，不会自动写入 data/sources.json。",
   "candidates": [
@@ -30,7 +38,7 @@
       "description": "安卓开屏广告秒跳引擎（无障碍代点「跳过」）· v7.15.14 后台丢功能根治：死透快档闹钟+keepOn 解耦+营销 vid 证据（挂后台长时间不再丢功能/断日志）· JVM 4540 断言 + 服务级 54 项全绿 · APK 870KB 零明文凭据 · 更新链 SHA-256 校验（使用前请阅 README 免责声明）",
       "stars": 24,
       "forks": 3,
-      "pushed_at": "2026-12-09T07:40:23Z",
+      "pushed_at": "2026-12-09T07:50:27Z",
       "updated_at": "2026-12-09T03:59:44Z",
       "language": "Kotlin",
       "topics": [
@@ -51,7 +59,11 @@
       "discovery_sources": [
         "topic:gkd-subscription",
         "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
+        "GKD 订阅 in:readme",
+        "GKD 规则 in:readme",
+        "GKD rules in:readme",
+        "topic:gkd",
+        "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
       "review_status": "needs_review",
       "relevance": "tool_or_template",
@@ -71,11 +83,13 @@
       "default_branch": "main",
       "discovery_sources": [
         "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
+        "GKD 订阅 in:readme",
+        "GKD 规则 in:readme",
+        "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
       "review_status": "pending_authorization",
       "relevance": "unclear",
-      "relevance_note": "已人工核对 README：目前缺少明确可公开收录的完整条件（如远程订阅入口、可确认的订阅元数据或授权边界）；暂列待核验，不视为可导入来源。",
+      "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供可导入的合并订阅及 ID 199427417，并声明 Lin-arm 部分依据作者授权；但授权记录是仓库维护者转述的会话声明，并非 Lin-arm 上游发布的标准许可证。需核实授权真实性、范围和是否允许公开聚合分发，确认前不进入正式目录。"
     },
     {
@@ -91,7 +105,9 @@
       "default_branch": "main",
       "discovery_sources": [
         "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
+        "GKD 订阅 in:readme",
+        "GKD 规则 in:readme",
+        "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
       "review_status": "needs_review",
       "relevance": "tool_or_template",
@@ -111,7 +127,10 @@
       "default_branch": "main",
       "discovery_sources": [
         "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
+        "GKD 订阅 in:readme",
+        "GKD 规则 in:readme",
+        "GKD rules in:readme",
+        "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
       "review_status": "needs_review",
       "relevance": "tool_or_template",
@@ -131,7 +150,10 @@
       "default_branch": "main",
       "discovery_sources": [
         "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
+        "GKD 订阅 in:readme",
+        "GKD 规则 in:readme",
+        "GKD rules in:readme",
+        "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
       "review_status": "pending_metadata",
       "relevance": "likely_subscription",
@@ -156,7 +178,10 @@
       "discovery_sources": [
         "topic:gkd-subscription",
         "topic:gkd-rules",
-        "GKD 订阅 in:readme"
+        "GKD 订阅 in:readme",
+        "GKD 规则 in:readme",
+        "topic:gkd",
+        "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
       "review_status": "needs_review",
       "relevance": "tool_or_template",
@@ -176,7 +201,10 @@
       "default_branch": "main",
       "discovery_sources": [
         "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
+        "GKD 订阅 in:readme",
+        "GKD 规则 in:readme",
+        "GKD rules in:readme",
+        "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
       "review_status": "needs_review",
       "relevance": "tool_or_template",
@@ -206,7 +234,10 @@
       "default_branch": "main",
       "discovery_sources": [
         "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
+        "GKD 订阅 in:readme",
+        "GKD 规则 in:readme",
+        "topic:gkd",
+        "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
       "review_status": "needs_review",
       "relevance": "tool_or_template",
@@ -225,11 +256,13 @@
       "topics": [],
       "default_branch": "main",
       "discovery_sources": [
-        "GKD 订阅 in:readme"
+        "GKD 订阅 in:readme",
+        "GKD 规则 in:readme",
+        "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
       "review_status": "no_remote_entry",
       "relevance": "unclear",
-      "relevance_note": "已人工核对 README：目前缺少明确可公开收录的完整条件（如远程订阅入口、可确认的订阅元数据或授权边界）；暂列待核验，不视为可导入来源。",
+      "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 定位为微信红包自动领取的本地规则，但未提供可直接导入的远程订阅 URL；不作为正式远程订阅源。"
     },
     {
@@ -245,7 +278,9 @@
       "default_branch": "main",
       "discovery_sources": [
         "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
+        "GKD 订阅 in:readme",
+        "GKD 规则 in:readme",
+        "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
       "review_status": "needs_review",
       "relevance": "tool_or_template",
@@ -265,11 +300,13 @@
       "default_branch": "main",
       "discovery_sources": [
         "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
+        "GKD 订阅 in:readme",
+        "GKD 规则 in:readme",
+        "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
       "review_status": "pending_entry_authorization",
       "relevance": "unclear",
-      "relevance_note": "已人工核对 README：目前缺少明确可公开收录的完整条件（如远程订阅入口、可确认的订阅元数据或授权边界）；暂列待核验，不视为可导入来源。",
+      "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 定位为跟踪 Lin-arm 上游并维护独立订阅，但未提供清晰的公开导入 URL，且未声明许可证；需作者明确订阅入口、授权范围及上游规则来源。"
     },
     {
@@ -285,7 +322,9 @@
       "default_branch": "main",
       "discovery_sources": [
         "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
+        "GKD 订阅 in:readme",
+        "GKD 规则 in:readme",
+        "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
       "review_status": "needs_review",
       "relevance": "tool_or_template",
@@ -307,11 +346,12 @@
       "default_branch": "main",
       "discovery_sources": [
         "topic:gkd-subscription",
-        "GKD subscription in:readme"
+        "GKD subscription in:readme",
+        "GKD rules in:readme"
       ],
       "review_status": "id_conflict",
       "relevance": "unclear",
-      "relevance_note": "已人工核对 README：目前缺少明确可公开收录的完整条件（如远程订阅入口、可确认的订阅元数据或授权边界）；暂列待核验，不视为可导入来源。",
+      "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 该仓库公开订阅文件 id=0，可能与 GKD 内置默认订阅冲突；待确认前不建议导入。"
     },
     {
@@ -326,7 +366,10 @@
       "topics": [],
       "default_branch": "main",
       "discovery_sources": [
-        "GKD 订阅 in:readme"
+        "GKD 订阅 in:readme",
+        "GKD 规则 in:readme",
+        "GKD rules in:readme",
+        "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
       "review_status": "needs_review",
       "relevance": "tool_or_template",
@@ -346,7 +389,9 @@
       "default_branch": "main",
       "discovery_sources": [
         "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
+        "GKD 订阅 in:readme",
+        "GKD 规则 in:readme",
+        "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
       "review_status": "needs_review",
       "relevance": "tool_or_template",
@@ -378,7 +423,10 @@
       ],
       "default_branch": "main",
       "discovery_sources": [
-        "GKD 订阅 in:readme"
+        "GKD 订阅 in:readme",
+        "GKD 规则 in:readme",
+        "topic:gkd",
+        "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
       "review_status": "needs_review",
       "relevance": "tool_or_template",
@@ -397,7 +445,9 @@
       "topics": [],
       "default_branch": "main",
       "discovery_sources": [
-        "GKD 订阅 in:readme"
+        "GKD 订阅 in:readme",
+        "GKD 规则 in:readme",
+        "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
       "review_status": "needs_review",
       "relevance": "tool_or_template",
@@ -416,7 +466,8 @@
       "topics": [],
       "default_branch": "main",
       "discovery_sources": [
-        "GKD 订阅 in:readme"
+        "GKD 订阅 in:readme",
+        "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
       "review_status": "needs_review",
       "relevance": "tool_or_template",
@@ -435,7 +486,9 @@
       "topics": [],
       "default_branch": "master",
       "discovery_sources": [
-        "GKD 订阅 in:readme"
+        "GKD 订阅 in:readme",
+        "GKD rules in:readme",
+        "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
       "review_status": "needs_review",
       "relevance": "tool_or_template",
@@ -455,7 +508,8 @@
       "default_branch": "main",
       "discovery_sources": [
         "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
+        "GKD 订阅 in:readme",
+        "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
       "review_status": "needs_review",
       "relevance": "tool_or_template",
@@ -474,11 +528,12 @@
       "topics": [],
       "default_branch": "main",
       "discovery_sources": [
-        "GKD subscription in:readme"
+        "GKD subscription in:readme",
+        "GKD rules in:readme"
       ],
       "review_status": "no_remote_entry",
       "relevance": "unclear",
-      "relevance_note": "已人工核对 README：目前缺少明确可公开收录的完整条件（如远程订阅入口、可确认的订阅元数据或授权边界）；暂列待核验，不视为可导入来源。",
+      "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 仅说明针对趣智校园小程序的单一规则，未提供远程订阅导入 URL；虽然仓库元数据标注 MIT，仍需作者提供正式订阅入口及 ID 后再考虑收录。"
     },
     {
@@ -494,7 +549,8 @@
       "default_branch": "main",
       "discovery_sources": [
         "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
+        "GKD 订阅 in:readme",
+        "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
       "review_status": "pending_license_id",
       "relevance": "unclear",
@@ -514,12 +570,32 @@
       "default_branch": "main",
       "discovery_sources": [
         "GKD subscription in:readme",
-        "GKD 订阅 in:readme"
+        "GKD 订阅 in:readme",
+        "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
       "review_status": "needs_review",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
+    },
+    {
+      "full_name": "175cc/my-gkd-rules",
+      "repository": "https://github.com/175cc/my-gkd-rules",
+      "description": "自用GKD库-补充用",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-04T12:32:15Z",
+      "updated_at": "2026-09-22T12:50:20Z",
+      "language": "TypeScript",
+      "topics": [],
+      "default_branch": "master",
+      "discovery_sources": [
+        "GKD rules in:readme"
+      ],
+      "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
       "full_name": "cooly0531-beep/gkdkukude",
@@ -649,7 +725,8 @@
       ],
       "default_branch": "main",
       "discovery_sources": [
-        "GKD subscription in:readme"
+        "GKD subscription in:readme",
+        "topic:gkd"
       ],
       "review_status": "needs_review",
       "relevance": "tool_or_template",
@@ -695,6 +772,36 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
     },
     {
+      "full_name": "84593320z/GKD-XA",
+      "repository": "https://github.com/84593320z/GKD-XA",
+      "description": "GKD-X 融合版：界面全面适配 MIUIX 的 GKD-X与GKD-Plus的AI规则生成 App 开屏与弹窗广告（Android / Kotlin Compose）",
+      "stars": 280,
+      "forks": 7,
+      "pushed_at": "2026-11-30T03:00:07Z",
+      "updated_at": "2026-12-08T09:16:39Z",
+      "language": "Kotlin",
+      "topics": [
+        "accessibility",
+        "adblock",
+        "android",
+        "compose-miuix-ui",
+        "gkd",
+        "jetpack-compose",
+        "kotlin",
+        "miuix",
+        "shizuku",
+        "skip-ad"
+      ],
+      "default_branch": "main",
+      "discovery_sources": [
+        "topic:gkd"
+      ],
+      "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+    },
+    {
       "full_name": "cjy0812/gkd-subscription-hub",
       "repository": "https://github.com/cjy0812/gkd-subscription-hub",
       "description": "GKD订阅源分发部署",
@@ -712,7 +819,8 @@
       "default_branch": "main",
       "discovery_sources": [
         "topic:gkd-subscription",
-        "topic:gkd-rules"
+        "topic:gkd-rules",
+        "topic:gkd"
       ],
       "review_status": "needs_review",
       "relevance": "tool_or_template",
@@ -738,6 +846,229 @@
       "review_status": "needs_review",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+    },
+    {
+      "full_name": "adproqwq/MikuMagicWand",
+      "repository": "https://github.com/adproqwq/MikuMagicWand",
+      "description": "用于 GKD 网页审查工具的油猴脚本，添加了一些功能。",
+      "stars": 58,
+      "forks": 6,
+      "pushed_at": "2026-10-25T18:22:25Z",
+      "updated_at": "2026-10-25T18:22:28Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd",
+        "gkd-web-tool"
+      ],
+      "default_branch": "Miku",
+      "discovery_sources": [
+        "topic:gkd"
+      ],
+      "review_status": "needs_review",
+      "relevance": "tool_or_template",
+      "relevance_note": "更像 GKD 工具、模板或辅助项目，不应直接当作可导入订阅。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+    },
+    {
+      "full_name": "cuppur/bypass-ads",
+      "repository": "https://github.com/cuppur/bypass-ads",
+      "description": "基于 GKD 的 Android 广告自动跳过工具：支持开屏与后台返回广告、小程序本地 OCR 补查，以及广告诊断黑匣子。默认离线运行。",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-10-24T11:25:15Z",
+      "updated_at": "2026-10-24T11:25:19Z",
+      "language": "Kotlin",
+      "topics": [
+        "accessibility",
+        "ad-skipping",
+        "android",
+        "gkd",
+        "kotlin",
+        "mini-program",
+        "ocr",
+        "offline"
+      ],
+      "default_branch": "main",
+      "discovery_sources": [
+        "topic:gkd"
+      ],
+      "review_status": "needs_review",
+      "relevance": "tool_or_template",
+      "relevance_note": "更像 GKD 工具、模板或辅助项目，不应直接当作可导入订阅。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+    },
+    {
+      "full_name": "daze0515/my-gkd-rules",
+      "repository": "https://github.com/daze0515/my-gkd-rules",
+      "description": "GKD ad-blocking rules for Chinese Android apps - subscribe with one URL.",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-10-21T13:02:04Z",
+      "updated_at": "2026-10-21T13:02:08Z",
+      "language": "JavaScript",
+      "topics": [
+        "accessibility",
+        "adblock",
+        "android",
+        "gkd",
+        "qq-reader",
+        "rules"
+      ],
+      "default_branch": "main",
+      "discovery_sources": [
+        "topic:gkd"
+      ],
+      "review_status": "pending_metadata",
+      "relevance": "likely_subscription",
+      "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供标准 GKD 订阅入口 subscription.json，声明 MIT 许可证，并说明使用官方选择器解析器进行 CI 校验；README 未展示订阅元数据 ID，需进一步核对 ID 与当前维护状态。"
+    },
+    {
+      "full_name": "RickLisfdsdf/phone-ad-cleanup",
+      "repository": "https://github.com/RickLisfdsdf/phone-ad-cleanup",
+      "description": "Claude Code plugin: remove ads from Android (Xiaomi/Redmi HyperOS) phones over adb + GKD",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-10-10T16:05:16Z",
+      "updated_at": "2026-10-10T16:05:21Z",
+      "language": "Shell",
+      "topics": [
+        "adb",
+        "adblock",
+        "android",
+        "claude-code-plugin",
+        "claude-skill",
+        "gkd",
+        "hyperos",
+        "xiaomi"
+      ],
+      "default_branch": "main",
+      "discovery_sources": [
+        "topic:gkd"
+      ],
+      "review_status": "needs_review",
+      "relevance": "unclear",
+      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+    },
+    {
+      "full_name": "bingguang1/GKD-tetiao",
+      "repository": "https://github.com/bingguang1/GKD-tetiao",
+      "description": "GKD 非官方定制版：免 root 防御摇一摇 / 跳转劫持 / 假跳过 / 快应用流氓下载，坐标点击守卫 + 无障碍自动守护，内置开箱即用订阅。",
+      "stars": 3,
+      "forks": 0,
+      "pushed_at": "2026-10-09T13:21:32Z",
+      "updated_at": "2026-12-06T16:53:08Z",
+      "language": "Kotlin",
+      "topics": [
+        "accessibility",
+        "android",
+        "automation",
+        "fork",
+        "gkd",
+        "jetpack-compose",
+        "kotlin"
+      ],
+      "default_branch": "main",
+      "discovery_sources": [
+        "topic:gkd"
+      ],
+      "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+    },
+    {
+      "full_name": "kunkai2002/splash-clean",
+      "repository": "https://github.com/kunkai2002/splash-clean",
+      "description": "开屏净 SplashClean — 不 root 自动跳过开屏广告的安卓应用（GKD 规则 + 截图认字 + DNS 拦截）/ Skip splash-screen ads on Android without root",
+      "stars": 4,
+      "forks": 0,
+      "pushed_at": "2026-10-07T08:02:44Z",
+      "updated_at": "2026-12-05T02:59:02Z",
+      "language": "Kotlin",
+      "topics": [
+        "accessibility-service",
+        "adblock",
+        "android",
+        "gkd",
+        "paddleocr",
+        "splash-ad"
+      ],
+      "default_branch": "main",
+      "discovery_sources": [
+        "topic:gkd"
+      ],
+      "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+    },
+    {
+      "full_name": "chrisliu298/awesome-on-policy-distillation",
+      "repository": "https://github.com/chrisliu298/awesome-on-policy-distillation",
+      "description": "A curated collection of papers, technical reports, frameworks, and tools for on-policy distillation (OPD) of large language models",
+      "stars": 932,
+      "forks": 44,
+      "pushed_at": "2026-10-06T07:59:16Z",
+      "updated_at": "2026-12-08T11:21:13Z",
+      "language": null,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "distillation",
+        "gkd",
+        "knowledge-distillation",
+        "llm",
+        "llm-distillation",
+        "llm-training",
+        "minillm",
+        "on-policy-distillation",
+        "opd",
+        "post-training",
+        "reinforcement-learning",
+        "rl",
+        "rlhf",
+        "self-distillation",
+        "speculative-decoding"
+      ],
+      "default_branch": "main",
+      "discovery_sources": [
+        "topic:gkd"
+      ],
+      "review_status": "needs_review",
+      "relevance": "tool_or_template",
+      "relevance_note": "更像 GKD 工具、模板或辅助项目，不应直接当作可导入订阅。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+    },
+    {
+      "full_name": "yzxr123/QuNiDeGuangGao",
+      "repository": "https://github.com/yzxr123/QuNiDeGuangGao",
+      "description": "面向 Android 11+ 的本地广告识别与自动跳过工具，基于 AccessibilityService、LTT/GKD 规则与 Tesseract OCR，无联网权限。",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-09-25T09:44:28Z",
+      "updated_at": "2026-11-27T04:33:37Z",
+      "language": "Java",
+      "topics": [
+        "accessibility-service",
+        "ad-skipper",
+        "android",
+        "gkd",
+        "java",
+        "kotlin",
+        "offline-first",
+        "privacy",
+        "tesseract-ocr"
+      ],
+      "default_branch": "main",
+      "discovery_sources": [
+        "topic:gkd"
+      ],
+      "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
@@ -930,6 +1261,64 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
+      "full_name": "Ninoh-FOX/PIXEL2-ROGUE-OS",
+      "repository": "https://github.com/Ninoh-FOX/PIXEL2-ROGUE-OS",
+      "description": "CFW ROGUE EDITION FOR GKD PIXEL 2",
+      "stars": 53,
+      "forks": 1,
+      "pushed_at": "2025-08-21T08:44:26Z",
+      "updated_at": "2026-09-30T05:40:48Z",
+      "language": "Python",
+      "topics": [
+        "emuelec",
+        "gkd",
+        "gme",
+        "gmu",
+        "gsf",
+        "pixel",
+        "pixel2",
+        "plumos",
+        "pyxel",
+        "rocknix",
+        "rogue"
+      ],
+      "default_branch": "main",
+      "discovery_sources": [
+        "topic:gkd"
+      ],
+      "review_status": "needs_review",
+      "relevance": "unclear",
+      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+    },
+    {
+      "full_name": "Ninoh-FOX/gme",
+      "repository": "https://github.com/Ninoh-FOX/gme",
+      "description": "game music emulator sdl 1.2/2.0 for arm devices",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2025-08-14T22:15:17Z",
+      "updated_at": "2026-07-17T15:50:56Z",
+      "language": "C++",
+      "topics": [
+        "gkd",
+        "gkd-pixel2",
+        "gme",
+        "miyoo-mini",
+        "miyoo-mini-plus",
+        "retrogaming",
+        "sdl"
+      ],
+      "default_branch": "main",
+      "discovery_sources": [
+        "topic:gkd"
+      ],
+      "review_status": "needs_review",
+      "relevance": "unclear",
+      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+    },
+    {
       "full_name": "DevlMeIKraI/gkd-subscription",
       "repository": "https://github.com/DevlMeIKraI/gkd-subscription",
       "description": "",
@@ -1075,6 +1464,36 @@
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
+    },
+    {
+      "full_name": "mahsa91/GKD-MICCAI2021",
+      "repository": "https://github.com/mahsa91/GKD-MICCAI2021",
+      "description": "Implementation code of GKD: Semi-supervised Graph Knowledge Distillation for Graph-Independent Inference accepted by Medical Image Computing and Computer Assisted Interventions (MICCAI 2021)",
+      "stars": 6,
+      "forks": 0,
+      "pushed_at": "2022-06-20T18:27:32Z",
+      "updated_at": "2026-07-17T15:55:04Z",
+      "language": "Python",
+      "topics": [
+        "aggregation-function",
+        "deep-learning",
+        "distillation",
+        "gcn",
+        "gkd",
+        "graph-neural-networks",
+        "inductive-biases",
+        "inductive-learning",
+        "pytorch",
+        "semi-supervised-learning"
+      ],
+      "default_branch": "main",
+      "discovery_sources": [
+        "topic:gkd"
+      ],
+      "review_status": "needs_review",
+      "relevance": "unclear",
+      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     }
   ]
 }
