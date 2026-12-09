@@ -61,7 +61,7 @@ TEMPLATE_FORKS = {
     "linjoeel/8417", "sinchan3001/gkd", "fifizy/gkd",
     "0123z/gkd-subscription", "ywt1539/gkd-subscription",
 }
-LOW_SIGNAL_EXCLUSIONS = {"fatherest/joker"}
+LOW_SIGNAL_EXCLUSIONS = {"fatherest/joker", "malhotravansh26/erl-hub"}
 TOOL_PROJECTS = {
     "topaltman/gkd-subscription", "lhj3432/ggkd", "10268697/gkd-xap",
     "zhaodebing/shunqi", "zhaodebing/lingxi-jump", "jjjj31/gkd-rule-studio",
