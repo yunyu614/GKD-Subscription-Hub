@@ -1075,16 +1075,6 @@
         }
       ],
       "all_checks_ok": true
-    },
-    {
-      "id": "marsgao-coupon",
-      "declared_status": "listed",
-      "repo_metadata": {
-        "ok": false,
-        "error": "尚未执行首次自动检测"
-      },
-      "checks": [],
-      "all_checks_ok": null
     }
   ]
 }
