@@ -250,7 +250,7 @@
     },
     {
       "id": "lisrain",
-      "declared_status": "listed",
+      "declared_status": "archived",
       "repo_metadata": {
         "ok": true,
         "archived": true,
