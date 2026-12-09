@@ -26,7 +26,7 @@ SEARCH_QUERIES = [
     "GKD 规则 in:readme",
     "GKD rules in:readme",
     "topic:gkd",
-    "GKD 订阅 in:readme pushed:>=2026-01-01",
+    f"GKD 订阅 in:readme pushed:>={datetime.now(timezone.utc).year}-01-01",
 ]
 
 POLICY_EXCLUSIONS = {
