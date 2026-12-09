@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-09T09:23:58.254378+00:00",
+  "discovered_at": "2026-12-09T09:24:43.020122+00:00",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
@@ -222,7 +222,7 @@
         "GKD rules in:readme",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
-      "review_status": "pending_metadata",
+      "review_status": "README 提供公开 Raw 订阅地址，根目录 LICENSE 为 MIT；项目仅覆盖运动世界校园单一应用，README 未展示订阅 ID。README 另将 Lin-arm/GKD_subscription 作为主规则推荐来源，而该上游明确声明禁止在国内平台传播。当前未发现本项目规则直接复制该受限上游的证据，但其自身 MIT 许可不能授权传播上游订阅；正式收录前需补充 ID 证据，并确认本项目规则的独立来源与维护状态。",
       "relevance": "likely_subscription",
       "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供公开 Raw 订阅地址并声明 MIT，但项目仅覆盖运动世界校园单一应用；README 未展示订阅 ID。作为专项候选保留，正式收录前仍需核实订阅元数据 ID 与当前维护状态。"
@@ -844,7 +844,7 @@
         "manual_review_seed"
       ],
       "review_status": "archived_gkd_backup",
-      "relevance": "unclear",
+      "relevance": "README 明示旧 GKD 订阅 ID 20261023、Raw / jsDelivr 入口，并说明旧规则来自 ganlinte/GKD-subscription 的 MIT 许可版本，仓库保留 THIRD_PARTY_LICENSE.txt；但 README 已明确当前主力转为李跳跳，GKD 规则仅作旧版备份且停止维护。降为待确认并标记为历史 GKD 备份，不作为活跃订阅候选。",
       "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供 Raw / jsDelivr 订阅入口，明示 ID 20261023，并声明 MIT；作者说明规则整理自 ganlinte/GKD-subscription 的 MIT 许可版本。需核对 THIRD_PARTY_LICENSE.txt 的完整归属与保留情况，确认来源链后再决定是否收录。"
     },
@@ -979,7 +979,7 @@
         "topic:gkd"
       ],
       "review_status": "pending_metadata",
-      "relevance": "likely_subscription",
+      "relevance": "README 提供标准 GKD 订阅入口 subscription.json，根目录 LICENSE 为 MIT，并说明使用官方选择器解析器进行 CI 校验；README 未公开订阅元数据 ID。按本项目审查边界不下载或解析规则文件补查 ID，因此需作者在 README 或独立元数据中补充 ID 后再评估正式收录。",
       "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供标准 GKD 订阅入口 subscription.json，声明 MIT 许可证，并说明使用官方选择器解析器进行 CI 校验；README 未展示订阅元数据 ID，需进一步核对 ID 与当前维护状态。"
     },
