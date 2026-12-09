@@ -297,9 +297,11 @@ def main():
         if repo.get("archived"):
             archived_count += 1
             continue
-        if repo_key in POLICY_EXCLUSIONS:
+        policy_limited = repo_key in POLICY_EXCLUSIONS
+        if policy_limited:
+            # Keep discovery metadata visible for user navigation, but never expose
+            # subscription endpoints or treat the repository as verified/recommended.
             excluded_count += 1
-            continue
         if repo_key in LOW_SIGNAL_EXCLUSIONS:
             low_signal_count += 1
             continue
@@ -323,6 +325,11 @@ def main():
             review_status = "not_subscription"
         elif repo_key in TEMPLATE_FORKS:
             review_status = "template_fork"
+        if policy_limited:
+            review_status = "policy_limited"
+            relevance_note = "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。"
+            if repo_key not in MANUAL_REVIEW_NOTES:
+                review_note += " 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
 
         candidates.append({
             "full_name": repo.get("full_name"),
@@ -356,7 +363,7 @@ def main():
         "excluded_archived": archived_count,
         "excluded_low_signal": low_signal_count,
         "excluded_by_policy": excluded_count,
-        "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。明确禁止传播、仅供个人自用且上游授权边界不清，或含受限上游来源的项目会被过滤，不会自动写入 data/sources.json。",
+        "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。传播限制或来源授权边界不清的项目会保留仓库线索供用户自行查看，但不提供订阅直链、不自动写入 data/sources.json，也不代表获得作者授权。",
         "candidates": candidates,
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Searches succeeded: {len(successful_queries)}/{len(SEARCH_QUERIES)}; "
