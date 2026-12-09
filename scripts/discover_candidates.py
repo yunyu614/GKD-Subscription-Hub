@@ -306,6 +306,12 @@ def main():
         if repo_key in MANUAL_REVIEW_NOTES:
             review_note += " " + MANUAL_REVIEW_NOTES[repo_key]
 
+        review_status = MANUAL_REVIEW_STATUS.get(repo_key, "needs_review")
+        if repo_key in TOOL_PROJECTS:
+            review_status = "not_subscription"
+        elif repo_key in TEMPLATE_FORKS:
+            review_status = "template_fork"
+
         candidates.append({
             "full_name": repo.get("full_name"),
             "repository": url,
@@ -318,7 +324,7 @@ def main():
             "topics": repo.get("topics") or [],
             "default_branch": repo.get("default_branch"),
             "discovery_sources": repo.get("_discovery_sources", []),
-            "review_status": MANUAL_REVIEW_STATUS.get(repo_key, "needs_review"),
+            "review_status": review_status,
             "relevance": relevance,
             "relevance_note": relevance_note,
             "review_note": review_note,
