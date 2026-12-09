@@ -187,7 +187,7 @@ def main():
         "excluded_archived": archived_count,
         "excluded_low_signal": low_signal_count,
         "excluded_by_policy": excluded_count,
-        "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。明确禁止公开展示/传播或含受限上游来源的项目会被过滤，不会自动写入 data/sources.json。",
+        "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。明确禁止传播、仅供个人自用且上游授权边界不清，或含受限上游来源的项目会被过滤，不会自动写入 data/sources.json。",
         "candidates": candidates,
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Searches succeeded: {len(successful_queries)}/{len(SEARCH_QUERIES)}; "
