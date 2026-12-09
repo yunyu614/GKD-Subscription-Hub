@@ -39,7 +39,7 @@
 | [yandongxu0821/gkd_subscription_rules](https://github.com/yandongxu0821/gkd_subscription_rules) | 补充规则 | 待核验 | 暂无已核验的导入地址 |
 | [Ym-wei/GKD](https://github.com/Ym-wei/GKD) | 个人订阅 | 已核验入口 | README 给出 GitHub Raw 地址；仓库未声明许可证 |
 | [oklazeno/gkd-subscription](https://github.com/oklazeno/gkd-subscription) | 整合订阅 | 待复核 | 混合来源含未明确授权及传播限制内容，暂不提供直链 |
-| [Antiwall/gkd-subs](https://github.com/Antiwall/gkd-subs) | 个人订阅 | 部分线路可用 | npmmirror 连续 3 次返回 HTTP 404，暂移除；保留 jsDelivr 入口 |
+| [Antiwall/gkd-subs](https://github.com/Antiwall/gkd-subs) | 个人订阅 | 作者自用声明 | README 声明仅供本人学习使用；仅保留仓库索引，不展示导入直链 |
 | [cjy0812/Ling033_GKD_Rules](https://github.com/cjy0812/Ling033_GKD_Rules) | 个人订阅 | 传播受限 | 作者禁止在国内平台传播，不提供导入直链 |
 
 完整结构化索引见 [data/sources.json](data/sources.json)。
