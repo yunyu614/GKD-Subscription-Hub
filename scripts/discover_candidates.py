@@ -51,6 +51,8 @@ POLICY_EXCLUSIONS = {
     # or whose source set includes restricted upstream rules without clear permission.
     "2186748980/gkd-merged", "mmvsboy/gkd-merged",
     "briamafo/gkd-merge", "assassin002/gkd-sub", "deguuuu/gkd_subscription",
+    # Aggregator explicitly combines unlicensed / restricted upstream rule sets.
+    "oklazeno/gkd-subscription",
 }
 TEMPLATE_FORKS = {
     "breathe0503/gkd_subscription", "wongchao-ig/subscription",
@@ -66,6 +68,7 @@ TEMPLATE_FORKS = {
     "kira-kasum/aaa", "liangism/gkd", "shixv/subscription-template",
     "linjoeel/8417", "sinchan3001/gkd", "fifizy/gkd",
     "0123z/gkd-subscription", "ywt1539/gkd-subscription",
+    "song-xuan-xuan/gkd-sub",
 }
 LOW_SIGNAL_EXCLUSIONS = {
     "fatherest/joker", "malhotravansh26/erl-hub",
@@ -80,13 +83,14 @@ TOOL_PROJECTS = {
     "hopol/gkd-mirror", "finchcode-sudo/gkd",
     "84593320z/gkd-xa", "bingguang1/gkd-tetiao",
     "kunkai2002/splash-clean", "yzxr123/qunideguanggao",
-    "ricklisfdsdf/phone-ad-cleanup",
+    "ricklisfdsdf/phone-ad-cleanup", "adproqwq/mikumagicwand", "cuppur/bypass-ads",
 }
 MANUAL_REPOSITORY_SEEDS = {
     "xchhhh22222/qingping-gkd-rules", "trrrrw/gkd_subscription",
     "ghosttsm/gkd-rules", "winter-icecoke/gkd-subscription",
     "wjz983/gkd-subscription", "yuukias/gkd_rules",
     "acg-q/gkd-rules", "fengxuewu-gif/gkd-rules",
+    "oklazeno/gkd-subscription", "adproqwq/MikuMagicWand", "cuppur/bypass-ads",
 }
 MANUAL_RELEVANCE = {
     "clear3939/gkd_subscription_for_quzhi_campus_wechat_mini_program": "unclear",
@@ -108,6 +112,7 @@ MANUAL_RELEVANCE = {
     "fengxuewu-gif/gkd-rules": "unclear",
     "175cc/my-gkd-rules": "unclear",
     "zxmjq/gkd-rules": "unclear",
+    "song-xuan-xuan/gkd-sub": "tool_or_template",
 }
 MANUAL_REVIEW_STATUS = {
     "hancard/sportscampus-gkd-rules": "pending_metadata",
@@ -181,6 +186,10 @@ MANUAL_REVIEW_NOTES = {
     "yzxr123/qunideguanggao": "这是本地广告识别与自动跳过 Android 应用，使用打包的第三方规则子集，不是独立订阅源。",
     "ricklisfdsdf/phone-ad-cleanup": "这是通过 ADB 清理 Android 广告的 Claude Code 插件，可配置 GKD 订阅，但不是独立订阅源。",
     "zxmjq/gkd-rules": "仓库刚创建，README 只有项目名，没有可确认的规则说明、远程订阅入口、订阅 ID 或许可证；保留观察，不作为可导入订阅候选。",
+    "oklazeno/gkd-subscription": "README 明确该项目是多源整合版，列明合并 Lin-arm、梦念逍遥、甘霖、奥怪规则；其中 Lin-arm 与梦念逍遥未声明允许再分发，且 Lin-arm README 明确禁止在国内平台传播。仓库自身 GitHub license 为 NOASSERTION，未找到独立许可证文件。其公开订阅地址不构成上游授权，故从候选页过滤，不提供导入入口。",
+    "song-xuan-xuan/gkd-sub": "GitHub 元数据标记为 gkd-kit/subscription-template 的模板派生仓库；README 仍是官方模板使用说明，要求用户自行创建订阅并修改 ID，没有作者维护的规则说明或实际订阅源。归类为模板，不作为订阅候选。",
+    "adproqwq/mikumagicwand": "这是用于 GKD 网页审查工具的用户脚本，提供开发辅助功能，并非 GKD 远程订阅源。",
+    "cuppur/bypass-ads": "这是基于 GKD 的 Android 广告跳过应用。README 明确公开 APK 不含完整第三方规则包，完整规则需用户自行准备；不是独立远程订阅源。",
 }
 
 
