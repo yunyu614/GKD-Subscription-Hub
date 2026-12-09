@@ -275,6 +275,7 @@ def main():
     known_count = 0
     low_signal_count = 0
     for full_name, repo in merged.items():
+        repo_key = (full_name or "").strip().lower()
         url = (repo.get("html_url") or "").rstrip("/")
         if not url:
             continue
@@ -284,10 +285,10 @@ def main():
         if repo.get("archived"):
             archived_count += 1
             continue
-        if full_name in POLICY_EXCLUSIONS:
+        if repo_key in POLICY_EXCLUSIONS:
             excluded_count += 1
             continue
-        if full_name in LOW_SIGNAL_EXCLUSIONS:
+        if repo_key in LOW_SIGNAL_EXCLUSIONS:
             low_signal_count += 1
             continue
         repo_identity = " ".join([repo.get("name") or "", repo.get("description") or "", " ".join(repo.get("topics") or [])]).lower()
@@ -296,14 +297,14 @@ def main():
             continue
 
         relevance, relevance_note = classify(repo)
-        if full_name in MANUAL_RELEVANCE:
-            relevance = MANUAL_RELEVANCE[full_name]
+        if repo_key in MANUAL_RELEVANCE:
+            relevance = MANUAL_RELEVANCE[repo_key]
             relevance_note = "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。"
         review_note = "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-        if full_name == "lancy69/gkd-subscription":
+        if repo_key == "lancy69/gkd-subscription":
             review_note += " 该仓库公开订阅文件 id=0，可能与 GKD 内置默认订阅冲突；待确认前不建议导入。"
-        if full_name in MANUAL_REVIEW_NOTES:
-            review_note += " " + MANUAL_REVIEW_NOTES[full_name]
+        if repo_key in MANUAL_REVIEW_NOTES:
+            review_note += " " + MANUAL_REVIEW_NOTES[repo_key]
 
         candidates.append({
             "full_name": repo.get("full_name"),
@@ -317,7 +318,7 @@ def main():
             "topics": repo.get("topics") or [],
             "default_branch": repo.get("default_branch"),
             "discovery_sources": repo.get("_discovery_sources", []),
-            "review_status": MANUAL_REVIEW_STATUS.get(full_name, "needs_review"),
+            "review_status": MANUAL_REVIEW_STATUS.get(repo_key, "needs_review"),
             "relevance": relevance,
             "relevance_note": relevance_note,
             "review_note": review_note,
