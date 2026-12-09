@@ -39,9 +39,13 @@ POLICY_EXCLUSIONS = {
     "san333-san/gkd-mirror", "angussleeping/gkd-subscription-watch",
     "hopol/gkd-sub-mirror", "a39908646/gkd-subscription",
     "zkj124578963/gkd_subscription_zkj",
+    # Aggregators that ingest sources with explicit redistribution restrictions
+    # or whose source set includes restricted upstream rules without clear permission.
+    "2186748980/gkd-merged", "mmvsboy/gkd-merged",
 }
 TEMPLATE_FORKS = {
     "breathe0503/gkd_subscription", "wongchao-ig/subscription",
+    "ningsixuan/my-gkd-sub", "625045508/gkd-",
     "panglw/gkd", "devlmeikrai/gkd-subscription",
     "664873568/gkd-subscription", "fugui0903/gkd-subscription",
     "ccav14/gkd_subscription", "gaofeng/gkd_subscription",
@@ -54,13 +58,18 @@ TOOL_PROJECTS = {
     "topaltman/gkd-subscription", "lhj3432/ggkd", "10268697/gkd-xap",
     "zhaodebing/shunqi", "zhaodebing/lingxi-jump", "jjjj31/gkd-rule-studio",
     "wapython/gkd_rule_private", "farley-chen/gkd-rule-companion",
-    "cjy0812/gkd-subscription-hub",
+    "cjy0812/gkd-subscription-hub", "xiaobaiba999/skip-ad",
+    "hopol/gkd-mirror",
 }
 MANUAL_RELEVANCE = {
     "clear3939/gkd_subscription_for_quzhi_campus_wechat_mini_program": "unclear",
     "youhunmo/gkd-wechat-hongbao": "unclear",
     "iluvboi/gkd_subscription": "unclear",
     "lancy69/gkd-subscription": "unclear",
+    "tgmzo/gkd-one-link": "unclear",
+    "briamafo/gkd-merge": "unclear",
+    "assassin002/gkd-sub": "unclear",
+    "marsgao/gkandroidlabgkdcoupon": "likely_subscription",
 }
 MANUAL_REVIEW_NOTES = {
     "kkyoung2025/kkyoung": "仓库仍使用 GKD 官方模板 README，未找到作者明确给出的订阅导入说明或许可证；虽有自定义构建产物，仍需作者说明后再考虑收录。",
