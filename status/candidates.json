@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-09T07:40:10.788337+00:00",
+  "discovered_at": "2026-12-09T07:40:39.548129+00:00",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
@@ -16,11 +16,11 @@
     "GKD coupon"
   ],
   "search_errors": [],
-  "total_candidates": 50,
+  "total_candidates": 49,
   "unique_repositories_found": 161,
   "excluded_known": 16,
   "excluded_archived": 0,
-  "excluded_low_signal": 66,
+  "excluded_low_signal": 67,
   "excluded_by_policy": 29,
   "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。明确禁止传播、仅供个人自用且上游授权边界不清，或含受限上游来源的项目会被过滤，不会自动写入 data/sources.json。",
   "candidates": [
@@ -30,7 +30,7 @@
       "description": "安卓开屏广告秒跳引擎（无障碍代点「跳过」）· v7.15.14 后台丢功能根治：死透快档闹钟+keepOn 解耦+营销 vid 证据（挂后台长时间不再丢功能/断日志）· JVM 4540 断言 + 服务级 54 项全绿 · APK 870KB 零明文凭据 · 更新链 SHA-256 校验（使用前请阅 README 免责声明）",
       "stars": 24,
       "forks": 3,
-      "pushed_at": "2026-12-09T07:38:08Z",
+      "pushed_at": "2026-12-09T07:40:23Z",
       "updated_at": "2026-12-09T03:59:44Z",
       "language": "Kotlin",
       "topics": [
@@ -717,27 +717,6 @@
       "review_status": "needs_review",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "Malhotravansh26/ERL-HUB",
-      "repository": "https://github.com/Malhotravansh26/ERL-HUB",
-      "description": "A C++ disaster relief logistics management system featuring OOP, STL, priority-based mission dispatch, vehicle management and binary file persistence.",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-11-23T18:13:46Z",
-      "updated_at": "2026-11-23T18:16:00Z",
-      "language": "C++",
-      "topics": [
-        "gkd-subscription"
-      ],
-      "default_branch": "main",
-      "discovery_sources": [
-        "topic:gkd-subscription"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
