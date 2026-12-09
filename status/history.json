@@ -1,8 +1,107 @@
 {
-  "generated_at": "2026-12-08T13:25:11.081360+00:00",
-  "retained_events": 2,
+  "generated_at": "2026-12-09T04:57:38.264598+00:00",
+  "retained_events": 8,
   "note": "仅记录仓库维护元数据、订阅 URL 的 HTTP 状态和 HEAD 响应头变化；不保存订阅规则文件内容。",
   "events": [
+    {
+      "at": "2026-12-09T04:57:38.264598+00:00",
+      "type": "repository_push",
+      "source_id": "lin-arm",
+      "source_name": "Lin-arm 社区续更订阅",
+      "repository": "https://github.com/Lin-arm/GKD_subscription",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-08T12:41:30Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-09T03:50:21Z"
+      }
+    },
+    {
+      "at": "2026-12-09T04:57:38.264598+00:00",
+      "type": "repository_push",
+      "source_id": "lin-arm-rules",
+      "source_name": "Lin-arm 个人 GKD Rules",
+      "repository": "https://github.com/Lin-arm/gkd-Rules",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-11-25T16:42:13Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-08T17:10:27Z"
+      }
+    },
+    {
+      "at": "2026-12-09T04:57:38.264598+00:00",
+      "type": "endpoint_headers",
+      "source_id": "lin-arm-rules",
+      "source_name": "Lin-arm 个人 GKD Rules",
+      "repository": "https://github.com/Lin-arm/gkd-Rules",
+      "url": "https://gkd-rules-777.pages.dev/gkd.json5",
+      "summary": "订阅线路响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"a5c7f5bec98b8a76bd9557352836a8e5\"",
+        "last_modified": null,
+        "content_length": null
+      },
+      "new": {
+        "etag": "\"452b38df2b2370fea195460e4beab139\"",
+        "last_modified": null,
+        "content_length": null
+      }
+    },
+    {
+      "at": "2026-12-09T04:57:38.264598+00:00",
+      "type": "endpoint_headers",
+      "source_id": "lin-arm-rules",
+      "source_name": "Lin-arm 个人 GKD Rules",
+      "repository": "https://github.com/Lin-arm/gkd-Rules",
+      "url": "https://raw.githubusercontent.com/Lin-arm/gkd-Rules/main/dist/gkd.json5",
+      "summary": "订阅线路响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"5b6231fc8f106fa421223f8ba044907e653e3d61ef5e6db2b91cc8b3b6b0c9ae\"",
+        "last_modified": null,
+        "content_length": "166472"
+      },
+      "new": {
+        "etag": "\"3702f78c51597bfd3a18af755c2a293dc6b265785a5a0de9d89273e89e6d9369\"",
+        "last_modified": null,
+        "content_length": "166616"
+      }
+    },
+    {
+      "at": "2026-12-09T04:57:38.264598+00:00",
+      "type": "endpoint_headers",
+      "source_id": "lin-arm-rules",
+      "source_name": "Lin-arm 个人 GKD Rules",
+      "repository": "https://github.com/Lin-arm/gkd-Rules",
+      "url": "https://fastly.jsdelivr.net/gh/Lin-arm/gkd-Rules@main/dist/gkd.json5",
+      "summary": "订阅线路响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "W/\"28a48-a29e370fc1d6fc4a\"",
+        "last_modified": null,
+        "content_length": "166472"
+      },
+      "new": {
+        "etag": "W/\"28ad8-3a2682b4d619bff2\"",
+        "last_modified": null,
+        "content_length": "166616"
+      }
+    },
+    {
+      "at": "2026-12-09T04:57:38.264598+00:00",
+      "type": "repository_push",
+      "source_id": "ling033",
+      "source_name": "Ling033 个人 GKD 规则",
+      "repository": "https://github.com/cjy0812/Ling033_GKD_Rules",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-11-29T12:52:30Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-09T04:01:21Z"
+      }
+    },
     {
       "at": "2026-12-08T13:25:11.081360+00:00",
       "type": "repository_push",
