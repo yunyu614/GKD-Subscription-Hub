@@ -50,7 +50,7 @@
       "review_status": "needs_review",
       "relevance": "likely_subscription",
       "relevance_note": "仓库名称或描述明确涉及 GKD 与订阅/规则；仍需人工核验 README、文件和授权。",
-      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+      "review_note": "README 提供公开 Raw 导入地址，package.json 标注 MIT；但生成订阅文件的 id 为 0，可能与 GKD 内置默认订阅冲突。先保留候选，待确认订阅 ID 兼容性后再考虑收录。"
     },
     {
       "full_name": "lhj1618GitHub/GGKD",
