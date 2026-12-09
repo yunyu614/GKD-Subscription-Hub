@@ -33,6 +33,8 @@ POLICY_EXCLUSIONS = {
     "nikulausrui/gkd_subscription", "yuangr/gkd-subscription",
     "hkx521/gkd-custom-subscription", "endlesswxk/gkd-ad-clean",
     "ll8194/gkd-rules", "reev3sx/gkd-personal-subscription",
+    "yf9571341941-cmd/my-gkd-subscription", "gmyboy/gkdmy",
+    "emptylight370/gkd-subscription", "alone-show/gkd-douyin-playlet-ad-skip",
     "sun-7706/gkd-merged-subscription", "gekkxxlloxo/gkd-subscription-aggregator",
     "san333-san/gkd-mirror", "angussleeping/gkd-subscription-watch",
     "hopol/gkd-sub-mirror", "a39908646/gkd-subscription",
@@ -41,15 +43,25 @@ POLICY_EXCLUSIONS = {
 TEMPLATE_FORKS = {
     "breathe0503/gkd_subscription", "wongchao-ig/subscription",
     "panglw/gkd", "devlmeikrai/gkd-subscription",
+    "664873568/gkd-subscription", "fugui0903/gkd-subscription",
+    "ccav14/gkd_subscription", "gaofeng/gkd_subscription",
+    "kunfu-578/gkd-subscription", "minipuffer/gkd_subscription",
+    "xedmondy/gkd",
     "qing-xiao/subscription-template", "acgzoom/subscription-template",
     "0123z/gkd-subscription", "ywt1539/gkd-subscription",
 }
 TOOL_PROJECTS = {
     "topaltman/gkd-subscription", "lhj3432/ggkd", "10268697/gkd-xap",
     "zhaodebing/shunqi", "zhaodebing/lingxi-jump", "jjjj31/gkd-rule-studio",
+    "wapython/gkd_rule_private", "farley-chen/gkd-rule-companion",
+    "cjy0812/gkd-subscription-hub",
 }
 MANUAL_REVIEW_NOTES = {
     "kkyoung2025/kkyoung": "仓库仍使用 GKD 官方模板 README，未找到作者明确给出的订阅导入说明或许可证；虽有自定义构建产物，仍需作者说明后再考虑收录。",
+    "hancard/sportscampus-gkd-rules": "README 提供公开 Raw 订阅地址并声明 MIT，但项目仅覆盖运动世界校园单一应用；README 未展示订阅 ID。作为专项候选保留，正式收录前仍需核实订阅元数据 ID 与当前维护状态。",
+    "clear3939/gkd_subscription_for_quzhi_campus_wechat_mini_program": "README 仅说明针对趣智校园小程序的单一规则，未提供远程订阅导入 URL；虽然仓库元数据标注 MIT，仍需作者提供正式订阅入口及 ID 后再考虑收录。",
+    "youhunmo/gkd-wechat-hongbao": "README 定位为微信红包自动领取的本地规则，但未提供可直接导入的远程订阅 URL；不作为正式远程订阅源。",
+    "iluvboi/gkd_subscription": "README 定位为跟踪 Lin-arm 上游并维护独立订阅，但未提供清晰的公开导入 URL，且未声明许可证；需作者明确订阅入口、授权范围及上游规则来源。",
 }
 
 
