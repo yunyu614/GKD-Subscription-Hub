@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-09T09:22:27.398040+00:00",
+  "discovered_at": "2026-12-09T09:23:11.559297+00:00",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
@@ -843,8 +843,8 @@
       "discovery_sources": [
         "manual_review_seed"
       ],
-      "review_status": "pending_source_chain",
-      "relevance": "likely_subscription",
+      "review_status": "archived_gkd_backup",
+      "relevance": "unclear",
       "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供 Raw / jsDelivr 订阅入口，明示 ID 20261023，并声明 MIT；作者说明规则整理自 ganlinte/GKD-subscription 的 MIT 许可版本。需核对 THIRD_PARTY_LICENSE.txt 的完整归属与保留情况，确认来源链后再决定是否收录。"
     },
