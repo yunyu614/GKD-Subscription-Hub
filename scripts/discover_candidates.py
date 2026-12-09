@@ -78,6 +78,12 @@ TOOL_PROJECTS = {
     "kunkai2002/splash-clean", "yzxr123/qunideguanggao",
     "ricklisfdsdf/phone-ad-cleanup",
 }
+MANUAL_REPOSITORY_SEEDS = {
+    "xchhhh22222/qingping-gkd-rules", "trrrrw/gkd_subscription",
+    "ghosttsm/gkd-rules", "winter-icecoke/gkd-subscription",
+    "wjz983/gkd-subscription", "yuukias/gkd_rules",
+    "acg-q/gkd-rules", "fengxuewu-gif/gkd-rules",
+}
 MANUAL_RELEVANCE = {
     "clear3939/gkd_subscription_for_quzhi_campus_wechat_mini_program": "unclear",
     "youhunmo/gkd-wechat-hongbao": "unclear",
@@ -229,6 +235,22 @@ def main():
 
     if not successful_queries:
         raise RuntimeError("All GitHub discovery searches failed: " + json.dumps(search_errors, ensure_ascii=False))
+
+    # Curated seeds cover niche repositories that search ranking may omit.
+    for full_name in sorted(MANUAL_REPOSITORY_SEEDS):
+        try:
+            endpoint = API.rsplit("/search/repositories", 1)[0] + "/repos/" + full_name
+            request = Request(endpoint, headers=headers)
+            with urlopen(request, timeout=20) as response:
+                repo = json.load(response)
+            key = (repo.get("full_name") or full_name).lower()
+            if key not in merged:
+                merged[key] = repo
+                merged[key]["_discovery_sources"] = []
+            merged[key]["_discovery_sources"].append("manual_review_seed")
+        except (HTTPError, URLError, TimeoutError, json.JSONDecodeError) as exc:
+            search_errors.append({"query": "manual_seed:" + full_name, "error": str(exc)[:300]})
+        time.sleep(0.2)
 
     candidates = []
     excluded_count = 0
