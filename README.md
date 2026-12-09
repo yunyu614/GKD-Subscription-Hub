@@ -32,7 +32,7 @@
 | [yanmuq/muqi_gkd](https://github.com/yanmuq/muqi_gkd) | 附加订阅 | 传播受限 | 作者禁止在中国境内平台传播，不提供导入直链 |
 | [AIsouler/GKD_subscription](https://github.com/AIsouler/GKD_subscription) | 历史订阅 | 已归档 | 仓库已归档，且 README 声明禁止在国内平台传播；不提供导入直链 |
 | [Adpro-Team/GKD_subscription](https://github.com/Adpro-Team/GKD_subscription) | 历史订阅 | 停止维护 | 第三方汇总页标注停止维护 |
-| [lisrain/GKD_subscription](https://github.com/lisrain/GKD_subscription) | 个人补充订阅 | 已核验入口 | 作者公开 GitHub Raw 与 Fastly jsDelivr 地址；无固定更新周期，仓库未见明确许可证 |
+| [lisrain/GKD_subscription](https://github.com/lisrain/GKD_subscription) | 个人补充订阅 | 已归档（历史索引） | GitHub 仓库已归档；原线路虽仍可访问，但不再作为活跃导入源 |
 | [xiaobaiba999/skip-ad-subscription](https://github.com/xiaobaiba999/skip-ad-subscription) | 专项订阅 | 已核验入口 | Skip-Ad 官方 GKD 兼容订阅；MIT；注意与其他开屏规则重复 |
 | [MarsGao/GkAndroidLabGKDCoupon](https://github.com/MarsGao/GkAndroidLabGKDCoupon) | 专项功能订阅 | 已核验入口 | 拼多多领券签到自动化；CC BY-NC-SA 4.0；多项规则默认开启，注意规则互斥和误触 |
 | [LenorEric/GK-Lemon-D](https://github.com/LenorEric/GK-Lemon-D) | 个人订阅 | 已核验入口 | 作者称为 id667 补充，部分策略更激进；未找到明确许可证 |
