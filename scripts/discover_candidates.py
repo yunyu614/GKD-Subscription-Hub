@@ -283,6 +283,7 @@ def main():
 
     candidates = []
     excluded_count = 0
+    policy_limited_count = 0
     archived_count = 0
     known_count = 0
     low_signal_count = 0
@@ -301,12 +302,12 @@ def main():
         if policy_limited:
             # Keep discovery metadata visible for user navigation, but never expose
             # subscription endpoints or treat the repository as verified/recommended.
-            excluded_count += 1
-        if repo_key in LOW_SIGNAL_EXCLUSIONS:
+            policy_limited_count += 1
+        if not policy_limited and repo_key in LOW_SIGNAL_EXCLUSIONS:
             low_signal_count += 1
             continue
         repo_identity = " ".join([repo.get("name") or "", repo.get("description") or "", " ".join(repo.get("topics") or [])]).lower()
-        if "gkd" not in repo_identity:
+        if "gkd" not in repo_identity and not policy_limited:
             low_signal_count += 1
             continue
 
@@ -363,6 +364,7 @@ def main():
         "excluded_archived": archived_count,
         "excluded_low_signal": low_signal_count,
         "excluded_by_policy": excluded_count,
+        "included_policy_limited": policy_limited_count,
         "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。传播限制或来源授权边界不清的项目会保留仓库线索供用户自行查看，但不提供订阅直链、不自动写入 data/sources.json，也不代表获得作者授权。",
         "candidates": candidates,
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
