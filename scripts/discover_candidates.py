@@ -29,6 +29,22 @@ POLICY_EXCLUSIONS = {
     "dear-ded/gkd-subscription",
 }
 
+# Known repositories that still carry the upstream subscription-template README
+# and have not published a clear, author-maintained import entry.
+TEMPLATE_FORKS = {
+    "breathe0503/gkd_subscription",
+    "wongchao-ig/subscription",
+    "panglw/gkd",
+    "devlmeikrai/gkd-subscription",
+    "qing-xiao/subscription-template",
+    "acgzoom/subscription-template",
+    "0123z/gkd-subscription",
+    "ywt1539/gkd-subscription",
+}
+MANUAL_REVIEW_NOTES = {
+    "kkyoung2025/kkyoung": "仓库仍使用 GKD 官方模板 README，未找到作者明确给出的订阅导入说明或许可证；虽有自定义构建产物，仍需作者说明后再考虑收录。",
+}
+
 
 def main():
     known = set()
@@ -65,7 +81,10 @@ def main():
         has_gkd_context = "gkd" in name_and_description or "gkd" in topics or "gkd-rules" in topics
         has_subscription_signal = any(term in name_and_description for term in ("订阅", "规则", "subscription", "rule"))
         tool_terms = ("工具", "tool", "template", "模板", "editor", "辅助", "lab")
-        if has_gkd_context and has_subscription_signal and any(term in name_and_description for term in ("订阅", "规则", "subscription", "rule")):
+        if full_name in TEMPLATE_FORKS:
+            relevance = "tool_or_template"
+            relevance_note = "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。"
+        elif has_gkd_context and has_subscription_signal and any(term in name_and_description for term in ("订阅", "规则", "subscription", "rule")):
             relevance = "likely_subscription"
             relevance_note = "仓库名称或描述明确涉及 GKD 与订阅/规则；仍需人工核验 README、文件和授权。"
         elif has_gkd_context and any(term in haystack for term in tool_terms):
@@ -77,6 +96,8 @@ def main():
         review_note = "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
         if full_name == "lancy69/gkd-subscription":
             review_note += " 该仓库公开订阅文件 id=0，可能与 GKD 内置默认订阅冲突；待确认前不建议导入。"
+        if full_name in MANUAL_REVIEW_NOTES:
+            review_note += " " + MANUAL_REVIEW_NOTES[full_name]
         candidates.append({
             "full_name": repo.get("full_name"),
             "repository": url,
