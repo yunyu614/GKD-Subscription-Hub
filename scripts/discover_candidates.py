@@ -17,11 +17,16 @@ API = "https://api.github.com/search/repositories?q=topic:gkd-subscription&sort=
 # Repositories with explicit no-redistribution/no-public-display terms, or
 # aggregations known to contain rules from restricted upstreams. Keep these
 # out of the public candidate index; do not expose their links here.
+# This is a conservative metadata filter, not a legal determination.
 POLICY_EXCLUSIONS = {
     "mrlctate/gkd-mrlc",
     "xiake910/gdk-rules",
     "nisconder/nisconder-gkd-subscription",
     "dlzbm/gkd-merged-subscription",
+    "aoguai/subscription",
+    "aliuscode/gkd-subscription",
+    "cjy0812/ling033_gkd_rules",
+    "dear-ded/gkd-subscription",
 }
 
 
