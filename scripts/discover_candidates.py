@@ -29,12 +29,24 @@ POLICY_EXCLUSIONS = {
     "nisconder/nisconder-gkd-subscription", "dlzbm/gkd-merged-subscription",
     "aoguai/subscription", "aliuscode/gkd-subscription",
     "cjy0812/ling033_gkd_rules", "dear-ded/gkd-subscription",
+    "changeyao2/gkd-subscription", "ltt2077/gkd-merged",
+    "nikulausrui/gkd_subscription", "yuangr/gkd-subscription",
+    "hkx521/gkd-custom-subscription", "endlesswxk/gkd-ad-clean",
+    "ll8194/gkd-rules", "reev3sx/gkd-personal-subscription",
+    "sun-7706/gkd-merged-subscription", "gekkxxlloxo/gkd-subscription-aggregator",
+    "san333-san/gkd-mirror", "angussleeping/gkd-subscription-watch",
+    "hopol/gkd-sub-mirror", "a39908646/gkd-subscription",
+    "zkj124578963/gkd_subscription_zkj",
 }
 TEMPLATE_FORKS = {
     "breathe0503/gkd_subscription", "wongchao-ig/subscription",
     "panglw/gkd", "devlmeikrai/gkd-subscription",
     "qing-xiao/subscription-template", "acgzoom/subscription-template",
     "0123z/gkd-subscription", "ywt1539/gkd-subscription",
+}
+TOOL_PROJECTS = {
+    "topaltman/gkd-subscription", "lhj3432/ggkd", "10268697/gkd-xap",
+    "zhaodebing/shunqi", "zhaodebing/lingxi-jump", "jjjj31/gkd-rule-studio",
 }
 MANUAL_REVIEW_NOTES = {
     "kkyoung2025/kkyoung": "仓库仍使用 GKD 官方模板 README，未找到作者明确给出的订阅导入说明或许可证；虽有自定义构建产物，仍需作者说明后再考虑收录。",
@@ -61,6 +73,9 @@ def classify(repo):
     if full_name in TEMPLATE_FORKS:
         relevance = "tool_or_template"
         note = "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。"
+    elif full_name in TOOL_PROJECTS:
+        relevance = "tool_or_template"
+        note = "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。"
     elif has_gkd and has_subscription:
         relevance = "likely_subscription"
         note = "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。"
