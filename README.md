@@ -66,7 +66,7 @@
 
 ## 自动发现候选
 
-GitHub Actions 每周从 `gkd-subscription` Topic 搜索新的公开仓库，并生成 [status/candidates.json](status/candidates.json) 候选清单；可在[候选审核页](https://yunyu614.github.io/GKD-Subscription-Hub/candidates.html)浏览。候选仅供人工审核，需检查 README、订阅地址、许可证和作者传播限制；脚本不会自动将候选写入正式目录，也不会抓取或托管规则文件。
+GitHub Actions 每周运行多组 GitHub 仓库搜索，覆盖 `topic:gkd-subscription`、`topic:gkd-rules`、`topic:gkd`，以及 GKD 订阅 / 规则相关的中英文 README 关键词；另有少量人工补充种子，用于弥补搜索排序遗漏。结果按仓库去重，并在每条候选中保留 `discovery_sources`，可追溯命中的搜索条件或人工线索。自动流程会排除已收录、归档、低相关及已知存在传播限制的仓库，并标记疑似模板、工具或待核验项目。候选数据写入 [status/candidates.json](status/candidates.json)，可在[候选审核页](https://yunyu614.github.io/GKD-Subscription-Hub/candidates.html)检索查看。自动相关度只用于分流，不代表订阅有效、规则安全或获得转载授权；候选仍需人工核对 README、真实订阅入口、订阅 ID、许可证、作者声明和上游来源。脚本只检索仓库元数据，不下载或解析规则文件，不自动将候选写入正式目录。
 
 ## 自动检查
 
