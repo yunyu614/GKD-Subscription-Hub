@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-09T07:15:45.460695+00:00",
+  "discovered_at": "2026-12-09T07:16:37.344989+00:00",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
@@ -20,7 +20,7 @@
   "excluded_archived": 0,
   "excluded_low_signal": 65,
   "excluded_by_policy": 20,
-  "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。明确禁止公开展示/传播或含受限上游来源的项目会被过滤，不会自动写入 data/sources.json。",
+  "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。明确禁止传播、仅供个人自用且上游授权边界不清，或含受限上游来源的项目会被过滤，不会自动写入 data/sources.json。",
   "candidates": [
     {
       "full_name": "xiaobaiba999/Skip-Ad",
