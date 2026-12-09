@@ -22,6 +22,7 @@ SEARCH_QUERIES = [
     "topic:gkd-rules",
     "GKD subscription in:readme",
     "GKD 订阅 in:readme",
+    "GKD coupon",
 ]
 
 POLICY_EXCLUSIONS = {
@@ -50,7 +51,7 @@ TEMPLATE_FORKS = {
     "664873568/gkd-subscription", "fugui0903/gkd-subscription",
     "ccav14/gkd_subscription", "gaofeng/gkd_subscription",
     "kunfu-578/gkd-subscription", "minipuffer/gkd_subscription",
-    "xedmondy/gkd", "ningsixuan/my-gkd-sub", "625045508/gkd-",
+    "xedmondy/gkd",
     "qing-xiao/subscription-template", "acgzoom/subscription-template",
     "0123z/gkd-subscription", "ywt1539/gkd-subscription",
 }
@@ -77,6 +78,7 @@ MANUAL_REVIEW_NOTES = {
     "tgmzo/gkd-one-link": "README 提供可导入的合并订阅及 ID 199427417，并声明 Lin-arm 部分依据作者授权；但授权记录是仓库维护者转述的会话声明，并非 Lin-arm 上游发布的标准许可证。需核实授权真实性、范围和是否允许公开聚合分发，确认前不进入正式目录。",
     "hastur0451/gkdself": "README 提供 Raw 与 jsDelivr 订阅入口，项目定位为小米 / HyperOS 自用规则；未见明确许可证、公开再分发声明或订阅 ID。保留待核验，不推定作者允许第三方目录收录。",
     "assassin002/gkd-sub": "README 明确为多上游合并并提供 CDN 产物；构建脚本拉取 Lin-arm(id667)、甘霖和梦念逍遥，但未见 Lin-arm 授权依据或独立许可证声明；已从候选清单过滤，待补齐授权证据再评估。",
+    "marsgao/gkandroidlabgkcoupon": "作者 README 提供远程订阅 URL，明示订阅 ID 82640113，LICENSE 为 CC BY-NC-SA 4.0。该项目是拼多多领券/签到专项规则，不是通用广告订阅；包含自动点击流程，作者要求脚本任务模式先关闭重叠 GKD 规则，并明确不自动下单或付款。仅作为专项候选，导入前需理解自动化行为与规则重叠风险。",
     "2186748980/gkd-merged": "README 与 docs/sources.md 明确聚合 Lin-arm、甘霖、AIsouler、Adpro 等上游；未见 Lin-arm 公开再分发授权依据。已过滤，不将聚合产物作为可推荐订阅源。",
     "mmvsboy/gkd-merged": "README 明确聚合 Lin-arm、梦念逍遥、甘霖、奥怪等来源；未见 Lin-arm 公开再分发授权依据。已过滤，不将聚合产物作为可推荐订阅源。",
     "xiaobaiba999/skip-ad": "这是 GKD 内核融合的 Android 广告跳过应用，README 说明内置社区 id667 订阅；不是独立订阅源，不纳入订阅候选。",
