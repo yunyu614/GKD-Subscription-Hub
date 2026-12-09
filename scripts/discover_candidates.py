@@ -76,7 +76,6 @@ MANUAL_REVIEW_NOTES = {
     "hancard/sportscampus-gkd-rules": "README 提供公开 Raw 订阅地址并声明 MIT，但项目仅覆盖运动世界校园单一应用；README 未展示订阅 ID。作为专项候选保留，正式收录前仍需核实订阅元数据 ID 与当前维护状态。",
     "tgmzo/gkd-one-link": "README 提供可导入的合并订阅及 ID 199427417，并声明 Lin-arm 部分依据作者授权；但授权记录是仓库维护者转述的会话声明，并非 Lin-arm 上游发布的标准许可证。需核实授权真实性、范围和是否允许公开聚合分发，确认前不进入正式目录。",
     "hastur0451/gkdself": "README 提供 Raw 与 jsDelivr 订阅入口，项目定位为小米 / HyperOS 自用规则；未见明确许可证、公开再分发声明或订阅 ID。保留待核验，不推定作者允许第三方目录收录。",
-    "briamafo/gkd-merge": "项目是多源订阅合并工具，配置中包含 Lin-arm 上游，但未见针对该来源的公开授权记录；已从候选清单过滤，避免将合并工具及授权边界不清的聚合产物当作独立订阅推荐。",
     "assassin002/gkd-sub": "README 明确为多上游合并并提供 CDN 产物；构建脚本拉取 Lin-arm(id667)、甘霖和梦念逍遥，但未见 Lin-arm 授权依据或独立许可证声明；已从候选清单过滤，待补齐授权证据再评估。",
     "2186748980/gkd-merged": "README 与 docs/sources.md 明确聚合 Lin-arm、甘霖、AIsouler、Adpro 等上游；未见 Lin-arm 公开再分发授权依据。已过滤，不将聚合产物作为可推荐订阅源。",
     "mmvsboy/gkd-merged": "README 明确聚合 Lin-arm、梦念逍遥、甘霖、奥怪等来源；未见 Lin-arm 公开再分发授权依据。已过滤，不将聚合产物作为可推荐订阅源。",
