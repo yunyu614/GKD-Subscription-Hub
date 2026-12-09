@@ -48,7 +48,11 @@
           "evidence_url": "https://github.com/ganlinte/GKD-subscription#readme"
         }
       ]
-    }
+    },
+    "verification_status": "verified",
+    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。",
+    "recommendation_status": "recommended",
+    "recommendation_note": "当前目录中的优先参考项：作者公开说明和导入入口清晰，仓库提供 MIT 许可证，默认仅启用开屏广告类规则；推荐仅基于公开信息透明度与使用说明，不构成规则安全保证。"
   },
   {
     "id": "mengnianxiaoyao",
@@ -97,7 +101,9 @@
           "evidence_url": "https://github.com/MengNianxiaoyao/gkd-subscription#readme"
         }
       ]
-    }
+    },
+    "verification_status": "verified",
+    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。"
   },
   {
     "id": "adpro-ths-list",
@@ -326,7 +332,9 @@
           "evidence_url": "https://github.com/LenorEric/GK-Lemon-D#readme"
         }
       ]
-    }
+    },
+    "verification_status": "verified",
+    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。"
   },
   {
     "id": "ckylin-extras",
@@ -359,7 +367,9 @@
       ],
       "evidence_note": "作者 README 提供订阅入口；本目录将其归类为补充规则。"
     },
-    "author_statement_url": "https://github.com/CKylinMC/gkd-rule-extras#readme"
+    "author_statement_url": "https://github.com/CKylinMC/gkd-rule-extras#readme",
+    "verification_status": "verified",
+    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。"
   },
   {
     "id": "yandongxu",
@@ -422,7 +432,9 @@
       ],
       "evidence_note": "现有核验记录提示规则默认启用范围较广；与 Lin-arm/GKD_subscription 是不同项目。"
     },
-    "author_statement_url": "https://github.com/Lin-arm/gkd-Rules#readme"
+    "author_statement_url": "https://github.com/Lin-arm/gkd-Rules#readme",
+    "verification_status": "verified",
+    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。"
   },
   {
     "id": "volcano",
@@ -455,7 +467,9 @@
       ],
       "evidence_note": "作者 README 提供订阅入口；其它维护信息以持续检测为准。"
     },
-    "author_statement_url": "https://github.com/VolcanoSAhrimp/gkd-rule#readme"
+    "author_statement_url": "https://github.com/VolcanoSAhrimp/gkd-rule#readme",
+    "verification_status": "verified",
+    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。"
   },
   {
     "id": "ym-wei",
@@ -484,7 +498,9 @@
       ],
       "evidence_note": "README 提供 Raw 订阅地址，但仓库未声明许可证。未声明许可证不等于违法，仅表示授权范围不明确。"
     },
-    "author_statement_url": "https://github.com/Ym-wei/GKD#readme"
+    "author_statement_url": "https://github.com/Ym-wei/GKD#readme",
+    "verification_status": "verified",
+    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。"
   },
   {
     "id": "oklazeno",
@@ -667,7 +683,9 @@
     },
     "author_statement_url": "https://github.com/xiaobaiba999/skip-ad-subscription#readme",
     "license_url": "https://github.com/xiaobaiba999/skip-ad-subscription#license",
-    "license_link_label": "README 中的 MIT 声明"
+    "license_link_label": "README 中的 MIT 声明",
+    "verification_status": "verified",
+    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。"
   },
   {
     "id": "search-history-cleaner",
@@ -704,7 +722,9 @@
       ],
       "evidence_note": "现有核验记录指出夸克网盘规则使用实验性坐标点击且默认关闭；未发现明确许可证。坐标操作可能因界面变化误触。"
     },
-    "author_statement_url": "https://github.com/37-7/GKD-FuckSearchHistory#readme"
+    "author_statement_url": "https://github.com/37-7/GKD-FuckSearchHistory#readme",
+    "verification_status": "verified",
+    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。"
   },
   {
     "id": "marsgao-coupon",
@@ -762,6 +782,8 @@
           "evidence_url": "https://github.com/MarsGao/GkAndroidLabGKDCoupon#readme"
         }
       ]
-    }
+    },
+    "verification_status": "verified",
+    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。"
   }
 ]
