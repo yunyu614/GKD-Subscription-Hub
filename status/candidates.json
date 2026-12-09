@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-09T05:15:13.858803+00:00",
+  "discovered_at": "2026-12-09T05:43:49.848442+00:00",
   "source": "https://api.github.com/search/repositories?q=topic:gkd-subscription&sort=updated&order=desc&per_page=100",
   "total_candidates": 24,
   "excluded_by_policy": 4,
@@ -11,7 +11,7 @@
       "description": "安卓开屏广告秒跳引擎（无障碍代点「跳过」）· v7.15.14 后台丢功能根治：死透快档闹钟+keepOn 解耦+营销 vid 证据（挂后台长时间不再丢功能/断日志）· JVM 4540 断言 + 服务级 54 项全绿 · APK 870KB 零明文凭据 · 更新链 SHA-256 校验（使用前请阅 README 免责声明）",
       "stars": 24,
       "forks": 3,
-      "pushed_at": "2026-12-09T05:08:59Z",
+      "pushed_at": "2026-12-09T05:23:22Z",
       "updated_at": "2026-12-09T03:59:44Z",
       "language": "Kotlin",
       "topics": [
@@ -125,8 +125,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称或描述明确涉及 GKD 与订阅/规则；仍需人工核验 README、文件和授权。",
+      "relevance": "tool_or_template",
+      "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -182,8 +182,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称或描述明确涉及 GKD 与订阅/规则；仍需人工核验 README、文件和授权。",
+      "relevance": "tool_or_template",
+      "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -200,8 +200,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称或描述明确涉及 GKD 与订阅/规则；仍需人工核验 README、文件和授权。",
+      "relevance": "tool_or_template",
+      "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -218,8 +218,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic。",
+      "relevance": "tool_or_template",
+      "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -238,7 +238,7 @@
       "review_status": "needs_review",
       "relevance": "unclear",
       "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic。",
-      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
+      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。 仓库仍使用 GKD 官方模板 README，未找到作者明确给出的订阅导入说明或许可证；虽有自定义构建产物，仍需作者说明后再考虑收录。"
     },
     {
       "full_name": "Liangism/gkd",
@@ -290,8 +290,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称或描述明确涉及 GKD 与订阅/规则；仍需人工核验 README、文件和授权。",
+      "relevance": "tool_or_template",
+      "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -308,8 +308,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称或描述明确涉及 GKD 与订阅/规则；仍需人工核验 README、文件和授权。",
+      "relevance": "tool_or_template",
+      "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -326,8 +326,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称或描述明确涉及 GKD 与订阅/规则；仍需人工核验 README、文件和授权。",
+      "relevance": "tool_or_template",
+      "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
@@ -398,8 +398,8 @@
       ],
       "default_branch": "main",
       "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称或描述明确涉及 GKD 与订阅/规则；仍需人工核验 README、文件和授权。",
+      "relevance": "tool_or_template",
+      "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
