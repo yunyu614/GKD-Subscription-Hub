@@ -46,6 +46,7 @@ POLICY_EXCLUSIONS = {
     "hopol/gkd-sub-mirror", "a39908646/gkd-subscription",
     "zkj124578963/gkd_subscription_zkj",
     "shichunlai/gkd-rules", "yandongxu0821/gkd_subscription_rules",
+    "shichunlai/gkd-rules", "yandongxu0821/gkd_subscription_rules",
     # Aggregators that ingest sources with explicit redistribution restrictions
     # or whose source set includes restricted upstream rules without clear permission.
     "2186748980/gkd-merged", "mmvsboy/gkd-merged",
@@ -73,6 +74,9 @@ TOOL_PROJECTS = {
     "wapython/gkd_rule_private", "farley-chen/gkd-rule-companion",
     "cjy0812/gkd-subscription-hub", "xiaobaiba999/skip-ad",
     "hopol/gkd-mirror", "finchcode-sudo/gkd",
+    "84593320z/gkd-xa", "bingguang1/gkd-tetiao",
+    "kunkai2002/splash-clean", "yzxr123/qunideguanggao",
+    "ricklisfdsdf/phone-ad-cleanup",
 }
 MANUAL_RELEVANCE = {
     "clear3939/gkd_subscription_for_quzhi_campus_wechat_mini_program": "unclear",
