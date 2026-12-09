@@ -42,7 +42,17 @@ jobs:
           git commit -m "chore: refresh GKD discovery candidates"
           for attempt in 1 2 3 4 5; do
             git fetch origin main
-            git rebase origin/main || { git rebase --abort; exit 1; }
+            if ! git rebase origin/main; then
+              if git status --porcelain | grep -q "status/candidates.json"; then
+                echo "Candidate index changed on main; keep this run's freshly generated index."
+                git checkout --theirs status/candidates.json
+                git add status/candidates.json
+                GIT_EDITOR=true git rebase --continue
+              else
+                git rebase --abort
+                exit 1
+              fi
+            fi
             if git push; then
               exit 0
             fi
