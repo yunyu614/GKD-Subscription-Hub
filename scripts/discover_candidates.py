@@ -90,7 +90,7 @@ MANUAL_REPOSITORY_SEEDS = {
     "ghosttsm/gkd-rules", "winter-icecoke/gkd-subscription",
     "wjz983/gkd-subscription", "yuukias/gkd_rules",
     "acg-q/gkd-rules", "fengxuewu-gif/gkd-rules",
-    "oklazeno/gkd-subscription", "adproqwq/MikuMagicWand", "cuppur/bypass-ads",
+    "adproqwq/MikuMagicWand", "cuppur/bypass-ads",
 }
 MANUAL_RELEVANCE = {
     "clear3939/gkd_subscription_for_quzhi_campus_wechat_mini_program": "unclear",
