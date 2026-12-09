@@ -1,7 +1,7 @@
 {
   "discovered_at": "2026-12-08T05:25:05.595491+00:00",
   "source": "https://api.github.com/search/repositories?q=topic:gkd-subscription&sort=updated&order=desc&per_page=100",
-  "total_candidates": 25,
+  "total_candidates": 24,
   "excluded_by_policy": 4,
   "note": "候选清单不代表已审核或推荐；明确禁止公开展示/传播或含受限上游来源的项目会被过滤，不会自动写入 data/sources.json。",
   "candidates": [
@@ -148,35 +148,6 @@
       "review_status": "needs_review",
       "relevance": "unclear",
       "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic。",
-      "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
-    },
-    {
-      "full_name": "MarsGao/GkAndroidLabGKDCoupon",
-      "repository": "https://github.com/MarsGao/GkAndroidLabGKDCoupon",
-      "description": "GKD订阅 / GKD规则 / GKD第三方订阅。MarsGao薅羊毛领券：拼多多领券、百亿补贴打卡、无门槛券、自动签到。非广告拦截。导入 dist/gkd.json5。GKD App无官方规则市场。",
-      "stars": 11,
-      "forks": 0,
-      "pushed_at": "2026-10-16T15:34:09Z",
-      "updated_at": "2026-12-07T03:37:22Z",
-      "language": "Python",
-      "topics": [
-        "accessibility",
-        "android",
-        "android-automation",
-        "auto-click",
-        "coupon",
-        "gkd",
-        "gkd-kit",
-        "gkd-rules",
-        "gkd-subscription",
-        "json5",
-        "pdd",
-        "pinduoduo"
-      ],
-      "default_branch": "main",
-      "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称或描述明确涉及 GKD 与订阅/规则；仍需人工核验 README、文件和授权。",
       "review_note": "仅为 GitHub topic 搜索候选；需人工核对 README、订阅地址、许可证和传播限制。"
     },
     {
