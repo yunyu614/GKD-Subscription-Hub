@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-09T07:55:36.107362+00:00",
+  "discovered_at": "2026-12-09T07:56:16.986769+00:00",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
@@ -24,11 +24,11 @@
     "GKD 订阅 in:readme pushed:>=2026-01-01"
   ],
   "search_errors": [],
-  "total_candidates": 70,
+  "total_candidates": 66,
   "unique_repositories_found": 225,
   "excluded_known": 17,
   "excluded_archived": 1,
-  "excluded_low_signal": 108,
+  "excluded_low_signal": 112,
   "excluded_by_policy": 29,
   "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。明确禁止传播、仅供个人自用且上游授权边界不清，或含受限上游来源的项目会被过滤，不会自动写入 data/sources.json。",
   "candidates": [
@@ -1082,43 +1082,6 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是集成 GKD 规则与 OCR 的 Android 广告跳过应用，不是独立订阅源。"
     },
     {
-      "full_name": "chrisliu298/awesome-on-policy-distillation",
-      "repository": "https://github.com/chrisliu298/awesome-on-policy-distillation",
-      "description": "A curated collection of papers, technical reports, frameworks, and tools for on-policy distillation (OPD) of large language models",
-      "stars": 932,
-      "forks": 44,
-      "pushed_at": "2026-10-06T07:59:16Z",
-      "updated_at": "2026-12-08T11:21:13Z",
-      "language": null,
-      "topics": [
-        "awesome",
-        "awesome-list",
-        "distillation",
-        "gkd",
-        "knowledge-distillation",
-        "llm",
-        "llm-distillation",
-        "llm-training",
-        "minillm",
-        "on-policy-distillation",
-        "opd",
-        "post-training",
-        "reinforcement-learning",
-        "rl",
-        "rlhf",
-        "self-distillation",
-        "speculative-decoding"
-      ],
-      "default_branch": "main",
-      "discovery_sources": [
-        "topic:gkd"
-      ],
-      "review_status": "needs_review",
-      "relevance": "tool_or_template",
-      "relevance_note": "更像 GKD 工具、模板或辅助项目，不应直接当作可导入订阅。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
       "full_name": "yzxr123/QuNiDeGuangGao",
       "repository": "https://github.com/yzxr123/QuNiDeGuangGao",
       "description": "面向 Android 11+ 的本地广告识别与自动跳过工具，基于 AccessibilityService、LTT/GKD 规则与 Tesseract OCR，无联网权限。",
@@ -1394,64 +1357,6 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     },
     {
-      "full_name": "Ninoh-FOX/PIXEL2-ROGUE-OS",
-      "repository": "https://github.com/Ninoh-FOX/PIXEL2-ROGUE-OS",
-      "description": "CFW ROGUE EDITION FOR GKD PIXEL 2",
-      "stars": 53,
-      "forks": 1,
-      "pushed_at": "2025-08-21T08:44:26Z",
-      "updated_at": "2026-09-30T05:40:48Z",
-      "language": "Python",
-      "topics": [
-        "emuelec",
-        "gkd",
-        "gme",
-        "gmu",
-        "gsf",
-        "pixel",
-        "pixel2",
-        "plumos",
-        "pyxel",
-        "rocknix",
-        "rogue"
-      ],
-      "default_branch": "main",
-      "discovery_sources": [
-        "topic:gkd"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "Ninoh-FOX/gme",
-      "repository": "https://github.com/Ninoh-FOX/gme",
-      "description": "game music emulator sdl 1.2/2.0 for arm devices",
-      "stars": 1,
-      "forks": 0,
-      "pushed_at": "2025-08-14T22:15:17Z",
-      "updated_at": "2026-07-17T15:50:56Z",
-      "language": "C++",
-      "topics": [
-        "gkd",
-        "gkd-pixel2",
-        "gme",
-        "miyoo-mini",
-        "miyoo-mini-plus",
-        "retrogaming",
-        "sdl"
-      ],
-      "default_branch": "main",
-      "discovery_sources": [
-        "topic:gkd"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
       "full_name": "DevlMeIKraI/gkd-subscription",
       "repository": "https://github.com/DevlMeIKraI/gkd-subscription",
       "description": "",
@@ -1616,36 +1521,6 @@
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
-    },
-    {
-      "full_name": "mahsa91/GKD-MICCAI2021",
-      "repository": "https://github.com/mahsa91/GKD-MICCAI2021",
-      "description": "Implementation code of GKD: Semi-supervised Graph Knowledge Distillation for Graph-Independent Inference accepted by Medical Image Computing and Computer Assisted Interventions (MICCAI 2021)",
-      "stars": 6,
-      "forks": 0,
-      "pushed_at": "2022-06-20T18:27:32Z",
-      "updated_at": "2026-07-17T15:55:04Z",
-      "language": "Python",
-      "topics": [
-        "aggregation-function",
-        "deep-learning",
-        "distillation",
-        "gcn",
-        "gkd",
-        "graph-neural-networks",
-        "inductive-biases",
-        "inductive-learning",
-        "pytorch",
-        "semi-supervised-learning"
-      ],
-      "default_branch": "main",
-      "discovery_sources": [
-        "topic:gkd"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
     }
   ]
 }
