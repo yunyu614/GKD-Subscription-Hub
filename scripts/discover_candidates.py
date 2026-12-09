@@ -44,7 +44,8 @@ POLICY_EXCLUSIONS = {
     "yxgooo/sample-app",
     "san333-san/gkd-mirror", "angussleeping/gkd-subscription-watch",
     "hopol/gkd-sub-mirror", "a39908646/gkd-subscription",
-    "zkj124578963/gkd_subscription_zkj",
+    "zkj124578963/gkd_subscription_zkj", "shichunlai/gkd-rules",
+    "yandongxu0821/gkd_subscription_rules",
     "shichunlai/gkd-rules", "yandongxu0821/gkd_subscription_rules",
     "shichunlai/gkd-rules", "yandongxu0821/gkd_subscription_rules",
     # Aggregators that ingest sources with explicit redistribution restrictions
@@ -102,6 +103,7 @@ MANUAL_RELEVANCE = {
     "yuukias/gkd_rules": "unclear",
     "acg-q/gkd-rules": "unclear",
     "fengxuewu-gif/gkd-rules": "unclear",
+    "175cc/my-gkd-rules": "unclear",
 }
 MANUAL_REVIEW_STATUS = {
     "hancard/sportscampus-gkd-rules": "pending_metadata",
@@ -121,6 +123,12 @@ MANUAL_REVIEW_STATUS = {
     "yuukias/gkd_rules": "pending_license_id",
     "acg-q/gkd-rules": "pending_license_id",
     "fengxuewu-gif/gkd-rules": "pending_license_id",
+    "175cc/my-gkd-rules": "no_remote_entry",
+    "84593320z/gkd-xa": "not_subscription",
+    "bingguang1/gkd-tetiao": "not_subscription",
+    "kunkai2002/splash-clean": "not_subscription",
+    "yzxr123/qunideguanggao": "not_subscription",
+    "ricklisfdsdf/phone-ad-cleanup": "not_subscription",
 }
 MANUAL_REVIEW_NOTES = {
     "kkyoung2025/kkyoung": "仓库仍使用 GKD 官方模板 README，未找到作者明确给出的订阅导入说明或许可证；虽有自定义构建产物，仍需作者说明后再考虑收录。",
@@ -161,6 +169,12 @@ MANUAL_REVIEW_NOTES = {
     "yuukias/gkd_rules": "README 提供 JD / 美团专项订阅 JSON 入口，但未见明确许可证或订阅 ID；需确认订阅元数据、维护状态和公开收录边界。",
     "acg-q/gkd-rules": "README 提供 Raw 订阅入口，但仓库最后推送时间较早，且未见明确许可证或订阅 ID；暂列低优先级待核验。",
     "fengxuewu-gif/gkd-rules": "README 提供个人自动打卡订阅 Raw 地址，但未见明确许可证或订阅 ID；专项自动化规则需进一步核实作者授权与维护状态。",
+    "175cc/my-gkd-rules": "README 将项目定位为 id667 的个人补充订阅，但没有提供 GKD 可直接导入的远程 URL，也未见许可证；暂不提供导入入口。",
+    "84593320z/gkd-xa": "这是 GKD-XA Android 客户端分支，不是独立订阅源；README 说明可兼容社区订阅。",
+    "bingguang1/gkd-tetiao": "这是 GKD 的非官方 Android 客户端分支，内置规则和防护功能，不是独立远程订阅源。",
+    "kunkai2002/splash-clean": "这是集成 GKD 规则与 OCR 的 Android 广告跳过应用，不是独立订阅源。",
+    "yzxr123/qunideguanggao": "这是本地广告识别与自动跳过 Android 应用，使用打包的第三方规则子集，不是独立订阅源。",
+    "ricklisfdsdf/phone-ad-cleanup": "这是通过 ADB 清理 Android 广告的 Claude Code 插件，可配置 GKD 订阅，但不是独立订阅源。",
 }
 
 
