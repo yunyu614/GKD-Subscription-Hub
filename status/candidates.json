@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-09T07:39:25.350936+00:00",
+  "discovered_at": "2026-12-09T07:39:45.684713+00:00",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
@@ -21,11 +21,11 @@
       "error": "HTTP Error 404: Not Found"
     }
   ],
-  "total_candidates": 51,
+  "total_candidates": 50,
   "unique_repositories_found": 161,
   "excluded_known": 16,
   "excluded_archived": 0,
-  "excluded_low_signal": 65,
+  "excluded_low_signal": 66,
   "excluded_by_policy": 29,
   "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。明确禁止传播、仅供个人自用且上游授权边界不清，或含受限上游来源的项目会被过滤，不会自动写入 data/sources.json。",
   "candidates": [
@@ -1101,27 +1101,6 @@
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
-    },
-    {
-      "full_name": "fatherest/joker",
-      "repository": "https://github.com/fatherest/joker",
-      "description": "",
-      "stars": 3,
-      "forks": 0,
-      "pushed_at": "2022-12-28T07:01:00Z",
-      "updated_at": "2026-09-21T15:33:03Z",
-      "language": null,
-      "topics": [
-        "gkd-subscription"
-      ],
-      "default_branch": "master",
-      "discovery_sources": [
-        "topic:gkd-subscription"
-      ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 默认分支未找到 README，无法确认项目用途、订阅入口或授权；暂不视为可导入来源。"
     }
   ]
 }
