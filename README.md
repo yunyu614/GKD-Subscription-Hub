@@ -34,6 +34,7 @@
 | [Adpro-Team/GKD_subscription](https://github.com/Adpro-Team/GKD_subscription) | 历史订阅 | 停止维护 | 第三方汇总页标注停止维护 |
 | [lisrain/GKD_subscription](https://github.com/lisrain/GKD_subscription) | 个人补充订阅 | 已核验入口 | 作者公开 GitHub Raw 与 Fastly jsDelivr 地址；无固定更新周期，仓库未见明确许可证 |
 | [xiaobaiba999/skip-ad-subscription](https://github.com/xiaobaiba999/skip-ad-subscription) | 专项订阅 | 已核验入口 | Skip-Ad 官方 GKD 兼容订阅；MIT；注意与其他开屏规则重复 |
+| [MarsGao/GkAndroidLabGKDCoupon](https://github.com/MarsGao/GkAndroidLabGKDCoupon) | 专项功能订阅 | 已核验入口 | 拼多多领券签到自动化；CC BY-NC-SA 4.0；多项规则默认开启，注意规则互斥和误触 |
 | [LenorEric/GK-Lemon-D](https://github.com/LenorEric/GK-Lemon-D) | 个人订阅 | 待核验 | 地址与维护状态待复核 |
 | [yandongxu0821/gkd_subscription_rules](https://github.com/yandongxu0821/gkd_subscription_rules) | 补充规则 | 待核验 | 暂无已核验的导入地址 |
 | [Ym-wei/GKD](https://github.com/Ym-wei/GKD) | 个人订阅 | 已核验入口 | README 给出 GitHub Raw 地址；仓库未声明许可证 |
@@ -50,6 +51,8 @@
 3. 打开 GKD，进入「订阅」页面，点击右下角「+」并粘贴地址。
 4. 导入后先检查规则开关，再按需启用；留意误触、规则冲突和耗电情况。
 5. 出现问题时关闭对应规则，并向原作者反馈。
+
+特别提示：MarsGao 拼多多领券签到订阅不是广告拦截规则。其作者 README 明确要求在脚本任务模式下关闭本订阅中重叠的点击规则；不要与其他拼多多自动点击订阅盲目叠加。
 
 自动点击规则可能影响应用操作。请只导入自己信任的来源，并谨慎启用规则。不同订阅可能存在重复规则或相同订阅标识，避免盲目叠加。
 
