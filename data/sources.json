@@ -693,5 +693,63 @@
       "evidence_note": "现有核验记录指出夸克网盘规则使用实验性坐标点击且默认关闭；未发现明确许可证。坐标操作可能因界面变化误触。"
     },
     "author_statement_url": "https://github.com/37-7/GKD-FuckSearchHistory#readme"
+  },
+  {
+    "id": "marsgao-coupon",
+    "name": "MarsGao 拼多多领券签到",
+    "repository": "https://github.com/MarsGao/GkAndroidLabGKDCoupon",
+    "category": "专项功能订阅",
+    "kind": "independent",
+    "status": "listed",
+    "subscription_urls": [
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/MarsGao/GkAndroidLabGKDCoupon/main/dist/gkd.json5"
+      },
+      {
+        "label": "jsDelivr",
+        "url": "https://cdn.jsdelivr.net/gh/MarsGao/GkAndroidLabGKDCoupon@main/dist/gkd.json5"
+      }
+    ],
+    "notes": "拼多多领券、会员签到及弹窗处理专项自动化规则，不是广告拦截订阅。作者 README 显示 v7，多个点击规则默认开启；key8 与脚本任务模式存在互斥要求，使用前应阅读说明、检查开关，避免与其它拼多多自动点击规则叠加。",
+    "verified_from": "上游 README、LICENSE 与唯一发布源说明",
+    "verified_at": "2026-12-09",
+    "review": {
+      "license_status": "declared",
+      "license_label": "CC BY-NC-SA 4.0（非商业、署名、相同方式共享）",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_and_license",
+      "behavior_flags": [
+        "automated_coupon_claims",
+        "default_enabled_clicks",
+        "mode_conflict"
+      ],
+      "risk_flags": [
+        "拼多多领券/签到自动点击",
+        "多项规则默认开启",
+        "与作者脚本任务模式存在规则互斥要求",
+        "不是广告拦截订阅"
+      ],
+      "evidence_note": "作者 README 明确提供 GitHub Raw 与 jsDelivr 两条导入入口，标注唯一发布源为 dist/gkd.json5，并说明 CC BY-NC-SA 4.0。README 的规则矩阵显示 key1、key2、key3、key8 默认开启；脚本任务模式要求关闭本订阅重叠点击规则。此条目属于应用内自动化操作，导入前应仔细阅读规则矩阵和模式切换说明。"
+    },
+    "author_statement_url": "https://github.com/MarsGao/GkAndroidLabGKDCoupon#readme",
+    "license_url": "https://github.com/MarsGao/GkAndroidLabGKDCoupon/blob/main/LICENSE",
+    "license_link_label": "CC BY-NC-SA 4.0（上游 LICENSE 文件）",
+    "source_chain_review": {
+      "checked_at": "2026-12-09",
+      "status": "author_source_declared",
+      "summary": "作者 README 将 dist/gkd.json5 标为唯一发布源，并未披露合并其他第三方完整订阅。项目 README 同时包含独立脚本任务体系；本目录仅链接 GKD 订阅文件，不收录或分发其脚本代码。规则行为与脚本模式存在互斥条件，详情页明确提示。",
+      "sources": [
+        {
+          "name": "MarsGao 作者发布源",
+          "repository": "https://github.com/MarsGao/GkAndroidLabGKDCoupon",
+          "role": "作者自建拼多多领券签到专项规则；README 指定 dist/gkd.json5 为唯一发布源",
+          "license": "CC BY-NC-SA 4.0",
+          "author_notice": "README 说明规则用途、默认开关和脚本任务模式互斥要求",
+          "handling": "仅展示作者公开的 GKD 订阅入口；不转载规则文件或脚本，不将其归类为广告拦截订阅",
+          "evidence_url": "https://github.com/MarsGao/GkAndroidLabGKDCoupon#readme"
+        }
+      ]
+    }
   }
 ]
