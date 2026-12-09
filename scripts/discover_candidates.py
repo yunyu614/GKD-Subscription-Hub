@@ -74,7 +74,7 @@ def classify(repo):
 
 
 def main():
-    known = set()
+    known = {"https://github.com/yunyu614/gkd-subscription-hub"}
     for item in json.loads(SOURCES.read_text(encoding="utf-8")):
         known.add(item["repository"].rstrip("/").lower())
 
@@ -114,6 +114,7 @@ def main():
     excluded_count = 0
     archived_count = 0
     known_count = 0
+    low_signal_count = 0
     for full_name, repo in merged.items():
         url = (repo.get("html_url") or "").rstrip("/")
         if not url:
@@ -126,6 +127,10 @@ def main():
             continue
         if full_name in POLICY_EXCLUSIONS:
             excluded_count += 1
+            continue
+        repo_identity = " ".join([repo.get("name") or "", repo.get("description") or "", " ".join(repo.get("topics") or [])]).lower()
+        if "gkd" not in repo_identity:
+            low_signal_count += 1
             continue
 
         relevance, relevance_note = classify(repo)
@@ -165,6 +170,7 @@ def main():
         "unique_repositories_found": len(merged),
         "excluded_known": known_count,
         "excluded_archived": archived_count,
+        "excluded_low_signal": low_signal_count,
         "excluded_by_policy": excluded_count,
         "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。明确禁止公开展示/传播或含受限上游来源的项目会被过滤，不会自动写入 data/sources.json。",
         "candidates": candidates,
