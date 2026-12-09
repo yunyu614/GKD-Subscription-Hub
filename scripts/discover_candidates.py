@@ -97,8 +97,8 @@ MANUAL_RELEVANCE = {
     "briamafo/gkd-merge": "unclear",
     "assassin002/gkd-sub": "unclear",
     "marsgao/gkandroidlabgkdcoupon": "likely_subscription",
-    "daze0515/my-gkd-rules": "README 提供标准 GKD 订阅入口 subscription.json，根目录 LICENSE 为 MIT，并说明使用官方选择器解析器进行 CI 校验；README 未公开订阅元数据 ID。按本项目审查边界不下载或解析规则文件补查 ID，因此需作者在 README 或独立元数据中补充 ID 后再评估正式收录。",
-    "xchhhh22222/qingping-gkd-rules": "README 明示旧 GKD 订阅 ID 20261023、Raw / jsDelivr 入口，并说明旧规则来自 ganlinte/GKD-subscription 的 MIT 许可版本，仓库保留 THIRD_PARTY_LICENSE.txt；但 README 已明确当前主力转为李跳跳，GKD 规则仅作旧版备份且停止维护。降为待确认并标记为历史 GKD 备份，不作为活跃订阅候选。",
+    "daze0515/my-gkd-rules": "likely_subscription",
+    "xchhhh22222/qingping-gkd-rules": "unclear",
     "trrrrw/gkd_subscription": "unclear",
     "ghosttsm/gkd-rules": "unclear",
     "winter-icecoke/gkd-subscription": "unclear",
@@ -109,7 +109,7 @@ MANUAL_RELEVANCE = {
     "175cc/my-gkd-rules": "unclear",
 }
 MANUAL_REVIEW_STATUS = {
-    "hancard/sportscampus-gkd-rules": "README 提供公开 Raw 订阅地址，根目录 LICENSE 为 MIT；项目仅覆盖运动世界校园单一应用，README 未展示订阅 ID。README 另将 Lin-arm/GKD_subscription 作为主规则推荐来源，而该上游明确声明禁止在国内平台传播。当前未发现本项目规则直接复制该受限上游的证据，但其自身 MIT 许可不能授权传播上游订阅；正式收录前需补充 ID 证据，并确认本项目规则的独立来源与维护状态。",
+    "hancard/sportscampus-gkd-rules": "pending_metadata",
     "tgmzo/gkd-one-link": "pending_authorization",
     "youhunmo/gkd-wechat-hongbao": "no_remote_entry",
     "iluvboi/gkd_subscription": "pending_entry_authorization",
@@ -135,7 +135,7 @@ MANUAL_REVIEW_STATUS = {
 }
 MANUAL_REVIEW_NOTES = {
     "kkyoung2025/kkyoung": "仓库仍使用 GKD 官方模板 README，未找到作者明确给出的订阅导入说明或许可证；虽有自定义构建产物，仍需作者说明后再考虑收录。",
-    "hancard/sportscampus-gkd-rules": "README 提供公开 Raw 订阅地址并声明 MIT，但项目仅覆盖运动世界校园单一应用；README 未展示订阅 ID。作为专项候选保留，正式收录前仍需核实订阅元数据 ID 与当前维护状态。",
+    "hancard/sportscampus-gkd-rules": "README 提供公开 Raw 订阅地址，根目录 LICENSE 为 MIT；项目仅覆盖运动世界校园单一应用，README 未展示订阅 ID。README 另将 Lin-arm/GKD_subscription 作为主规则推荐来源，而该上游明确声明禁止在国内平台传播。当前未发现本项目规则直接复制该受限上游的证据，但其自身 MIT 许可不能授权传播上游订阅；正式收录前需补充 ID 证据，并确认本项目规则的独立来源与维护状态。",
     "tgmzo/gkd-one-link": "README 提供可导入的合并订阅及 ID 199427417，并声明 Lin-arm 部分依据作者授权；但授权记录是仓库维护者转述的会话声明，并非 Lin-arm 上游发布的标准许可证。需核实授权真实性、范围和是否允许公开聚合分发，确认前不进入正式目录。",
     "hastur0451/gkdself": "README 提供 Raw 与 jsDelivr 订阅入口，项目定位为小米 / HyperOS 自用规则；未见明确许可证、公开再分发声明或订阅 ID。保留待核验，不推定作者允许第三方目录收录。",
     "assassin002/gkd-sub": "README 明确为多上游合并并提供 CDN 产物；构建脚本拉取 Lin-arm(id667)、甘霖和梦念逍遥，但未见 Lin-arm 授权依据或独立许可证声明；已从候选清单过滤，待补齐授权证据再评估。",
@@ -163,8 +163,8 @@ MANUAL_REVIEW_NOTES = {
     "clear3939/gkd_subscription_for_quzhi_campus_wechat_mini_program": "README 仅说明针对趣智校园小程序的单一规则，未提供远程订阅导入 URL；虽然仓库元数据标注 MIT，仍需作者提供正式订阅入口及 ID 后再考虑收录。",
     "youhunmo/gkd-wechat-hongbao": "README 定位为微信红包自动领取的本地规则，但未提供可直接导入的远程订阅 URL；不作为正式远程订阅源。",
     "iluvboi/gkd_subscription": "README 定位为跟踪 Lin-arm 上游并维护独立订阅，但未提供清晰的公开导入 URL，且未声明许可证；需作者明确订阅入口、授权范围及上游规则来源。",
-    "daze0515/my-gkd-rules": "README 提供标准 GKD 订阅入口 subscription.json，声明 MIT 许可证，并说明使用官方选择器解析器进行 CI 校验；README 未展示订阅元数据 ID，需进一步核对 ID 与当前维护状态。",
-    "xchhhh22222/qingping-gkd-rules": "README 提供 Raw / jsDelivr 订阅入口，明示 ID 20261023，并声明 MIT；作者说明规则整理自 ganlinte/GKD-subscription 的 MIT 许可版本。需核对 THIRD_PARTY_LICENSE.txt 的完整归属与保留情况，确认来源链后再决定是否收录。",
+    "daze0515/my-gkd-rules": "README 提供标准 GKD 订阅入口 subscription.json，根目录 LICENSE 为 MIT，并说明使用官方选择器解析器进行 CI 校验；README 未公开订阅元数据 ID。按本项目审查边界不下载或解析规则文件补查 ID，因此需作者在 README 或独立元数据中补充 ID 后再评估正式收录。",
+    "xchhhh22222/qingping-gkd-rules": "README 明示旧 GKD 订阅 ID 20261023、Raw / jsDelivr 入口，并说明旧规则来自 ganlinte/GKD-subscription 的 MIT 许可版本，仓库保留 THIRD_PARTY_LICENSE.txt；但 README 已明确当前主力转为李跳跳，GKD 规则仅作旧版备份且停止维护。降为待确认并标记为历史 GKD 备份，不作为活跃订阅候选。",
     "trrrrw/gkd_subscription": "README 提供 Raw / jsDelivr 订阅入口，项目为个人订阅构建流程；未见明确许可证或 README 中的订阅 ID。公开入口不等于授权目录转载或再分发，暂待补证。",
     "ghosttsm/gkd-rules": "README 提供公开订阅入口并声明订阅 ID 860412，但未找到明确许可证；暂时只确认作者公开提供 GKD 导入入口，不推定允许转载或再分发。",
     "winter-icecoke/gkd-subscription": "README 提供公开 Raw / jsDelivr 入口并声明订阅 ID 123321256，但定位为自用规则且未见明确许可证；需确认作者是否允许公开目录收录及当前维护状态。",
