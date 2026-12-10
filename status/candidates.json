@@ -24,14 +24,14 @@
     "GKD 订阅 in:readme pushed:>=2026-01-01"
   ],
   "search_errors": [],
-  "total_candidates": 101,
+  "total_candidates": 100,
   "unique_repositories_found": 232,
   "excluded_known": 21,
   "excluded_archived": 1,
   "excluded_low_signal": 114,
-  "excluded_by_policy": 1,
+  "excluded_by_policy": 2,
   "included_policy_limited": 32,
-  "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。传播限制或来源授权边界不清的项目会保留仓库线索供用户自行查看，但不提供订阅直链、不自动写入 data/sources.json，也不代表获得作者授权。 本轮人工复核补充：个人自用声明、请勿传播标记、缺少规则数据许可证或含高影响功能自动化的仓库，仅保留候选线索，不提供订阅直链。 本轮进一步排除 aoguai/subscription：其 LEGAL.md 明确禁止公开推广、宣传或背书；虽然 GPL-3.0 范围内允许再分发，但本站公开导航会构成推广，因此从公开候选索引移除。 本轮补充多源整合项目的逐来源授权审查；作者明确禁止展示/传播的项目不得出现在公开候选页面，单一来源 MIT/SATA/GPL 不可扩张到未授权上游规则。",
+  "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。传播限制或来源授权边界不清的项目会保留仓库线索供用户自行查看，但不提供订阅直链、不自动写入 data/sources.json，也不代表获得作者授权。 本轮人工复核补充：个人自用声明、请勿传播标记、缺少规则数据许可证或含高影响功能自动化的仓库，仅保留候选线索，不提供订阅直链。 本轮进一步排除 aoguai/subscription：其 LEGAL.md 明确禁止公开推广、宣传或背书；虽然 GPL-3.0 范围内允许再分发，但本站公开导航会构成推广，因此从公开候选索引移除。 本轮补充多源整合项目的逐来源授权审查；作者明确禁止展示/传播的项目不得出现在公开候选页面，单一来源 MIT/SATA/GPL 不可扩张到未授权上游规则。 已将 shichunlai/gkd-rules 从公开候选列表移除：作者明确禁止订阅链接以任何形式转发、发布、传播及展示，公开候选页本身也属于展示。该仓库不再进入公开候选数据。",
   "candidates": [
     {
       "full_name": "xiaobaiba999/Skip-Ad",
@@ -1427,25 +1427,6 @@
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
-    {
-      "full_name": "shichunlai/gkd-rules",
-      "repository": "https://github.com/shichunlai/gkd-rules",
-      "description": "gkd 去广告规则",
-      "stars": 1,
-      "forks": 0,
-      "pushed_at": "2026-11-19T21:40:36Z",
-      "updated_at": "2026-06-18T01:39:14Z",
-      "language": "TypeScript",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "policy_review_seed"
-      ],
-      "review_status": "policy_limited",
-      "relevance": "likely_subscription",
-      "relevance_note": "存在完整订阅，但作者明确禁止以任何形式转发、发布、传播或展示；仅保留内部审查记录，不应在公开导航展示或提供直链。",
-      "review_note": "人工核验 README、Template.md 与 dist/gkd.json5：订阅 id=123312、version=9，约689个应用、1475个应用规则组、3个全局规则组；README 明确声明订阅链接不得以任何形式转发、发布、传播或展示，且未发现 LICENSE。规则主要同步 AIsouler 构建订阅。作者限制覆盖展示行为，因此不应出现在公开候选页面；保留在审查数据中仅供维护人员追踪，并确保前端对该状态隐藏公开卡片及任何直链。"
     },
     {
       "full_name": "yxgooo/sample-app",
