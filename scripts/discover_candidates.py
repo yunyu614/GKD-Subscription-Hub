@@ -38,7 +38,7 @@ HIDDEN_BY_AUTHOR_POLICY = {
 POLICY_EXCLUSIONS = {
     "mrlctate/gkd-mrlc", "xiake910/gdk-rules",
     "nisconder/nisconder-gkd-subscription", "dlzbm/gkd-merged-subscription",
-    "aoguai/subscription", "aliuscode/gkd-subscription",
+    "aliuscode/gkd-subscription",
     "cjy0812/ling033_gkd_rules", "dear-ded/gkd-subscription",
     "changeyao2/gkd-subscription", "ltt2077/gkd-merged",
     "nikulausrui/gkd_subscription", "yuangr/gkd-subscription",
@@ -50,9 +50,8 @@ POLICY_EXCLUSIONS = {
     "yxgooo/sample-app",
     "san333-san/gkd-mirror", "angussleeping/gkd-subscription-watch",
     "hopol/gkd-sub-mirror", "a39908646/gkd-subscription",
-    "zkj124578963/gkd_subscription_zkj", "shichunlai/gkd-rules",
+    "zkj124578963/gkd_subscription_zkj",
     "yandongxu0821/gkd_subscription_rules",
-    "shichunlai/gkd-rules", "yandongxu0821/gkd_subscription_rules",
     # Aggregators that ingest sources with explicit redistribution restrictions
     # or whose source set includes restricted upstream rules without clear permission.
     "2186748980/gkd-merged", "mmvsboy/gkd-merged",
@@ -274,7 +273,7 @@ def main():
         raise RuntimeError("All GitHub discovery searches failed: " + json.dumps(search_errors, ensure_ascii=False))
 
     # Curated seeds cover niche repositories that search ranking may omit.
-    for full_name in sorted(MANUAL_REPOSITORY_SEEDS | POLICY_EXCLUSIONS):
+    for full_name in sorted(MANUAL_REPOSITORY_SEEDS | POLICY_EXCLUSIONS | HIDDEN_BY_AUTHOR_POLICY):
         try:
             endpoint = API.rsplit("/search/repositories", 1)[0] + "/repos/" + full_name
             request = Request(endpoint, headers=headers)
