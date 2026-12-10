@@ -23,7 +23,7 @@
 
 ## 当前收录
 
-当前正式目录共 **22 个项目**，包含综合订阅、个人订阅、补充规则、专项订阅及第三方目录。状态按上游公开信息和本站核验记录标注；“已核验入口”只表示确认了作者公开的订阅入口，不代表规则安全或效果保证。
+当前正式目录共 **23 个项目**，包含综合订阅、个人订阅、补充规则、专项订阅及第三方目录。状态按上游公开信息和本站核验记录标注；“已核验入口”只表示确认了作者公开的订阅入口，不代表规则安全或效果保证。
 
 | 项目 | 类型 | 状态 | 说明 |
 |---|---|---|---|
@@ -31,6 +31,7 @@
 | [MengNianxiaoyao/gkd-subscription](https://github.com/MengNianxiaoyao/gkd-subscription) | 个人精简订阅 | 已核验入口 | 自用精简规则，默认仅启用开屏广告类规则 |
 | [CKylinMC/gkd-rule-extras](https://github.com/CKylinMC/gkd-rule-extras) | 补充规则 | 已核验入口 | 补充规则，不替代综合订阅 |
 | [Lin-arm/gkd-Rules](https://github.com/Lin-arm/gkd-Rules) | 个人订阅 | 已核验入口 | 以作者 README 为准，主要维护自用规则 |
+| [ghosttsm/gkd-rules](https://github.com/ghosttsm/gkd-rules) | 个人订阅 | 待核验 · 无直链 | 作者公开提供订阅 ID 860412；4 组全局规则默认启用，含自动拒绝多类权限申请；未找到明确许可证 |
 | [VolcanoSAhrimp/gkd-rule](https://github.com/VolcanoSAhrimp/gkd-rule) | 个人订阅 | 已核验入口 | 以作者 README 为准 |
 | [Ym-wei/GKD](https://github.com/Ym-wei/GKD) | 个人订阅 | 已核验入口 | README 提供 Raw 地址；未声明明确许可证 |
 | [LenorEric/GK-Lemon-D](https://github.com/LenorEric/GK-Lemon-D) | 个人订阅 | 已核验入口 | 作者称为 id667 补充，部分策略更激进；未找到明确许可证 |
@@ -61,6 +62,8 @@
 5. 出现问题时关闭对应规则，并向原作者反馈。
 
 特别提示：MarsGao 拼多多领券签到订阅不是广告拦截规则。其作者 README 明确要求在脚本任务模式下关闭本订阅中重叠的点击规则；不要与其他拼多多自动点击订阅盲目叠加。
+
+特别提示：ghosttsm 自建规则包含默认启用的全局权限处理组，会自动拒绝通知、蓝牙、剪切板、通讯录、悬浮窗及定位等权限申请，可能影响应用正常功能。本站因未找到明确许可证，仅保留上游仓库入口，不提供订阅复制地址。
 
 自动点击规则可能影响应用操作。请只导入自己信任的来源，并谨慎启用规则。不同订阅可能存在重复规则或相同订阅标识，避免盲目叠加。
 
