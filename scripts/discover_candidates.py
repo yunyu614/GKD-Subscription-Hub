@@ -33,13 +33,16 @@ HIDDEN_BY_AUTHOR_POLICY = {
     # These authors prohibit public promotion or even public display; never list them.
     "shichunlai/gkd-rules",
     "aoguai/subscription",
+    # Authors explicitly prohibit dissemination on domestic platforms; keep out of public indexes.
+    "cjy0812/ling033_gkd_rules",
+    "yanmuq/muqi_gkd",
 }
 
 POLICY_EXCLUSIONS = {
     "mrlctate/gkd-mrlc", "xiake910/gdk-rules",
     "nisconder/nisconder-gkd-subscription", "dlzbm/gkd-merged-subscription",
     "aliuscode/gkd-subscription",
-    "cjy0812/ling033_gkd_rules", "dear-ded/gkd-subscription",
+    "dear-ded/gkd-subscription",
     "changeyao2/gkd-subscription", "ltt2077/gkd-merged",
     "nikulausrui/gkd_subscription", "yuangr/gkd-subscription",
     "hkx521/gkd-custom-subscription", "endlesswxk/gkd-ad-clean",
@@ -96,6 +99,8 @@ MANUAL_REPOSITORY_SEEDS = {
     "wjz983/gkd-subscription", "yuukias/gkd_rules",
     "acg-q/gkd-rules", "fengxuewu-gif/gkd-rules",
     "adproqwq/MikuMagicWand", "cuppur/bypass-ads",
+    "VolcanoSAhrimp/gkd-rule", "CKylinMC/gkd-rule-extras",
+    "LenorEric/GK-Lemon-D",
 }
 MANUAL_RELEVANCE = {
     "clear3939/gkd_subscription_for_quzhi_campus_wechat_mini_program": "unclear",
@@ -147,6 +152,9 @@ MANUAL_REVIEW_STATUS = {
 }
 MANUAL_REVIEW_NOTES = {
     "kkyoung2025/kkyoung": "仓库仍使用 GKD 官方模板 README，未找到作者明确给出的订阅导入说明或许可证；虽有自定义构建产物，仍需作者说明后再考虑收录。",
+    "volcanosahrimp/gkd-rule": "README 仅提供 dist/gkd.json5 订阅地址，仓库未声明许可证；目前未发现明确的禁止公开展示声明。仅保留仓库入口，不提供订阅直链，待作者补充许可证与规则来源说明。",
+    "ckylinmc/gkd-rule-extras": "README 定位为作者自用补充规则，未声明许可证；仅保留仓库入口，不提供订阅直链，不将其标记为推荐。",
+    "lenoreric/gk-lemon-d": "README 仅提供订阅文件入口，未说明规则覆盖范围、许可证或上游来源；仅保留仓库入口，不提供订阅直链，待补充核验。",
     "hancard/sportscampus-gkd-rules": "README 提供公开 Raw 订阅地址，根目录 LICENSE 为 MIT；项目仅覆盖运动世界校园单一应用，README 未展示订阅 ID。README 另将 Lin-arm/GKD_subscription 作为主规则推荐来源，而该上游明确声明禁止在国内平台传播。当前未发现本项目规则直接复制该受限上游的证据，但其自身 MIT 许可不能授权传播上游订阅；正式收录前需补充 ID 证据，并确认本项目规则的独立来源与维护状态。",
     "tgmzo/gkd-one-link": "README 提供可导入的合并订阅及 ID 199427417，并声明 Lin-arm 部分依据作者授权；但授权记录是仓库维护者转述的会话声明，并非 Lin-arm 上游发布的标准许可证。需核实授权真实性、范围和是否允许公开聚合分发，确认前不进入正式目录。",
     "hastur0451/gkdself": "README 提供 Raw 与 jsDelivr 订阅入口，项目定位为小米 / HyperOS 自用规则；未见明确许可证、公开再分发声明或订阅 ID。保留待核验，不推定作者允许第三方目录收录。",
