@@ -933,5 +933,65 @@
     "author_statement_url": "https://github.com/ghosttsm/gkd-rules#readme",
     "verification_status": "needs_review",
     "verification_note": "已确认作者公开订阅入口、订阅 ID 和规则行为；许可证尚未核实，因此不提供站内复制地址。"
+  },
+  {
+    "id": "aliuscode",
+    "name": "AliusCode GKD 精简订阅",
+    "repository": "https://github.com/AliusCode/GKD-subscription",
+    "category": "个人订阅",
+    "kind": "personal",
+    "status": "restricted",
+    "subscription_urls": [],
+    "subscription_id": 888,
+    "notes": "作者 README 声明禁止在国内平台传播、仅供本人学习使用；项目说明其继承自 AIsouler 并筛选维护。作者称仅启用开屏广告类规则，其余规则需手动开启。本导航只保留上游仓库入口，不提供订阅复制。",
+    "verified_from": "上游 README 与 dist/AliusCode_gkd.json5",
+    "verified_at": "2026-12-10",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "restricted",
+      "source_transparency": "third_party_status",
+      "behavior_flags": [],
+      "risk_flags": [
+        "作者明确禁止在国内平台传播",
+        "作者声明仅供本人学习使用",
+        "继承自 AIsouler 的规则来源链需区分许可",
+        "本站不提供订阅复制入口"
+      ],
+      "evidence_note": "README 明确写明禁止在国内平台传播、仅供本人学习使用，并说明继承自 AIsouler/GKD_subscription；本轮确认公开产物订阅 ID 为 888、版本 16。未找到明确 LICENSE 文件。作者说明仅启用开屏广告类规则，其余规则需手动开启。本站仅提供仓库入口，不提供订阅直链。"
+    },
+    "author_statement_url": "https://github.com/AliusCode/GKD-subscription#readme",
+    "verification_status": "needs_review",
+    "verification_note": "已确认作者传播限制、来源说明及订阅元数据；因作者限制与许可边界，不提供订阅复制地址。"
+  },
+  {
+    "id": "yachengmu-min",
+    "name": "YaChengMu GKD 精简订阅",
+    "repository": "https://github.com/YaChengMu/gkd_subscription_min",
+    "category": "个人订阅",
+    "kind": "community_fork",
+    "status": "restricted",
+    "subscription_urls": [],
+    "subscription_id": 303,
+    "notes": "社区续更 Fork 版。作者 README 明确声明禁止在国内平台传播、仅供学习交流使用，并披露官方源 → AIsouler → Lin-arm 的项目沿革。本导航只保留上游仓库入口，不提供订阅复制。",
+    "verified_from": "上游 README 与 dist/gkd.json5",
+    "verified_at": "2026-12-10",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "restricted",
+      "source_transparency": "third_party_status",
+      "behavior_flags": [],
+      "risk_flags": [
+        "作者明确禁止在国内平台传播",
+        "作者声明仅供学习交流",
+        "社区 Fork 的上游许可边界需分别核验",
+        "本站不提供订阅复制入口"
+      ],
+      "evidence_note": "README 明确声明社区续更 Fork、禁止在国内平台传播、仅供学习交流，并披露 gkd-kit/subscription → AIsouler/GKD_subscription → Lin-arm/GKD_subscription 的项目沿革；本轮确认公开产物订阅 ID 为 303、版本 156。未找到明确 LICENSE 文件。作者说明仅启用开屏广告类规则，其余规则需用户手动开启。本站仅提供仓库入口，不提供订阅直链。"
+    },
+    "author_statement_url": "https://github.com/YaChengMu/gkd_subscription_min#readme",
+    "verification_status": "needs_review",
+    "verification_note": "已确认作者传播限制、项目沿革及订阅元数据；因作者限制与许可边界，不提供订阅复制地址。"
   }
 ]
