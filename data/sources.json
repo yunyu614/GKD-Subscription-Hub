@@ -785,5 +785,119 @@
     },
     "verification_status": "verified",
     "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。"
+  },
+  {
+    "id": "daze0515-qq-reader",
+    "name": "daze0515 QQ阅读自定义规则",
+    "repository": "https://github.com/daze0515/my-gkd-rules",
+    "category": "专项订阅",
+    "kind": "independent",
+    "status": "listed",
+    "subscription_urls": [
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/daze0515/my-gkd-rules/main/subscription.json"
+      }
+    ],
+    "notes": "仅针对 QQ阅读（com.qq.reader）的个人规则，包含开屏/热启动跳过、激励广告无视频兜底及更新提示处理；作者声明仅在本人设备测试。激励广告兜底会打开广告详情页，导入前请确认是否接受该行为。",
+    "verified_from": "上游 README、README.zh-CN.md、LICENSE 与 subscription.json",
+    "verified_at": "2026-12-10",
+    "review": {
+      "license_status": "declared",
+      "license_label": "MIT",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_and_license",
+      "behavior_flags": [
+        "automated_ad_skip",
+        "reward_ad_fallback",
+        "update_prompt_dismissal"
+      ],
+      "risk_flags": [
+        "仅针对 QQ阅读",
+        "激励广告无视频时会打开广告详情页",
+        "作者仅在本人设备测试"
+      ],
+      "evidence_note": "作者中英文 README 均明确给出 subscription.json 导入地址和三类 QQ阅读规则；根目录 LICENSE 为 MIT。订阅 ID 为 2026092101。激励广告规则会在暂无可播视频时打开广告详情页，不能将其误解为单纯广告拦截。"
+    },
+    "author_statement_url": "https://github.com/daze0515/my-gkd-rules#readme",
+    "license_url": "https://github.com/daze0515/my-gkd-rules/blob/main/LICENSE",
+    "license_link_label": "MIT（上游 LICENSE 文件）",
+    "source_chain_review": {
+      "checked_at": "2026-12-10",
+      "status": "author_source_declared",
+      "summary": "作者 README 将 subscription.json 作为唯一订阅索引发布；未见整合第三方完整订阅的声明。规则只覆盖 QQ阅读，作者说明仅在本人设备测试。",
+      "sources": [
+        {
+          "name": "daze0515 自定义规则",
+          "repository": "https://github.com/daze0515/my-gkd-rules",
+          "role": "作者独立维护的 QQ阅读规则",
+          "license": "MIT",
+          "author_notice": "README 明确说明规则范围与仅在本人设备测试",
+          "handling": "仅链接作者公开订阅入口，不复制或托管规则文件",
+          "evidence_url": "https://github.com/daze0515/my-gkd-rules#readme"
+        }
+      ]
+    },
+    "verification_status": "verified",
+    "verification_note": "已核对作者公开说明、订阅索引文件和独立订阅 ID；仅确认入口出处，不代表规则安全、有效或兼容。"
+  },
+  {
+    "id": "hancard-sports-campus",
+    "name": "Hancard 运动世界校园补充规则",
+    "repository": "https://github.com/Hancard/SportsCampus-GKD-Rules",
+    "category": "专项订阅",
+    "kind": "independent",
+    "status": "listed",
+    "subscription_urls": [
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/Hancard/SportsCampus-GKD-Rules/main/subscription.json5"
+      },
+      {
+        "label": "Xget 备用",
+        "url": "https://xget.xi-xu.me/gh/Hancard/SportsCampus-GKD-Rules/raw/main/subscription.json5"
+      }
+    ],
+    "notes": "仅针对运动世界校园 7.3.93（com.zjwh.android_wh_physicalfitness）的补充广告规则。作者明确要求远程订阅与本地粘贴二选一，不能同时启用；与上游订阅规则可能互补，导入前必须阅读 README 的关闭规则组及版本说明。",
+    "verified_from": "上游 README、NOTICE.md、LICENSE 与 subscription.json5",
+    "verified_at": "2026-12-10",
+    "review": {
+      "license_status": "declared",
+      "license_label": "MIT",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_and_license",
+      "behavior_flags": [
+        "app_specific_ad_skip",
+        "back_key_fallback"
+      ],
+      "risk_flags": [
+        "仅适配运动世界校园 7.3.93",
+        "远程订阅与本地规则不可同时启用",
+        "需按 README 关闭上游订阅中的指定规则组",
+        "版本和备用线路状态可能变化"
+      ],
+      "evidence_note": "作者 README 明确提供 subscription.json5 Raw 地址，并说明规则仅针对运动世界校园 7.3.93；NOTICE 声明规则选择器由作者独立编写，上游订阅仅作链接、不内置；根目录 LICENSE 为 MIT。订阅 ID 为 248879535，version 为 13。README 还明确要求远程订阅与本地粘贴二选一，并提示与上游规则的配合及关闭指定规则组。"
+    },
+    "author_statement_url": "https://github.com/Hancard/SportsCampus-GKD-Rules#readme",
+    "license_url": "https://github.com/Hancard/SportsCampus-GKD-Rules/blob/main/LICENSE",
+    "license_link_label": "MIT（上游 LICENSE 文件）",
+    "source_chain_review": {
+      "checked_at": "2026-12-10",
+      "status": "author_source_declared",
+      "summary": "作者 NOTICE 声明本仓库只包含独立编写的运动世界校园规则与文档；README 明确指出上游订阅仅作链接、不内置。该规则只针对特定应用版本，不应视为通用广告订阅。",
+      "sources": [
+        {
+          "name": "Hancard 独立补充规则",
+          "repository": "https://github.com/Hancard/SportsCampus-GKD-Rules",
+          "role": "针对运动世界校园 7.3.93 的专项 GKD 规则",
+          "license": "MIT",
+          "author_notice": "README / NOTICE 明确说明适用版本、导入方式及不得与本地规则重复启用",
+          "handling": "仅展示作者公开订阅入口，不转载规则文件或上游订阅内容",
+          "evidence_url": "https://github.com/Hancard/SportsCampus-GKD-Rules#readme"
+        }
+      ]
+    },
+    "verification_status": "verified",
+    "verification_note": "已核对作者公开说明、订阅文件、独立订阅 ID 和许可证；仅确认入口出处，不代表规则安全、有效或兼容。"
   }
 ]
