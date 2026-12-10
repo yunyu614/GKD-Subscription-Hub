@@ -901,5 +901,37 @@
     "verification_status": "verified",
     "verification_note": "已核对作者公开说明、订阅文件、独立订阅 ID 和许可证；仅确认入口出处，不代表规则安全、有效或兼容。",
     "subscription_id": 248879535
+  },
+  {
+    "id": "ghosttsm",
+    "name": "ghosttsm 自建 GKD 规则",
+    "repository": "https://github.com/ghosttsm/gkd-rules",
+    "category": "个人订阅",
+    "kind": "personal",
+    "status": "needs_review",
+    "subscription_urls": [],
+    "subscription_id": 860412,
+    "notes": "作者公开 README 提供订阅 ID 860412 与导入地址，但仓库未找到明确许可证，因此本站仅保留上游仓库入口，不提供订阅复制。当前 4 组全局规则均默认启用，包含自动拒绝通知及蓝牙、剪切板、通讯录、悬浮窗、定位等权限申请；可能影响应用功能，导入前务必阅读作者说明并谨慎评估。",
+    "verified_from": "上游 README 与 gkd.json5",
+    "verified_at": "2026-12-10",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "not_stated",
+      "source_transparency": "author_owned",
+      "behavior_flags": [
+        "broad_default_scope"
+      ],
+      "risk_flags": [
+        "4 组全局规则默认启用",
+        "自动拒绝多类权限申请，可能影响应用功能",
+        "未找到明确许可证",
+        "本站不提供订阅复制入口"
+      ],
+      "evidence_note": "README 明确提供公开导入方式与订阅 ID 860412；未发现 LICENSE 文件。gkd.json5 中 4 个 globalGroups（更新提示、通知提示、权限提示、定位提示）均 enable=true；其中通知提示组说明会自动拒绝应用通知提示，权限提示组说明会自动拒绝蓝牙、剪切板、通讯录、悬浮窗等权限申请，定位提示组会自动拒绝位置权限申请。本站仅展示仓库入口，不转载规则文件、不提供订阅直链。"
+    },
+    "author_statement_url": "https://github.com/ghosttsm/gkd-rules#readme",
+    "verification_status": "needs_review",
+    "verification_note": "已确认作者公开订阅入口、订阅 ID 和规则行为；许可证尚未核实，因此不提供站内复制地址。"
   }
 ]
