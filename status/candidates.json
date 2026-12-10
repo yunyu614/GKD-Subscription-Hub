@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-10T03:40:00Z",
+  "discovered_at": "2026-12-10T04:20:00Z",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
@@ -24,14 +24,14 @@
     "GKD 订阅 in:readme pushed:>=2026-01-01"
   ],
   "search_errors": [],
-  "total_candidates": 99,
+  "total_candidates": 101,
   "unique_repositories_found": 232,
   "excluded_known": 21,
   "excluded_archived": 1,
   "excluded_low_signal": 114,
   "excluded_by_policy": 1,
   "included_policy_limited": 32,
-  "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。传播限制或来源授权边界不清的项目会保留仓库线索供用户自行查看，但不提供订阅直链、不自动写入 data/sources.json，也不代表获得作者授权。 本轮人工复核补充：个人自用声明、请勿传播标记、缺少规则数据许可证或含高影响功能自动化的仓库，仅保留候选线索，不提供订阅直链。 本轮进一步排除 aoguai/subscription：其 LEGAL.md 明确禁止公开推广、宣传或背书；虽然 GPL-3.0 范围内允许再分发，但本站公开导航会构成推广，因此从公开候选索引移除。",
+  "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。传播限制或来源授权边界不清的项目会保留仓库线索供用户自行查看，但不提供订阅直链、不自动写入 data/sources.json，也不代表获得作者授权。 本轮人工复核补充：个人自用声明、请勿传播标记、缺少规则数据许可证或含高影响功能自动化的仓库，仅保留候选线索，不提供订阅直链。 本轮进一步排除 aoguai/subscription：其 LEGAL.md 明确禁止公开推广、宣传或背书；虽然 GPL-3.0 范围内允许再分发，但本站公开导航会构成推广，因此从公开候选索引移除。 本轮补充多源整合项目的逐来源授权审查；作者明确禁止展示/传播的项目不得出现在公开候选页面，单一来源 MIT/SATA/GPL 不可扩张到未授权上游规则。",
   "candidates": [
     {
       "full_name": "xiaobaiba999/Skip-Ad",
@@ -1444,8 +1444,8 @@
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
-      "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "relevance_note": "存在完整订阅，但作者明确禁止以任何形式转发、发布、传播或展示；仅保留内部审查记录，不应在公开导航展示或提供直链。",
+      "review_note": "人工核验 README、Template.md 与 dist/gkd.json5：订阅 id=123312、version=9，约689个应用、1475个应用规则组、3个全局规则组；README 明确声明订阅链接不得以任何形式转发、发布、传播或展示，且未发现 LICENSE。规则主要同步 AIsouler 构建订阅。作者限制覆盖展示行为，因此不应出现在公开候选页面；保留在审查数据中仅供维护人员追踪，并确保前端对该状态隐藏公开卡片及任何直链。"
     },
     {
       "full_name": "yxgooo/sample-app",
@@ -2275,6 +2275,50 @@
       "relevance": "likely_subscription",
       "relevance_note": "订阅 id=5678/v40，覆盖AppShare、Kimi、QQ、TIM等；README限定个人自用，订阅元数据名称标注“请勿传播”，无LICENSE。只留仓库线索，不提供订阅直链。",
       "review_note": "人工核验 README 与实际订阅文件：订阅 id=5678/v40，覆盖AppShare、Kimi、QQ、TIM等；README限定个人自用，订阅元数据名称标注“请勿传播”，无LICENSE。只留仓库线索，不提供订阅直链。"
+    },
+    {
+      "full_name": "oklazeno/gkd-subscription",
+      "repository": "https://github.com/oklazeno/gkd-subscription",
+      "description": "社区多源整合 GKD 订阅，包含银行类应用补充规则。",
+      "stars": 44,
+      "forks": 3,
+      "pushed_at": "2026-12-01T07:09:07Z",
+      "updated_at": "2026-12-09T13:06:23Z",
+      "language": "JSON5",
+      "topics": [
+        "gkd",
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "discovery_sources": [
+        "manual_review_2026-12-10"
+      ],
+      "review_status": "policy_limited",
+      "relevance": "likely_subscription",
+      "relevance_note": "有完整订阅文件，但多源规则中包含未声明许可证的上游内容；项目自述仅供个人学习交流、禁止商业用途。只保留上游仓库线索，不提供整合订阅直链。",
+      "review_note": "人工核验 README、LICENSE.md 与 gkd.json5：订阅 id=72、version=1，文件约1.7MB，规模约1036应用/3337组；来源表列出 Lin-arm、甘霖、梦念逍遥、奥怪及 GKD 官方，其中 Lin-arm、梦念逍遥未声明许可证，LICENSE.md 明确将这部分合并定位为非商业个人学习交流，并称如需商业使用应自行联系原作者。甘霖 MIT 仅覆盖其自身规则，不能扩张到未授权上游内容；仓库自写银行规则另有开放声明。订阅默认仅开启开屏广告分类，其他分类关闭；作者建议金融支付类谨慎使用。鉴于合并文件包含权利边界不清的上游规则，本站不提供整合订阅直链、不标推荐，仅保留上游仓库入口。"
+    },
+    {
+      "full_name": "Adpro-Team/GKD_subscription",
+      "repository": "https://github.com/Adpro-Team/GKD_subscription",
+      "description": "Adpro-Team 维护的 GKD 订阅，历史上以同步 AIsouler 规则为主。",
+      "stars": 1857,
+      "forks": 60,
+      "pushed_at": "2025-02-10T10:20:16Z",
+      "updated_at": "2026-12-09T17:35:08Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd",
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "discovery_sources": [
+        "manual_review_2026-12-10"
+      ],
+      "review_status": "policy_limited",
+      "relevance": "likely_subscription",
+      "relevance_note": "存在完整订阅（id=825/v90），但 README 表明规则主要同步 AIsouler；该上游未声明许可证，当前项目的 SATA 声明不能替代上游授权。只保留仓库线索，不提供订阅直链。",
+      "review_note": "人工核验 README、LICENSE、Template.md 与 dist/Adpro_gkd.json5：订阅 id=825、version=90，678个应用、1561个应用规则组及3个全局组；README 明确后续以同步 AIsouler 订阅为主并夹带个人规则。仓库 LICENSE 为 SATA 2.0（基于 MIT），但其文本不能当然授予 AIsouler 上游规则的再分发权；README 同时将项目描述为个人学习研究成果。规则中包含自动签到、自动打开浏览器、自动查看/发送原图等功能类操作，不能统一当作广告关闭规则。AIsouler 已归档且未声明许可证，因此本站不提供订阅直链、不列为推荐，只保留上游仓库入口。"
     }
   ]
 }
