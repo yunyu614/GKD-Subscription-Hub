@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-09T19:51:41.683882+00:00",
+  "discovered_at": "2026-12-10T02:40:57.018889+00:00",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
@@ -24,45 +24,22 @@
     "GKD 订阅 in:readme pushed:>=2026-01-01"
   ],
   "search_errors": [],
-  "total_candidates": 100,
-  "unique_repositories_found": 230,
-  "excluded_known": 17,
+  "total_candidates": 98,
+  "unique_repositories_found": 232,
+  "excluded_known": 19,
   "excluded_archived": 1,
-  "excluded_low_signal": 112,
+  "excluded_low_signal": 114,
   "excluded_by_policy": 0,
   "included_policy_limited": 33,
   "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。传播限制或来源授权边界不清的项目会保留仓库线索供用户自行查看，但不提供订阅直链、不自动写入 data/sources.json，也不代表获得作者授权。",
   "candidates": [
-    {
-      "full_name": "wapython/gkd_rule_private",
-      "repository": "https://github.com/wapython/gkd_rule_private",
-      "description": "",
-      "stars": 1,
-      "forks": 0,
-      "pushed_at": "2026-12-09T19:38:40Z",
-      "updated_at": "2026-11-12T15:12:57Z",
-      "language": "Python",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme",
-        "GKD 规则 in:readme",
-        "GKD rules in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
-      ],
-      "review_status": "not_subscription",
-      "relevance": "tool_or_template",
-      "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
-    },
     {
       "full_name": "xiaobaiba999/Skip-Ad",
       "repository": "https://github.com/xiaobaiba999/Skip-Ad",
       "description": "安卓开屏广告秒跳引擎（无障碍代点「跳过」）· v7.15.14 后台丢功能根治：死透快档闹钟+keepOn 解耦+营销 vid 证据（挂后台长时间不再丢功能/断日志）· JVM 4540 断言 + 服务级 54 项全绿 · APK 870KB 零明文凭据 · 更新链 SHA-256 校验（使用前请阅 README 免责声明）",
       "stars": 24,
       "forks": 3,
-      "pushed_at": "2026-12-09T19:27:50Z",
+      "pushed_at": "2026-12-10T02:36:16Z",
       "updated_at": "2026-12-09T03:59:44Z",
       "language": "Kotlin",
       "topics": [
@@ -100,9 +77,32 @@
       "description": "GKD 开屏广告规则聚合订阅",
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-12-09T19:19:17Z",
+      "pushed_at": "2026-12-10T01:55:42Z",
       "updated_at": "2026-11-17T01:19:16Z",
       "language": "JavaScript",
+      "topics": [],
+      "default_branch": "main",
+      "discovery_sources": [
+        "GKD subscription in:readme",
+        "GKD 订阅 in:readme",
+        "GKD 规则 in:readme",
+        "GKD rules in:readme",
+        "GKD 订阅 in:readme pushed:>=2026-01-01"
+      ],
+      "review_status": "not_subscription",
+      "relevance": "tool_or_template",
+      "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+    },
+    {
+      "full_name": "wapython/gkd_rule_private",
+      "repository": "https://github.com/wapython/gkd_rule_private",
+      "description": "",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-12-09T19:38:40Z",
+      "updated_at": "2026-11-12T15:12:57Z",
+      "language": "Python",
       "topics": [],
       "default_branch": "main",
       "discovery_sources": [
@@ -616,29 +616,6 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
     },
     {
-      "full_name": "Hancard/SportsCampus-GKD-Rules",
-      "repository": "https://github.com/Hancard/SportsCampus-GKD-Rules",
-      "description": "GKD local rules for 7.3.93. Rules only: no APK, no mod, no patch.",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-09T01:46:26Z",
-      "updated_at": "2026-11-12T00:10:52Z",
-      "language": null,
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme",
-        "GKD 规则 in:readme",
-        "GKD rules in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
-      ],
-      "review_status": "pending_metadata",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供公开 Raw 订阅地址，根目录 LICENSE 为 MIT；项目仅覆盖运动世界校园单一应用，README 未展示订阅 ID。README 另将 Lin-arm/GKD_subscription 作为主规则推荐来源，而该上游明确声明禁止在国内平台传播。当前未发现本项目规则直接复制该受限上游的证据，但其自身 MIT 许可不能授权传播上游订阅；正式收录前需补充 ID 证据，并确认本项目规则的独立来源与维护状态。"
-    },
-    {
       "full_name": "lhj3432/GGKD",
       "repository": "https://github.com/lhj3432/GGKD",
       "description": "GKD辅助工具和手动action构建简易的订阅文件",
@@ -670,10 +647,10 @@
       "full_name": "10268697/GKD-XAP",
       "repository": "https://github.com/10268697/GKD-XAP",
       "description": "GKD-XAP缝合怪，专注缝合各路上游MIUIX液态玻璃+Kotlin2.5+GKD-Plus的AI生成拦截规则，专注缝合十八年。",
-      "stars": 21,
+      "stars": 23,
       "forks": 1,
       "pushed_at": "2026-12-08T22:36:07Z",
-      "updated_at": "2026-12-08T15:58:07Z",
+      "updated_at": "2026-12-09T21:29:02Z",
       "language": "Kotlin",
       "topics": [
         "accessibility",
@@ -893,7 +870,6 @@
       "discovery_sources": [
         "GKD subscription in:readme",
         "GKD 订阅 in:readme",
-        "GKD 规则 in:readme",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
       "review_status": "template_fork",
@@ -915,7 +891,6 @@
       "discovery_sources": [
         "GKD subscription in:readme",
         "GKD 订阅 in:readme",
-        "GKD 规则 in:readme",
         "GKD 订阅 in:readme pushed:>=2026-01-01",
         "policy_review_seed"
       ],
@@ -1116,8 +1091,6 @@
       "default_branch": "main",
       "discovery_sources": [
         "GKD subscription in:readme",
-        "GKD 订阅 in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01",
         "policy_review_seed"
       ],
       "review_status": "policy_limited",
@@ -1137,9 +1110,7 @@
       "topics": [],
       "default_branch": "main",
       "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
+        "GKD subscription in:readme"
       ],
       "review_status": "template_fork",
       "relevance": "tool_or_template",
@@ -1365,10 +1336,10 @@
       "full_name": "84593320z/GKD-XA",
       "repository": "https://github.com/84593320z/GKD-XA",
       "description": "GKD-X 融合版：界面全面适配 MIUIX 的 GKD-X与GKD-Plus的AI规则生成 App 开屏与弹窗广告（Android / Kotlin Compose）",
-      "stars": 280,
+      "stars": 281,
       "forks": 7,
       "pushed_at": "2026-11-30T03:00:07Z",
-      "updated_at": "2026-12-08T09:16:39Z",
+      "updated_at": "2026-12-09T20:26:06Z",
       "language": "Kotlin",
       "topics": [
         "accessibility",
@@ -1561,10 +1532,10 @@
       "full_name": "aoguai/subscription",
       "repository": "https://github.com/aoguai/subscription",
       "description": "由 aoguai 维护的 GKD 第三方订阅规则",
-      "stars": 1181,
+      "stars": 1182,
       "forks": 16,
       "pushed_at": "2026-11-08T09:52:21Z",
-      "updated_at": "2026-12-09T17:35:07Z",
+      "updated_at": "2026-12-09T23:58:06Z",
       "language": "TypeScript",
       "topics": [
         "android",
@@ -1699,32 +1670,6 @@
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
-    },
-    {
-      "full_name": "daze0515/my-gkd-rules",
-      "repository": "https://github.com/daze0515/my-gkd-rules",
-      "description": "GKD ad-blocking rules for Chinese Android apps - subscribe with one URL.",
-      "stars": 1,
-      "forks": 0,
-      "pushed_at": "2026-10-21T13:02:04Z",
-      "updated_at": "2026-10-21T13:02:08Z",
-      "language": "JavaScript",
-      "topics": [
-        "accessibility",
-        "adblock",
-        "android",
-        "gkd",
-        "qq-reader",
-        "rules"
-      ],
-      "default_branch": "main",
-      "discovery_sources": [
-        "topic:gkd"
-      ],
-      "review_status": "pending_metadata",
-      "relevance": "likely_subscription",
-      "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供标准 GKD 订阅入口 subscription.json，根目录 LICENSE 为 MIT，并说明使用官方选择器解析器进行 CI 校验；README 未公开订阅元数据 ID。按本项目审查边界不下载或解析规则文件补查 ID，因此需作者在 README 或独立元数据中补充 ID 后再评估正式收录。"
     },
     {
       "full_name": "wjz983/gkd-subscription",
@@ -2045,10 +1990,10 @@
       "full_name": "AliusCode/GKD-subscription",
       "repository": "https://github.com/AliusCode/GKD-subscription",
       "description": "继承自@AIsouler的GKD 第三方订阅规则（自用删减留存版）",
-      "stars": 14,
+      "stars": 15,
       "forks": 0,
       "pushed_at": "2026-03-09T06:00:11Z",
-      "updated_at": "2026-11-06T02:29:10Z",
+      "updated_at": "2026-12-10T00:50:36Z",
       "language": "TypeScript",
       "topics": [],
       "default_branch": "main",
