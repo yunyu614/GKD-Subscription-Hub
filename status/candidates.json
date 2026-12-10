@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-10T04:10:35.222920+00:00",
+  "discovered_at": "2026-12-10T04:12:39.558789+00:00",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
@@ -26,10 +26,10 @@
   "search_errors": [],
   "total_candidates": 94,
   "unique_repositories_found": 234,
-  "excluded_known": 22,
+  "excluded_known": 20,
   "excluded_archived": 1,
   "excluded_low_signal": 115,
-  "excluded_by_policy": 2,
+  "excluded_by_policy": 4,
   "included_policy_limited": 30,
   "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。传播限制或来源授权边界不清的项目会保留仓库线索供用户自行查看，但不提供订阅直链、不自动写入 data/sources.json，也不代表获得作者授权。",
   "candidates": [
@@ -39,7 +39,7 @@
       "description": "安卓开屏广告秒跳引擎（无障碍代点「跳过」）· v7.15.14 后台丢功能根治：死透快档闹钟+keepOn 解耦+营销 vid 证据（挂后台长时间不再丢功能/断日志）· JVM 4540 断言 + 服务级 54 项全绿 · APK 870KB 零明文凭据 · 更新链 SHA-256 校验（使用前请阅 README 免责声明）",
       "stars": 25,
       "forks": 3,
-      "pushed_at": "2026-12-10T04:08:19Z",
+      "pushed_at": "2026-12-10T04:11:28Z",
       "updated_at": "2026-12-10T03:59:44Z",
       "language": "Kotlin",
       "topics": [
