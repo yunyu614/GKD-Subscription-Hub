@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-10T03:21:13.699334+00:00",
+  "discovered_at": "2026-12-10T03:40:00Z",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
@@ -24,14 +24,14 @@
     "GKD 订阅 in:readme pushed:>=2026-01-01"
   ],
   "search_errors": [],
-  "total_candidates": 96,
+  "total_candidates": 100,
   "unique_repositories_found": 232,
   "excluded_known": 21,
   "excluded_archived": 1,
   "excluded_low_signal": 114,
   "excluded_by_policy": 0,
   "included_policy_limited": 32,
-  "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。传播限制或来源授权边界不清的项目会保留仓库线索供用户自行查看，但不提供订阅直链、不自动写入 data/sources.json，也不代表获得作者授权。",
+  "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。传播限制或来源授权边界不清的项目会保留仓库线索供用户自行查看，但不提供订阅直链、不自动写入 data/sources.json，也不代表获得作者授权。 本轮人工复核补充：个人自用声明、请勿传播标记、缺少规则数据许可证或含高影响功能自动化的仓库，仅保留候选线索，不提供订阅直链。",
   "candidates": [
     {
       "full_name": "xiaobaiba999/Skip-Ad",
@@ -2216,6 +2216,94 @@
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
+    },
+    {
+      "full_name": "CKylinMC/gkd-rule-extras",
+      "repository": "https://github.com/CKylinMC/gkd-rule-extras",
+      "description": "自用的 GKD 补充规则，覆盖约 30 个应用、43 条规则。",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-10T00:00:00Z",
+      "updated_at": "2026-12-10T00:00:00Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd",
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "discovery_sources": [
+        "manual_review_2026-12-10"
+      ],
+      "review_status": "policy_limited",
+      "relevance": "likely_subscription",
+      "relevance_note": "自用补充订阅 id=5506/v26，约30应用43规则；README提供多个导入入口，但定位自用且无LICENSE。只留仓库线索，不提供订阅直链。",
+      "review_note": "人工核验 README 与实际订阅文件：自用补充订阅 id=5506/v26，约30应用43规则；README提供多个导入入口，但定位自用且无LICENSE。只留仓库线索，不提供订阅直链。"
+    },
+    {
+      "full_name": "LenorEric/GK-Lemon-D",
+      "repository": "https://github.com/LenorEric/GK-Lemon-D",
+      "description": "GK-LEMON-D 第三方 GKD 订阅规则。",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-10T00:00:00Z",
+      "updated_at": "2026-12-10T00:00:00Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd",
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "discovery_sources": [
+        "manual_review_2026-12-10"
+      ],
+      "review_status": "manual_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "订阅 id=250/v59；包含全局弹窗/更新规则、企业微信自动打卡/登录/同意协议，以及设置页开启无障碍服务的多步操作；无LICENSE，行为风险和来源授权未厘清。暂留人工复核，不提供直链。",
+      "review_note": "人工核验 README 与实际订阅文件：订阅 id=250/v59；包含全局弹窗/更新规则、企业微信自动打卡/登录/同意协议，以及设置页开启无障碍服务的多步操作；无LICENSE，行为风险和来源授权未厘清。暂留人工复核，不提供直链。"
+    },
+    {
+      "full_name": "yandongxu0821/gkd_subscription_rules",
+      "repository": "https://github.com/yandongxu0821/gkd_subscription_rules",
+      "description": "个人维护的 GKD 规则订阅，包含 QQ、百度翻译、车来了、大学搜题酱等应用规则。",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-10T00:00:00Z",
+      "updated_at": "2026-12-10T00:00:00Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd",
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "discovery_sources": [
+        "manual_review_2026-12-10"
+      ],
+      "review_status": "policy_limited",
+      "relevance": "likely_subscription",
+      "relevance_note": "订阅 id=126958963/v12，覆盖QQ、百度翻译、车来了、大学搜题酱、抖音、酷狗等；README声明仅供本人学习使用，推荐AIsouler，未发现LICENSE。仅保留仓库线索。",
+      "review_note": "人工核验 README 与实际订阅文件：订阅 id=126958963/v12，覆盖QQ、百度翻译、车来了、大学搜题酱、抖音、酷狗等；README声明仅供本人学习使用，推荐AIsouler，未发现LICENSE。仅保留仓库线索。"
+    },
+    {
+      "full_name": "lisrain/GKD_subscription",
+      "repository": "https://github.com/lisrain/GKD_subscription",
+      "description": "听雨维护的个人 GKD 补充规则订阅。",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-10T00:00:00Z",
+      "updated_at": "2026-12-10T00:00:00Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd",
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "discovery_sources": [
+        "manual_review_2026-12-10"
+      ],
+      "review_status": "policy_limited",
+      "relevance": "likely_subscription",
+      "relevance_note": "订阅 id=5678/v40，覆盖AppShare、Kimi、QQ、TIM等；README限定个人自用，订阅元数据名称标注“请勿传播”，无LICENSE。只留仓库线索，不提供订阅直链。",
+      "review_note": "人工核验 README 与实际订阅文件：订阅 id=5678/v40，覆盖AppShare、Kimi、QQ、TIM等；README限定个人自用，订阅元数据名称标注“请勿传播”，无LICENSE。只留仓库线索，不提供订阅直链。"
     }
   ]
 }
