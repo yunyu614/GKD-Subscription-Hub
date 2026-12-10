@@ -1526,7 +1526,7 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "人工复核：项目明确声明规则主体来自 Lin-arm id667、AIsouler、甘霖等多源合并，其中 Lin-arm 与 AIsouler 未声明许可证；作者亦声明仅个人自用、请勿公开分发。虽提供三个可导入版本，但来源授权链不完整，故仅保留候选审查记录，不提供订阅直链，不进入正式目录。"
     },
     {
       "full_name": "aoguai/subscription",
@@ -1551,7 +1551,7 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "人工复核：README 声明项目采用 GPL-3.0，但 LEGAL.md 另明确禁止在任何平台或媒体公开推广、宣传或推荐本项目。为尊重作者明确立场，本导航不将其列入正式收录或推荐目录，也不提供订阅直链；仅在候选审查记录中保留仓库线索。GPL 文件许可与作者反推广声明需分别理解，不能只看 LICENSE 忽略 LEGAL.md。"
     },
     {
       "full_name": "winter-icecoke/gkd-subscription",
@@ -1570,7 +1570,7 @@
       "review_status": "pending_license",
       "relevance": "unclear",
       "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供公开 Raw / jsDelivr 入口并声明订阅 ID 123321256，但定位为自用规则且未见明确许可证；需确认作者是否允许公开目录收录及当前维护状态。"
+      "review_note": "人工复核：README 提供公开 Raw 与 jsDelivr 订阅入口，并声明订阅 ID 123321256；但仓库未发现 LICENSE，且定位为个人自用订阅。公开可访问不等于允许第三方目录收录或再分发，暂留候选，不提供站内复制入口，待作者明确许可及收录边界。"
     },
     {
       "full_name": "adproqwq/MikuMagicWand",
@@ -1669,7 +1669,7 @@
       "review_status": "pending_license",
       "relevance": "unclear",
       "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供 Gitee 主源和 GitHub 备份导入入口，但未见明确许可证或订阅元数据 ID；需补充授权与元数据证据。"
+      "review_note": "人工复核：README 提供 Gitee 主源与 GitHub 备份入口，但仓库未发现 LICENSE，且 README 未提供可确认的订阅元数据 ID。暂留候选观察，不进入正式目录、不提供站内复制入口；需补齐许可/授权说明和订阅元数据后再评估。"
     },
     {
       "full_name": "RickLisfdsdf/phone-ad-cleanup",
@@ -1822,7 +1822,7 @@
       "review_status": "pending_license_id",
       "relevance": "unclear",
       "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供 JD / 美团专项订阅 JSON 入口，但未见明确许可证或订阅 ID；需确认订阅元数据、维护状态和公开收录边界。"
+      "review_note": "人工复核：README 提供 JD / 美团专项订阅入口，但仓库未发现 LICENSE，README 也未给出可确认的订阅元数据 ID。当前仅能确认有公开 Raw 文件入口，不能据此推定允许第三方目录收录或再分发；待补充许可证/授权说明及订阅 ID 后再评估。"
     },
     {
       "full_name": "Trrrrw/GKD_subscription",
