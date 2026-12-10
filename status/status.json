@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T02:40:07.651241+00:00",
+  "checked_at": "2026-12-10T03:16:02.613Z",
   "note": "GitHub repository metadata tracks archive state and maintenance timestamps. Subscription endpoint monitoring uses HEAD response headers only (ETag, Last-Modified, Content-Length); it does not download, parse, or store subscription content. Header changes indicate possible upstream changes, not rule counts or safety. HTTP availability checks do not test rule correctness or compatibility. failure_streak counts consecutive failed checks.",
   "results": [
     {
@@ -1133,6 +1133,38 @@
           "first_failed_at": null,
           "last_success_at": "2026-12-10T02:40:07.651241+00:00",
           "checked_at": "2026-12-10T02:40:07.651241+00:00"
+        }
+      ],
+      "all_checks_ok": true
+    },
+    {
+      "id": "ghosttsm",
+      "declared_status": "needs_review",
+      "repo_metadata": {
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-11-05T03:00:07Z",
+        "updated_at": "2026-11-05T03:00:12Z",
+        "created_at": "2026-11-04T08:06:40Z",
+        "default_branch": "main",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "checked_at": "2026-12-10T03:16:02.613Z"
+      },
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/ghosttsm/gkd-rules",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://github.com/ghosttsm/gkd-rules",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-10T03:16:02.613Z",
+          "checked_at": "2026-12-10T03:16:02.613Z"
         }
       ],
       "all_checks_ok": true
