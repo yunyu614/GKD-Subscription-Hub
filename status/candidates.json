@@ -2221,13 +2221,12 @@
       "full_name": "CKylinMC/gkd-rule-extras",
       "repository": "https://github.com/CKylinMC/gkd-rule-extras",
       "description": "自用的 GKD 补充规则，覆盖约 30 个应用、43 条规则。",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-10T00:00:00Z",
-      "updated_at": "2026-12-10T00:00:00Z",
-      "language": "TypeScript",
+      "stars": 40,
+      "forks": 1,
+      "pushed_at": "2026-06-01T02:45:56Z",
+      "updated_at": "2026-12-08T20:05:04Z",
+      "language": "JavaScript",
       "topics": [
-        "gkd",
         "gkd-subscription"
       ],
       "default_branch": "main",
@@ -2243,13 +2242,12 @@
       "full_name": "LenorEric/GK-Lemon-D",
       "repository": "https://github.com/LenorEric/GK-Lemon-D",
       "description": "GK-LEMON-D 第三方 GKD 订阅规则。",
-      "stars": 0,
+      "stars": 23,
       "forks": 0,
-      "pushed_at": "2026-12-10T00:00:00Z",
-      "updated_at": "2026-12-10T00:00:00Z",
+      "pushed_at": "2026-11-22T09:48:42Z",
+      "updated_at": "2026-12-09T17:35:08Z",
       "language": "TypeScript",
       "topics": [
-        "gkd",
         "gkd-subscription"
       ],
       "default_branch": "main",
@@ -2265,14 +2263,13 @@
       "full_name": "yandongxu0821/gkd_subscription_rules",
       "repository": "https://github.com/yandongxu0821/gkd_subscription_rules",
       "description": "个人维护的 GKD 规则订阅，包含 QQ、百度翻译、车来了、大学搜题酱等应用规则。",
-      "stars": 0,
+      "stars": 5,
       "forks": 0,
-      "pushed_at": "2026-12-10T00:00:00Z",
-      "updated_at": "2026-12-10T00:00:00Z",
+      "pushed_at": "2026-07-22T14:48:54Z",
+      "updated_at": "2026-08-31T02:34:49Z",
       "language": "TypeScript",
       "topics": [
-        "gkd",
-        "gkd-subscription"
+        "gkd"
       ],
       "default_branch": "main",
       "discovery_sources": [
@@ -2287,13 +2284,12 @@
       "full_name": "lisrain/GKD_subscription",
       "repository": "https://github.com/lisrain/GKD_subscription",
       "description": "听雨维护的个人 GKD 补充规则订阅。",
-      "stars": 0,
+      "stars": 17,
       "forks": 0,
-      "pushed_at": "2026-12-10T00:00:00Z",
-      "updated_at": "2026-12-10T00:00:00Z",
+      "pushed_at": "2026-05-31T20:04:08Z",
+      "updated_at": "2026-11-23T18:17:38Z",
       "language": "TypeScript",
       "topics": [
-        "gkd",
         "gkd-subscription"
       ],
       "default_branch": "main",
