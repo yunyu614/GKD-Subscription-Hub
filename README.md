@@ -23,27 +23,32 @@
 
 ## 当前收录
 
+当前正式目录共 **22 个项目**，包含综合订阅、个人订阅、补充规则、专项订阅及第三方目录。状态按上游公开信息和本站核验记录标注；“已核验入口”只表示确认了作者公开的订阅入口，不代表规则安全或效果保证。
+
 | 项目 | 类型 | 状态 | 说明 |
 |---|---|---|---|
-| [ganlinte/GKD-subscription](https://github.com/ganlinte/GKD-subscription) | 综合订阅 | 已核验入口 | 默认仅启用开屏广告类规则 |
-| [MengNianxiaoyao/gkd-subscription](https://github.com/MengNianxiaoyao/gkd-subscription) | 个人精简订阅 | 已核验入口 | 自用精简规则 |
-| [CKylinMC/gkd-rule-extras](https://github.com/CKylinMC/gkd-rule-extras) | 补充规则 | 已核验入口 | 不替代综合订阅 |
-| [Lin-arm/gkd-Rules](https://github.com/Lin-arm/gkd-Rules) | 个人订阅 | 已核验入口 | 与 Lin-arm/GKD_subscription 是不同项目 |
+| [ganlinte/GKD-subscription](https://github.com/ganlinte/GKD-subscription) | 综合订阅 | 已核验入口 · 推荐 | 默认仅启用开屏广告类规则 |
+| [MengNianxiaoyao/gkd-subscription](https://github.com/MengNianxiaoyao/gkd-subscription) | 个人精简订阅 | 已核验入口 | 自用精简规则，默认仅启用开屏广告类规则 |
+| [CKylinMC/gkd-rule-extras](https://github.com/CKylinMC/gkd-rule-extras) | 补充规则 | 已核验入口 | 补充规则，不替代综合订阅 |
+| [Lin-arm/gkd-Rules](https://github.com/Lin-arm/gkd-Rules) | 个人订阅 | 已核验入口 | 以作者 README 为准，主要维护自用规则 |
 | [VolcanoSAhrimp/gkd-rule](https://github.com/VolcanoSAhrimp/gkd-rule) | 个人订阅 | 已核验入口 | 以作者 README 为准 |
-| [Adpro-Team/GKD_THS_List](https://github.com/Adpro-Team/GKD_THS_List) | 订阅目录 | 导航目录 | 用于继续发现其他作者 |
-| [Lin-arm/GKD_subscription](https://github.com/Lin-arm/GKD_subscription) | 社区续更项目 | 传播受限 | 作者禁止在中国境内平台传播，不提供导入直链 |
-| [yanmuq/muqi_gkd](https://github.com/yanmuq/muqi_gkd) | 附加订阅 | 传播受限 | 作者禁止在中国境内平台传播，不提供导入直链 |
-| [AIsouler/GKD_subscription](https://github.com/AIsouler/GKD_subscription) | 历史订阅 | 已归档 | 仓库已归档，且 README 声明禁止在国内平台传播；不提供导入直链 |
-| [Adpro-Team/GKD_subscription](https://github.com/Adpro-Team/GKD_subscription) | 历史订阅 | 停止维护 | 第三方汇总页标注停止维护 |
-| [lisrain/GKD_subscription](https://github.com/lisrain/GKD_subscription) | 个人补充订阅 | 已归档（历史索引） | GitHub 仓库已归档；原线路虽仍可访问，但不再作为活跃导入源 |
-| [xiaobaiba999/skip-ad-subscription](https://github.com/xiaobaiba999/skip-ad-subscription) | 专项订阅 | 已核验入口 | Skip-Ad 官方 GKD 兼容订阅；MIT；注意与其他开屏规则重复 |
-| [MarsGao/GkAndroidLabGKDCoupon](https://github.com/MarsGao/GkAndroidLabGKDCoupon) | 专项功能订阅 | 已核验入口 | 拼多多领券签到自动化；CC BY-NC-SA 4.0；多项规则默认开启，注意规则互斥和误触 |
+| [Ym-wei/GKD](https://github.com/Ym-wei/GKD) | 个人订阅 | 已核验入口 | README 提供 Raw 地址；未声明明确许可证 |
 | [LenorEric/GK-Lemon-D](https://github.com/LenorEric/GK-Lemon-D) | 个人订阅 | 已核验入口 | 作者称为 id667 补充，部分策略更激进；未找到明确许可证 |
-| [yandongxu0821/gkd_subscription_rules](https://github.com/yandongxu0821/gkd_subscription_rules) | 补充规则 | 待核验 | 暂无已核验的导入地址 |
-| [Ym-wei/GKD](https://github.com/Ym-wei/GKD) | 个人订阅 | 已核验入口 | README 给出 GitHub Raw 地址；仓库未声明许可证 |
-| [oklazeno/gkd-subscription](https://github.com/oklazeno/gkd-subscription) | 整合订阅 | 待复核 | 混合来源含未明确授权及传播限制内容，暂不提供直链 |
-| [Antiwall/gkd-subs](https://github.com/Antiwall/gkd-subs) | 个人订阅 | 作者自用声明 | README 声明仅供本人学习使用；仅保留仓库索引，不展示导入直链 |
-| [cjy0812/Ling033_GKD_Rules](https://github.com/cjy0812/Ling033_GKD_Rules) | 个人订阅 | 传播受限 | 作者禁止在国内平台传播，不提供导入直链 |
+| [daze0515/my-gkd-rules](https://github.com/daze0515/my-gkd-rules) | QQ阅读专项订阅 | 已核验入口 | 仅覆盖 QQ阅读；含激励广告无视频兜底，会打开广告详情页；作者仅在本人设备测试 |
+| [Hancard/SportsCampus-GKD-Rules](https://github.com/Hancard/SportsCampus-GKD-Rules) | 运动世界校园专项订阅 | 已核验入口 | 仅适配 7.3.93；远程订阅与本地粘贴二选一，导入前必须阅读作者的规则组说明 |
+| [xiaobaiba999/skip-ad-subscription](https://github.com/xiaobaiba999/skip-ad-subscription) | 专项订阅 | 已核验入口 | Skip-Ad 官方 GKD 兼容订阅；注意与其他开屏规则重复 |
+| [37-7/GKD-FuckSearchHistory](https://github.com/37-7/GKD-FuckSearchHistory) | 搜索历史清理专项 | 已核验入口 | 覆盖多款应用的搜索历史清理；含实验性坐标点击规则，部分默认关闭，未找到明确许可证 |
+| [MarsGao/GkAndroidLabGKDCoupon](https://github.com/MarsGao/GkAndroidLabGKDCoupon) | 拼多多专项功能 | 已核验入口 | 领券签到自动化，不是广告拦截；注意默认开启规则及脚本任务模式互斥要求 |
+| [Adpro-Team/GKD_THS_List](https://github.com/Adpro-Team/GKD_THS_List) | 订阅目录 | 导航目录 · 无直链 | 第三方订阅汇总入口，用于继续发现其他作者 |
+| [yandongxu0821/gkd_subscription_rules](https://github.com/yandongxu0821/gkd_subscription_rules) | 补充规则 | 待核验 · 无直链 | 订阅地址、来源及授权信息仍需进一步核实 |
+| [oklazeno/gkd-subscription](https://github.com/oklazeno/gkd-subscription) | 整合订阅 | 待复核 · 无直链 | 混合来源含未明确授权及传播限制内容，暂不提供直链 |
+| [Lin-arm/GKD_subscription](https://github.com/Lin-arm/GKD_subscription) | 社区续更订阅 | 传播受限 · 无直链 | 作者明确禁止在中国境内平台传播 |
+| [yanmuq/muqi_gkd](https://github.com/yanmuq/muqi_gkd) | 附加订阅 | 传播受限 · 无直链 | 作者明确禁止在中国境内平台传播 |
+| [Antiwall/gkd-subs](https://github.com/Antiwall/gkd-subs) | 个人订阅 | 作者自用声明 · 无直链 | README 声明仅供本人学习使用 |
+| [cjy0812/Ling033_GKD_Rules](https://github.com/cjy0812/Ling033_GKD_Rules) | 个人订阅 | 传播受限 · 无直链 | 作者声明禁止在国内平台传播 |
+| [AIsouler/GKD_subscription](https://github.com/AIsouler/GKD_subscription) | 历史订阅 | 已归档 · 无直链 | 仓库已归档，且 README 声明禁止在国内平台传播 |
+| [Adpro-Team/GKD_subscription](https://github.com/Adpro-Team/GKD_subscription) | 历史订阅 | 已归档 · 无直链 | 项目已停止维护并归档 |
+| [lisrain/GKD_subscription](https://github.com/lisrain/GKD_subscription) | 历史订阅 | 已归档 · 无直链 | 仓库已归档，仅保留历史索引 |
 
 完整结构化索引见 [data/sources.json](data/sources.json)。
 
