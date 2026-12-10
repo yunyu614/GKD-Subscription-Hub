@@ -92,8 +92,8 @@
       ],
       "review_status": "policy_limited",
       "relevance": "unclear",
-      "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与 docs/sources.md 明确聚合 Lin-arm、甘霖、AIsouler、Adpro 等上游；未见 Lin-arm 公开再分发授权依据。仅保留仓库索引，不提供聚合产物直链，也不作为推荐订阅源。"
+      "relevance_note": "已人工核验存在明确传播限制、许可缺失或上游来源授权边界问题；只保留仓库线索，不提供订阅直链。",
+      "review_note": "人工核验：项目本身有 MIT LICENSE，但 LICENSE 明确限定仅适用于原创聚合/构建脚本和项目文档，上游规则仍分别受各自许可约束。sources.json 与 README 披露聚合 Lin-arm、甘霖、AIsouler、Adpro；其中 Lin-arm README 明确禁止在中国境内平台传播，AIsouler 历史源也有传播限制。聚合产物不能因本仓库 MIT 许可而视为全部获得再分发授权。仅保留仓库索引，不提供聚合订阅直链，不作为推荐订阅源。"
     },
     {
       "full_name": "TopAltman/gkd-subscription",
@@ -588,8 +588,8 @@
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
-      "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "relevance_note": "已人工核验存在明确传播限制、许可缺失或上游来源授权边界问题；只保留仓库线索，不提供订阅直链。",
+      "review_note": "人工核验：README 提供 Raw JSON5 订阅入口，元数据 ID 20261116、版本 30；但仓库未发现 LICENSE。规则包含 HyperOS 安全中心 USB 安装弹窗自动点击“继续安装”，该行为等同自动确认安装，可能跳过用户的安全确认；另有钉钉、影梭等规则。README 还注明微信小游戏自动退出组实测不生效。由于缺少许可证且含高影响确认操作，保留仓库线索但不提供订阅直链、不标记推荐；如后续评估，必须突出 USB 安装确认风险。"
     },
     {
       "full_name": "Dear-Ded/gkd-subscription",
@@ -694,8 +694,8 @@
       ],
       "review_status": "no_remote_entry",
       "relevance": "unclear",
-      "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 定位为微信红包自动领取的本地规则，但未提供可直接导入的远程订阅 URL；不作为正式远程订阅源。"
+      "relevance_note": "已人工核验项目文件；当前缺少完整远程订阅入口或完整订阅元数据，暂不进入正式目录。",
+      "review_note": "人工核验：仓库实际包含两个独立 JSON5 本地规则文件：微信 8.0.80 红包领取（订阅 ID 908001、版本 13）及番茄小说激励视频流程规则（ID 908002、版本 3）；README 仅称本地订阅，没有提供统一远程订阅入口，仓库未发现 LICENSE。番茄规则会自动触发“看视频”并在激励视频结束后点击领取成功关闭按钮，不应描述为跳过广告。暂不作为远程订阅源收录，不提供站内复制入口；保留仓库供用户查看具体文件及适用版本。"
     },
     {
       "full_name": "mmvsboy/gkd-merged",
@@ -1054,8 +1054,8 @@
       ],
       "review_status": "no_remote_entry",
       "relevance": "unclear",
-      "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 仅说明针对趣智校园小程序的单一规则，未提供远程订阅导入 URL；虽然仓库元数据标注 MIT，仍需作者提供正式订阅入口及 ID 后再考虑收录。"
+      "relevance_note": "已人工核验项目文件；当前缺少完整远程订阅入口或完整订阅元数据，暂不进入正式目录。",
+      "review_note": "人工核验：仓库存在 MIT LICENSE，包含两份针对趣智校园微信小程序的规则片段，均定位于微信 AppBrandUI；一份点击广告角标后依次选择“不感兴趣 / 与我无关”，另一份关闭广告残留小叉。文件不是完整订阅，未提供订阅元数据、ID、版本或远程导入 URL。MIT 许可不等于具备完整订阅入口。暂列专项规则片段候选，不提供站内复制地址；待作者补充完整订阅元数据与导入方式后再评估。"
     },
     {
       "full_name": "Hastur0451/GKDSelf",
@@ -1802,8 +1802,8 @@
       ],
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
-      "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "relevance_note": "已人工核验存在明确传播限制、许可缺失或上游来源授权边界问题；只保留仓库线索，不提供订阅直链。",
+      "review_note": "人工核验：README 明确声明订阅仅供本人学习使用，且不得以任何形式转发、发布、传播或展示；仓库未发现 LICENSE。虽 dist/gkd.json5 存在订阅 ID 2、版本 75，但作者明确限制传播。本导航仅保留仓库线索，不提供订阅直链，不进入正式可复制目录。"
     },
     {
       "full_name": "YuukiAS/GKD_Rules",
