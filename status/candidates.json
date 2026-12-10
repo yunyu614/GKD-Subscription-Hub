@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-10T02:41:59.199367+00:00",
+  "discovered_at": "2026-12-10T03:16:50.371150+00:00",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
@@ -24,9 +24,9 @@
     "GKD 订阅 in:readme pushed:>=2026-01-01"
   ],
   "search_errors": [],
-  "total_candidates": 98,
+  "total_candidates": 97,
   "unique_repositories_found": 232,
-  "excluded_known": 19,
+  "excluded_known": 20,
   "excluded_archived": 1,
   "excluded_low_signal": 114,
   "excluded_by_policy": 0,
@@ -39,7 +39,7 @@
       "description": "安卓开屏广告秒跳引擎（无障碍代点「跳过」）· v7.15.14 后台丢功能根治：死透快档闹钟+keepOn 解耦+营销 vid 证据（挂后台长时间不再丢功能/断日志）· JVM 4540 断言 + 服务级 54 项全绿 · APK 870KB 零明文凭据 · 更新链 SHA-256 校验（使用前请阅 README 免责声明）",
       "stars": 24,
       "forks": 3,
-      "pushed_at": "2026-12-10T02:36:16Z",
+      "pushed_at": "2026-12-10T03:16:01Z",
       "updated_at": "2026-12-09T03:59:44Z",
       "language": "Kotlin",
       "topics": [
@@ -70,6 +70,30 @@
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是 GKD 内核融合的 Android 广告跳过应用，README 说明内置社区 id667 订阅；不是独立订阅源，不纳入订阅候选。"
+    },
+    {
+      "full_name": "2186748980/GKD-Merged",
+      "repository": "https://github.com/2186748980/GKD-Merged",
+      "description": "",
+      "stars": 15,
+      "forks": 0,
+      "pushed_at": "2026-12-10T03:14:59Z",
+      "updated_at": "2026-12-06T02:48:59Z",
+      "language": "Python",
+      "topics": [],
+      "default_branch": "main",
+      "discovery_sources": [
+        "GKD subscription in:readme",
+        "GKD 订阅 in:readme",
+        "GKD 规则 in:readme",
+        "GKD rules in:readme",
+        "GKD 订阅 in:readme pushed:>=2026-01-01",
+        "policy_review_seed"
+      ],
+      "review_status": "policy_limited",
+      "relevance": "unclear",
+      "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与 docs/sources.md 明确聚合 Lin-arm、甘霖、AIsouler、Adpro 等上游；未见 Lin-arm 公开再分发授权依据。仅保留仓库索引，不提供聚合产物直链，也不作为推荐订阅源。"
     },
     {
       "full_name": "TopAltman/gkd-subscription",
@@ -253,30 +277,6 @@
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
-    },
-    {
-      "full_name": "2186748980/GKD-Merged",
-      "repository": "https://github.com/2186748980/GKD-Merged",
-      "description": "",
-      "stars": 15,
-      "forks": 0,
-      "pushed_at": "2026-12-09T11:36:51Z",
-      "updated_at": "2026-12-06T02:48:59Z",
-      "language": "Python",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme",
-        "GKD 规则 in:readme",
-        "GKD rules in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01",
-        "policy_review_seed"
-      ],
-      "review_status": "policy_limited",
-      "relevance": "unclear",
-      "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与 docs/sources.md 明确聚合 Lin-arm、甘霖、AIsouler、Adpro 等上游；未见 Lin-arm 公开再分发授权依据。仅保留仓库索引，不提供聚合产物直链，也不作为推荐订阅源。"
     },
     {
       "full_name": "zxMjQ/gkd-rules",
@@ -680,10 +680,10 @@
       "full_name": "youhunmo/gkd-wechat-hongbao",
       "repository": "https://github.com/youhunmo/gkd-wechat-hongbao",
       "description": "GKD 本地订阅：微信 8.0.80 红包自动领取规则",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "pushed_at": "2026-12-08T16:31:50Z",
-      "updated_at": "2026-12-08T14:57:27Z",
+      "updated_at": "2026-12-10T02:43:05Z",
       "language": null,
       "topics": [],
       "default_branch": "main",
