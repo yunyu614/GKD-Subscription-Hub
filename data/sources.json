@@ -839,7 +839,8 @@
       ]
     },
     "verification_status": "verified",
-    "verification_note": "已核对作者公开说明、订阅索引文件和独立订阅 ID；仅确认入口出处，不代表规则安全、有效或兼容。"
+    "verification_note": "已核对作者公开说明、订阅索引文件和独立订阅 ID；仅确认入口出处，不代表规则安全、有效或兼容。",
+    "subscription_id": 2026092101
   },
   {
     "id": "hancard-sports-campus",
@@ -898,6 +899,7 @@
       ]
     },
     "verification_status": "verified",
-    "verification_note": "已核对作者公开说明、订阅文件、独立订阅 ID 和许可证；仅确认入口出处，不代表规则安全、有效或兼容。"
+    "verification_note": "已核对作者公开说明、订阅文件、独立订阅 ID 和许可证；仅确认入口出处，不代表规则安全、有效或兼容。",
+    "subscription_id": 248879535
   }
 ]
