@@ -1968,25 +1968,6 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 仓库仍使用 GKD 官方模板 README，未找到作者明确给出的订阅导入说明或许可证；虽有自定义构建产物，仍需作者说明后再考虑收录。"
     },
     {
-      "full_name": "AliusCode/GKD-subscription",
-      "repository": "https://github.com/AliusCode/GKD-subscription",
-      "description": "继承自@AIsouler的GKD 第三方订阅规则（自用删减留存版）",
-      "stars": 15,
-      "forks": 0,
-      "pushed_at": "2026-03-09T06:00:11Z",
-      "updated_at": "2026-12-10T00:50:36Z",
-      "language": "TypeScript",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "policy_review_seed"
-      ],
-      "review_status": "policy_limited",
-      "relevance": "likely_subscription",
-      "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
-    },
-    {
       "full_name": "Liangism/gkd",
       "repository": "https://github.com/Liangism/gkd",
       "description": "模版",
