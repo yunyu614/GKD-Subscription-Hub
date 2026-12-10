@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T03:16:02.613Z",
+  "checked_at": "2026-12-10T03:20:22.918Z",
   "note": "GitHub repository metadata tracks archive state and maintenance timestamps. Subscription endpoint monitoring uses HEAD response headers only (ETag, Last-Modified, Content-Length); it does not download, parse, or store subscription content. Header changes indicate possible upstream changes, not rule counts or safety. HTTP availability checks do not test rule correctness or compatibility. failure_streak counts consecutive failed checks.",
   "results": [
     {
@@ -1165,6 +1165,70 @@
           "first_failed_at": null,
           "last_success_at": "2026-12-10T03:16:02.613Z",
           "checked_at": "2026-12-10T03:16:02.613Z"
+        }
+      ],
+      "all_checks_ok": true
+    },
+    {
+      "id": "aliuscode",
+      "declared_status": "restricted",
+      "repo_metadata": {
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-03-09T06:00:11Z",
+        "updated_at": "2026-12-10T00:50:36Z",
+        "created_at": "2026-02-12T15:38:53Z",
+        "default_branch": "main",
+        "stars": 15,
+        "forks": 0,
+        "open_issues": 1,
+        "checked_at": "2026-12-10T03:20:22.918Z"
+      },
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/AliusCode/GKD-subscription",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://github.com/AliusCode/GKD-subscription",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-10T03:20:22.918Z",
+          "checked_at": "2026-12-10T03:20:22.918Z"
+        }
+      ],
+      "all_checks_ok": true
+    },
+    {
+      "id": "yachengmu-min",
+      "declared_status": "restricted",
+      "repo_metadata": {
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-11-30T10:30:19Z",
+        "updated_at": "2026-11-10T10:25:59Z",
+        "created_at": "2024-07-11T09:07:24Z",
+        "default_branch": "main",
+        "stars": 9,
+        "forks": 0,
+        "open_issues": 0,
+        "checked_at": "2026-12-10T03:20:22.918Z"
+      },
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/YaChengMu/gkd_subscription_min",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://github.com/YaChengMu/gkd_subscription_min",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-10T03:20:22.918Z",
+          "checked_at": "2026-12-10T03:20:22.918Z"
         }
       ],
       "all_checks_ok": true
