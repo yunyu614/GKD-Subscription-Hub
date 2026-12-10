@@ -1,8 +1,60 @@
 {
-  "generated_at": "2026-12-10T02:40:07.651241+00:00",
-  "retained_events": 8,
+  "generated_at": "2026-12-10T16:58:20.837654+00:00",
+  "retained_events": 11,
   "note": "仅记录仓库维护元数据、订阅 URL 的 HTTP 状态和 HEAD 响应头变化；不保存订阅规则文件内容。",
   "events": [
+    {
+      "at": "2026-12-10T16:58:20.837654+00:00",
+      "type": "repository_push",
+      "source_id": "volcano",
+      "source_name": "VolcanoSAhrimp GKD 订阅",
+      "repository": "https://github.com/VolcanoSAhrimp/gkd-rule",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-11-03T03:28:02Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-10T08:51:08Z"
+      }
+    },
+    {
+      "at": "2026-12-10T16:58:20.837654+00:00",
+      "type": "endpoint_headers",
+      "source_id": "volcano",
+      "source_name": "VolcanoSAhrimp GKD 订阅",
+      "repository": "https://github.com/VolcanoSAhrimp/gkd-rule",
+      "url": "https://raw.githubusercontent.com/VolcanoSAhrimp/gkd-rule/main/dist/gkd.json5",
+      "summary": "订阅线路响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"e6aaae8ee5f10300e9c601d234641c5c407eba5e38cd5fe6359a30509f6ea467\"",
+        "last_modified": null,
+        "content_length": "864438"
+      },
+      "new": {
+        "etag": "\"d76e7efaee7893ed76b7cc5bb44199bc2f0d1010d9c93740b174365945ecf0a3\"",
+        "last_modified": null,
+        "content_length": "864419"
+      }
+    },
+    {
+      "at": "2026-12-10T16:58:20.837654+00:00",
+      "type": "endpoint_headers",
+      "source_id": "volcano",
+      "source_name": "VolcanoSAhrimp GKD 订阅",
+      "repository": "https://github.com/VolcanoSAhrimp/gkd-rule",
+      "url": "https://fastly.jsdelivr.net/gh/VolcanoSAhrimp/gkd-rule@main/dist/gkd.json5",
+      "summary": "订阅线路响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "W/\"d30b6-ab85e81e7f840d8c\"",
+        "last_modified": null,
+        "content_length": "864438"
+      },
+      "new": {
+        "etag": "W/\"d30a3-2ebe0ebf408c7383\"",
+        "last_modified": null,
+        "content_length": "864419"
+      }
+    },
     {
       "at": "2026-12-09T04:57:38.264598+00:00",
       "type": "repository_push",
