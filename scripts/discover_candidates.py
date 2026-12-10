@@ -29,6 +29,12 @@ SEARCH_QUERIES = [
     f"GKD 订阅 in:readme pushed:>={datetime.now(timezone.utc).year}-01-01",
 ]
 
+HIDDEN_BY_AUTHOR_POLICY = {
+    # These authors prohibit public promotion or even public display; never list them.
+    "shichunlai/gkd-rules",
+    "aoguai/subscription",
+}
+
 POLICY_EXCLUSIONS = {
     "mrlctate/gkd-mrlc", "xiake910/gdk-rules",
     "nisconder/nisconder-gkd-subscription", "dlzbm/gkd-merged-subscription",
@@ -52,7 +58,7 @@ POLICY_EXCLUSIONS = {
     "2186748980/gkd-merged", "mmvsboy/gkd-merged",
     "briamafo/gkd-merge", "assassin002/gkd-sub", "deguuuu/gkd_subscription",
     # Aggregator explicitly combines unlicensed / restricted upstream rule sets.
-    "oklazeno/gkd-subscription",
+    "oklazeno/gkd-subscription", "adpro-team/gkd_subscription",
 }
 TEMPLATE_FORKS = {
     "breathe0503/gkd_subscription", "wongchao-ig/subscription",
@@ -187,6 +193,7 @@ MANUAL_REVIEW_NOTES = {
     "ricklisfdsdf/phone-ad-cleanup": "这是通过 ADB 清理 Android 广告的 Claude Code 插件，可配置 GKD 订阅，但不是独立订阅源。",
     "zxmjq/gkd-rules": "仓库刚创建，README 只有项目名，没有可确认的规则说明、远程订阅入口、订阅 ID 或许可证；保留观察，不作为可导入订阅候选。",
     "deguuuu/gkd_subscription": "作者 README 明确声明禁止在中国境内平台传播；本导航仅保留仓库索引供用户查看作者原始说明，不提供订阅直链，也不将其标记为推荐。",
+    "adpro-team/gkd_subscription": "README 明确项目后续主要同步 AIsouler 规则并混合个人规则；AIsouler 上游未声明许可证，仓库自身 SATA 2.0 声明不能替代上游授权。仅保留仓库线索，不提供整合订阅直链。",
     "oklazeno/gkd-subscription": "README 明确该项目是多源整合版，列明合并 Lin-arm、梦念逍遥、甘霖、奥怪规则；其中 Lin-arm 与梦念逍遥未声明允许再分发，且 Lin-arm README 明确禁止在国内平台传播。仓库自身 GitHub license 为 NOASSERTION，未找到独立许可证文件。其公开订阅地址不构成上游授权；正式目录保留待复核条目，不提供导入入口。",
     "song-xuan-xuan/gkd-sub": "GitHub 元数据标记为 gkd-kit/subscription-template 的模板派生仓库；README 仍是官方模板使用说明，要求用户自行创建订阅并修改 ID，没有作者维护的规则说明或实际订阅源。归类为模板，不作为订阅候选。",
     "adproqwq/mikumagicwand": "这是用于 GKD 网页审查工具的用户脚本，提供开发辅助功能，并非 GKD 远程订阅源。",
@@ -292,6 +299,9 @@ def main():
     low_signal_count = 0
     for full_name, repo in merged.items():
         repo_key = (full_name or "").strip().lower()
+        if repo_key in HIDDEN_BY_AUTHOR_POLICY:
+            excluded_count += 1
+            continue
         url = (repo.get("html_url") or "").rstrip("/")
         if not url:
             continue
