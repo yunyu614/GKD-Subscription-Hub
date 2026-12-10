@@ -1554,25 +1554,6 @@
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
     },
     {
-      "full_name": "ghosttsm/gkd-rules",
-      "repository": "https://github.com/ghosttsm/gkd-rules",
-      "description": "自建 GKD 订阅规则，多设备共用",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-11-05T03:00:07Z",
-      "updated_at": "2026-11-05T03:00:12Z",
-      "language": null,
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "manual_review_seed"
-      ],
-      "review_status": "pending_license",
-      "relevance": "unclear",
-      "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供公开订阅入口并声明订阅 ID 860412，但未找到明确许可证；暂时只确认作者公开提供 GKD 导入入口，不推定允许转载或再分发。"
-    },
-    {
       "full_name": "winter-icecoke/gkd-subscription",
       "repository": "https://github.com/winter-icecoke/gkd-subscription",
       "description": "自用 GKD 订阅规则",
