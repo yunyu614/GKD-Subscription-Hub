@@ -61,6 +61,8 @@ POLICY_EXCLUSIONS = {
     "briamafo/gkd-merge", "assassin002/gkd-sub", "deguuuu/gkd_subscription",
     # Aggregator explicitly combines unlicensed / restricted upstream rule sets.
     "oklazeno/gkd-subscription", "adpro-team/gkd_subscription",
+    # These public repository entries are visible, but licensing / upstream rights remain unverified.
+    "volcanosahrimp/gkd-rule", "ckylinmc/gkd-rule-extras", "lenoreric/gk-lemon-d",
 }
 TEMPLATE_FORKS = {
     "breathe0503/gkd_subscription", "wongchao-ig/subscription",
