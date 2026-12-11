@@ -1,8 +1,50 @@
 {
-  "generated_at": "2026-12-10T16:58:20.837654+00:00",
-  "retained_events": 11,
+  "generated_at": "2026-12-11T18:22:34.836918+00:00",
+  "retained_events": 14,
   "note": "仅记录仓库维护元数据、订阅 URL 的 HTTP 状态和 HEAD 响应头变化；不保存订阅规则文件内容。",
   "events": [
+    {
+      "at": "2026-12-11T18:22:34.836918+00:00",
+      "type": "repository_push",
+      "source_id": "lin-arm",
+      "source_name": "Lin-arm 社区续更订阅",
+      "repository": "https://github.com/Lin-arm/GKD_subscription",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-09T03:50:21Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-11T18:03:57Z"
+      }
+    },
+    {
+      "at": "2026-12-11T18:22:34.836918+00:00",
+      "type": "repository_push",
+      "source_id": "hancard-sports-campus",
+      "source_name": "Hancard 运动世界校园补充规则",
+      "repository": "https://github.com/Hancard/SportsCampus-GKD-Rules",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-09T01:46:26Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-11T03:27:14Z"
+      }
+    },
+    {
+      "at": "2026-12-11T18:22:34.836918+00:00",
+      "type": "repository_push",
+      "source_id": "yachengmu-min",
+      "source_name": "YaChengMu GKD 精简订阅",
+      "repository": "https://github.com/YaChengMu/gkd_subscription_min",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-11-30T10:30:19Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-11T12:17:15Z"
+      }
+    },
     {
       "at": "2026-12-10T16:58:20.837654+00:00",
       "type": "repository_push",
