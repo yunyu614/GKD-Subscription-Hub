@@ -6,7 +6,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PAGES = [
     "index.html", "source.html", "status.html", "candidates.html",
     "history.html", "compare.html", "lineage.html", "export.html",
-    "guide.html", "ecosystem.html", "download.html",
+    "guide.html", "ecosystem.html", "download.html", "favorites.html",
 ]
 
 class WorkspaceV6Tests(unittest.TestCase):
