@@ -18,7 +18,7 @@
 
 <script src="./assets/favorites-store.js"></script><script>
 const $=id=>document.getElementById(id);let sources=[];
-function download(name,content,type){const blob=new Blob([content],{type}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url)}
+function download(name,content,type){const blob=new Blob([content],{type}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}
 function favs(){return GKDFavorites.read()}
 function updateCount(){$("fav-count").textContent="当前保存 "+favs().length+" 个收藏 ID"}
 document.querySelectorAll("[data-file]").forEach(b=>b.addEventListener("click",async()=>{const path=b.dataset.file;try{const r=await fetch("./"+path);if(!r.ok)throw Error();download(path.split("/").pop(),await r.text(),"application/json;charset=utf-8")}catch(e){b.textContent="下载失败，请稍后重试"}}));
