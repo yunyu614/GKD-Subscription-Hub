@@ -13,6 +13,7 @@ h2{font-size:17px;margin:0 0 10px}.grid{display:grid;grid-template-columns:1fr 1
 @media(max-width:680px){.grid{grid-template-columns:1fr}.wrap{padding:20px 13px 45px}.panel{padding:14px}}
 .mobile-dock{display:none}@media(max-width:680px){.mobile-dock{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;z-index:20;left:10px;right:10px;bottom:calc(9px + env(safe-area-inset-bottom));padding:7px;background:rgba(21,29,41,.96);border:1px solid #273447;border-radius:15px;box-shadow:0 8px 28px rgba(0,0,0,.25);backdrop-filter:blur(14px)}.mobile-dock a{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;padding:5px 0;color:#9eacbf;font-size:10px}body{padding-bottom:calc(80px + env(safe-area-inset-bottom))}}
 </style><link rel="alternate" type="application/rss+xml" title="GKD Subscription Hub · 维护动态" href="./feed.xml">
+<link rel="stylesheet" href="./assets/mobile-v3.css">
 </head>
 <body><main class="wrap">
 <header><div class="eyebrow">GKD Subscription Hub / Source profile</div><h1 id="name">正在加载订阅源…</h1><div id="description" class="muted">读取来源元数据与维护记录</div>
@@ -66,5 +67,5 @@ out+='</section>';$("content").innerHTML=out;
 $("content").addEventListener("click",async e=>{const b=e.target.closest("button[data-url]");if(!b)return;const url=b.dataset.url;try{if(navigator.clipboard&&window.isSecureContext)await navigator.clipboard.writeText(url);else{const t=document.createElement("textarea");t.value=url;t.style.position="fixed";t.style.opacity="0";document.body.appendChild(t);t.select();const ok=document.execCommand("copy");t.remove();if(!ok)throw Error("copy failed")}const old=b.textContent;b.textContent="✓ 已复制";setTimeout(()=>b.textContent=old,1600)}catch{b.textContent="复制失败，请手动复制";}});
 async function init(){if(!id){$("name").textContent="未指定订阅源";$("content").innerHTML='<div class="empty">请从导航首页打开具体项目详情。</div>';return}try{const [a,b,c]=await Promise.all([fetch("./data/sources.json"),fetch("./status/status.json").catch(()=>null),fetch("./status/history.json").catch(()=>null)]);if(!a.ok)throw Error("订阅索引加载失败");const sources=await a.json(),source=sources.find(x=>x.id===id);if(!source)throw Error("未找到该订阅源");const st=b&&b.ok?await b.json():null,h=c&&c.ok?await c.json():null;render(source,(st?.results||[]).find(x=>x.id===id),h)}catch(e){$("name").textContent="详情加载失败";$("content").innerHTML='<div class="empty">'+esc(e.message)+'</div>'}}
 init();
-</script><nav class="mobile-dock" aria-label="手机快捷导航"><a href="./">⌂<span>目录</span></a><a href="./candidates.html">◇<span>发现</span></a><a href="./status.html">◉<span>状态</span></a><a href="./history.html">◷<span>历史</span></a></nav>
+</script><nav class="mobile-dock" aria-label="手机快捷导航"><a href="./">⌂<span>首页</span></a><a href="./candidates.html">◇<span>候选</span></a><a href="./status.html">◉<span>状态</span></a><a href="./history.html">◷<span>历史</span></a><a href="./guide.html">☷<span>指南</span></a></nav>
 </body></html>
