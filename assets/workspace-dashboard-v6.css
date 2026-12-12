@@ -37,3 +37,15 @@
 .dashboard-catalog .toolbar{margin:12px 0}
 @media(max-width:900px){.dashboard-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.dashboard-columns{grid-template-columns:1fr}}
 @media(max-width:520px){.dashboard-head{align-items:flex-start;flex-direction:column;margin:24px 0 17px}.dashboard-head h1{font-size:26px}.dashboard-date{display:none}.dashboard-search{gap:7px}.dashboard-search button{padding:0 13px}.dashboard-stat{padding:13px}.dashboard-stat-value{font-size:22px}.dashboard-action{padding:12px;min-height:72px}}
+
+/* directory results: compact audit rows, not a card wall */
+.dashboard-catalog .source-grid{display:block;border:1px solid var(--w-line);border-radius:12px;overflow:hidden;background:#fff}
+.dashboard-catalog .source-item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 20px;padding:15px 17px;border:0;border-bottom:1px solid var(--w-line);border-radius:0;box-shadow:none;background:#fff}
+.dashboard-catalog .source-item:last-child{border-bottom:0}
+.dashboard-catalog .source-top{grid-column:1/-1;align-items:center}
+.dashboard-catalog .source-item p{grid-column:1/-1;margin:4px 0 0;max-width:900px}
+.dashboard-catalog .source-item>.subline{grid-column:1/-1}
+.dashboard-catalog .source-actions{grid-column:1/-1;margin-top:7px}
+.dashboard-catalog .source-item h3{font-size:14px}
+.dashboard-catalog .source-item:hover{background:#fcfcfd}
+@media(max-width:520px){.dashboard-catalog .source-item{padding:14px 13px;gap:5px}.dashboard-catalog .source-actions .btn{min-height:36px;padding:7px 10px}}
