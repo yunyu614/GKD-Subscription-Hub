@@ -1,0 +1,125 @@
+#!/usr/bin/env python3
+"""Validate GKD Subscription Hub's public index without fetching upstream rule files."""
+import json
+import re
+import sys
+from pathlib import Path
+from urllib.parse import urlparse
+
+ROOT = Path(__file__).resolve().parents[1]
+VALID_SOURCE_STATUS = {"listed", "needs_review", "archived", "restricted", "broken"}
+HIDDEN_PUBLICATION_EXCLUSIONS = {
+    "shichunlai/gkd-rules", "aoguai/subscription",
+    "cjy0812/ling033_gkd_rules", "yanmuq/muqi_gkd",
+}
+REPO_RE = re.compile(r"^https://github\.com/[^/]+/[^/]+/?$", re.I)
+
+
+def read_json(path, default=None):
+    if not path.exists():
+        return default
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def validate():
+    errors, warnings = [], []
+    sources = read_json(ROOT / "data/sources.json", [])
+    status = read_json(ROOT / "status/status.json", {})
+    candidates_doc = read_json(ROOT / "status/candidates.json", {})
+    history = read_json(ROOT / "status/history.json", {})
+    if not isinstance(sources, list):
+        return ["data/sources.json must be an array"], warnings
+
+    ids, repos = set(), set()
+    for index, source in enumerate(sources):
+        prefix = f"data/sources.json[{index}]"
+        if not isinstance(source, dict):
+            errors.append(f"{prefix}: record must be an object")
+            continue
+        for field in ("id", "name", "repository", "category", "kind", "status", "subscription_urls"):
+            if field not in source:
+                errors.append(f"{prefix}: missing {field}")
+        sid = source.get("id")
+        if sid in ids:
+            errors.append(f"{prefix}: duplicate id {sid}")
+        ids.add(sid)
+        repo = str(source.get("repository", "")).rstrip("/").lower()
+        if not REPO_RE.match(str(source.get("repository", ""))):
+            errors.append(f"{prefix}: repository must be a canonical GitHub HTTPS URL")
+        if repo in repos:
+            errors.append(f"{prefix}: duplicate repository {repo}")
+        repos.add(repo)
+        if source.get("status") not in VALID_SOURCE_STATUS:
+            errors.append(f"{prefix}: invalid status {source.get('status')}")
+        urls = source.get("subscription_urls")
+        if not isinstance(urls, list):
+            errors.append(f"{prefix}: subscription_urls must be an array")
+            continue
+        if source.get("status") in {"restricted", "archived"} and urls:
+            errors.append(f"{prefix}: {source.get('status')} source must not expose import URLs")
+        if source.get("status") == "listed" and not urls:
+            warnings.append(f"{sid}: listed source has no public import URL")
+        for route_index, route in enumerate(urls):
+            if not isinstance(route, dict):
+                errors.append(f"{prefix}.subscription_urls[{route_index}]: route must be an object")
+                continue
+            parsed = urlparse(str(route.get("url", "")))
+            if parsed.scheme != "https" or not parsed.netloc:
+                errors.append(f"{prefix}.subscription_urls[{route_index}]: URL must be HTTPS")
+            if not route.get("label"):
+                errors.append(f"{prefix}.subscription_urls[{route_index}]: missing label")
+
+    status_results = status.get("results", []) if isinstance(status, dict) else []
+    status_ids = [x.get("id") for x in status_results if isinstance(x, dict)]
+    if len(status_ids) != len(set(status_ids)):
+        errors.append("status/status.json contains duplicate result IDs")
+    missing_status = ids - set(status_ids)
+    extra_status = set(status_ids) - ids
+    if missing_status:
+        warnings.append("sources missing status snapshots: " + ", ".join(sorted(missing_status)))
+    if extra_status:
+        warnings.append("status contains stale source IDs: " + ", ".join(sorted(extra_status)))
+
+    candidates = candidates_doc.get("candidates", []) if isinstance(candidates_doc, dict) else []
+    candidate_names = set()
+    for index, candidate in enumerate(candidates):
+        if not isinstance(candidate, dict):
+            errors.append(f"candidate[{index}] must be an object")
+            continue
+        name = str(candidate.get("full_name", "")).lower()
+        if not name or "/" not in name:
+            errors.append(f"candidate[{index}] has invalid full_name")
+        if name in candidate_names:
+            errors.append(f"duplicate candidate repository: {name}")
+        candidate_names.add(name)
+        if name in HIDDEN_PUBLICATION_EXCLUSIONS:
+            errors.append(f"author-publication-excluded repository leaked into candidates: {name}")
+        if not REPO_RE.match(str(candidate.get("repository", ""))):
+            errors.append(f"candidate {name}: invalid repository URL")
+        if candidate.get("subscription_urls") or candidate.get("import_url"):
+            errors.append(f"candidate {name}: candidate must not expose import URLs")
+    known_repos = {str(x.get("repository", "")).rstrip("/").lower() for x in sources if isinstance(x, dict)}
+    for candidate in candidates:
+        if isinstance(candidate, dict) and str(candidate.get("repository", "")).rstrip("/").lower() in known_repos:
+            errors.append(f"candidate duplicates a formally listed source: {candidate.get('full_name')}")
+
+    events = history.get("events", []) if isinstance(history, dict) else []
+    if not isinstance(events, list):
+        errors.append("status/history.json events must be an array")
+    else:
+        for event in events:
+            if not isinstance(event, dict) or not event.get("type") or not event.get("at"):
+                errors.append("history event missing type or timestamp")
+                break
+
+    return errors, warnings
+
+
+if __name__ == "__main__":
+    errors, warnings = validate()
+    for warning in warnings:
+        print("WARNING:", warning)
+    for error in errors:
+        print("ERROR:", error)
+    print(f"Validation finished: {len(errors)} errors, {len(warnings)} warnings")
+    sys.exit(1 if errors else 0)
