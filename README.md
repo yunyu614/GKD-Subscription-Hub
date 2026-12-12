@@ -16,11 +16,11 @@
 
 GKD 是 Android 自动点击应用，基于无障碍能力、选择器和订阅规则工作。**GKD 默认不内置第三方规则**，安装应用后需要自行添加可信订阅。
 
-- [从 GKD 官方 GitHub Releases 获取 APK](https://github.com/gkd-kit/gkd/releases/latest)
+- [在本站 GKD 下载中心直接下载 APK](https://yunyu614.github.io/GKD-Subscription-Hub/download.html)
 - [Google Play 安装](https://play.google.com/store/apps/details?id=li.songe.gkd)
 - [在本站阅读完整中文安装与使用手册](https://yunyu614.github.io/GKD-Subscription-Hub/guide.html#install)
 
-> 网站内的下载区会从官方 GitHub Releases 动态读取最新正式版 APK 资产；不重新打包、不镜像托管安装包。
+> 本站定期同步官方 Release 元数据，在本站展示版本和 APK 资产并提供直链下载；文件仍由官方发布，不重新打包、不镜像托管。
 
 ## 网站导航
 
