@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="zh-CN" data-theme="auto"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f6fa"><meta name="description" content="查看 GKD 订阅项目公开披露或人工核验的来源链关系"><title>来源关系 · GKD Subscription Hub</title><link rel="stylesheet" href="./assets/hub-v2.css"><link rel="alternate" type="application/rss+xml" title="GKD Subscription Hub · 维护动态" href="./feed.xml">
+<link rel="stylesheet" href="./assets/mobile-v3.css">
 </head>
 <body><header class="hub-top"><div class="hub-shell hub-topin"><a class="hub-brand" href="./"><span class="hub-mark">G</span><span>GKD 订阅导航<small>SUBSCRIPTION HUB</small></span></a><nav class="hub-nav"><a href="./">订阅目录</a><a href="./candidates.html">候选发现</a><a href="./status.html">状态中心</a><a href="./compare.html">订阅对比</a><a href="./export.html">数据导出</a></nav></div></header>
 <main class="hub-shell hub-main"><section class="hub-hero"><div class="hub-kicker">SOURCE LINEAGE</div><h1>来源关系</h1><p>仅展示项目 README、作者声明或本站审核记录中明确披露的来源关系。致谢、参考链接不自动视为规则合并或授权关系。</p></section>
@@ -7,7 +8,7 @@
 <section class="hub-panel"><div class="hub-toolbar" style="grid-template-columns:minmax(220px,1fr) 190px"><input class="hub-input" id="q" type="search" placeholder="搜索项目、上游名称或关系说明"><select class="hub-select" id="filter"><option value="">全部关系记录</option><option value="declared">有明确来源记录</option><option value="none">未披露来源关系</option><option value="mixed">混合来源 / 待复核</option></select></div></section>
 <div class="hub-section-title"><h2>项目来源档案</h2><span class="hub-small hub-muted" id="count">读取中…</span></div><div id="list" class="hub-grid"><div class="hub-empty">正在加载来源信息…</div></div>
 <footer class="hub-footer">本页不是规则文件级溯源工具，不读取第三方规则内容。许可证与传播边界仍按每个上游来源单独判断。</footer></main>
-<nav class="hub-mobile-nav"><a href="./">⌂<span>目录</span></a><a href="./candidates.html">◇<span>发现</span></a><a href="./lineage.html">⤴<span>来源</span></a><a href="./export.html">⇩<span>导出</span></a></nav>
+<nav class="hub-mobile-nav" aria-label="手机快捷导航"><a href="./">⌂<span>首页</span></a><a href="./candidates.html">◇<span>候选</span></a><a href="./status.html">◉<span>状态</span></a><a href="./history.html">◷<span>历史</span></a><a href="./export.html">⇩<span>导出</span></a></nav>
 <script>
 const $=id=>document.getElementById(id),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let sources=[];
