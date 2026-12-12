@@ -64,6 +64,20 @@ class BrowserSmokeTests(unittest.TestCase):
         self.assertEqual(button.get_attribute("aria-expanded"), "false")
         page.close()
 
+    def test_favorites_can_be_added_listed_and_removed(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto(f"{self.base}/index.html", wait_until="networkidle")
+        favorite = page.locator("[data-fav]").first
+        source_id = favorite.get_attribute("data-fav")
+        favorite.click()
+        stored = page.evaluate("JSON.parse(localStorage.getItem('gkd-hub-favorites') || '[]')")
+        self.assertIn(source_id, stored)
+        page.goto(f"{self.base}/favorites.html", wait_until="networkidle")
+        self.assertEqual(page.locator(".fav-row").count(), 1)
+        page.locator("[data-remove]").click()
+        self.assertEqual(page.locator(".fav-row").count(), 0)
+        page.close()
+
     def test_download_center_displays_official_apk_links(self):
         page = self.browser.new_page(viewport={"width": 390, "height": 844})
         page.goto(f"{self.base}/download.html", wait_until="networkidle")
