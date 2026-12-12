@@ -24,7 +24,7 @@ GKD 默认不内置第三方规则。本站不会因为某个项目可访问、S
 | 模块 | 页面 | 功能 |
 |---|---|---|
 | 工作台 | [订阅目录](https://yunyu614.github.io/GKD-Subscription-Hub/#catalog) | 搜索名称、作者、仓库和用途；按分类/状态筛选；查看详情与复制已核验入口 |
-| 订阅详情 | [项目详情页](https://yunyu614.github.io/GKD-Subscription-Hub/source.html) | 查看作者声明、许可、行为提示、来源信息和订阅线路 |
+| 订阅详情 | [从目录进入项目详情](https://yunyu614.github.io/GKD-Subscription-Hub/#catalog) | 查看作者声明、许可、行为提示、来源信息和订阅线路 |
 | 数据管理 | [候选审核](https://yunyu614.github.io/GKD-Subscription-Hub/candidates.html) | 查看自动发现线索、审核结论、排除原因和复审条件 |
 | 数据管理 | [来源档案](https://yunyu614.github.io/GKD-Subscription-Hub/lineage.html) | 查看作者披露或人工核验的来源链，不对未披露关系作推断 |
 | 数据管理 | [订阅对比](https://yunyu614.github.io/GKD-Subscription-Hub/compare.html) | 最多选择三个正式目录项目并排比较 |
