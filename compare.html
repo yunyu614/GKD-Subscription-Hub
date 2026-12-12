@@ -1,10 +1,11 @@
 <!doctype html>
 <html lang="zh-CN" data-theme="auto"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f6fa"><meta name="description" content="并排比较 GKD 第三方订阅项目的定位、维护、线路与公开声明"><title>订阅对比 · GKD Subscription Hub</title><link rel="stylesheet" href="./assets/hub-v2.css"><link rel="alternate" type="application/rss+xml" title="GKD Subscription Hub · 维护动态" href="./feed.xml">
+<link rel="stylesheet" href="./assets/mobile-v3.css">
 </head>
 <body><header class="hub-top"><div class="hub-shell hub-topin"><a class="hub-brand" href="./"><span class="hub-mark">G</span><span>GKD 订阅导航<small>SUBSCRIPTION HUB</small></span></a><nav class="hub-nav"><a href="./">订阅目录</a><a href="./candidates.html">候选发现</a><a href="./status.html">状态中心</a><a href="./history.html">维护历史</a><a href="./guide.html">项目指南</a><a href="./lineage.html">来源关系</a><a href="./export.html">数据导出</a></nav></div></header>
 <main class="hub-shell hub-main"><section class="hub-hero"><div class="hub-kicker">SOURCE COMPARISON</div><h1>订阅源对比</h1><p>最多选择三个正式目录项目，比较公开元数据、维护情况和登记线路。对比结果不构成安全或质量评分。</p></section>
 <section class="hub-panel"><div class="hub-toolbar" style="grid-template-columns:repeat(3,minmax(0,1fr))"><select class="hub-select" id="a"><option value="">选择项目 A</option></select><select class="hub-select" id="b"><option value="">选择项目 B</option></select><select class="hub-select" id="c"><option value="">选择项目 C（可选）</option></select></div><div class="hub-actions"><button class="hub-btn primary" id="compare">开始对比</button><button class="hub-btn" id="reset">清空选择</button></div></section><div id="result" class="hub-panel"><div class="hub-empty">请选择至少两个项目开始对比。</div></div><footer class="hub-footer">仅比较本站已登记的公开元数据。未声明的信息显示为「未知」，不进行推断。</footer></main>
-<nav class="hub-mobile-nav"><a href="./">⌂<span>目录</span></a><a href="./candidates.html">◇<span>发现</span></a><a href="./status.html">◉<span>状态</span></a><a href="./compare.html">⇄<span>对比</span></a></nav>
+<nav class="hub-mobile-nav" aria-label="手机快捷导航"><a href="./">⌂<span>首页</span></a><a href="./candidates.html">◇<span>候选</span></a><a href="./status.html">◉<span>状态</span></a><a href="./history.html">◷<span>历史</span></a><a href="./compare.html" aria-current="page">⇄<span>对比</span></a></nav>
 <script>
 const $=id=>document.getElementById(id),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let sources=[],checks={};const val=v=>v===undefined||v===null||v===""?"未知":String(v);
