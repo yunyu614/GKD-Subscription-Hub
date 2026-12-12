@@ -15,7 +15,7 @@
 </div>
 <div class="hub-note" style="margin-top:18px">导出的订阅源元数据不包含第三方规则文件。收藏恢复会与当前收藏合并，不会清空已有收藏；只接受本站已知项目 ID。</div>
 <footer class="hub-footer">浏览器收藏键：gkd-hub-favorites。更换浏览器或清理网站数据前，建议先备份收藏。</footer></main>
-<nav class="hub-mobile-nav" aria-label="手机快捷导航"><a href="./">⌂<span>首页</span></a><a href="./candidates.html">◇<span>候选</span></a><a href="./status.html">◉<span>状态</span></a><a href="./history.html">◷<span>历史</span></a><a href="./export.html" aria-current="page">⇩<span>导出</span></a></nav>
+
 <script>
 const $=id=>document.getElementById(id),KEY="gkd-hub-favorites";let sources=[];
 function download(name,content,type){const blob=new Blob([content],{type}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url)}
