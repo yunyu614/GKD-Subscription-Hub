@@ -58,9 +58,11 @@ class WorkspaceV6Tests(unittest.TestCase):
         html = (ROOT / "favorites.html").read_text(encoding="utf-8")
         nav = (ROOT / "assets/workspace-v6.js").read_text(encoding="utf-8")
         export = (ROOT / "export.html").read_text(encoding="utf-8")
-        self.assertIn('gkd-hub-favorites', html)
+        store = (ROOT / "assets/favorites-store.js").read_text(encoding="utf-8")
+        self.assertIn('GKDFavorites.read()', html)
+        self.assertIn('gkd-hub-favorites', store)
         self.assertIn('favorites.html', nav)
-        self.assertIn('known.has(x)', export)
+        self.assertIn('GKDFavorites.mergeKnown', export)
         self.assertIn('gkd-hub-favorites.v1', export)
 
     def test_release_sync_script_is_present(self):
