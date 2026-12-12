@@ -5,7 +5,12 @@
   --w-muted:#707984;--w-line:#e5e8ec;--w-brand:#a64b16;--w-brand-soft:#fff3e9;
   --w-ok:#24734d;--w-ok-bg:#eaf6ef;--w-warn:#98651a;--w-warn-bg:#fff6e6;
   --w-bad:#a33e48;--w-bad-bg:#fff0f1;--w-sidebar:252px;--w-top:66px;
-  --w-radius:12px;--w-shadow:0 8px 24px rgba(30,38,48,.06)
+  --w-radius:12px;--w-shadow:0 8px 24px rgba(30,38,48,.06);
+  --bg:var(--w-bg);--paper:var(--w-surface);--surface:var(--w-surface);--surface-2:var(--w-surface-2);
+  --ink:var(--w-ink);--muted:var(--w-muted);--line:var(--w-line);--brand:var(--w-brand);
+  --brand-soft:var(--w-brand-soft);--ok:var(--w-ok);--ok-bg:var(--w-ok-bg);
+  --warn:var(--w-warn);--warn-bg:var(--w-warn-bg);--bad:var(--w-bad);--bad-bg:var(--w-bad-bg);
+  --radius:var(--w-radius);--shadow:var(--w-shadow)
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:88px}
