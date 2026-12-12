@@ -32,7 +32,7 @@
   }
   function mergeKnown(current,incoming,knownIds){
     const known=new Set(normalize(knownIds));
-    return normalize([...normalize(current),...normalize(incoming).filter(id=>known.has(id))]);
+    return normalize([...normalize(current).filter(id=>known.has(id)),...normalize(incoming).filter(id=>known.has(id))]);
   }
   global.GKDFavorites=Object.freeze({key:KEY,read,write,toggle,mergeKnown});
 })(window);
