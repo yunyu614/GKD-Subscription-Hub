@@ -73,5 +73,13 @@ class BrowserSmokeTests(unittest.TestCase):
         self.assertTrue(links.first.get_attribute("href").startswith("https://github.com/gkd-kit/gkd/releases/download/"))
         page.close()
 
+    def test_homepage_quick_download_stays_a_direct_asset_link(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto(f"{self.base}/index.html", wait_until="networkidle")
+        apk = page.locator("[data-gkd-release] [data-apk]")
+        self.assertTrue(apk.is_visible())
+        self.assertTrue(apk.get_attribute("href").startswith("https://github.com/gkd-kit/gkd/releases/download/"))
+        page.close()
+
 if __name__ == "__main__":
     unittest.main()
