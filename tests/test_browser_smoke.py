@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PAGES = [
     "index.html", "status.html", "candidates.html", "source.html",
     "history.html", "compare.html", "lineage.html", "export.html",
-    "guide.html", "ecosystem.html", "download.html",
+    "guide.html", "ecosystem.html", "download.html", "favorites.html",
 ]
 
 class QuietHandler(SimpleHTTPRequestHandler):
