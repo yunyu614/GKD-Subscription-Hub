@@ -64,6 +64,19 @@ class BrowserSmokeTests(unittest.TestCase):
         self.assertEqual(button.get_attribute("aria-expanded"), "false")
         page.close()
 
+    def test_source_detail_favorite_is_explicit(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto(f"{self.base}/index.html", wait_until="networkidle")
+        source_id = page.locator("[data-fav]").first.get_attribute("data-fav")
+        page.goto(f"{self.base}/source.html?id={source_id}", wait_until="networkidle")
+        button = page.locator("#favoriteToggle")
+        self.assertEqual(button.get_attribute("aria-pressed"), "false")
+        stored = page.evaluate("JSON.parse(localStorage.getItem('gkd-hub-favorites') || '[]')")
+        self.assertNotIn(source_id, stored)
+        button.click()
+        self.assertEqual(button.get_attribute("aria-pressed"), "true")
+        page.close()
+
     def test_favorites_can_be_added_listed_and_removed(self):
         page = self.browser.new_page(viewport={"width": 390, "height": 844})
         page.goto(f"{self.base}/index.html", wait_until="networkidle")
