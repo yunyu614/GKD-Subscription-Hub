@@ -6,7 +6,12 @@
     "full_name",
     "repository",
     "review_status",
-    "relevance"
+    "relevance",
+    "audit_checked_at",
+    "audit_decision",
+    "audit_label",
+    "audit_reason",
+    "promotion_eligible"
   ],
   "properties": {
     "full_name": {
@@ -38,6 +43,29 @@
     },
     "import_url": {
       "type": "null"
+    },
+    "audit_checked_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "audit_decision": {
+      "enum": [
+        "exclude",
+        "restricted_hold",
+        "hold_evidence",
+        "eligible"
+      ]
+    },
+    "audit_label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "audit_reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "promotion_eligible": {
+      "type": "boolean"
     }
   },
   "additionalProperties": true

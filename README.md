@@ -17,8 +17,17 @@
 - [来源关系](https://yunyu614.github.io/GKD-Subscription-Hub/lineage.html)
 - [数据导出与收藏迁移](https://yunyu614.github.io/GKD-Subscription-Hub/export.html)
 - [RSS 维护动态](https://yunyu614.github.io/GKD-Subscription-Hub/feed.xml)
+- [GKD 工具与周边](https://yunyu614.github.io/GKD-Subscription-Hub/ecosystem.html)
 
-在线导航：[https://yunyu614.github.io/GKD-Subscription-Hub/](https://yunyu614.github.io/GKD-Subscription-Hub/)。网站现包含订阅目录、候选发现、状态中心、维护历史、订阅对比、项目指南、来源关系、数据导出和 RSS 九个入口。订阅目录支持搜索、分类筛选、维护状态筛选和链接状态展示，并提示订阅线路响应头是否发生变化；新增[维护历史页](https://yunyu614.github.io/GKD-Subscription-Hub/history.html)，可追踪线路状态及上游仓库元数据变化；仅对已核验的公开订阅入口提供「➕ 复制订阅地址」按钮；待核验、传播受限、已归档或来源授权边界不明的条目只提供上游仓库入口。页面顶部也提供「🌟 给导航项目点 Star」入口。数据源为 [data/sources.json](data/sources.json)。
+在线导航：[https://yunyu614.github.io/GKD-Subscription-Hub/](https://yunyu614.github.io/GKD-Subscription-Hub/)。网站现包含订阅目录、候选发现、状态中心、维护历史、订阅对比、项目指南、来源关系、数据导出、RSS 和 GKD 工具索引。订阅目录支持搜索、分类筛选、维护状态筛选和链接状态展示，并提示订阅线路响应头是否发生变化；新增[维护历史页](https://yunyu614.github.io/GKD-Subscription-Hub/history.html)，可追踪线路状态及上游仓库元数据变化；仅对已核验的公开订阅入口提供「➕ 复制订阅地址」按钮；待核验、传播受限、已归档或来源授权边界不明的条目只提供上游仓库入口。页面顶部也提供「🌟 给导航项目点 Star」入口。数据源为 [data/sources.json](data/sources.json)。
+
+## 2.1 移动端与候选复审更新
+
+- 全站统一移动端响应式样式层，禁止页面级横向溢出；首页快捷分类改为换行布局。
+- 全站统一五项底部导航，适配安全区域与窄屏；表单、卡片和详情页按手机宽度重排。
+- 订阅对比增加手机纵向对比卡片，桌面端仍保留表格。
+- 对 93 个候选仓库逐条复审分类；补查此前只有通用备注的 23 个 README，并复核 6 个待核验 / 易误分类项目。
+- 新增 GKD 工具与周边页，单独展示规则制作、客户端、AI 辅助和目录平台，不混入订阅目录。
 
 ## 2.0 新增功能
 
