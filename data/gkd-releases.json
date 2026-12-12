@@ -2,7 +2,7 @@
   "schema": "gkd-release-index.v1",
   "source": "https://api.github.com/repos/gkd-kit/gkd/releases",
   "repository": "https://github.com/gkd-kit/gkd",
-  "synced_at": "2026-12-12T19:45:22.245Z",
+  "synced_at": "2026-12-12T20:13:52.830324+00:00",
   "latest_stable_tag": "v1.13.2",
   "releases": [
     {
@@ -572,6 +572,1032 @@
           "content_type": "application/vnd.android.package-archive",
           "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.11.0-beta.2/gkd-v1.11.0-beta.2.apk",
           "digest": "sha256:0dfcac89cb8cdce71541baded075a808535af2794861b8e196db35fd515fa591"
+        }
+      ]
+    },
+    {
+      "tag": "v1.11.0-beta.1",
+      "name": "Release v1.11.0-beta.1",
+      "published_at": "2025-09-30T21:31:01Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.11.0-beta.1",
+      "body": "# v1.11.0-beta.1\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 优化多个页面的显示和使用体验\n- 优化规则编辑弹窗为页面并支持代码高亮\n- 重构应用列表移除部分排序筛选，增加按最近使用排序，显示冻结应用，隐藏无界面应用，支持下拉刷新\n- 新增多个通知栏开关\n- 新增使用协议和隐私政策\n- 新增通知文案支持主标题和副标题\n- 优化任意悬浮窗支持保存上次位置\n- 新增无障碍事件悬浮窗及日志页面\n- 新增截屏快照的应用ID和特征事件选择器\n- 新增应用白名单内暂停匹配\n- 新增局部关闭，在无障碍白名单内关闭无障碍\n- 新增界面服务悬浮窗显示 Activity\n- 重构 Shizuku 授权为单个 `启用优化` 开关，所有功能内部自动判断开启\n- 优化连接 Shizuku 后自动给 GKD 授权\n- 优化通知管理，服务类常驻通知均增加关闭按钮\n- 优化关于页面反馈提示\n- 优化空白截图增加文字提示\n- 优化所有列表页面点击标题返回顶部\n- 优化规则执行逻辑\n- 新增订阅字段 `versionCode` 和 `versionName`\n- 新增订阅字段值 `action:'none'`\n- 修复在设备重启时启动常驻通知报错\n- 修复 resetMatch=app 且 activityIds 有值时匹配异常\n- 修复 com.android.systemui 系统界面识别异常\n- 其它多个优化和修复\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.11.0-beta.1.apk",
+          "architecture": "未区分架构",
+          "size": 3992823,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.11.0-beta.1/gkd-v1.11.0-beta.1.apk",
+          "digest": "sha256:642c764c3187962b30a690f29422e48f23fd17e58d6187cf0d2293869ed85257"
+        }
+      ]
+    },
+    {
+      "tag": "v1.10.4",
+      "name": "Release v1.10.4",
+      "published_at": "2025-05-26T06:17:26Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.10.4",
+      "body": "# v1.10.4\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 修复选择器使用某些字段时查询失败\n- 修复应用打开时长按控制中心图标无法跳转\n- 修复规则有时不参与匹配的问题\n- 优化新增 [resetMatch](https://gkd.li/api/interfaces/RawCommonProps#resetmatch) 字段场景\n- 优化适配 android 16\n- 其他优化和修复\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.10.4.apk",
+          "architecture": "未区分架构",
+          "size": 6801310,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.10.4/gkd-v1.10.4.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.10.4-beta.1",
+      "name": "Release v1.10.4-beta.1",
+      "published_at": "2025-05-17T13:55:02Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.10.4-beta.1",
+      "body": "# v1.10.4-beta.1\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 修复选择器使用某些字段时查询失败\n- 修复应用打开时长按控制中心图标无法跳转\n- 修复规则有时不参与匹配的问题\n- 优化新增 [resetMatch](https://gkd.li/api/interfaces/RawCommonProps#resetmatch) 字段场景\n- 优化适配 android 16\n- 其他优化和修复\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.10.4-beta.1.apk",
+          "architecture": "未区分架构",
+          "size": 6801310,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.10.4-beta.1/gkd-v1.10.4-beta.1.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.10.3",
+      "name": "Release v1.10.3",
+      "published_at": "2025-04-27T17:06:54Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.10.3",
+      "body": "# v1.10.3\r\n\r\n以下是本次更新的主要内容\r\n\r\n## 优化和修复\r\n\r\n- 新增使用声明和无障碍说明同意弹窗\r\n- 新增应用内网页可加速打开文档链接\r\n- 优化应用列表可手动重新加载\r\n- 优化规则组可批量选中复制\r\n- 优化调用 shizuku 的方式\r\n- 优化适配「特殊用途的前台服务」通知权限\r\n- 优化了一些文案提示\r\n- 修复某些情况下应用的规则数量显示错误的问题\r\n- 其他优化和修复\r\n\r\n选择器新增内容可查看 [文档-选择器](https://gkd.li/guide/selector)\r\n\r\n订阅新增内容可查看 [文档-API](https://gkd.li/api/)\r\n\r\n## 更新方式\r\n\r\n- GKD - 设置 - 关于 - 检测更新\r\n- 下列方式之一\r\n\r\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.10.3.apk",
+          "architecture": "未区分架构",
+          "size": 6784734,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.10.3/gkd-v1.10.3.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.10.2-beta.2",
+      "name": "Release v1.10.2-beta.2",
+      "published_at": "2025-04-14T13:41:28Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.10.2-beta.2",
+      "body": "# v1.10.2-beta.2\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 新增使用声明和无障碍说明同意弹窗\n- 新增应用内网页可加速打开文档链接\n- 优化调用 shizuku 的方式\n- 优化适配「特殊用途的前台服务」通知权限\n- 优化了一些文案提示\n- 修复某些情况下应用的规则数量显示错误的问题\n- 其他优化和修复\n\n选择器新增内容可查看 [文档-选择器](https://gkd.li/guide/selector)\n\n订阅新增内容可查看 [文档-API](https://gkd.li/api/)\n\n## 通过以下任意方式更新\n\n- 打开 APP - 设置 - 检测更新\n- 前往首页 <https://gkd.li/guide/>\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\n",
+      "assets": [
+        {
+          "name": "gkd-v1.10.2-beta.2.apk",
+          "architecture": "未区分架构",
+          "size": 6733330,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.10.2-beta.2/gkd-v1.10.2-beta.2.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.10.1",
+      "name": "Release v1.10.1",
+      "published_at": "2025-04-05T15:36:25Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.10.1",
+      "body": "# v1.10.1\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 新增界面布局结构调整及优化\n- 新增规则组长按触发批量操作\n- 新增通知面板长按图标跳转对应界面\n- 新增开启多条订阅提示\n- 新增识别其它工作空间中应用列表\n- 新增选择器关系选择器\n- 新增选择器逻辑表达式/取反表达式\n- 新增订阅字段 excludeAllMatches/disableIfAppGroupMatch/ignoreGlobalGroupMatch\n- 优化了一些操作的过渡动画\n- 优化规则组列表项卡片显示\n- 优化本地订阅规则组列表显示\n- 优化界面的一些操作逻辑\n- 优化在无应用列表权限时也能获取部分应用列表\n- 优化了无障碍的开关控制逻辑\n- 变更长按时间 400 至 500 毫秒\n- 修复规则特殊状态异常导致无法触发规则\n- 修复无法结束刷新订阅加载状态\n- 修复某些应用异常图标导致的崩溃\n- 修复快照无法上传\n- 修复快照链接生成不正确的问题\n- 修复暂停匹配时概率触发匹配的问题\n- 修复某些设备在申请通知权限时拒绝后崩溃的问题\n- 修复在 Samsung OneUi 调用 shizuku 崩溃的问题\n- 其他优化和修复\n\n选择器新增内容可查看 [文档-选择器](https://gkd.li/guide/selector)\n\n订阅新增内容可查看 [文档-API](https://gkd.li/api/)\n\n## 通过以下任意方式更新\n\n- 打开 APP - 设置 - 检测更新\n- 前往首页 <https://gkd.li/guide/>\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\n",
+      "assets": [
+        {
+          "name": "gkd-v1.10.1.apk",
+          "architecture": "未区分架构",
+          "size": 6081268,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.10.1/gkd-v1.10.1.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.10.0",
+      "name": "Release v1.10.0",
+      "published_at": "2025-04-05T10:30:56Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.10.0",
+      "body": "# v1.10.0\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 新增界面布局结构调整及优化\n- 新增规则组长按触发批量操作\n- 新增通知面板长按图标跳转对应界面\n- 新增开启多条订阅提示\n- 新增识别其它工作空间中应用列表\n- 新增选择器关系选择器\n- 新增选择器逻辑表达式/取反表达式\n- 新增订阅字段 excludeAllMatches/disableIfAppGroupMatch/ignoreGlobalGroupMatch\n- 优化了一些操作的过渡动画\n- 优化规则组列表项卡片显示\n- 优化本地订阅规则组列表显示\n- 优化界面的一些操作逻辑\n- 优化在无应用列表权限时也能获取部分应用列表\n- 优化了无障碍的开关控制逻辑\n- 变更长按时间 400 至 500 毫秒\n- 修复规则特殊状态异常导致无法触发规则\n- 修复无法结束刷新订阅加载状态\n- 修复某些应用异常图标导致的崩溃\n- 修复快照无法上传\n- 修复快照链接生成不正确的问题\n- 修复暂停匹配时概率触发匹配的问题\n- 修复某些设备在申请通知权限时拒绝后崩溃的问题\n- 其他优化和修复\n\n选择器新增内容可查看 [文档-选择器](https://gkd.li/guide/selector)\n\n订阅新增内容可查看 [文档-API](https://gkd.li/api/)\n\n## 通过以下任意方式更新\n\n- 打开 APP - 设置 - 检测更新\n- 前往首页 <https://gkd.li/guide/>\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\n",
+      "assets": [
+        {
+          "name": "gkd-v1.10.0.apk",
+          "architecture": "未区分架构",
+          "size": 6081260,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.10.0/gkd-v1.10.0.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.10.0-beta.4",
+      "name": "Release v1.10.0-beta.4",
+      "published_at": "2025-03-25T14:00:57Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.10.0-beta.4",
+      "body": "# v1.10.0-beta.4\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 新增规则组长按触发批量操作\n- 订阅新增 excludeAllMatches/disableIfAppGroupMatch/ignoreGlobalGroupMatch 字段\n- 优化规则组列表项卡片显示\n- 优化本地订阅规则组列表显示\n- 优化界面的一些操作逻辑\n- 变更长按时间 400 -> 500 毫秒\n- 修复某些应用异常图标导致的崩溃\n- 修复快照链接生成不正确的问题\n- 修复暂停匹配时概率触发匹配的问题\n\n选择器新增内容可查看 [文档-选择器](https://gkd.li/guide/selector)\n\n订阅新增内容可查看 [文档-API](https://gkd.li/api/)\n\n## 通过以下任意方式更新\n\n- 打开 APP - 设置 - 检测更新\n- 前往首页 <https://gkd.li/guide/>\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\n",
+      "assets": [
+        {
+          "name": "gkd-v1.10.0-beta.4.apk",
+          "architecture": "未区分架构",
+          "size": 6362542,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.10.0-beta.4/gkd-v1.10.0-beta.4.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.10.0-beta.3",
+      "name": "Release v1.10.0-beta.3",
+      "published_at": "2025-02-24T09:01:02Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.10.0-beta.3",
+      "body": "# v1.10.0-beta.3\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 修复无法启动HTTP服务器的问题\n\n选择器新增内容可查看 [文档](https://gkd.li/guide/selector)\n\n## 通过以下任意方式更新\n\n- 打开 APP - 设置 - 检测更新\n- 前往首页 <https://gkd.li/guide/>\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\n",
+      "assets": [
+        {
+          "name": "gkd-v1.10.0-beta.3.apk",
+          "architecture": "未区分架构",
+          "size": 6259183,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.10.0-beta.3/gkd-v1.10.0-beta.3.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.10.0-beta.2",
+      "name": "Release v1.10.0-beta.2",
+      "published_at": "2025-02-23T14:54:19Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.10.0-beta.2",
+      "body": "# v1.10.0-beta.2\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 修复无法添加本地应用规则的问题\n\n选择器新增内容可查看 [文档](https://gkd.li/guide/selector)\n\n## 通过以下任意方式更新\n\n- 打开 APP - 设置 - 检测更新\n- 前往首页 <https://gkd.li/guide/>\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\n",
+      "assets": [
+        {
+          "name": "gkd-v1.10.0-beta.2.apk",
+          "architecture": "未区分架构",
+          "size": 5965782,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.10.0-beta.2/gkd-v1.10.0-beta.2.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.10.0-beta.1",
+      "name": "Release v1.10.0-beta.1",
+      "published_at": "2025-02-18T10:44:59Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.10.0-beta.1",
+      "body": "# v1.10.0-beta.1\r\n\r\n以下是本次更新的主要内容\r\n\r\n## 优化和修复\r\n\r\n- 新增界面布局结构调整及优化\r\n- 新增通知面板长按图标跳转对应界面\r\n- 新增开启多条订阅提示\r\n- 新增识别工作空间中应用\r\n- 新增选择器 `->` 关系选择器\r\n- 新增选择器逻辑表达式/取反表达式\r\n- 修复规则特殊状态异常导致无法触发规则\r\n- 修复无法结束刷新订阅加载状态\r\n- 修复快照无法上传\r\n- 其他优化和修复\r\n\r\n选择器新增内容可查看 [文档](https://gkd.li/guide/selector)\r\n\r\n## 通过以下任意方式更新\r\n\r\n- 打开 APP - 设置 - 检测更新\r\n- 前往首页 <https://gkd.li/guide/>\r\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.10.0-beta.1.apk",
+          "architecture": "未区分架构",
+          "size": 5965778,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.10.0-beta.1/gkd-v1.10.0-beta.1.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.9.3",
+      "name": "Release v1.9.3",
+      "published_at": "2024-12-06T14:00:36Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.9.3",
+      "body": "# v1.9.3\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 新增高级授权下解除访问限制\n- 修复快照服务无法正常被外部调用\n\n## 通过以下任意方式更新\n\n- 打开 APP - 设置 - 检测更新\n- 前往首页 <https://gkd.li/guide/>\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\n",
+      "assets": [
+        {
+          "name": "gkd-v1.9.3.apk",
+          "architecture": "未区分架构",
+          "size": 5731780,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.9.3/gkd-v1.9.3.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.9.3-beta.1",
+      "name": "Release v1.9.3-beta.1",
+      "published_at": "2024-11-30T09:00:54Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.9.3-beta.1",
+      "body": "# v1.9.3-beta.1\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 新增高级授权下解除访问限制\n\n## 通过以下任意方式更新\n\n- 打开 APP - 设置 - 检测更新\n- 前往首页 <https://gkd.li/guide/>\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\n",
+      "assets": [
+        {
+          "name": "gkd-v1.9.3-beta.1.apk",
+          "architecture": "未区分架构",
+          "size": 5731720,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.9.3-beta.1/gkd-v1.9.3-beta.1.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.9.2",
+      "name": "Release v1.9.2",
+      "published_at": "2024-11-25T03:04:00Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.9.2",
+      "body": "# v1.9.2\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 优化关于界面布局\n- 优化上传文件的逻辑\n- 优化规则匹配逻辑\n- 优化显示透明导航栏\n- 修复HTTP服务启动失败的问题\n- 其它优化和错误修复\n\n## 通过以下任意方式更新\n\n- 打开 APP - 设置 - 检测更新\n- 前往首页 <https://gkd.li/guide/>\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\n",
+      "assets": [
+        {
+          "name": "gkd-v1.9.2.apk",
+          "architecture": "未区分架构",
+          "size": 5731712,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.9.2/gkd-v1.9.2.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.9.2-beta.1",
+      "name": "Release v1.9.2-beta.1",
+      "published_at": "2024-11-18T12:14:29Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.9.2-beta.1",
+      "body": "# v1.9.2-beta.1\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 优化关于界面布局\n- 优化上传文件的逻辑\n- 优化规则匹配逻辑\n- 优化显示透明导航栏\n- 修复HTTP服务启动失败的问题\n- 其它优化和错误修复\n\n## 通过以下任意方式更新\n\n- 打开 APP - 设置 - 检测更新\n- 前往首页 <https://gkd.li/guide/>\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\n",
+      "assets": [
+        {
+          "name": "gkd-v1.9.2-beta.1.apk",
+          "architecture": "未区分架构",
+          "size": 5731724,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.9.2-beta.1/gkd-v1.9.2-beta.1.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.9.1",
+      "name": "Release v1.9.1",
+      "published_at": "2024-11-11T09:09:33Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.9.1",
+      "body": "# v1.9.1\r\n\r\n以下是本次更新的主要内容\r\n\r\n## 优化和修复\r\n\r\n- 修改一些文案描述\r\n- 修复 anyMatches 不生效的问题\r\n- 修复节点缓存设置错误的问题\r\n- 修复自动重启无障碍概率不成功的问题\r\n- 修复某些设备应用列表显示不全的问题\r\n- 其它优化和错误修复\r\n\r\n## 通过以下任意方式更新\r\n\r\n- 打开 APP - 设置 - 检测更新\r\n- 前往首页 <https://gkd.li/guide/>\r\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.9.1.apk",
+          "architecture": "未区分架构",
+          "size": 5693639,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.9.1/gkd-v1.9.1.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.9.1-beta.1",
+      "name": "Release v1.9.1-beta.1",
+      "published_at": "2024-11-06T08:01:13Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.9.1-beta.1",
+      "body": "# v1.9.1-beta.1\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 修改一些文案描述\n- 修复 anyMatches 不生效的问题\n- 修复节点缓存设置错误的问题\n- 修复自动重启无障碍概率不成功的问题\n- 修复某些设备应用列表显示不全的问题\n- 其它优化和错误修复\n\n## 通过以下任意方式更新\n\n- 打开 APP - 设置 - 检测更新\n- 前往首页 <https://gkd.li/guide/>\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\n",
+      "assets": [
+        {
+          "name": "gkd-v1.9.1-beta.1.apk",
+          "architecture": "未区分架构",
+          "size": 5693651,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.9.1-beta.1/gkd-v1.9.1-beta.1.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.9.0",
+      "name": "Release v1.9.0",
+      "published_at": "2024-10-28T12:42:50Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.9.0",
+      "body": "# v1.9.0\r\n\r\n以下是本次更新的主要内容\r\n\r\n## 优化和修复\r\n\r\n- 新增写入安全设置权限操作, 便捷控制无障碍开关以及无感保活\r\n- 新增订阅字段 Postion 中 random 变量\r\n- 新增订阅字段 excludeSnapshotUrls\r\n- 新增订阅字段 [priorityTime](https://gkd.li/api/interfaces/RawCommonProps#prioritytime) 和 [priorityActionMaximum](https://gkd.li/api/interfaces/RawCommonProps#priorityactionmaximum), 用于解决开屏类规则被其他规则阻塞, 无法及时执行的问题\r\n- 新增应用列表权限未授权的明显提示\r\n- 新增可修改已添加订阅链接\r\n- 新增通知快捷开关图标(无障碍开关/HTTP服务开关/悬浮按钮开关)\r\n- 新增快照成功通知, 点击前往快照记录\r\n- 新增点击通知栏对应服务前往对应页面\r\n- 新增列表筛选项状态保存\r\n- 优化无障碍事件识别逻辑以及匹配速度\r\n- 优化节点缓存策略\r\n- 优化运行一段时间后出现系统通知提示的问题\r\n- 修复 preKeys 非空时 actionCd 等限制条件失效的问题\r\n- 修复通知栏原生图标过小的问题\r\n- 修复图片预览界面闪烁的问题\r\n- 重新添加音量快照操作\r\n- 修复有写入安全设置权限下仍然到系统设置打开无障碍服务导致状态显示不正确\r\n- 修复某些机型 java 方法 removeLast 报错不存在的问题\r\n- 其它优化和错误修复\r\n\r\n## 通过以下任意方式更新\r\n\r\n- 打开 APP - 设置 - 检测更新\r\n- 前往首页 <https://gkd.li/guide/>\r\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.9.0.apk",
+          "architecture": "未区分架构",
+          "size": 5693571,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.9.0/gkd-v1.9.0.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.9.0-beta.3",
+      "name": "Release v1.9.0-beta.3",
+      "published_at": "2024-10-21T09:56:29Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.9.0-beta.3",
+      "body": "# v1.9.0-beta.3\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 修复优先级规则逻辑判断错误导致规则不执行\n- 修复有写入安全设置权限下仍然到系统设置打开无障碍服务导致状态显示不正确\n- 优化节点缓存策略\n\n## 旧版本日志\n\n## v1.9.0-beta.2\n\n- 订阅字段新增 [priorityTime](https://gkd.li/api/interfaces/RawCommonProps#prioritytime) 和 [priorityActionMaximum](https://gkd.li/api/interfaces/RawCommonProps#priorityactionmaximum), 用于解决开屏类规则被其他规则阻塞, 无法及时执行的问题\n- 优化运行一段时间后出现系统通知提示的问题\n- 修复某些机型 java 方法 removeLast 报错不存在的问题\n- 其它优化和错误修复\n\n## v1.9.0-beta.1\n\n- 新增写入安全设置权限操作, 便捷控制无障碍开关以及无感保活\n- 新增订阅字段 Postion 中 random 变量\n- 新增订阅字段 excludeSnapshotUrls\n- 新增应用列表权限未授权的明显提示\n- 新增可修改已添加订阅链接\n- 新增通知快捷开关图标(无障碍开关/HTTP服务开关/悬浮按钮开关)\n- 新增快照成功通知, 点击前往快照记录\n- 新增点击通知栏对应服务前往对应页面\n- 新增列表筛选项状态保存\n- 修复 preKeys 非空时 actionCd 等限制条件失效的问题\n- 修复通知栏原生图标过小的问题\n- 修复图片预览界面闪烁的问题\n- 优化无障碍事件识别逻辑以及匹配速度\n- 重新添加音量快照操作\n- 其它优化和错误修复\n\n## 通过以下任意方式更新\n\n- 打开 APP - 设置 - 检测更新\n- 前往首页 <https://gkd.li/guide/>\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\n",
+      "assets": [
+        {
+          "name": "gkd-v1.9.0-beta.3.apk",
+          "architecture": "未区分架构",
+          "size": 5696959,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.9.0-beta.3/gkd-v1.9.0-beta.3.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.9.0-beta.2",
+      "name": "Release v1.9.0-beta.2",
+      "published_at": "2024-10-19T16:34:35Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.9.0-beta.2",
+      "body": "# v1.9.0-beta.2\r\n\r\n以下是本次更新的主要内容\r\n\r\n## 优化和修复\r\n\r\n- 订阅字段新增 [priorityTime](https://gkd.li/api/interfaces/RawCommonProps#prioritytime) 和 [priorityActionMaximum](https://gkd.li/api/interfaces/RawCommonProps#priorityactionmaximum), 用于解决开屏类规则被其他规则阻塞, 无法及时执行的问题\r\n- 优化运行一段时间后出现系统通知提示的问题\r\n- 修复某些机型 java 方法 removeLast 报错不存在的问题\r\n- 其它优化和错误修复\r\n\r\n## 旧版本日志\r\n\r\n## v1.9.0-beta.1\r\n\r\n- 新增写入安全设置权限操作, 便捷控制无障碍开关以及无感保活\r\n- 新增订阅字段 Postion 中 random 变量\r\n- 新增订阅字段 excludeSnapshotUrls\r\n- 新增应用列表权限未授权的明显提示\r\n- 新增可修改已添加订阅链接\r\n- 新增通知快捷开关图标(无障碍开关/HTTP服务开关/悬浮按钮开关)\r\n- 新增快照成功通知, 点击前往快照记录\r\n- 新增点击通知栏对应服务前往对应页面\r\n- 新增列表筛选项状态保存\r\n- 修复 preKeys 非空时 actionCd 等限制条件失效的问题\r\n- 修复通知栏原生图标过小的问题\r\n- 修复图片预览界面闪烁的问题\r\n- 优化无障碍事件识别逻辑以及匹配速度\r\n- 重新添加音量快照操作\r\n- 其它优化和错误修复\r\n\r\n## 通过以下任意方式更新\r\n\r\n- 打开 APP - 设置 - 检测更新\r\n- 前往首页 <https://gkd.li/guide/>\r\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.9.0-beta.2.apk",
+          "architecture": "未区分架构",
+          "size": 5680563,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.9.0-beta.2/gkd-v1.9.0-beta.2.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.9.0-beta.1",
+      "name": "Release v1.9.0-beta.1",
+      "published_at": "2024-10-03T04:31:38Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.9.0-beta.1",
+      "body": "# v1.9.0-beta.1\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 新增写入安全设置权限操作, 便捷控制无障碍开关以及无感保活\n- 新增订阅字段 Postion 中 random 变量\n- 新增订阅字段 excludeSnapshotUrls\n- 新增应用列表权限未授权的明显提示\n- 新增可修改已添加订阅链接\n- 新增通知快捷开关图标(无障碍开关/HTTP服务开关/悬浮按钮开关)\n- 新增快照成功通知, 点击前往快照记录\n- 新增点击通知栏对应服务前往对应页面\n- 新增列表筛选项状态保存\n- 修复 preKeys 非空时 actionCd 等限制条件失效的问题\n- 修复通知栏原生图标过小的问题\n- 修复图片预览界面闪烁的问题\n- 优化无障碍事件识别逻辑以及匹配速度\n- 重新添加音量快照操作\n- 其它优化和错误修复\n\n## 通过以下任意方式更新\n\n- 打开 APP - 设置 - 检测更新\n- 前往首页 <https://gkd.li/guide/>\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\n",
+      "assets": [
+        {
+          "name": "gkd-v1.9.0-beta.1.apk",
+          "architecture": "未区分架构",
+          "size": 5731167,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.9.0-beta.1/gkd-v1.9.0-beta.1.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.8.0",
+      "name": "Release v1.8.0",
+      "published_at": "2024-08-27T03:16:10Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.8.0",
+      "body": "# v1.8.0\r\n\r\n以下是本次更新的主要内容\r\n\r\n## 优化和修复\r\n\r\n- 更换应用图标, 应用图标适配深色/浅色主题\r\n- 新增界面记录可记录打开的应用界面\r\n- 新增导入导出规则/配置数据\r\n- 新增自定义 toast 开关用于解决系统 toast 高频率下不显示的问题\r\n- 新增更新渠道, 可以在应用内更新测试版\r\n- 新增通知栏自定义文案模板\r\n- 新增规则的重置开关\r\n- 新增控制提示 `正在保存快照` 的开关\r\n- 隐藏 Android>=12 上截图服务开关\r\n- 应用规则组的编辑框新增支持输入 App 类型\r\n- 选择器增加了一些属性方法\r\n- 选择器支持多次快速查询优化\r\n- 选择器支持取反表达式\r\n- 选择器支持成员属性链式访问\r\n- 选择器支持方法链式调用\r\n- 选择器支持更具体的错误提示\r\n- 新增订阅字段 matchRoot\r\n- 新增订阅字段 fastQuery\r\n- 新增订阅字段 anyMatches\r\n- 优化适配国产ROM应用列表权限\r\n- 优化了很多界面UI\r\n- 优化应用搜索支持忽略大小写\r\n- 优化限制界面切换速度\r\n- 优化解析订阅相关JSON5文件的速度\r\n- 优化文件上传方式, 关闭旧版上传接口\r\n- 优化更改应用规则页面的配置更改速度\r\n- 优化节点获取缓存策略\r\n- 修复了在调用系统分享时状态栏区域塌陷导致应用界面整体上移的问题\r\n- 修复在某些机型上无故重启进程导致匹配范围短时间失效的错误点击问题\r\n- 修复某些机型上通知栏控制面板点击捕获快照不成功的问题\r\n- 修复订阅列表拖动排序错乱的问题\r\n- 修复 shizuku 状态检查\r\n- 修复全局规则 matchSystemApp=false 不生效的问题\r\n- 修复规则 resetMatch=app 在某些情况下无效的问题\r\n- 其它优化和错误修复\r\n\r\n## 通过以下任意方式更新\r\n\r\n- 打开 APP - 设置 - 检测更新\r\n- 前往首页 <https://gkd.li/guide/>\r\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.8.0.apk",
+          "architecture": "未区分架构",
+          "size": 5538128,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.8.0/gkd-v1.8.0.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.8.0-beta.13",
+      "name": "Release v1.8.0-beta.13",
+      "published_at": "2024-08-20T12:41:22Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.8.0-beta.13",
+      "body": "# v1.8.0-beta.13\n\n请注意这是一个测试版本(可能包含BUG), 正式版本暂时不会收到更新\n\n如果您在使用的过程中遇到BUG, 请到 [issues](https://github.com/gkd-kit/gkd/issues) 提交, 记得带上日志\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 新增更新渠道, 可以在应用内更新测试版\n- 优化限制界面切换速度\n- 优化文件上传方式, 关闭旧版上传接口\n\n## v1.8.0-beta.12\n\n- 优化解析订阅相关JSON5文件的速度\n- 修复自定义提示在某些机型无法消失的问题\n- 修复界面记录在某些机型无法插入的问题\n\n## v1.8.0-beta.11\n\n- 更换应用图标, 应用图标适配深色/浅色主题\n- 修复自定义提示在某些机型无法消失的问题\n\n## 旧版本日志\n\n### v1.8.0-beta.10\n\n- 增加界面记录开关并默认关闭记录\n- 优化了界面上的文案\n- 优化了启动时解析订阅文件的速度\n- 修复快照生成链接显示不正确的问题\n\n### v1.8.0-beta.9\n\n- 新增自定义 toast 开关用于解决系统 toast 高频率下不显示的问题\n- 新增界面记录可记录打开的应用界面\n- 新增通知栏自定义文案模板\n- 新增规则的重置开关\n- 更改了一些显示文案\n- 优化了订阅列表的点击菜单位置\n- 修复选择器的类型检查\n- 修复 shizuku 状态检查\n\n### v1.8.0-beta.8\n\n- 更换应用图标\n- 修复全局规则被关闭时, 应用界面仍然显示的问题\n- 修复在某些设备节点缓存错误的问题\n- 选择器增加了一些方法 [属性方法](https://gkd.li/guide/node)\n\n### v1.8.0-beta.7\n\n- 修复选择器类型检查不完全的错误\n- 选择器支持多次快速查询优化\n- 订阅新增 fastQuery 字段\n- 以上更新可在 [选择器-查询优化](https://gkd.li/guide/optimize) 查看\n\n### v1.8.0-beta.6\n\n- 优化导出数据格式兼容性\n- 优化更改应用规则页面的配置更改速度\n- 选择器新增 [prev/getPrev](https://gkd.li/guide/node#context) 属性方法\n\n### v1.8.0-beta.5\n\n- 优化节点获取缓存策略\n- 修复使用 `<<` 时没有限制数量导致内存溢出的问题\n\n### v1.8.0-beta.4\n\n- 新增控制提示 `正在保存快照` 的开关\n- 新增订阅字段 [matchRoot](https://gkd.li/api/interfaces/RawCommonProps#matchroot)\n- 优化了选择器的节点缓存策略\n\n### v1.8.0-beta.3\n\n- 选择器支持取反表达式\n- 选择器支持成员属性链式访问\n- 选择器支持方法链式调用\n- 选择器支持更具体的错误提示\n- 以上更新可在 [文档-选择器](https://gkd.li/guide/selector) 查看\n\n### v1.8.0-beta.2\n\n- 应用的规则列表界面现在显示订阅名称\n- 订阅新增了 anyMatches 字段, 如果存在任意一个选择器能匹配上节点, 那么点击这个节点\n- 修复了在调用系统分享时状态栏区域塌陷导致应用界面整体上移的问题\n- 改进了一些字体样式和间距\n- 其它优化和错误修复\n\n### v1.8.0-beta.1\n\n- 优化了很多界面UI\n- 新增导入导出规则/配置数据\n- 优化应用搜索支持忽略大小写\n- 适配国产ROM应用列表权限\n- 应用规则组的编辑框新增支持输入 App 类型\n- 修复全局规则 matchSystemApp=false 不生效的问题\n- 修复规则 resetMatch=app 在某些情况下无效的问题\n- 修复订阅列表拖动排序错乱的问题\n- 修复在某些机型上无故重启进程导致匹配范围短时间失效的错误点击问题\n- 隐藏 Android>=12 上截图服务开关\n- 其它优化和错误修复\n",
+      "assets": [
+        {
+          "name": "gkd-v1.8.0-beta.13.apk",
+          "architecture": "未区分架构",
+          "size": 5554520,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.8.0-beta.13/gkd-v1.8.0-beta.13.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.8.0-beta.12",
+      "name": "Release v1.8.0-beta.12",
+      "published_at": "2024-08-16T03:13:30Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.8.0-beta.12",
+      "body": "# v1.8.0-beta.12\n\n请注意这是一个测试版本(可能包含BUG), 正式版本暂时不会收到更新\n\n如果您在使用的过程中遇到BUG, 请到 [issues](https://github.com/gkd-kit/gkd/issues) 提交, 记得带上日志\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 优化解析订阅相关JSON5文件的速度\n- 修复自定义提示在某些机型无法消失的问题\n- 修复界面记录在某些机型无法插入的问题\n\n## v1.8.0-beta.11\n\n- 更换应用图标, 应用图标适配深色/浅色主题\n- 修复自定义提示在某些机型无法消失的问题\n\n## 旧版本日志\n\n### v1.8.0-beta.10\n\n- 增加界面记录开关并默认关闭记录\n- 优化了界面上的文案\n- 优化了启动时解析订阅文件的速度\n- 修复快照生成链接显示不正确的问题\n\n### v1.8.0-beta.9\n\n- 新增自定义 toast 开关用于解决系统 toast 高频率下不显示的问题\n- 新增界面记录可记录打开的应用界面\n- 新增通知栏自定义文案模板\n- 新增规则的重置开关\n- 更改了一些显示文案\n- 优化了订阅列表的点击菜单位置\n- 修复选择器的类型检查\n- 修复 shizuku 状态检查\n\n### v1.8.0-beta.8\n\n- 更换应用图标\n- 修复全局规则被关闭时, 应用界面仍然显示的问题\n- 修复在某些设备节点缓存错误的问题\n- 选择器增加了一些方法 [属性方法](https://gkd.li/guide/node)\n\n### v1.8.0-beta.7\n\n- 修复选择器类型检查不完全的错误\n- 选择器支持多次快速查询优化\n- 订阅新增 fastQuery 字段\n- 以上更新可在 [选择器-查询优化](https://gkd.li/guide/optimize) 查看\n\n### v1.8.0-beta.6\n\n- 优化导出数据格式兼容性\n- 优化更改应用规则页面的配置更改速度\n- 选择器新增 [prev/getPrev](https://gkd.li/guide/node#context) 属性方法\n\n### v1.8.0-beta.5\n\n- 优化节点获取缓存策略\n- 修复使用 `<<` 时没有限制数量导致内存溢出的问题\n\n### v1.8.0-beta.4\n\n- 新增控制提示 `正在保存快照` 的开关\n- 新增订阅字段 [matchRoot](https://gkd.li/api/interfaces/RawCommonProps#matchroot)\n- 优化了选择器的节点缓存策略\n\n### v1.8.0-beta.3\n\n- 选择器支持取反表达式\n- 选择器支持成员属性链式访问\n- 选择器支持方法链式调用\n- 选择器支持更具体的错误提示\n- 以上更新可在 [文档-选择器](https://gkd.li/guide/selector) 查看\n\n### v1.8.0-beta.2\n\n- 应用的规则列表界面现在显示订阅名称\n- 订阅新增了 anyMatches 字段, 如果存在任意一个选择器能匹配上节点, 那么点击这个节点\n- 修复了在调用系统分享时状态栏区域塌陷导致应用界面整体上移的问题\n- 改进了一些字体样式和间距\n- 其它优化和错误修复\n\n### v1.8.0-beta.1\n\n- 优化了很多界面UI\n- 新增导入导出规则/配置数据\n- 优化应用搜索支持忽略大小写\n- 适配国产ROM应用列表权限\n- 应用规则组的编辑框新增支持输入 App 类型\n- 修复全局规则 matchSystemApp=false 不生效的问题\n- 修复规则 resetMatch=app 在某些情况下无效的问题\n- 修复订阅列表拖动排序错乱的问题\n- 修复在某些机型上无故重启进程导致匹配范围短时间失效的错误点击问题\n- 隐藏 Android>=12 上截图服务开关\n- 其它优化和错误修复\n",
+      "assets": [
+        {
+          "name": "gkd-v1.8.0-beta.12.apk",
+          "architecture": "未区分架构",
+          "size": 5537152,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.8.0-beta.12/gkd-v1.8.0-beta.12.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.8.0-beta.11",
+      "name": "Release v1.8.0-beta.11",
+      "published_at": "2024-08-10T14:21:02Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.8.0-beta.11",
+      "body": "# v1.8.0-beta.11\n\n请注意这是一个测试版本(可能包含BUG), 正式版本暂时不会收到更新\n\n如果您在使用的过程中遇到BUG, 请到 [issues](https://github.com/gkd-kit/gkd/issues) 提交, 记得带上日志\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 更换应用图标, 应用图标适配深色/浅色主题\n- 修复自定义提示在某些机型无法消失的问题\n\n## 旧版本日志\n\n### v1.8.0-beta.10\n\n- 增加界面记录开关并默认关闭记录\n- 优化了界面上的文案\n- 优化了启动时解析订阅文件的速度\n- 修复快照生成链接显示不正确的问题\n\n### v1.8.0-beta.9\n\n- 新增自定义 toast 开关用于解决系统 toast 高频率下不显示的问题\n- 新增界面记录可记录打开的应用界面\n- 新增通知栏自定义文案模板\n- 新增规则的重置开关\n- 更改了一些显示文案\n- 优化了订阅列表的点击菜单位置\n- 修复选择器的类型检查\n- 修复 shizuku 状态检查\n\n### v1.8.0-beta.8\n\n- 更换应用图标\n- 修复全局规则被关闭时, 应用界面仍然显示的问题\n- 修复在某些设备节点缓存错误的问题\n- 选择器增加了一些方法 [属性方法](https://gkd.li/guide/node)\n\n### v1.8.0-beta.7\n\n- 修复选择器类型检查不完全的错误\n- 选择器支持多次快速查询优化\n- 订阅新增 fastQuery 字段\n- 以上更新可在 [选择器-查询优化](https://gkd.li/guide/optimize) 查看\n\n### v1.8.0-beta.6\n\n- 优化导出数据格式兼容性\n- 优化更改应用规则页面的配置更改速度\n- 选择器新增 [prev/getPrev](https://gkd.li/guide/node#context) 属性方法\n\n### v1.8.0-beta.5\n\n- 优化节点获取缓存策略\n- 修复使用 `<<` 时没有限制数量导致内存溢出的问题\n\n### v1.8.0-beta.4\n\n- 新增控制提示 `正在保存快照` 的开关\n- 新增订阅字段 [matchRoot](https://gkd.li/api/interfaces/RawCommonProps#matchroot)\n- 优化了选择器的节点缓存策略\n\n### v1.8.0-beta.3\n\n- 选择器支持取反表达式\n- 选择器支持成员属性链式访问\n- 选择器支持方法链式调用\n- 选择器支持更具体的错误提示\n- 以上更新可在 [文档-选择器](https://gkd.li/guide/selector) 查看\n\n### v1.8.0-beta.2\n\n- 应用的规则列表界面现在显示订阅名称\n- 订阅新增了 anyMatches 字段, 如果存在任意一个选择器能匹配上节点, 那么点击这个节点\n- 修复了在调用系统分享时状态栏区域塌陷导致应用界面整体上移的问题\n- 改进了一些字体样式和间距\n- 其它优化和错误修复\n\n### v1.8.0-beta.1\n\n- 优化了很多界面UI\n- 新增导入导出规则/配置数据\n- 优化应用搜索支持忽略大小写\n- 适配国产ROM应用列表权限\n- 应用规则组的编辑框新增支持输入 App 类型\n- 修复全局规则 matchSystemApp=false 不生效的问题\n- 修复规则 resetMatch=app 在某些情况下无效的问题\n- 修复订阅列表拖动排序错乱的问题\n- 修复在某些机型上无故重启进程导致匹配范围短时间失效的错误点击问题\n- 隐藏 Android>=12 上截图服务开关\n- 其它优化和错误修复\n",
+      "assets": [
+        {
+          "name": "gkd-v1.8.0-beta.11.apk",
+          "architecture": "未区分架构",
+          "size": 5553362,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.8.0-beta.11/gkd-v1.8.0-beta.11.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.8.0-beta.10",
+      "name": "Release v1.8.0-beta.10",
+      "published_at": "2024-08-08T14:05:01Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.8.0-beta.10",
+      "body": "# v1.8.0-beta.10\n\n请注意这是一个测试版本(可能包含BUG), 正式版本暂时不会收到更新\n\n如果您在使用的过程中遇到BUG, 请到 [issues](https://github.com/gkd-kit/gkd/issues) 提交, 记得带上日志\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 增加界面记录开关并默认关闭记录\n- 优化了界面上的文案\n- 优化了启动时解析订阅文件的速度\n- 修复快照生成链接显示不正确的问题\n\n## 旧版本日志\n\n### v1.8.0-beta.9\n\n- 新增自定义 toast 开关用于解决系统 toast 高频率下不显示的问题\n- 新增界面记录可记录打开的应用界面\n- 新增通知栏自定义文案模板\n- 新增规则的重置开关\n- 更改了一些显示文案\n- 优化了订阅列表的点击菜单位置\n- 修复选择器的类型检查\n- 修复 shizuku 状态检查\n\n### v1.8.0-beta.8\n\n- 更换应用图标\n- 修复全局规则被关闭时, 应用界面仍然显示的问题\n- 修复在某些设备节点缓存错误的问题\n- 选择器增加了一些方法 [属性方法](https://gkd.li/guide/node)\n\n### v1.8.0-beta.7\n\n- 修复选择器类型检查不完全的错误\n- 选择器支持多次快速查询优化\n- 订阅新增 fastQuery 字段\n- 以上更新可在 [选择器-查询优化](https://gkd.li/guide/optimize) 查看\n\n### v1.8.0-beta.6\n\n- 优化导出数据格式兼容性\n- 优化更改应用规则页面的配置更改速度\n- 选择器新增 [prev/getPrev](https://gkd.li/guide/node#context) 属性方法\n\n### v1.8.0-beta.5\n\n- 优化节点获取缓存策略\n- 修复使用 `<<` 时没有限制数量导致内存溢出的问题\n\n### v1.8.0-beta.4\n\n- 新增控制提示 `正在保存快照` 的开关\n- 新增订阅字段 [matchRoot](https://gkd.li/api/interfaces/RawCommonProps#matchroot)\n- 优化了选择器的节点缓存策略\n\n### v1.8.0-beta.3\n\n- 选择器支持取反表达式\n- 选择器支持成员属性链式访问\n- 选择器支持方法链式调用\n- 选择器支持更具体的错误提示\n- 以上更新可在 [文档-选择器](https://gkd.li/guide/selector) 查看\n\n### v1.8.0-beta.2\n\n- 应用的规则列表界面现在显示订阅名称\n- 订阅新增了 anyMatches 字段, 如果存在任意一个选择器能匹配上节点, 那么点击这个节点\n- 修复了在调用系统分享时状态栏区域塌陷导致应用界面整体上移的问题\n- 改进了一些字体样式和间距\n- 其它优化和错误修复\n\n### v1.8.0-beta.1\n\n- 优化了很多界面UI\n- 新增导入导出规则/配置数据\n- 优化应用搜索支持忽略大小写\n- 适配国产ROM应用列表权限\n- 应用规则组的编辑框新增支持输入 App 类型\n- 修复全局规则 matchSystemApp=false 不生效的问题\n- 修复规则 resetMatch=app 在某些情况下无效的问题\n- 修复订阅列表拖动排序错乱的问题\n- 修复在某些机型上无故重启进程导致匹配范围短时间失效的错误点击问题\n- 隐藏 Android>=12 上截图服务开关\n- 其它优化和错误修复\n",
+      "assets": [
+        {
+          "name": "gkd-v1.8.0-beta.10.apk",
+          "architecture": "未区分架构",
+          "size": 5559822,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.8.0-beta.10/gkd-v1.8.0-beta.10.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.8.0-beta.9",
+      "name": "Release v1.8.0-beta.9",
+      "published_at": "2024-08-06T03:07:37Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.8.0-beta.9",
+      "body": "# v1.8.0-beta.9\n\n请注意这是一个测试版本(可能包含BUG), 正式版本暂时不会收到更新\n\n如果您在使用的过程中遇到BUG, 请到 [issues](https://github.com/gkd-kit/gkd/issues) 提交, 记得带上日志\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 新增自定义 toast 开关用于解决系统 toast 高频率下不显示的问题\n- 新增界面记录可记录打开的应用界面\n- 新增通知栏自定义文案模板\n- 新增规则的重置开关\n- 更改了一些显示文案\n- 优化了订阅列表的点击菜单位置\n- 修复选择器的类型检查\n- 修复 shizuku 状态检查\n\n## 旧版本日志\n\n### v1.8.0-beta.8\n\n- 更换应用图标\n- 修复全局规则被关闭时, 应用界面仍然显示的问题\n- 修复在某些设备节点缓存错误的问题\n- 选择器增加了一些方法 [属性方法](https://gkd.li/guide/node)\n\n### v1.8.0-beta.7\n\n- 修复选择器类型检查不完全的错误\n- 选择器支持多次快速查询优化\n- 订阅新增 fastQuery 字段\n- 以上更新可在 [选择器-查询优化](https://gkd.li/guide/optimize) 查看\n\n### v1.8.0-beta.6\n\n- 优化导出数据格式兼容性\n- 优化更改应用规则页面的配置更改速度\n- 选择器新增 [prev/getPrev](https://gkd.li/guide/node#context) 属性方法\n\n### v1.8.0-beta.5\n\n- 优化节点获取缓存策略\n- 修复使用 `<<` 时没有限制数量导致内存溢出的问题\n\n### v1.8.0-beta.4\n\n- 新增控制提示 `正在保存快照` 的开关\n- 新增订阅字段 [matchRoot](https://gkd.li/api/interfaces/RawCommonProps#matchroot)\n- 优化了选择器的节点缓存策略\n\n### v1.8.0-beta.3\n\n- 选择器支持取反表达式\n- 选择器支持成员属性链式访问\n- 选择器支持方法链式调用\n- 选择器支持更具体的错误提示\n- 以上更新可在 [文档-选择器](https://gkd.li/guide/selector) 查看\n\n### v1.8.0-beta.2\n\n- 应用的规则列表界面现在显示订阅名称\n- 订阅新增了 anyMatches 字段, 如果存在任意一个选择器能匹配上节点, 那么点击这个节点\n- 修复了在调用系统分享时状态栏区域塌陷导致应用界面整体上移的问题\n- 改进了一些字体样式和间距\n- 其它优化和错误修复\n\n### v1.8.0-beta.1\n\n- 优化了很多界面UI\n- 新增导入导出规则/配置数据\n- 优化应用搜索支持忽略大小写\n- 适配国产ROM应用列表权限\n- 应用规则组的编辑框新增支持输入 App 类型\n- 修复全局规则 matchSystemApp=false 不生效的问题\n- 修复规则 resetMatch=app 在某些情况下无效的问题\n- 修复订阅列表拖动排序错乱的问题\n- 修复在某些机型上无故重启进程导致匹配范围短时间失效的错误点击问题\n- 隐藏 Android>=12 上截图服务开关\n- 其它优化和错误修复\n",
+      "assets": [
+        {
+          "name": "gkd-v1.8.0-beta.9.apk",
+          "architecture": "未区分架构",
+          "size": 5559626,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.8.0-beta.9/gkd-v1.8.0-beta.9.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.8.0-beta.8",
+      "name": "Release v1.8.0-beta.8",
+      "published_at": "2024-07-22T15:41:43Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.8.0-beta.8",
+      "body": "# v1.8.0-beta.8\r\n\r\n请注意这是一个测试版本(可能包含BUG), 正式版本暂时不会收到更新\r\n\r\n如果您在使用的过程中遇到BUG, 请到 [issues](https://github.com/gkd-kit/gkd/issues) 提交, 记得带上日志\r\n\r\n以下是本次更新的主要内容\r\n\r\n## 优化和修复\r\n\r\n- 更换应用图标\r\n- 修复全局规则被关闭时, 应用界面仍然显示的问题\r\n- 修复在某些设备节点缓存错误的问题\r\n- 选择器增加了一些方法 [属性方法](https://gkd.li/selector/node)\r\n\r\n## 旧版本日志\r\n\r\n### v1.8.0-beta.7\r\n\r\n- 修复选择器类型检查不完全的错误\r\n- 选择器支持多次快速查询优化\r\n- 订阅新增 fastQuery 字段\r\n- 以上更新可在 [选择器-查询优化](https://gkd.li/selector/optimize) 查看\r\n\r\n### v1.8.0-beta.6\r\n\r\n- 优化导出数据格式兼容性\r\n- 优化更改应用规则页面的配置更改速度\r\n- 选择器新增 [prev/getPrev](https://gkd.li/selector/node.html#context) 属性方法\r\n\r\n### v1.8.0-beta.5\r\n\r\n- 优化节点获取缓存策略\r\n- 修复使用 `<<` 时没有限制数量导致内存溢出的问题\r\n\r\n### v1.8.0-beta.4\r\n\r\n- 新增控制提示 `正在保存快照` 的开关\r\n- 新增订阅字段 [matchRoot](https://gkd.li/api/interfaces/RawCommonProps.html#matchroot)\r\n- 优化了选择器的节点缓存策略\r\n\r\n### v1.8.0-beta.3\r\n\r\n- 选择器支持取反表达式\r\n- 选择器支持成员属性链式访问\r\n- 选择器支持方法链式调用\r\n- 选择器支持更具体的错误提示\r\n- 以上更新可在 [文档-选择器](https://gkd.li/selector/) 查看\r\n\r\n### v1.8.0-beta.2\r\n\r\n- 应用的规则列表界面现在显示订阅名称\r\n- 订阅新增了 anyMatches 字段, 如果存在任意一个选择器能匹配上节点, 那么点击这个节点\r\n- 修复了在调用系统分享时状态栏区域塌陷导致应用界面整体上移的问题\r\n- 改进了一些字体样式和间距\r\n- 其它优化和错误修复\r\n\r\n### v1.8.0-beta.1\r\n\r\n- 优化了很多界面UI\r\n- 新增导入导出规则/配置数据\r\n- 优化应用搜索支持忽略大小写\r\n- 适配国产ROM应用列表权限\r\n- 应用规则组的编辑框新增支持输入 App 类型\r\n- 修复全局规则 matchSystemApp=false 不生效的问题\r\n- 修复规则 resetMatch=app 在某些情况下无效的问题\r\n- 修复订阅列表拖动排序错乱的问题\r\n- 修复在某些机型上无故重启进程导致匹配范围短时间失效的错误点击问题\r\n- 隐藏 Android>=12 上截图服务开关\r\n- 其它优化和错误修复\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.8.0-beta.8.apk",
+          "architecture": "未区分架构",
+          "size": 5526846,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.8.0-beta.8/gkd-v1.8.0-beta.8.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.8.0-beta.7",
+      "name": "Release v1.8.0-beta.7",
+      "published_at": "2024-07-13T16:27:41Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.8.0-beta.7",
+      "body": "# v1.8.0-beta.7\n\n请注意这是一个测试版本(可能包含BUG), 正式版本暂时不会收到更新\n\n如果您在使用的过程中遇到BUG, 请到 [issues](https://github.com/gkd-kit/gkd/issues) 提交, 记得带上日志\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 修复选择器类型检查不完全的错误\n- 选择器支持多次快速查询优化\n- 订阅新增 fastQuery 字段\n- 以上更新可在 [选择器-查询优化](https://gkd.li/selector/optimize) 查看\n\n## 旧版本日志\n\n### v1.8.0-beta.6\n\n- 优化导出数据格式兼容性\n- 优化更改应用规则页面的配置更改速度\n- 选择器新增 [prev/getPrev](https://gkd.li/selector/node.html#context) 属性方法\n\n### v1.8.0-beta.5\n\n- 优化节点获取缓存策略\n- 修复使用 `<<` 时没有限制数量导致内存溢出的问题\n\n### v1.8.0-beta.4\n\n- 新增控制提示 `正在保存快照` 的开关\n- 新增订阅字段 [matchRoot](https://gkd.li/api/interfaces/RawCommonProps.html#matchroot)\n- 优化了选择器的节点缓存策略\n\n### v1.8.0-beta.3\n\n- 选择器支持取反表达式\n- 选择器支持成员属性链式访问\n- 选择器支持方法链式调用\n- 选择器支持更具体的错误提示\n- 以上更新可在 [文档-选择器](https://gkd.li/selector/) 查看\n\n### v1.8.0-beta.2\n\n- 应用的规则列表界面现在显示订阅名称\n- 订阅新增了 anyMatches 字段, 如果存在任意一个选择器能匹配上节点, 那么点击这个节点\n- 修复了在调用系统分享时状态栏区域塌陷导致应用界面整体上移的问题\n- 改进了一些字体样式和间距\n- 其它优化和错误修复\n\n### v1.8.0-beta.1\n\n- 优化了很多界面UI\n- 新增导入导出规则/配置数据\n- 优化应用搜索支持忽略大小写\n- 适配国产ROM应用列表权限\n- 应用规则组的编辑框新增支持输入 App 类型\n- 修复全局规则 matchSystemApp=false 不生效的问题\n- 修复规则 resetMatch=app 在某些情况下无效的问题\n- 修复订阅列表拖动排序错乱的问题\n- 修复在某些机型上无故重启进程导致匹配范围短时间失效的错误点击问题\n- 隐藏 Android>=12 上截图服务开关\n- 其它优化和错误修复\n",
+      "assets": [
+        {
+          "name": "gkd-v1.8.0-beta.7.apk",
+          "architecture": "未区分架构",
+          "size": 5625978,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.8.0-beta.7/gkd-v1.8.0-beta.7.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.8.0-beta.6",
+      "name": "Release v1.8.0-beta.6",
+      "published_at": "2024-07-11T14:10:23Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.8.0-beta.6",
+      "body": "# v1.8.0-beta.6\n\n请注意这是一个测试版本(可能包含BUG), 正式版本暂时不会收到更新\n\n如果您在使用的过程中遇到BUG, 请到 [issues](https://github.com/gkd-kit/gkd/issues) 提交, 记得带上日志\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 优化导出数据格式兼容性\n- 优化更改应用规则页面的配置更改速度\n- 选择器新增 [prev/getPrev](https://gkd.li/selector/node.html#context) 属性方法\n\n## 旧版本日志\n\n### v1.8.0-beta.5\n\n- 优化节点获取缓存策略\n- 修复使用 `<<` 时没有限制数量导致内存溢出的问题\n\n### v1.8.0-beta.4\n\n- 新增控制提示 `正在保存快照` 的开关\n- 新增订阅字段 [matchRoot](https://gkd.li/api/interfaces/RawCommonProps.html#matchroot)\n- 优化了选择器的节点缓存策略\n\n### v1.8.0-beta.3\n\n- 选择器支持取反表达式\n- 选择器支持成员属性链式访问\n- 选择器支持方法链式调用\n- 选择器支持更具体的错误提示\n- 以上更新可在 [文档-选择器](https://gkd.li/selector/) 查看\n\n### v1.8.0-beta.2\n\n- 应用的规则列表界面现在显示订阅名称\n- 订阅新增了 anyMatches 字段, 如果存在任意一个选择器能匹配上节点, 那么点击这个节点\n- 修复了在调用系统分享时状态栏区域塌陷导致应用界面整体上移的问题\n- 改进了一些字体样式和间距\n- 其它优化和错误修复\n\n### v1.8.0-beta.1\n\n- 优化了很多界面UI\n- 新增导入导出规则/配置数据\n- 优化应用搜索支持忽略大小写\n- 适配国产ROM应用列表权限\n- 应用规则组的编辑框新增支持输入 App 类型\n- 修复全局规则 matchSystemApp=false 不生效的问题\n- 修复规则 resetMatch=app 在某些情况下无效的问题\n- 修复订阅列表拖动排序错乱的问题\n- 修复在某些机型上无故重启进程导致匹配范围短时间失效的错误点击问题\n- 隐藏 Android>=12 上截图服务开关\n- 其它优化和错误修复\n",
+      "assets": [
+        {
+          "name": "gkd-v1.8.0-beta.6.apk",
+          "architecture": "未区分架构",
+          "size": 5609586,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.8.0-beta.6/gkd-v1.8.0-beta.6.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.8.0-beta.5",
+      "name": "Release v1.8.0-beta.5",
+      "published_at": "2024-07-05T12:20:36Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.8.0-beta.5",
+      "body": "# v1.8.0-beta.5\n\n请注意这是一个测试版本(可能包含BUG), 正式版本暂时不会收到更新\n\n如果您在使用的过程中遇到BUG, 请到 [issues](https://github.com/gkd-kit/gkd/issues) 提交, 记得带上日志\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 优化节点获取缓存策略\n- 修复使用 `<<` 时没有限制数量导致内存溢出的问题\n\n## 旧版本日志\n\n### v1.8.0-beta.4\n\n- 新增控制提示 `正在保存快照` 的开关\n- 新增订阅字段 [matchRoot](https://gkd.li/api/interfaces/RawCommonProps.html#matchroot)\n- 优化了选择器的节点缓存策略\n\n### v1.8.0-beta.3\n\n- 选择器支持取反表达式\n- 选择器支持成员属性链式访问\n- 选择器支持方法链式调用\n- 选择器支持更具体的错误提示\n- 以上更新可在 [文档-选择器](https://gkd.li/selector/) 查看\n\n### v1.8.0-beta.2\n\n- 应用的规则列表界面现在显示订阅名称\n- 订阅新增了 anyMatches 字段, 如果存在任意一个选择器能匹配上节点, 那么点击这个节点\n- 修复了在调用系统分享时状态栏区域塌陷导致应用界面整体上移的问题\n- 改进了一些字体样式和间距\n- 其它优化和错误修复\n\n### v1.8.0-beta.1\n\n- 优化了很多界面UI\n- 新增导入导出规则/配置数据\n- 优化应用搜索支持忽略大小写\n- 适配国产ROM应用列表权限\n- 应用规则组的编辑框新增支持输入 App 类型\n- 修复全局规则 matchSystemApp=false 不生效的问题\n- 修复规则 resetMatch=app 在某些情况下无效的问题\n- 修复订阅列表拖动排序错乱的问题\n- 修复在某些机型上无故重启进程导致匹配范围短时间失效的错误点击问题\n- 隐藏 Android>=12 上截图服务开关\n- 其它优化和错误修复\n",
+      "assets": [
+        {
+          "name": "gkd-v1.8.0-beta.5.apk",
+          "architecture": "未区分架构",
+          "size": 5599674,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.8.0-beta.5/gkd-v1.8.0-beta.5.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.8.0-beta.4",
+      "name": "Release v1.8.0-beta.4",
+      "published_at": "2024-07-05T03:13:41Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.8.0-beta.4",
+      "body": "# v1.8.0-beta.4\n\n请注意这是一个测试版本(可能包含BUG), 正式版本暂时不会收到更新\n\n如果您在使用的过程中遇到BUG, 请到 [issues](https://github.com/gkd-kit/gkd/issues) 提交, 记得带上日志\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 新增控制提示 `正在保存快照` 的开关\n- 新增订阅字段 [matchRoot](https://gkd.li/api/interfaces/RawCommonProps.html#matchroot)\n- 优化了选择器的节点缓存策略\n\n## 旧版本日志\n\n<details>\n<summary>v1.8.0-beta.3</summary>\n\n- 选择器支持取反表达式\n- 选择器支持成员属性链式访问\n- 选择器支持方法链式调用\n- 选择器支持更具体的错误提示\n- 以上更新可在 [文档-选择器](https://gkd.li/selector/) 查看\n\n</details>\n\n<details>\n<summary>v1.8.0-beta.2</summary>\n\n- 应用的规则列表界面现在显示订阅名称\n- 订阅新增了 anyMatches 字段, 如果存在任意一个选择器能匹配上节点, 那么点击这个节点\n- 修复了在调用系统分享时状态栏区域塌陷导致应用界面整体上移的问题\n- 改进了一些字体样式和间距\n- 其它优化和错误修复\n\n</details>\n\n<details>\n<summary>v1.8.0-beta.1</summary>\n\n- 优化了很多界面UI\n- 新增导入导出规则/配置数据\n- 优化应用搜索支持忽略大小写\n- 适配国产ROM应用列表权限\n- 应用规则组的编辑框新增支持输入 App 类型\n- 修复全局规则 matchSystemApp=false 不生效的问题\n- 修复规则 resetMatch=app 在某些情况下无效的问题\n- 修复订阅列表拖动排序错乱的问题\n- 修复在某些机型上无故重启进程导致匹配范围短时间失效的错误点击问题\n- 隐藏 Android>=12 上截图服务开关\n- 其它优化和错误修复\n\n</details>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.8.0-beta.4.apk",
+          "architecture": "未区分架构",
+          "size": 5599674,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.8.0-beta.4/gkd-v1.8.0-beta.4.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.8.0-beta.3",
+      "name": "Release v1.8.0-beta.3",
+      "published_at": "2024-07-02T13:49:57Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.8.0-beta.3",
+      "body": "# v1.8.0-beta.3\n\n请注意这是一个测试版本(可能包含BUG), 正式版本暂时不会收到更新\n\n如果您在使用的过程中遇到BUG, 请到 [issues](https://github.com/gkd-kit/gkd/issues) 提交, 记得带上日志\n\n以下是本次更新的主要内容\n\n## 优化无修复\n\n- 选择器支持取反表达式\n- 选择器支持成员属性链式访问\n- 选择器支持方法链式调用\n- 选择器支持更具体的错误提示\n- 以上更新可在 [文档-选择器](https://gkd.li/selector/) 查看\n\n## v1.8.0-beta.2\n\n- 应用的规则列表界面现在显示订阅名称\n- 订阅新增了 anyMatches 字段, 如果存在任意一个选择器能匹配上节点, 那么点击这个节点\n- 修复了在调用系统分享时状态栏区域塌陷导致应用界面整体上移的问题\n- 改进了一些字体样式和间距\n- 其它优化和错误修复\n\n## v1.8.0-beta.1\n\n- 优化了很多界面UI\n- 新增导入导出规则/配置数据\n- 优化应用搜索支持忽略大小写\n- 适配国产ROM应用列表权限\n- 应用规则组的编辑框新增支持输入 App 类型\n- 修复全局规则 matchSystemApp=false 不生效的问题\n- 修复规则 resetMatch=app 在某些情况下无效的问题\n- 修复订阅列表拖动排序错乱的问题\n- 修复在某些机型上无故重启进程导致匹配范围短时间失效的错误点击问题\n- 隐藏 Android>=12 上截图服务开关\n- 其它优化和错误修复\n",
+      "assets": [
+        {
+          "name": "gkd-v1.8.0-beta.3.apk",
+          "architecture": "未区分架构",
+          "size": 5599658,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.8.0-beta.3/gkd-v1.8.0-beta.3.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.8.0-beta.2",
+      "name": "Release v1.8.0-beta.2",
+      "published_at": "2024-06-19T14:05:44Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.8.0-beta.2",
+      "body": "# v1.8.0-beta.2\n\n请注意这是一个测试版本(可能包含BUG), 正式版本暂时不会收到更新\n\n如果您在使用的过程中遇到BUG, 请到 [issues](https://github.com/gkd-kit/gkd/issues) 提交, 记得带上日志\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 应用的规则列表界面现在显示订阅名称\n- 订阅新增了 anyMatches 字段, 如果存在任意一个选择器能匹配上节点, 那么点击这个节点\n- 修复了在调用系统分享时状态栏区域塌陷导致应用界面整体上移的问题\n- 改进了一些字体样式和间距\n- 其它优化和错误修复\n\n## v1.8.0-beta.1\n\n- 优化了很多界面UI\n- 新增导入导出规则/配置数据\n- 优化应用搜索支持忽略大小写\n- 适配国产ROM应用列表权限\n- 应用规则组的编辑框新增支持输入 App 类型\n- 修复全局规则 matchSystemApp=false 不生效的问题\n- 修复规则 resetMatch=app 在某些情况下无效的问题\n- 修复订阅列表拖动排序错乱的问题\n- 修复在某些机型上无故重启进程导致匹配范围短时间失效的错误点击问题\n- 隐藏 Android>=12 上截图服务开关\n- 其它优化和错误修复\n",
+      "assets": [
+        {
+          "name": "gkd-v1.8.0-beta.2.apk",
+          "architecture": "未区分架构",
+          "size": 5583242,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.8.0-beta.2/gkd-v1.8.0-beta.2.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.8.0-beta.1",
+      "name": "Release v1.8.0-beta.1",
+      "published_at": "2024-06-10T13:10:20Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.8.0-beta.1",
+      "body": "# v1.8.0-beta.1\r\n\r\n请注意这是一个测试版本(可能包含BUG), 正式版本暂时不会收到更新\r\n\r\n如果您在使用的过程中遇到BUG, 请到 [issues](https://github.com/gkd-kit/gkd/issues) 提交, 记得带上日志\r\n\r\n以下是本次更新的主要内容\r\n\r\n## 优化和修复\r\n\r\n- 优化了很多界面UI (可查看主页截图示例)\r\n- 新增导入导出规则/配置数据\r\n- 优化应用搜索支持忽略大小写\r\n- 适配国产ROM应用列表权限\r\n- 应用规则组的编辑框新增支持输入 App 类型\r\n- 修复全局规则 matchSystemApp=false 不生效的问题\r\n- 修复规则 resetMatch=app 在某些情况下无效的问题\r\n- 修复订阅列表拖动排序错乱的问题\r\n- 修复在某些机型上无故重启进程导致匹配范围短时间失效的错误点击问题\r\n- 隐藏 Android>=12 上截图服务开关\r\n- 其它优化和错误修复\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.8.0-beta.1.apk",
+          "architecture": "未区分架构",
+          "size": 5599726,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.8.0-beta.1/gkd-v1.8.0-beta.1.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.7.3",
+      "name": "Release v1.7.3",
+      "published_at": "2024-03-28T10:49:26Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.7.3",
+      "body": "# v1.7.3\r\n\r\n## 优化和修复\r\n\r\n- 首页-订阅列表-右下角按钮遮挡\r\n- 订阅 checkUpdateUrl 支持相对地址\r\n\r\n## v1.7.2\r\n\r\n- 修复选择器关系操作符的缓存错误导致某些情况下无法正确选择节点\r\n\r\n## v1.7.1\r\n\r\n- 订阅的应用列表点击右侧开关后无故滑动到顶部\r\n\r\n## v1.7.0\r\n\r\n- 使用新的应用图标\r\n- 规避法律风险, 移除自带的默认订阅, 新安装应用初始状态不带任何规则(旧用户不受影响)\r\n- 主页-新增应用TAB, 可在此查看此应用的规则汇总, 也可跳转至本地订阅新增规则\r\n- 主页-新增使用说明, 点击即可跳转 GKD 官网\r\n- 主页-新增缓慢查询页面入口, 此界面会标识哪些规则可能导致查询缓慢或更多耗电\r\n- 全局规则页面-新增自定义禁用界面,此界面显示所有应用列表及其开关\r\n- 触发记录页面-新增移除禁用(用户点击此页面禁用后再点击即可移除禁用)\r\n- 高级设置界面-开启服务器后点击地址或在电脑上浏览器地址栏输入即可自动跳转并连接\r\n- 应用规则界面-不再强制显示裁剪后圆形应用图标, 但如果在系统主题切换桌面图标, 你需要重启 GKD 才能更新显示 GKD 获取到的图标\r\n- 优化 toast 显示策略, 并修复 toast 显示位置不准确的问题\r\n- 设置-点击提示的初始默认值由 跳过 变更为 GKD (旧用户不受影响)\r\n- 订阅-新增 matchSystemApp 字段, 此字段允许全局规则不匹配系统应用\r\n- 订阅-新增 scopeKeys 字段, 此字段允许多个规则组共享作用域\r\n- 订阅-新增 order 字段, 此字段允许规则自定义执行顺序\r\n- 订阅-新增 versionCodes/excludeVersionCodes/versionNames/excludeVersionNames 筛选应用版本\r\n- 订阅-新增 position 字段, 使用数字表达式允许用户计算自定义点击位置\r\n- 订阅-新增 forcedTime 字段, 可以主动查询界面(无需系统通知), 解决某些 flutter/webview/特殊SDK 页面不点击的问题(因为它们改变页面不通知系统)\r\n- 优化选择器在使用元组表达式时仍然获取未使用节点造成更多耗时的问题, 如旧版本 -(1,4) 仍然调用获取节点 2,3 的接口造成更多耗时\r\n- 优化选择器在使用 +- 连接符造成更多耗时的问题, 使用缓存记录 index 而无需回溯批量获取兄弟节点\r\n- 选择器新增属性表达式类型严格校验, 操作符类型不匹配如 a>false 将会报语法错误 (已更新到审查工具)\r\n- 选择器新增属性名校验, 属性名类型不匹配如 index='' 和未知属性 a114514>0 将会标记非法选择器 (已更新到审查工具)\r\n- 选择器属性表达式的值新增支持负数, 旧版本仅支持 10 进制自然数, 新版本支持 10 进制整数\r\n- 选择器-新增 `~=`/`!~=` 操作符, 支持匹配正则表达式和特殊匹配优化\r\n- 优化 click 的执行逻辑, 如果点击节点不成功将使用 clickCenter, 注意点击不成功只是系统返回结果, 并不代表应用接受点击\r\n- 在有 shizuku 授权的情况下, clickCenter 为强制模拟点击, 这可以绕过某些应用的无障碍防御\r\n- 优化了大号字体造成字体显示被裁剪的问题\r\n- 优化了一些界面上的体验\r\n- 修复一些错误\r\n\r\n## 通过以下任意方式更新\r\n\r\n- 打开 APP - 设置 - 检测更新\r\n- 前往首页 <https://gkd.li/guide/>\r\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.7.3.apk",
+          "architecture": "未区分架构",
+          "size": 5491640,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.7.3/gkd-v1.7.3.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.7.2",
+      "name": "Release v1.7.2",
+      "published_at": "2024-03-24T07:44:55Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.7.2",
+      "body": "# v1.7.2\r\n\r\n## 优化和修复\r\n\r\n- 修复选择器关系操作符的缓存错误导致某些情况下无法正确选择节点\r\n\r\n## v1.7.1\r\n\r\n- 订阅的应用列表点击右侧开关后无故滑动到顶部\r\n\r\n## v1.7.0\r\n\r\n- 使用新的应用图标\r\n- 规避法律风险, 移除自带的默认订阅, 新安装应用初始状态不带任何规则(旧用户不受影响)\r\n- 主页-新增应用TAB, 可在此查看此应用的规则汇总, 也可跳转至本地订阅新增规则\r\n- 主页-新增使用说明, 点击即可跳转 GKD 官网\r\n- 主页-新增缓慢查询页面入口, 此界面会标识哪些规则可能导致查询缓慢或更多耗电\r\n- 全局规则页面-新增自定义禁用界面,此界面显示所有应用列表及其开关\r\n- 触发记录页面-新增移除禁用(用户点击此页面禁用后再点击即可移除禁用)\r\n- 高级设置界面-开启服务器后点击地址或在电脑上浏览器地址栏输入即可自动跳转并连接\r\n- 应用规则界面-不再强制显示裁剪后圆形应用图标, 但如果在系统主题切换桌面图标, 你需要重启 GKD 才能更新显示 GKD 获取到的图标\r\n- 优化 toast 显示策略, 并修复 toast 显示位置不准确的问题\r\n- 设置-点击提示的初始默认值由 跳过 变更为 GKD (旧用户不受影响)\r\n- 订阅-新增 matchSystemApp 字段, 此字段允许全局规则不匹配系统应用\r\n- 订阅-新增 scopeKeys 字段, 此字段允许多个规则组共享作用域\r\n- 订阅-新增 order 字段, 此字段允许规则自定义执行顺序\r\n- 订阅-新增 versionCodes/excludeVersionCodes/versionNames/excludeVersionNames 筛选应用版本\r\n- 订阅-新增 position 字段, 使用数字表达式允许用户计算自定义点击位置\r\n- 订阅-新增 forcedTime 字段, 可以主动查询界面(无需系统通知), 解决某些 flutter/webview/特殊SDK 页面不点击的问题(因为它们改变页面不通知系统)\r\n- 优化选择器在使用元组表达式时仍然获取未使用节点造成更多耗时的问题, 如旧版本 -(1,4) 仍然调用获取节点 2,3 的接口造成更多耗时\r\n- 优化选择器在使用 +- 连接符造成更多耗时的问题, 使用缓存记录 index 而无需回溯批量获取兄弟节点\r\n- 选择器新增属性表达式类型严格校验, 操作符类型不匹配如 a>false 将会报语法错误 (已更新到审查工具)\r\n- 选择器新增属性名校验, 属性名类型不匹配如 index='' 和未知属性 a114514>0 将会标记非法选择器 (已更新到审查工具)\r\n- 选择器属性表达式的值新增支持负数, 旧版本仅支持 10 进制自然数, 新版本支持 10 进制整数\r\n- 选择器-新增 `~=`/`!~=` 操作符, 支持匹配正则表达式和特殊匹配优化\r\n- 优化 click 的执行逻辑, 如果点击节点不成功将使用 clickCenter, 注意点击不成功只是系统返回结果, 并不代表应用接受点击\r\n- 在有 shizuku 授权的情况下, clickCenter 为强制模拟点击, 这可以绕过某些应用的无障碍防御\r\n- 优化了大号字体造成字体显示被裁剪的问题\r\n- 优化了一些界面上的体验\r\n- 修复一些错误\r\n\r\n## 通过以下任意方式更新\r\n\r\n- 打开 APP - 设置 - 检测更新\r\n- 前往首页 <https://gkd.li/guide/>\r\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.7.2.apk",
+          "architecture": "未区分架构",
+          "size": 5513580,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.7.2/gkd-v1.7.2.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.7.1",
+      "name": "Release v1.7.1",
+      "published_at": "2024-03-21T03:27:26Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.7.1",
+      "body": "# v1.7.1\r\n\r\n## 优化和修复\r\n\r\n- 订阅的应用列表点击右侧开关后无故滑动到顶部\r\n\r\n## v1.7.0\r\n\r\n- 使用新的应用图标\r\n- 规避法律风险, 移除自带的默认订阅, 新安装应用初始状态不带任何规则(旧用户不受影响)\r\n- 主页-新增应用TAB, 可在此查看此应用的规则汇总, 也可跳转至本地订阅新增规则\r\n- 主页-新增使用说明, 点击即可跳转 GKD 官网\r\n- 主页-新增缓慢查询页面入口, 此界面会标识哪些规则可能导致查询缓慢或更多耗电\r\n- 全局规则页面-新增自定义禁用界面,此界面显示所有应用列表及其开关\r\n- 触发记录页面-新增移除禁用(用户点击此页面禁用后再点击即可移除禁用)\r\n- 高级设置界面-开启服务器后点击地址或在电脑上浏览器地址栏输入即可自动跳转并连接\r\n- 应用规则界面-不再强制显示裁剪后圆形应用图标, 但如果在系统主题切换桌面图标, 你需要重启 GKD 才能更新显示 GKD 获取到的图标\r\n- 优化 toast 显示策略, 并修复 toast 显示位置不准确的问题\r\n- 设置-点击提示的初始默认值由 跳过 变更为 GKD (旧用户不受影响)\r\n- 订阅-新增 matchSystemApp 字段, 此字段允许全局规则不匹配系统应用\r\n- 订阅-新增 scopeKeys 字段, 此字段允许多个规则组共享作用域\r\n- 订阅-新增 order 字段, 此字段允许规则自定义执行顺序\r\n- 订阅-新增 versionCodes/excludeVersionCodes/versionNames/excludeVersionNames 筛选应用版本\r\n- 订阅-新增 position 字段, 使用数字表达式允许用户计算自定义点击位置\r\n- 订阅-新增 forcedTime 字段, 可以主动查询界面(无需系统通知), 解决某些 flutter/webview/特殊SDK 页面不点击的问题(因为它们改变页面不通知系统)\r\n- 优化选择器在使用元组表达式时仍然获取未使用节点造成更多耗时的问题, 如旧版本 -(1,4) 仍然调用获取节点 2,3 的接口造成更多耗时\r\n- 优化选择器在使用 +- 连接符造成更多耗时的问题, 使用缓存记录 index 而无需回溯批量获取兄弟节点\r\n- 选择器新增属性表达式类型严格校验, 操作符类型不匹配如 a>false 将会报语法错误 (已更新到审查工具)\r\n- 选择器新增属性名校验, 属性名类型不匹配如 index='' 和未知属性 a114514>0 将会标记非法选择器 (已更新到审查工具)\r\n- 选择器属性表达式的值新增支持负数, 旧版本仅支持 10 进制自然数, 新版本支持 10 进制整数\r\n- 选择器-新增 `~=`/`!~=` 操作符, 支持匹配正则表达式和特殊匹配优化\r\n- 优化 click 的执行逻辑, 如果点击节点不成功将使用 clickCenter, 注意点击不成功只是系统返回结果, 并不代表应用接受点击\r\n- 在有 shizuku 授权的情况下, clickCenter 为强制模拟点击, 这可以绕过某些应用的无障碍防御\r\n- 优化了大号字体造成字体显示被裁剪的问题\r\n- 优化了一些界面上的体验\r\n- 修复一些错误\r\n\r\n## 通过以下任意方式更新\r\n\r\n- 打开 APP - 设置 - 检测更新\r\n- 前往首页 <https://gkd.li/guide/>\r\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.7.1.apk",
+          "architecture": "未区分架构",
+          "size": 5513576,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.7.1/gkd-v1.7.1.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.7.0",
+      "name": "Release v1.7.0",
+      "published_at": "2024-03-20T12:47:43Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.7.0",
+      "body": "# v1.7.0\r\n\r\n## 优化和修复\r\n\r\n- 使用新的应用图标\r\n- 规避法律风险, 移除自带的默认订阅, 新安装应用初始状态不带任何规则(旧用户不受影响)\r\n- 主页-新增应用TAB, 可在此查看此应用的规则汇总, 也可跳转至本地订阅新增规则\r\n- 主页-新增使用说明, 点击即可跳转 GKD 官网\r\n- 主页-新增缓慢查询页面入口, 此界面会标识哪些规则可能导致查询缓慢或更多耗电\r\n- 全局规则页面-新增自定义禁用界面,此界面显示所有应用列表及其开关\r\n- 触发记录页面-新增移除禁用(用户点击此页面禁用后再点击即可移除禁用)\r\n- 高级设置界面-开启服务器后点击地址或在电脑上浏览器地址栏输入即可自动跳转并连接\r\n- 应用规则界面-不再强制显示裁剪后圆形应用图标, 但如果在系统主题切换桌面图标, 你需要重启 GKD 才能更新显示 GKD 获取到的图标\r\n- 优化 toast 显示策略, 并修复 toast 显示位置不准确的问题\r\n- 设置-点击提示的初始默认值由 跳过 变更为 GKD (旧用户不受影响)\r\n- 订阅-新增 matchSystemApp 字段, 此字段允许全局规则不匹配系统应用\r\n- 订阅-新增 scopeKeys 字段, 此字段允许多个规则组共享作用域\r\n- 订阅-新增 order 字段, 此字段允许规则自定义执行顺序\r\n- 订阅-新增 versionCodes/excludeVersionCodes/versionNames/excludeVersionNames 筛选应用版本\r\n- 订阅-新增 position 字段, 使用数字表达式允许用户计算自定义点击位置\r\n- 订阅-新增 forcedTime 字段, 可以主动查询界面(无需系统通知), 解决某些 flutter/webview/特殊SDK 页面不点击的问题(因为它们改变页面不通知系统)\r\n- 优化选择器在使用元组表达式时仍然获取未使用节点造成更多耗时的问题, 如旧版本 -(1,4) 仍然调用获取节点 2,3 的接口造成更多耗时\r\n- 优化选择器在使用 +- 连接符造成更多耗时的问题, 使用缓存记录 index 而无需回溯批量获取兄弟节点\r\n- 选择器新增属性表达式类型严格校验, 操作符类型不匹配如 a>false 将会报语法错误 (已更新到审查工具)\r\n- 选择器新增属性名校验, 属性名类型不匹配如 index='' 和未知属性 a114514>0 将会标记非法选择器 (已更新到审查工具)\r\n- 选择器属性表达式的值新增支持负数, 旧版本仅支持 10 进制自然数, 新版本支持 10 进制整数\r\n- 选择器-新增 ~=/!~= 操作符, 支持匹配正则表达式和特殊匹配优化\r\n- 优化 click 的执行逻辑, 如果点击节点不成功将使用 clickCenter, 注意点击不成功只是系统返回结果, 并不代表应用接受点击\r\n- 在有 shizuku 授权的情况下, clickCenter 为强制模拟点击, 这可以绕过某些应用的无障碍防御\r\n- 优化了大号字体造成字体显示被裁剪的问题\r\n- 优化了一些界面上的体验\r\n- 修复一些错误\r\n\r\n## 通过以下任意方式更新\r\n\r\n- 打开 APP - 设置 - 检测更新\r\n- 前往首页 <https://gkd.li/guide/>\r\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.7.0.apk",
+          "architecture": "未区分架构",
+          "size": 5517676,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.7.0/gkd-v1.7.0.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.7.0-beta.6",
+      "name": "Release v1.7.0-beta.6",
+      "published_at": "2024-03-16T05:10:54Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.7.0-beta.6",
+      "body": "# 1.7.0-beta.6\r\n\r\n请注意这是一个测试版本(可能包含BUG), 正式版本暂时不会收到更新\r\n\r\n如果您在使用的过程中遇到BUG, 请到 [issues/new](https://github.com/gkd-kit/gkd/issues/new?assignees=&labels=pending+triage&projects=&template=bug_report.yml) 提交, 记得带上日志\r\n\r\n以下是本次更新的主要内容\r\n\r\n- 订阅列表拖动排序后数据显示不正确\r\n\r\n## 1.7.0-beta.5\r\n\r\n- 修复强制模拟点击在某些应用上概率失效的问题\r\n\r\n## 1.7.0-beta.4\r\n\r\n- 在有 shizuku 授权的情况下, clickCenter 为强制模拟点击, 这可以绕过某些应用的无障碍防御\r\n\r\n## 1.7.0-beta.3\r\n\r\n- 使用新的应用图标\r\n- 主页-应用TAB修复某些应用图标大小异常\r\n- 修复多行输入框内部文字滑动后再获取焦点导致输入光标位置不对应点击位置\r\n- 选择器-新增 `~=`/`!~=` 操作符, 支持匹配正则表达式和特殊匹配优化, [查看规范](https://github.com/gkd-kit/selector)\r\n\r\n## 1.7.0-beta.2\r\n\r\n- 修复 versionCode 不改变导致安装新版本后的应用数据显示错乱\r\n- 修复应用的规则列表开启/关闭规则导致列表无故滑动到顶部的问题\r\n\r\n## 1.7.0-beta.1\r\n\r\n- 使用新的应用图标\r\n- 规避法律风险, 移除自带的默认订阅, 新安装应用初始状态不带任何规则(旧用户不受影响)\r\n- 主页-新增应用TAB, 可在此查看此应用的规则汇总, 也可跳转至本地订阅新增规则\r\n- 主页-新增使用说明, 点击即可跳转 GKD 官网\r\n- 主页-新增缓慢查询页面入口, 此界面会标识哪些规则可能导致查询缓慢或更多耗电\r\n- 全局规则页面-新增自定义禁用界面,此界面显示所有应用列表及其开关\r\n- 触发记录页面-新增移除禁用(用户点击此页面禁用后再点击即可移除禁用)\r\n- 高级设置界面-开启服务器后点击地址或在电脑上浏览器地址栏输入即可自动跳转并连接\r\n- 应用规则界面-不再强制显示裁剪后圆形应用图标, 但如果在系统主题切换桌面图标, 你需要重启 GKD 才能更新显示 GKD 获取到的图标\r\n- 优化 toast 显示策略, 并修复 toast 显示位置不准确的问题\r\n- 设置-点击提示的初始默认值由 跳过 变更为 GKD (旧用户不受影响)\r\n- 订阅-新增 matchSystemApp 字段, 此字段允许全局规则不匹配系统应用\r\n- 订阅-新增 scopeKeys 字段, 此字段允许多个规则组共享作用域\r\n- 订阅-新增 order 字段, 此字段允许规则自定义执行顺序\r\n- 订阅-新增 versionCodes/excludeVersionCodes/versionNames/excludeVersionNames 筛选应用版本\r\n- 订阅-新增 position 字段, 使用数字表达式允许用户计算自定义点击位置\r\n- 订阅-新增 forcedTime 字段, 可以主动查询界面(无需系统通知), 解决某些 flutter/webview/特殊SDK 页面不点击的问题(因为它们改变页面不通知系统)\r\n- 优化选择器在使用元组表达式时仍然获取未使用节点造成更多耗时的问题, 如旧版本 -(1,4) 仍然调用获取节点 2,3 的接口造成更多耗时\r\n- 优化选择器在使用 +- 连接符造成更多耗时的问题, 使用缓存记录 index 而无需回溯批量获取兄弟节点\r\n- 选择器新增属性表达式类型严格校验, 操作符类型不匹配如 a>false 将会报语法错误 (已更新到审查工具)\r\n- 选择器新增属性名校验, 属性名类型不匹配如 index='' 和未知属性 a114514>0 将会标记非法选择器 (已更新到审查工具)\r\n- 选择器属性表达式的值新增支持负数, 旧版本仅支持 10 进制自然数, 新版本支持 10 进制整数\r\n- 优化 click 的执行逻辑, 如果点击节点不成功将使用 clickCenter, 注意点击不成功只是系统返回结果, 并不代表应用接受点击\r\n- 优化了大号字体造成字体显示被裁剪的问题\r\n- 优化了一些界面上的体验\r\n- 修复一些错误\r\n\r\n上述新增字段及其详细说明可在 <https://gkd.li/api/> 查看\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.7.0-beta.6.apk",
+          "architecture": "未区分架构",
+          "size": 5513068,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.7.0-beta.6/gkd-v1.7.0-beta.6.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.7.0-beta.5",
+      "name": "Release v1.7.0-beta.5",
+      "published_at": "2024-03-15T13:08:03Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.7.0-beta.5",
+      "body": "# 1.7.0-beta.5\r\n\r\n请注意这是一个测试版本(可能包含BUG), 正式版本暂时不会收到更新\r\n\r\n如果您在使用的过程中遇到BUG, 请到 [issues/new](https://github.com/gkd-kit/gkd/issues/new?assignees=&labels=pending+triage&projects=&template=bug_report.yml) 提交, 记得带上日志\r\n\r\n以下是本次更新的主要内容\r\n\r\n- 修复强制模拟点击在某些应用上概率失效的问题\r\n\r\n## 1.7.0-beta.4\r\n\r\n- 在有 shizuku 授权的情况下, clickCenter 为强制模拟点击, 这可以绕过某些应用的无障碍防御\r\n\r\n## 1.7.0-beta.3\r\n\r\n- 使用新的应用图标\r\n- 主页-应用TAB修复某些应用图标大小异常\r\n- 修复多行输入框内部文字滑动后再获取焦点导致输入光标位置不对应点击位置\r\n- 选择器-新增 `~=`/`!~=` 操作符, 支持匹配正则表达式和特殊匹配优化, [查看规范](https://github.com/gkd-kit/selector)\r\n\r\n## 1.7.0-beta.2\r\n\r\n- 修复 versionCode 不改变导致安装新版本后的应用数据显示错乱\r\n- 修复应用的规则列表开启/关闭规则导致列表无故滑动到顶部的问题\r\n\r\n## 1.7.0-beta.1\r\n\r\n- 使用新的应用图标\r\n- 规避法律风险, 移除自带的默认订阅, 新安装应用初始状态不带任何规则(旧用户不受影响)\r\n- 主页-新增应用TAB, 可在此查看此应用的规则汇总, 也可跳转至本地订阅新增规则\r\n- 主页-新增使用说明, 点击即可跳转 GKD 官网\r\n- 主页-新增缓慢查询页面入口, 此界面会标识哪些规则可能导致查询缓慢或更多耗电\r\n- 全局规则页面-新增自定义禁用界面,此界面显示所有应用列表及其开关\r\n- 触发记录页面-新增移除禁用(用户点击此页面禁用后再点击即可移除禁用)\r\n- 高级设置界面-开启服务器后点击地址或在电脑上浏览器地址栏输入即可自动跳转并连接\r\n- 应用规则界面-不再强制显示裁剪后圆形应用图标, 但如果在系统主题切换桌面图标, 你需要重启 GKD 才能更新显示 GKD 获取到的图标\r\n- 优化 toast 显示策略, 并修复 toast 显示位置不准确的问题\r\n- 设置-点击提示的初始默认值由 跳过 变更为 GKD (旧用户不受影响)\r\n- 订阅-新增 matchSystemApp 字段, 此字段允许全局规则不匹配系统应用\r\n- 订阅-新增 scopeKeys 字段, 此字段允许多个规则组共享作用域\r\n- 订阅-新增 order 字段, 此字段允许规则自定义执行顺序\r\n- 订阅-新增 versionCodes/excludeVersionCodes/versionNames/excludeVersionNames 筛选应用版本\r\n- 订阅-新增 position 字段, 使用数字表达式允许用户计算自定义点击位置\r\n- 订阅-新增 forcedTime 字段, 可以主动查询界面(无需系统通知), 解决某些 flutter/webview/特殊SDK 页面不点击的问题(因为它们改变页面不通知系统)\r\n- 优化选择器在使用元组表达式时仍然获取未使用节点造成更多耗时的问题, 如旧版本 -(1,4) 仍然调用获取节点 2,3 的接口造成更多耗时\r\n- 优化选择器在使用 +- 连接符造成更多耗时的问题, 使用缓存记录 index 而无需回溯批量获取兄弟节点\r\n- 选择器新增属性表达式类型严格校验, 操作符类型不匹配如 a>false 将会报语法错误 (已更新到审查工具)\r\n- 选择器新增属性名校验, 属性名类型不匹配如 index='' 和未知属性 a114514>0 将会标记非法选择器 (已更新到审查工具)\r\n- 选择器属性表达式的值新增支持负数, 旧版本仅支持 10 进制自然数, 新版本支持 10 进制整数\r\n- 优化 click 的执行逻辑, 如果点击节点不成功将使用 clickCenter, 注意点击不成功只是系统返回结果, 并不代表应用接受点击\r\n- 优化了大号字体造成字体显示被裁剪的问题\r\n- 优化了一些界面上的体验\r\n- 修复一些错误\r\n\r\n上述新增字段及其详细说明可在 <https://gkd.li/api/> 查看\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.7.0-beta.5.apk",
+          "architecture": "未区分架构",
+          "size": 5508972,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.7.0-beta.5/gkd-v1.7.0-beta.5.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.7.0-beta.4",
+      "name": "Release v1.7.0-beta.4",
+      "published_at": "2024-03-13T14:15:36Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.7.0-beta.4",
+      "body": "# 1.7.0-beta.4\r\n\r\n请注意这是一个测试版本(可能包含BUG), 正式版本暂时不会收到更新\r\n\r\n如果您在使用的过程中遇到BUG, 请到 [issues/new](https://github.com/gkd-kit/gkd/issues/new?assignees=&labels=pending+triage&projects=&template=bug_report.yml) 提交, 记得带上日志\r\n\r\n以下是本次更新的主要内容\r\n\r\n- 在有 shizuku 授权的情况下, clickCenter 为强制模拟点击, 这可以绕过某些应用的无障碍防御\r\n\r\n## 1.7.0-beta.3\r\n\r\n- 使用新的应用图标\r\n- 主页-应用TAB修复某些应用图标大小异常\r\n- 修复多行输入框内部文字滑动后再获取焦点导致输入光标位置不对应点击位置\r\n- 选择器-新增 `~=`/`!~=` 操作符, 支持匹配正则表达式和特殊匹配优化, [查看规范](https://github.com/gkd-kit/selector)\r\n\r\n## 1.7.0-beta.2\r\n\r\n- 修复 versionCode 不改变导致安装新版本后的应用数据显示错乱\r\n- 修复应用的规则列表开启/关闭规则导致列表无故滑动到顶部的问题\r\n\r\n## 1.7.0-beta.1\r\n\r\n- 使用新的应用图标\r\n- 规避法律风险, 移除自带的默认订阅, 新安装应用初始状态不带任何规则(旧用户不受影响)\r\n- 主页-新增应用TAB, 可在此查看此应用的规则汇总, 也可跳转至本地订阅新增规则\r\n- 主页-新增使用说明, 点击即可跳转 GKD 官网\r\n- 主页-新增缓慢查询页面入口, 此界面会标识哪些规则可能导致查询缓慢或更多耗电\r\n- 全局规则页面-新增自定义禁用界面,此界面显示所有应用列表及其开关\r\n- 触发记录页面-新增移除禁用(用户点击此页面禁用后再点击即可移除禁用)\r\n- 高级设置界面-开启服务器后点击地址或在电脑上浏览器地址栏输入即可自动跳转并连接\r\n- 应用规则界面-不再强制显示裁剪后圆形应用图标, 但如果在系统主题切换桌面图标, 你需要重启 GKD 才能更新显示 GKD 获取到的图标\r\n- 优化 toast 显示策略, 并修复 toast 显示位置不准确的问题\r\n- 设置-点击提示的初始默认值由 跳过 变更为 GKD (旧用户不受影响)\r\n- 订阅-新增 matchSystemApp 字段, 此字段允许全局规则不匹配系统应用\r\n- 订阅-新增 scopeKeys 字段, 此字段允许多个规则组共享作用域\r\n- 订阅-新增 order 字段, 此字段允许规则自定义执行顺序\r\n- 订阅-新增 versionCodes/excludeVersionCodes/versionNames/excludeVersionNames 筛选应用版本\r\n- 订阅-新增 position 字段, 使用数字表达式允许用户计算自定义点击位置\r\n- 订阅-新增 forcedTime 字段, 可以主动查询界面(无需系统通知), 解决某些 flutter/webview/特殊SDK 页面不点击的问题(因为它们改变页面不通知系统)\r\n- 优化选择器在使用元组表达式时仍然获取未使用节点造成更多耗时的问题, 如旧版本 -(1,4) 仍然调用获取节点 2,3 的接口造成更多耗时\r\n- 优化选择器在使用 +- 连接符造成更多耗时的问题, 使用缓存记录 index 而无需回溯批量获取兄弟节点\r\n- 选择器新增属性表达式类型严格校验, 操作符类型不匹配如 a>false 将会报语法错误 (已更新到审查工具)\r\n- 选择器新增属性名校验, 属性名类型不匹配如 index='' 和未知属性 a114514>0 将会标记非法选择器 (已更新到审查工具)\r\n- 选择器属性表达式的值新增支持负数, 旧版本仅支持 10 进制自然数, 新版本支持 10 进制整数\r\n- 优化 click 的执行逻辑, 如果点击节点不成功将使用 clickCenter, 注意点击不成功只是系统返回结果, 并不代表应用接受点击\r\n- 优化了大号字体造成字体显示被裁剪的问题\r\n- 优化了一些界面上的体验\r\n- 修复一些错误\r\n\r\n上述新增字段及其详细说明可在 <https://gkd.li/api/> 查看\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.7.0-beta.4.apk",
+          "architecture": "未区分架构",
+          "size": 5500784,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.7.0-beta.4/gkd-v1.7.0-beta.4.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.7.0-beta.3",
+      "name": "Release v1.7.0-beta.3",
+      "published_at": "2024-03-13T03:16:27Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.7.0-beta.3",
+      "body": "# 1.7.0-beta.3\r\n\r\n请注意这是一个测试版本(可能包含BUG), 正式版本暂时不会收到更新\r\n\r\n如果您在使用的过程中遇到BUG, 请到 [issues/new](https://github.com/gkd-kit/gkd/issues/new?assignees=&labels=pending+triage&projects=&template=bug_report.yml) 提交, 记得带上日志\r\n\r\n以下是本次更新的主要内容\r\n\r\n- 使用新的应用图标\r\n- 主页-应用TAB修复某些应用图标大小异常\r\n- 修复多行输入框内部文字滑动后再获取焦点导致输入光标位置不对应点击位置\r\n- 选择器-新增 `~=`/`!~=` 操作符, 支持匹配正则表达式和特殊匹配优化, [查看规范](https://github.com/gkd-kit/selector)\r\n\r\n## 1.7.0-beta.2\r\n\r\n- 修复 versionCode 不改变导致安装新版本后的应用数据显示错乱\r\n- 修复应用的规则列表开启/关闭规则导致列表无故滑动到顶部的问题\r\n\r\n## 1.7.0-beta.1\r\n\r\n- 使用新的应用图标\r\n- 规避法律风险, 移除自带的默认订阅, 新安装应用初始状态不带任何规则(旧用户不受影响)\r\n- 主页-新增应用TAB, 可在此查看此应用的规则汇总, 也可跳转至本地订阅新增规则\r\n- 主页-新增使用说明, 点击即可跳转 GKD 官网\r\n- 主页-新增缓慢查询页面入口, 此界面会标识哪些规则可能导致查询缓慢或更多耗电\r\n- 全局规则页面-新增自定义禁用界面,此界面显示所有应用列表及其开关\r\n- 触发记录页面-新增移除禁用(用户点击此页面禁用后再点击即可移除禁用)\r\n- 高级设置界面-开启服务器后点击地址或在电脑上浏览器地址栏输入即可自动跳转并连接\r\n- 应用规则界面-不再强制显示裁剪后圆形应用图标, 但如果在系统主题切换桌面图标, 你需要重启 GKD 才能更新显示 GKD 获取到的图标\r\n- 优化 toast 显示策略, 并修复 toast 显示位置不准确的问题\r\n- 设置-点击提示的初始默认值由 跳过 变更为 GKD (旧用户不受影响)\r\n- 订阅-新增 matchSystemApp 字段, 此字段允许全局规则不匹配系统应用\r\n- 订阅-新增 scopeKeys 字段, 此字段允许多个规则组共享作用域\r\n- 订阅-新增 order 字段, 此字段允许规则自定义执行顺序\r\n- 订阅-新增 versionCodes/excludeVersionCodes/versionNames/excludeVersionNames 筛选应用版本\r\n- 订阅-新增 position 字段, 使用数字表达式允许用户计算自定义点击位置\r\n- 订阅-新增 forcedTime 字段, 可以主动查询界面(无需系统通知), 解决某些 flutter/webview/特殊SDK 页面不点击的问题(因为它们改变页面不通知系统)\r\n- 优化选择器在使用元组表达式时仍然获取未使用节点造成更多耗时的问题, 如旧版本 -(1,4) 仍然调用获取节点 2,3 的接口造成更多耗时\r\n- 优化选择器在使用 +- 连接符造成更多耗时的问题, 使用缓存记录 index 而无需回溯批量获取兄弟节点\r\n- 选择器新增属性表达式类型严格校验, 操作符类型不匹配如 a>false 将会报语法错误 (已更新到审查工具)\r\n- 选择器新增属性名校验, 属性名类型不匹配如 index='' 和未知属性 a114514>0 将会标记非法选择器 (已更新到审查工具)\r\n- 选择器属性表达式的值新增支持负数, 旧版本仅支持 10 进制自然数, 新版本支持 10 进制整数\r\n- 优化 click 的执行逻辑, 如果点击节点不成功将使用 clickCenter, 注意点击不成功只是系统返回结果, 并不代表应用接受点击\r\n- 优化了大号字体造成字体显示被裁剪的问题\r\n- 优化了一些界面上的体验\r\n- 修复一些错误\r\n\r\n上述新增字段及其详细说明可在 <https://gkd.li/api/> 查看\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.7.0-beta.3.apk",
+          "architecture": "未区分架构",
+          "size": 5500784,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.7.0-beta.3/gkd-v1.7.0-beta.3.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.7.0-beta.2",
+      "name": "Release v1.7.0-beta.2",
+      "published_at": "2024-03-09T04:57:08Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.7.0-beta.2",
+      "body": "# 1.7.0-beta.2\r\n\r\n请注意这是一个测试版本(可能包含BUG), 正式版本暂时不会收到更新\r\n\r\n如果您在使用的过程中遇到BUG, 请到 [issues](https://github.com/gkd-kit/gkd/issues) 提交, 记得带上日志\r\n\r\n以下是本次更新的主要内容\r\n\r\n- 修复 versionCode 不改变导致安装新版本后的应用数据显示错乱\r\n- 修复应用的规则列表开启/关闭规则导致列表无故滑动到顶部的问题\r\n\r\n## 1.7.0-beta.1\r\n\r\n- 使用新的应用图标\r\n- 规避法律风险, 移除自带的默认订阅, 新安装应用初始状态不带任何规则(旧用户不受影响)\r\n- 主页-新增应用TAB, 可在此查看此应用的规则汇总, 也可跳转至本地订阅新增规则\r\n- 主页-新增使用说明, 点击即可跳转 GKD 官网\r\n- 主页-新增缓慢查询页面入口, 此界面会标识哪些规则可能导致查询缓慢或更多耗电\r\n- 全局规则页面-新增自定义禁用界面,此界面显示所有应用列表及其开关\r\n- 触发记录页面-新增移除禁用(用户点击此页面禁用后再点击即可移除禁用)\r\n- 高级设置界面-开启服务器后点击地址或在电脑上浏览器地址栏输入即可自动跳转并连接\r\n- 应用规则界面-不再强制显示裁剪后圆形应用图标, 但如果在系统主题切换桌面图标, 你需要重启 GKD 才能更新显示 GKD 获取到的图标\r\n- 优化 toast 显示策略, 并修复 toast 显示位置不准确的问题\r\n- 设置-点击提示的初始默认值由 跳过 变更为 GKD (旧用户不受影响)\r\n- 订阅-新增 matchSystemApp 字段, 此字段允许全局规则不匹配系统应用\r\n- 订阅-新增 scopeKeys 字段, 此字段允许多个规则组共享作用域\r\n- 订阅-新增 order 字段, 此字段允许规则自定义执行顺序\r\n- 订阅-新增 versionCodes/excludeVersionCodes/versionNames/excludeVersionNames 筛选应用版本\r\n- 订阅-新增 position 字段, 使用数字表达式允许用户计算自定义点击位置\r\n- 订阅-新增 forcedTime 字段, 可以主动查询界面(无需系统通知), 解决某些 flutter/webview/特殊SDK 页面不点击的问题(因为它们改变页面不通知系统)\r\n- 优化选择器在使用元组表达式时仍然获取未使用节点造成更多耗时的问题, 如旧版本 -(1,4) 仍然调用获取节点 2,3 的接口造成更多耗时\r\n- 优化选择器在使用 +- 连接符造成更多耗时的问题, 使用缓存记录 index 而无需回溯批量获取兄弟节点\r\n- 选择器新增属性表达式类型严格校验, 操作符类型不匹配如 a>false 将会报语法错误 (已更新到审查工具)\r\n- 选择器新增属性名校验, 属性名类型不匹配如 index='' 和未知属性 a114514>0 将会标记非法选择器 (已更新到审查工具)\r\n- 选择器属性表达式的值新增支持负数, 旧版本仅支持 10 进制自然数, 新版本支持 10 进制整数\r\n- 优化 click 的执行逻辑, 如果点击节点不成功将使用 clickCenter, 注意点击不成功只是系统返回结果, 并不代表应用接受点击\r\n- 优化了大号字体造成字体显示被裁剪的问题\r\n- 优化了一些界面上的体验\r\n- 修复一些错误\r\n\r\n上述新增字段及其详细说明可在 <https://gkd.li/api/> 查看\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.7.0-beta.2.apk",
+          "architecture": "未区分架构",
+          "size": 5497737,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.7.0-beta.2/gkd-v1.7.0-beta.2.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.7.0-beta.1",
+      "name": "Release v1.7.0-beta.1",
+      "published_at": "2024-03-08T17:14:58Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.7.0-beta.1",
+      "body": "# 1.7.0-beta.1\r\n\r\n请注意这是一个测试版本(可能包含BUG), 正式版本暂时不会收到更新\r\n\r\n如果您在使用的过程中遇到BUG, 请到 [issues/new](https://github.com/gkd-kit/gkd/issues/new?assignees=&labels=pending+triage&projects=&template=bug_report.yml) 提交, 记得带上日志\r\n\r\n以下是本次更新的主要内容\r\n\r\n- 使用新的应用图标\r\n- 规避法律风险, 移除自带的默认订阅, 新安装应用初始状态不带任何规则(旧用户不受影响)\r\n- 主页-新增应用TAB, 可在此查看此应用的规则汇总, 也可跳转至本地订阅新增规则\r\n- 主页-新增使用说明, 点击即可跳转 GKD 官网\r\n- 主页-新增缓慢查询页面入口, 此界面会标识哪些规则可能导致查询缓慢或更多耗电\r\n- 全局规则页面-新增自定义禁用界面,此界面显示所有应用列表及其开关\r\n- 触发记录页面-新增移除禁用(用户点击此页面禁用后再点击即可移除禁用)\r\n- 高级设置界面-开启服务器后点击地址或在电脑上浏览器地址栏输入即可自动跳转并连接\r\n- 应用规则界面-不再强制显示裁剪后圆形应用图标, 但如果在系统主题切换桌面图标, 你需要重启 GKD 才能更新显示 GKD 获取到的图标\r\n- 优化 toast 显示策略, 并修复 toast 显示位置不准确的问题\r\n- 设置-点击提示的初始默认值由 跳过 变更为 GKD (旧用户不受影响)\r\n- 订阅-新增 matchSystemApp 字段, 此字段允许全局规则不匹配系统应用\r\n- 订阅-新增 scopeKeys 字段, 此字段允许多个规则组共享作用域\r\n- 订阅-新增 versionCodes/excludeVersionCodes/versionNames/excludeVersionNames 筛选应用版本\r\n- 订阅-新增 position 字段, 使用数字表达式允许用户计算自定义点击位置\r\n- 订阅-新增 forcedTime 字段, 可以主动查询界面(无需系统通知), 解决某些 flutter/webview/特殊SDK 页面不点击的问题(因为它们改变页面不通知系统)\r\n- 优化选择器在使用元组表达式时仍然获取未使用节点造成更多耗时的问题, 如旧版本 -(1,4) 仍然调用获取节点 2,3 的接口造成更多耗时\r\n- 优化选择器在使用 +- 连接符造成更多耗时的问题, 使用缓存记录 index 而无需回溯批量获取兄弟节点\r\n- 选择器新增属性表达式类型严格校验, 操作符类型不匹配如 a>false 将会报语法错误 (已更新到审查工具)\r\n- 选择器新增属性名校验, 属性名类型不匹配如 index='' 和未知属性 a114514>0 将会标记非法选择器 (已更新到审查工具)\r\n- 选择器属性表达式的值新增支持负数, 旧版本仅支持 10 进制自然数, 新版本支持 10 进制整数\r\n- 优化 click 的执行逻辑, 如果点击节点不成功将使用 clickCenter, 注意点击不成功只是系统返回结果, 并不代表应用接受点击\r\n- 优化了大号字体造成字体显示被裁剪的问题\r\n- 优化了一些界面上的体验\r\n- 修复一些错误\r\n\r\n上述新增字段及其详细说明可在 <https://gkd.li/api/> 查看\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.7.0-beta.1.apk",
+          "architecture": "未区分架构",
+          "size": 5497737,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.7.0-beta.1/gkd-v1.7.0-beta.1.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.6.4",
+      "name": "Release v1.6.4",
+      "published_at": "2024-01-04T16:47:58Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.6.4",
+      "body": "# v1.6.4\r\n\r\n## 优化和修复\r\n\r\n- 修复 quickFind 标识 text 错误导致查询变慢\r\n- 优化规则在某些场景下的查询\r\n\r\n## 通过以下任意方式更新\r\n\r\n- 打开 APP - 设置 - 检测更新\r\n- 前往首页 <https://gkd.li/guide/>\r\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.6.4.apk",
+          "architecture": "未区分架构",
+          "size": 5861139,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.6.4/gkd-v1.6.4.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.6.3",
+      "name": "Release v1.6.3",
+      "published_at": "2024-01-03T12:07:10Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.6.3",
+      "body": "# v1.6.3\r\n\r\n## 优化和修复\r\n\r\n- 全局规则新增 matchLauncher 字段\r\n- 新增用户自定义禁用, 可通过 手动输入或者点击记录 自定义禁用\r\n- 调整子节点数量限制\r\n- 优化图片显示页面\r\n- 优化图标管理\r\n- 优化 json5 输出格式\r\n- 优化规则执行逻辑\r\n- 修复重启无障碍时没有自动开启通知栏服务\r\n- 其它优化和修复\r\n\r\n## 通过以下任意方式更新\r\n\r\n- 打开 APP - 设置 - 检测更新\r\n- 前往首页 <https://gkd.li/guide/>\r\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.6.3.apk",
+          "architecture": "未区分架构",
+          "size": 5861139,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.6.3/gkd-v1.6.3.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.6.2",
+      "name": "v1.6.2",
+      "published_at": "2023-12-28T14:13:53Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.6.2",
+      "body": "# v1.6.2\r\n\r\n- 修复无障碍获取无障碍属性为空导致的崩溃\r\n- 修复获取无障碍节点错误导致的崩溃\r\n\r\n# v1.6.0\r\n\r\n## 优化和修复\r\n\r\n- 新增全局规则\r\n- 新增规则分类/批量开启关闭\r\n- 新增常驻通知栏开关\r\n- 允许匹配不在安装列表的应用\r\n- 新增 checkUpdateUrl 字段,降低检测流量\r\n- 新增截屏快照,可以在用户截屏时保存快照\r\n- 复制出的规则改进为格式化的 JSON5\r\n- 快照文件新增 vid/editable 字段\r\n- 优化规则触发逻辑及速度\r\n- 优化快照文件生成的速度\r\n- 优化连接到审查工具的方式\r\n- 优化申请权限流程\r\n- 优化界面布局\r\n- 每次打开界面时自动清除缓存\r\n- 优化 shizuku 错误提示\r\n- 修复某些设备出现通知提示音\r\n- 修复点击记录名称显示错误\r\n- 修复订阅自动检测更新不生效\r\n- 修复识别 quickFind 错误\r\n- 其它优化和修复\r\n\r\n## 通过以下任意方式更新\r\n\r\n- 打开 APP - 设置 - 检测更新\r\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.6.2.apk",
+          "architecture": "未区分架构",
+          "size": 5892427,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.6.2/gkd-v1.6.2.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.6.0",
+      "name": "Release v1.6.0",
+      "published_at": "2023-12-28T13:02:16Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.6.0",
+      "body": "# v1.6.0\r\n\r\n## 优化和修复\r\n\r\n- 新增全局规则\r\n- 新增规则分类/批量开启关闭\r\n- 新增常驻通知栏开关\r\n- 允许匹配不在安装列表的应用\r\n- 新增 checkUpdateUrl 字段,降低检测流量\r\n- 新增截屏快照,可以在用户截屏时保存快照\r\n- 复制出的规则改进为格式化的 JSON5\r\n- 快照文件新增 vid/editable 字段\r\n- 优化规则触发逻辑及速度\r\n- 优化快照文件生成的速度\r\n- 优化连接到审查工具的方式\r\n- 优化申请权限流程\r\n- 优化界面布局\r\n- 每次打开界面时自动清除缓存\r\n- 优化 shizuku 错误提示\r\n- 修复某些设备出现通知提示音\r\n- 修复点击记录名称显示错误\r\n- 修复订阅自动检测更新不生效\r\n- 修复识别 quickFind 错误\r\n- 其它优化和修复\r\n\r\n## 通过以下任意方式更新\r\n\r\n- 打开 APP - 设置 - 检测更新\r\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.6.0.apk",
+          "architecture": "未区分架构",
+          "size": 5892427,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.6.0/gkd-v1.6.0.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.5.4",
+      "name": "Release v1.5.4",
+      "published_at": "2023-11-24T17:19:57Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.5.4",
+      "body": "# v1.5.4\r\n\r\n## 优化和修复\r\n\r\n- 订阅界面搜索优化/id搜索\r\n- activityId 概率复用错误\r\n- 优化 activityId 更新逻辑\r\n\r\n## 通过以下任意方式更新\r\n\r\n- 打开 APP - 设置 - 检测更新\r\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.5.4.apk",
+          "architecture": "未区分架构",
+          "size": 5822751,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.5.4/gkd-v1.5.4.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.5.3",
+      "name": "Release v1.5.3",
+      "published_at": "2023-11-23T11:28:04Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.5.3",
+      "body": "# v1.5.3\r\n\r\n## 优化和修复\r\n\r\n- 某些机型上规则不执行\r\n- 通知栏快照丢失 activityId\r\n\r\n## 通过以下任意方式更新\r\n\r\n- 打开 APP - 设置 - 检测更新\r\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.5.3.apk",
+          "architecture": "未区分架构",
+          "size": 5822755,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.5.3/gkd-v1.5.3.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.5.2",
+      "name": "Release v1.5.2",
+      "published_at": "2023-11-22T13:19:33Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.5.2",
+      "body": "# v1.5.2\r\n\r\n## 优化和修复\r\n\r\n- 降低一半 apk 文件大小\r\n- 规则 group actionMaximum/actionCd 失效\r\n- 主线程阻塞导致界面卡顿\r\n- 某些机型上规则概率执行缓慢\r\n\r\n## 通过以下任意方式更新\r\n\r\n- 打开 APP - 设置 - 检测更新\r\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.5.2.apk",
+          "architecture": "未区分架构",
+          "size": 5822751,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.5.2/gkd-v1.5.2.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.5.1",
+      "name": "Release v1.5.1",
+      "published_at": "2023-11-18T07:30:11Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.5.1",
+      "body": "# v1.5.1\r\n\r\n## 优化和修复\r\n\r\n- 路由动画卡顿\r\n\r\n# v1.5.0\r\n\r\n## 优化和修复\r\n\r\n- 支持动态配色\r\n- 状态栏显示优化(沉浸式状态栏)\r\n- 应用搜索忽略大小写\r\n- 点击记录显示优化(没有名称的规则将标识index和key)\r\n- 订阅列表显示优化(订阅菜单项可以查看订阅详情)\r\n- 支持查看规则 exampleUrls 图片\r\n- 移动问题反馈到关于页面\r\n- 移除无用资源,移除32位支持,减少apk大小\r\n- 内存占用优化,减少一半内存\r\n- 性能/耗电优化,优化规则执行逻辑,同时提升规则触发速度\r\n- 选择器支持完备的转义字符\r\n- 选择器连接选择器新增元组语法\r\n- 选择器新增连接操作符<<\r\n- 提供捕获快照的服务入口(供外部工具调用)\r\n- 快照可以标识 gkd 版本\r\n- 快照分别标识 id/text 的 quickFind\r\n- 优化 activityId 识别逻辑\r\n- 规则移除 matchLauncher 字段\r\n- 规则支持长按\r\n- 规则支持共享cd/次数\r\n- 优化创建文件夹逻辑\r\n- 优化 bugly 逻辑\r\n- 优化数据存储逻辑\r\n- 其它修复和优化\r\n\r\n## 通过以下任意方式更新\r\n\r\n- 打开 APP - 设置 - 检测更新\r\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.5.1.apk",
+          "architecture": "未区分架构",
+          "size": 13193593,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.5.1/gkd-v1.5.1.apk",
+          "digest": null
+        }
+      ]
+    },
+    {
+      "tag": "v1.5.0",
+      "name": "Release v1.5.0",
+      "published_at": "2023-11-18T07:02:40Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.5.0",
+      "body": "# v1.5.0\r\n\r\n## 优化和修复\r\n\r\n- 支持动态配色\r\n- 状态栏显示优化(沉浸式状态栏)\r\n- 应用搜索忽略大小写\r\n- 点击记录显示优化(没有名称的规则将标识index和key)\r\n- 订阅列表显示优化(订阅菜单项可以查看订阅详情)\r\n- 支持查看规则 exampleUrls 图片\r\n- 移动问题反馈到关于页面\r\n- 移除无用资源,移除32位支持,减少apk大小\r\n- 内存占用优化,减少一半内存\r\n- 性能/耗电优化,优化规则执行逻辑,同时提升规则触发速度\r\n- 选择器支持完备的转义字符\r\n- 选择器连接选择器新增元组语法\r\n- 选择器新增连接操作符<<\r\n- 提供捕获快照的服务入口(供外部工具调用)\r\n- 快照可以标识 gkd 版本\r\n- 快照分别标识 id/text 的 quickFind\r\n- 优化 activityId 识别逻辑\r\n- 规则移除 matchLauncher 字段\r\n- 规则支持长按\r\n- 规则支持共享cd/次数\r\n- 优化创建文件夹逻辑\r\n- 优化 bugly 逻辑\r\n- 优化数据存储逻辑\r\n- 其它修复和优化\r\n\r\n## 通过以下任意方式更新\r\n\r\n- 打开 APP - 设置 - 检测更新\r\n- 通过 github [releases](https://github.com/gkd-kit/gkd/releases)\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.5.0.apk",
+          "architecture": "未区分架构",
+          "size": 13193589,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.5.0/gkd-v1.5.0.apk",
+          "digest": null
         }
       ]
     }
