@@ -18,7 +18,7 @@ body:has(.workspace-topbar){padding-top:var(--w-top)}
 .workspace-mark{width:36px;height:36px;border-radius:11px;background:#273d34;color:#fff;display:grid;place-items:center;font:700 18px/1 Georgia,serif}
 .workspace-brand small{display:block;color:#8a929b;font-size:9px;letter-spacing:1.5px;font-weight:650}
 .workspace-top-actions{display:flex;align-items:center;gap:9px}
-.workspace-top-actions a,.workspace-top-actions button{min-height:36px;padding:7px 12px;border:1px solid var(--w-line);border-radius:9px;background:#fff;color:#424a54;font:600 12px/1.3 inherit;text-decoration:none;cursor:pointer}
+.workspace-top-actions a,.workspace-top-actions button{min-height:36px;padding:7px 12px;border:1px solid var(--w-line);border-radius:9px;background:#fff;color:#424a54;font:inherit;font-size:12px;font-weight:600;line-height:1.3;text-decoration:none;cursor:pointer}
 .workspace-top-actions .workspace-github{background:#273d34;color:#fff;border-color:#273d34}
 .workspace-menu-button{display:none!important}
 .workspace-sidebar{position:fixed;z-index:80;left:0;top:0;bottom:0;width:var(--w-sidebar);background:#fff;border-right:1px solid var(--w-line);display:flex;flex-direction:column;overflow-y:auto}
