@@ -27,3 +27,27 @@ main{padding:0 0 70px}.pagehead{padding:48px 0 28px;border-bottom:1px solid var(
 .hub-mobile-nav,.mobile-dock{display:none!important}
 .hub-top,.topbar{display:none!important}
 body{padding-bottom:0!important}
+
+/* Compatibility layer for legacy detail/data pages during the full migration. */
+.hub-shell{width:min(var(--max),calc(100% - 48px));max-width:var(--max);margin-inline:auto}
+.hub-main{padding-top:34px!important;padding-bottom:65px!important}
+.hub-hero{padding:20px 0 22px!important;border-bottom:1px solid var(--line);margin-bottom:20px}
+.hub-hero:before{display:none!important}
+.hub-hero h1{font-size:clamp(30px,4vw,44px)!important;letter-spacing:-1.6px!important;line-height:1.15!important;color:var(--ink)!important}
+.hub-hero p{font-size:13px!important;line-height:1.8!important;color:var(--muted)!important}
+.hub-panel,.hub-card,.hub-stat,.hub-empty,.hub-note{box-shadow:none!important;border-radius:7px!important}
+.hub-panel{border:1px solid var(--line)!important;background:#fff!important;padding:18px!important;margin:14px 0!important}
+.hub-card{border:1px solid var(--line)!important;background:#fff!important;padding:16px!important}
+.hub-card:hover{transform:none!important;box-shadow:none!important}
+.hub-stats{display:flex!important;gap:22px!important;flex-wrap:wrap!important;background:transparent!important;border:0!important}
+.hub-stat{background:transparent!important;border:0!important;border-bottom:1px solid var(--line)!important;padding:10px 0!important;min-width:100px}
+.hub-stat strong{font-size:22px!important}
+.hub-grid{gap:10px!important}
+.hub-section-title{margin:24px 0 10px!important}
+.hub-section-title h2{font-size:18px!important}
+.hub-toolbar{display:grid;grid-template-columns:minmax(200px,1fr) 180px 150px;gap:8px}
+.hub-actions{gap:7px!important;flex-wrap:wrap}
+.hub-btn{border-radius:6px!important;box-shadow:none!important}
+.hub-tablewrap{overflow-x:auto;max-width:100%}
+.hub-footer{border-top:1px solid var(--line);margin-top:28px;padding-top:18px;color:#8a939b;font-size:10px}
+@media(max-width:800px){.hub-shell{width:calc(100% - 32px)}.hub-main{padding-top:22px!important}.hub-toolbar{grid-template-columns:1fr!important}.hub-stats{gap:14px!important}.hub-stat{min-width:calc(50% - 10px)}}
