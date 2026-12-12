@@ -8,6 +8,15 @@
 
 ## 在线导航
 
+- [订阅目录](https://yunyu614.github.io/GKD-Subscription-Hub/)
+- [候选发现](https://yunyu614.github.io/GKD-Subscription-Hub/candidates.html)
+- [状态中心](https://yunyu614.github.io/GKD-Subscription-Hub/status.html)
+- [维护历史](https://yunyu614.github.io/GKD-Subscription-Hub/history.html)
+- [订阅对比](https://yunyu614.github.io/GKD-Subscription-Hub/compare.html)
+- [项目指南](https://yunyu614.github.io/GKD-Subscription-Hub/guide.html)
+
+## 在线导航
+
 在线导航：[https://yunyu614.github.io/GKD-Subscription-Hub/](https://yunyu614.github.io/GKD-Subscription-Hub/)。页面支持搜索、分类筛选、维护状态筛选和链接状态展示，并提示订阅线路响应头是否发生变化；新增[维护历史页](https://yunyu614.github.io/GKD-Subscription-Hub/history.html)，可追踪线路状态及上游仓库元数据变化；仅对已核验的公开订阅入口提供「➕ 复制订阅地址」按钮；待核验、传播受限、已归档或来源授权边界不明的条目只提供上游仓库入口。页面顶部也提供「🌟 给导航项目点 Star」入口。数据源为 [data/sources.json](data/sources.json)。
 
 ## 项目原则
