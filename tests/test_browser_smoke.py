@@ -72,6 +72,30 @@ class BrowserSmokeTests(unittest.TestCase):
         self.assertEqual(button.get_attribute("aria-expanded"), "false")
         page.close()
 
+    def test_shared_clipboard_falls_back_when_permission_is_denied(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto(f"{self.base}/index.html", wait_until="networkidle")
+        result = page.evaluate("""async () => {
+            Object.defineProperty(navigator, 'clipboard', {
+                configurable: true,
+                value: {writeText: async () => { throw new Error('permission denied'); }}
+            });
+            document.execCommand = () => true;
+            const copied = await GKDCopy.writeText('fallback payload');
+            return {copied, temporaryFields: document.querySelectorAll('textarea[readonly]').length};
+        }""")
+        self.assertTrue(result["copied"])
+        self.assertEqual(result["temporaryFields"], 0)
+        page.close()
+
+    def test_clipboard_helper_is_shared_by_copy_pages(self):
+        for path in ("index.html", "source.html", "favorites.html"):
+            page = self.browser.new_page()
+            page.goto(f"{self.base}/{path}", wait_until="networkidle")
+            self.assertTrue(page.evaluate("Boolean(window.GKDCopy)"), path)
+            self.assertEqual(page.locator('script[src="./assets/clipboard.js"]').count(), 1, path)
+            page.close()
+
     def test_source_detail_favorite_is_explicit(self):
         page = self.browser.new_page(viewport={"width": 390, "height": 844})
         page.goto(f"{self.base}/index.html", wait_until="networkidle")
