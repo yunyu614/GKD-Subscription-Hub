@@ -18,7 +18,7 @@
 </style>
 </head>
 <body>
-<div class="topbar"><div class="shell topinner"><a class="brand" href="./"><span class="mark">G</span><span>GKD 订阅导航<small>SUBSCRIPTION HUB</small></span></a><nav class="nav"><a href="./candidates.html">候选库</a><a href="./history.html">维护历史</a><a class="discover" href="https://github.com/topics/gkd-subscription" target="_blank" rel="noopener">发现更多</a><a class="star" href="https://github.com/yunyu614/GKD-Subscription-Hub" target="_blank" rel="noopener">★ Star 项目</a></nav></div></div>
+<div class="topbar"><div class="shell topinner"><a class="brand" href="./"><span class="mark">G</span><span>GKD 订阅导航<small>SUBSCRIPTION HUB</small></span></a><nav class="nav"><a href="./candidates.html">候选库</a><a href="./status.html">状态中心</a><a href="./history.html">维护历史</a><a href="./guide.html">指南</a><a href="./compare.html">订阅对比</a><a class="discover" href="https://github.com/topics/gkd-subscription" target="_blank" rel="noopener">发现更多</a><a class="star" href="https://github.com/yunyu614/GKD-Subscription-Hub" target="_blank" rel="noopener">★ Star 项目</a></nav></div></div>
 <main class="shell">
 <section class="hero"><div><div class="eyebrow">Find · Review · Subscribe</div><h1>找到合适的 GKD 订阅</h1><p>集中浏览第三方公开订阅源。查看项目定位、线路状态与作者声明，确认后直接复制订阅地址。</p><div class="hero-actions"><a class="candidate-cta" href="./candidates.html">浏览全部候选项目 <span aria-hidden="true">↗</span></a></div></div><div class="hero-note">只整理公开元数据与作者发布的入口。<br>不托管规则文件，也不替第三方规则做安全背书。</div></section>
 <section class="stats"><div class="stat"><strong id="total">—</strong><span>收录项目</span></div><div class="stat"><strong id="active">—</strong><span>公开导入入口</span></div><div class="stat"><strong id="checked">—</strong><span>已完成检测</span></div></section>
@@ -34,7 +34,7 @@
 <div class="sectionhead"><h2>订阅源目录</h2><span id="resultCount">正在加载…</span></div>
 <div id="list"><div class="empty">正在加载订阅索引…</div></div>
 <section class="guide" id="guide"><h2>如何添加订阅</h2><p>先阅读项目说明与风险提示，再决定是否导入。不要一次性开启所有规则。</p><div class="guide-steps"><div class="guide-step"><b>01 · 选择来源</b><span>按综合、专项或补充规则分类查找，先确认用途。</span></div><div class="guide-step"><b>02 · 复制地址</b><span>点击「＋ 复制订阅地址」，备用线路在折叠区。</span></div><div class="guide-step"><b>03 · GKD 导入</b><span>打开 GKD → 订阅 → 右下角「＋」，粘贴地址。</span></div><div class="guide-step"><b>04 · 检查开关</b><span>按需启用规则；出现误触先关闭对应规则并反馈作者。</span></div></div></section><footer class="footnote"><span>状态仅反映公开元数据和 HTTP 检测，不代表规则安全、有效或兼容。</span><span id="updated">数据加载中</span></footer>
-</main><nav class="mobile-dock" id="mobile-dock" aria-label="手机快捷导航"><button type="button" data-dock="home" class="active">⌂<span>首页</span></button><button type="button" data-dock-group="core">▦<span>综合</span></button><button type="button" data-dock="favorites">☆<span>收藏</span></button><a href="./history.html">◷<span>历史</span></a></nav>
+</main><nav class="mobile-dock" id="mobile-dock" aria-label="手机快捷导航"><button type="button" data-dock="home" class="active">⌂<span>首页</span></button><button type="button" data-dock-group="core">▦<span>综合</span></button><button type="button" data-dock="favorites">☆<span>收藏</span></button><a href="./status.html">◉<span>状态</span></a><a href="./history.html">◷<span>历史</span></a></nav>
 <script>
 const $=id=>document.getElementById(id);
 let sources=[],checks={},activeRisk="",activeGroup="",sortMode="default",favoritesOnly=false;
