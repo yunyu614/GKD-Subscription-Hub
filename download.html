@@ -67,7 +67,7 @@ const size=n=>n==null?'大小未知':n>=1048576?(n/1048576).toFixed(2)+' MB':(n/
 const date=s=>s?new Date(s).toLocaleString('zh-CN',{hour12:false}):'发布时间未知';
 function isOfficialApk(url){try{const u=new URL(url);return u.protocol==='https:'&&u.hostname==='github.com'&&u.pathname.startsWith('/gkd-kit/gkd/releases/download/')&&u.pathname.toLowerCase().endsWith('.apk')}catch{return false}}
 function draw(){
- const rows=releases.filter(r=>filter==='all'||(filter==='stable'?!r.prerelease:!!r.prerelease));
+ const rows=releases.filter(r=>!r.draft&&(filter==='all'||(filter==='stable'?!r.prerelease:!!r.prerelease)));
  list.innerHTML=rows.length?rows.map(r=>{
   const assets=(r.assets||[]).filter(a=>String(a.name||'').toLowerCase().endsWith('.apk'));
   const valid=assets.filter(a=>isOfficialApk(a.download_url));
