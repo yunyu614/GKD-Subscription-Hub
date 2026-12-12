@@ -94,3 +94,14 @@ body:has(.workspace-topbar) .tag,body:has(.workspace-topbar) .hub-pill{border-ra
  body:has(.workspace-topbar) .hub-tablewrap{max-width:100%}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* legacy page surfaces normalized into the workspace */
+body:has(.workspace-topbar) .event,body:has(.workspace-topbar) .stat,body:has(.workspace-topbar) .toolbar{background:#fff!important;border:1px solid var(--w-line)!important;border-radius:11px!important;box-shadow:none!important;color:var(--w-ink)}
+body:has(.workspace-topbar) .event{padding:17px;margin:10px 0}
+body:has(.workspace-topbar) .event .detail,body:has(.workspace-topbar) .event .meta{color:var(--w-muted)}
+body:has(.workspace-topbar) .hub-card,body:has(.workspace-topbar) .hub-panel,body:has(.workspace-topbar) .hub-stat{background:#fff;border:1px solid var(--w-line);border-radius:11px;box-shadow:none}
+body:has(.workspace-topbar) .hub-btn{background:#fff;color:#414a54;border:1px solid var(--w-line)}
+body:has(.workspace-topbar) .hub-btn.primary{background:#273d34;border-color:#273d34;color:#fff}
+body:has(.workspace-topbar) .hub-table th{background:#f6f7f8;color:#69737e}
+body:has(.workspace-topbar) .hub-table td,body:has(.workspace-topbar) .hub-table th{border-color:var(--w-line)}
+body:has(.workspace-topbar) .hub-footer,body:has(.workspace-topbar) .foot{color:#858e98;border-color:var(--w-line)}
