@@ -105,3 +105,15 @@ body:has(.workspace-topbar) .hub-btn.primary{background:#273d34;border-color:#27
 body:has(.workspace-topbar) .hub-table th{background:#f6f7f8;color:#69737e}
 body:has(.workspace-topbar) .hub-table td,body:has(.workspace-topbar) .hub-table th{border-color:var(--w-line)}
 body:has(.workspace-topbar) .hub-footer,body:has(.workspace-topbar) .foot{color:#858e98;border-color:var(--w-line)}
+
+/* source-detail and legacy documentation components */
+body:has(.workspace-topbar) .panel{background:#fff!important;border:1px solid var(--w-line)!important;border-radius:12px!important;box-shadow:none!important;color:var(--w-ink)!important}
+body:has(.workspace-topbar) .panel h2,body:has(.workspace-topbar) .panel h3{color:var(--w-ink)}
+body:has(.workspace-topbar) .panel p,body:has(.workspace-topbar) .panel li,body:has(.workspace-topbar) .panel .muted,body:has(.workspace-topbar) .panel .hint{color:var(--w-muted)}
+body:has(.workspace-topbar) .pill,body:has(.workspace-topbar) .flag{border-radius:6px}
+body:has(.workspace-topbar) .url{border-color:var(--w-line)}
+body:has(.workspace-topbar) .url code{background:#f7f8f9;color:#46515b;border:1px solid var(--w-line);border-radius:8px;padding:9px;overflow-wrap:anywhere}
+body:has(.workspace-topbar) .grid{gap:14px}
+body:has(.workspace-topbar) .compare-card{background:#fff;border:1px solid var(--w-line);border-radius:11px;box-shadow:none}
+body:has(.workspace-topbar) .compare-field{border-color:var(--w-line)}
+body:has(.workspace-topbar) .compare-table{border-radius:11px}
