@@ -252,3 +252,14 @@ body:has(.workspace-topbar) .dashboard-search button{background:linear-gradient(
  cursor:not-allowed;
  opacity:.58;
 }
+
+
+/* Shared icon geometry: SVG icons align consistently across platforms and fonts. */
+.workspace-nav a .nav-icon svg,
+.dashboard-action-icon svg,
+.download-entry-mark svg{
+ width:18px;height:18px;display:block;fill:none;stroke:currentColor;
+ stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;
+}
+.workspace-nav a .nav-icon{flex:0 0 24px}
+.dashboard-action-icon svg{width:20px;height:20px}
