@@ -169,3 +169,6 @@ body:has(.workspace-topbar) .fav-row{box-shadow:none}
  body:has(.workspace-topbar) .hub-toolbar{grid-template-columns:1fr!important}
  body:has(.workspace-topbar) .hub-section-title{align-items:flex-start;flex-direction:column}
 }
+
+/* avoid repeating the same status label in the status audit rows */
+body:has(#healthy) #rows .listing-row .secondary{display:none}
