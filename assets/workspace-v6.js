@@ -17,8 +17,9 @@
  document.body.insertBefore(aside,document.body.firstChild);document.body.insertBefore(top,document.body.firstChild);document.body.appendChild(overlay);
  const button=top.querySelector('button');
  aside.setAttribute('aria-hidden',String(window.innerWidth<=720));
- function close(){document.body.classList.remove('workspace-menu-open');button.setAttribute('aria-expanded','false');aside.setAttribute('aria-hidden','true');document.body.style.overflow='';if(aside.contains(document.activeElement))button.focus();}
- button.addEventListener('click',()=>{const open=!document.body.classList.contains('workspace-menu-open');if(open){document.body.classList.add('workspace-menu-open');document.body.style.overflow='hidden';aside.setAttribute('aria-hidden','false');button.setAttribute('aria-expanded','true');const first=aside.querySelector('a');if(first)first.focus()}else close()});
+ aside.inert=window.innerWidth<=720;
+ function close(){document.body.classList.remove('workspace-menu-open');button.setAttribute('aria-expanded','false');aside.setAttribute('aria-hidden','true');aside.inert=true;document.body.style.overflow='';if(aside.contains(document.activeElement))button.focus();}
+ button.addEventListener('click',()=>{const open=!document.body.classList.contains('workspace-menu-open');if(open){document.body.classList.add('workspace-menu-open');document.body.style.overflow='hidden';aside.setAttribute('aria-hidden','false');aside.inert=false;button.setAttribute('aria-expanded','true');const first=aside.querySelector('a');if(first)first.focus()}else close()});
  overlay.addEventListener('click',close);
  document.addEventListener('keydown',e=>{
   const isOpen=document.body.classList.contains('workspace-menu-open');
@@ -31,5 +32,5 @@
   else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
  });
  aside.addEventListener('click',e=>{if(e.target.closest('a')&&innerWidth<=720){close();button.focus()}});
- window.addEventListener('resize',()=>{if(innerWidth>720){close();aside.setAttribute('aria-hidden','false')}else if(!document.body.classList.contains('workspace-menu-open'))aside.setAttribute('aria-hidden','true')});
+ window.addEventListener('resize',()=>{if(innerWidth>720){close();aside.setAttribute('aria-hidden','false');aside.inert=false}else if(!document.body.classList.contains('workspace-menu-open')){aside.setAttribute('aria-hidden','true');aside.inert=true}});
 })();
