@@ -56,9 +56,14 @@ class BrowserSmokeTests(unittest.TestCase):
         button = page.locator(".workspace-menu-button")
         button.click()
         self.assertEqual(button.get_attribute("aria-expanded"), "true")
+        self.assertEqual(button.get_attribute("aria-controls"), "workspace-sidebar")
+        self.assertEqual(page.locator("body").evaluate("el => el.style.overflow"), "hidden")
+        self.assertFalse(page.locator(".workspace-sidebar").evaluate("el => el.getAttribute('aria-hidden') === 'true'"))
         self.assertTrue(page.locator("body").evaluate("el => el.classList.contains('workspace-menu-open')"))
         page.keyboard.press("Escape")
         self.assertEqual(button.get_attribute("aria-expanded"), "false")
+        self.assertEqual(page.locator("body").evaluate("el => el.style.overflow"), "")
+        self.assertTrue(button.evaluate("el => el === document.activeElement"))
         button.click()
         page.locator(".workspace-overlay").click(position={"x": 350, "y": 400})
         self.assertEqual(button.get_attribute("aria-expanded"), "false")
@@ -110,6 +115,27 @@ class BrowserSmokeTests(unittest.TestCase):
         self.assertTrue(all("预览版" in x.inner_text() for x in page.locator(".release-item").all()))
         page.locator('[data-filter="all"]').click()
         self.assertGreater(page.locator(".release-item").count(), len(manifest["releases"]) - 1)
+        page.close()
+
+    def test_candidate_summary_is_derived_from_audit_records(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto(f"{self.base}/candidates.html", wait_until="networkidle")
+        expected = page.evaluate("fetch('./status/candidates.json').then(r => r.json()).then(d => ({total:d.candidates.length, eligible:d.candidates.filter(x => x.audit_decision === 'eligible').length, excluded:d.candidates.filter(x => x.audit_decision === 'exclude').length}))")
+        self.assertEqual(page.locator("#total").inner_text(), str(expected["total"]))
+        self.assertEqual(page.locator("#eligibleCount").inner_text(), str(expected["eligible"]))
+        self.assertEqual(page.locator("#excludeCount").inner_text(), str(expected["excluded"]))
+        page.locator("#decision").select_option("restricted_hold")
+        self.assertIn("显示", page.locator("#count").inner_text())
+        page.close()
+
+    def test_status_filter_separates_archived_repositories_from_line_failures(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto(f"{self.base}/status.html", wait_until="networkidle")
+        page.locator("#filter").select_option("archived")
+        rows = page.locator("#rows .listing-row")
+        self.assertGreater(rows.count(), 0)
+        for row in rows.all():
+            self.assertIn("上游仓库已归档", row.inner_text())
         page.close()
 
     def test_export_import_merges_only_known_favorites(self):
