@@ -29,7 +29,7 @@ GKD 是 Android 自动点击应用，基于无障碍能力、选择器和订阅�
 | [订阅目录](https://yunyu614.github.io/GKD-Subscription-Hub/) | 搜索订阅、按类型筛选、查看说明并复制已核验的公开入口 |
 | [运行状态](https://yunyu614.github.io/GKD-Subscription-Hub/status.html) | 查看订阅线路 HTTP 状态、仓库归档状态与最近推送时间 |
 | [候选项目](https://yunyu614.github.io/GKD-Subscription-Hub/candidates.html) | 查看尚未收录项目及逐项审核理由 |
-| [使用手册](https://yunyu614.github.io/GKD-Subscription-Hub/guide.html) | 安装、添加订阅、规则管理、选择器、快照与隐私说明 |
+| [GKD 应用下载](https://yunyu614.github.io/GKD-Subscription-Hub/download.html) | 在本站查看正式版、历史版本与 APK 直链下载 |\n| [使用手册](https://yunyu614.github.io/GKD-Subscription-Hub/guide.html) | 安装、添加订阅、规则管理、选择器、快照与隐私说明 |
 | [工具生态](https://yunyu614.github.io/GKD-Subscription-Hub/ecosystem.html) | GKD 本体、快照审查、规则制作与社区工具 |
 | [订阅对比](https://yunyu614.github.io/GKD-Subscription-Hub/compare.html) | 对比正式目录中的订阅定位与公开信息 |
 | [维护历史](https://yunyu614.github.io/GKD-Subscription-Hub/history.html) | 查看上游仓库与线路变化记录 |
