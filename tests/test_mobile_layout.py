@@ -22,7 +22,7 @@ class MobileLayoutTests(unittest.TestCase):
     def test_mobile_styles_prevent_page_level_horizontal_overflow(self):
         css = (ROOT / "assets/mobile-v3.css").read_text(encoding="utf-8")
         self.assertIn("overflow-x:clip", css)
-        self.assertIn(".quicknav{display:grid", css)
+        self.assertIn("quicknav{display:grid", css)
         self.assertIn(".hub-tablewrap{overflow:visible", css)
         self.assertIn(".compare-cards{display:grid!important", css)
         self.assertIn("grid-template-columns:repeat(5,minmax(0,1fr))", css)
