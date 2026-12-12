@@ -85,6 +85,30 @@ class BrowserSmokeTests(unittest.TestCase):
         self.assertEqual(button.get_attribute("aria-pressed"), "true")
         page.close()
 
+    def test_favorites_store_normalizes_and_handles_storage_errors(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto(f"{self.base}/index.html", wait_until="networkidle")
+        result = page.evaluate("""() => {
+            localStorage.setItem('gkd-hub-favorites', JSON.stringify(['one', 'one', 7, null, '', 'two']));
+            const normalized = GKDFavorites.read();
+            const toggled = GKDFavorites.toggle('two');
+            Storage.prototype.setItem = () => { throw new DOMException('quota exceeded', 'QuotaExceededError'); };
+            const blockedWrite = GKDFavorites.write(['three']);
+            return {normalized, toggled: toggled.active, blockedWrite};
+        }""")
+        self.assertEqual(result["normalized"], ["one", "two"])
+        self.assertFalse(result["toggled"])
+        self.assertFalse(result["blockedWrite"])
+        page.close()
+
+    def test_favorites_pages_use_one_shared_store(self):
+        for path in ("index.html", "source.html", "favorites.html", "export.html"):
+            page = self.browser.new_page()
+            page.goto(f"{self.base}/{path}", wait_until="networkidle")
+            self.assertTrue(page.evaluate("Boolean(window.GKDFavorites)"), path)
+            self.assertEqual(page.locator('script[src="./assets/favorites-store.js"]').count(), 1, path)
+            page.close()
+
     def test_favorites_can_be_added_listed_and_removed(self):
         page = self.browser.new_page(viewport={"width": 390, "height": 844})
         page.goto(f"{self.base}/index.html", wait_until="networkidle")
