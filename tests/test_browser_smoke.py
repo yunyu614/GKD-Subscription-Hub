@@ -192,5 +192,19 @@ class BrowserSmokeTests(unittest.TestCase):
         self.assertGreaterEqual(button.bounding_box()["height"], 40)
         page.close()
 
+    def test_mobile_drawer_traps_keyboard_focus(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto(f"{self.base}/index.html", wait_until="networkidle")
+        page.locator(".workspace-menu-button").click()
+        links = page.locator("#workspace-sidebar a[href]")
+        first = links.first
+        last = links.last
+        first.focus()
+        page.keyboard.press("Shift+Tab")
+        self.assertEqual(page.evaluate("document.activeElement"), last.evaluate("el => el"))
+        page.keyboard.press("Tab")
+        self.assertEqual(page.evaluate("document.activeElement"), first.evaluate("el => el"))
+        page.close()
+
 if __name__ == "__main__":
     unittest.main()
