@@ -1,8 +1,50 @@
 {
-  "generated_at": "2026-12-11T18:22:34.836918+00:00",
-  "retained_events": 14,
+  "generated_at": "2026-12-12T17:00:12.638693+00:00",
+  "retained_events": 17,
   "note": "仅记录仓库维护元数据、订阅 URL 的 HTTP 状态和 HEAD 响应头变化；不保存订阅规则文件内容。",
   "events": [
+    {
+      "at": "2026-12-12T17:00:12.638693+00:00",
+      "type": "repository_push",
+      "source_id": "lin-arm",
+      "source_name": "Lin-arm 社区续更订阅",
+      "repository": "https://github.com/Lin-arm/GKD_subscription",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-11T18:03:57Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-12T11:55:14Z"
+      }
+    },
+    {
+      "at": "2026-12-12T17:00:12.638693+00:00",
+      "type": "repository_push",
+      "source_id": "yanmuq",
+      "source_name": "yanmuq muqi_gkd",
+      "repository": "https://github.com/yanmuq/muqi_gkd",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-11-04T00:02:07Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-12T16:13:10Z"
+      }
+    },
+    {
+      "at": "2026-12-12T17:00:12.638693+00:00",
+      "type": "repository_push",
+      "source_id": "hancard-sports-campus",
+      "source_name": "Hancard 运动世界校园补充规则",
+      "repository": "https://github.com/Hancard/SportsCampus-GKD-Rules",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-11T03:27:14Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-12T02:15:31Z"
+      }
+    },
     {
       "at": "2026-12-11T18:22:34.836918+00:00",
       "type": "repository_push",
