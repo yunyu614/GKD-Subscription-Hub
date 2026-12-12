@@ -94,10 +94,57 @@ class BrowserSmokeTests(unittest.TestCase):
     def test_download_center_displays_official_apk_links(self):
         page = self.browser.new_page(viewport={"width": 390, "height": 844})
         page.goto(f"{self.base}/download.html", wait_until="networkidle")
-        self.assertIn("v1.13.2", page.locator("#syncInfo").inner_text())
+        manifest = page.evaluate("fetch('./data/gkd-releases.json').then(r => r.json())")
+        stable = next(x for x in manifest["releases"] if not x["prerelease"] and not x["draft"])
+        self.assertIn(manifest["latest_stable_tag"], page.locator("#syncInfo").inner_text())
         links = page.locator(".asset-download")
         self.assertGreater(links.count(), 0)
-        self.assertTrue(links.first.get_attribute("href").startswith("https://github.com/gkd-kit/gkd/releases/download/"))
+        for link in links.all():
+            href = link.get_attribute("href")
+            self.assertTrue(href.startswith("https://github.com/gkd-kit/gkd/releases/download/"))
+            self.assertTrue(href.lower().endswith(".apk"))
+            self.assertIsNone(link.get_attribute("target"))
+        self.assertIn(stable["tag"], page.locator(".release-item").first.inner_text())
+        self.assertIn("SHA-256", page.locator(".release-item").first.inner_text())
+        page.locator('[data-filter="preview"]').click()
+        self.assertTrue(all("预览版" in x.inner_text() for x in page.locator(".release-item").all()))
+        page.locator('[data-filter="all"]').click()
+        self.assertGreater(page.locator(".release-item").count(), len(manifest["releases"]) - 1)
+        page.close()
+
+    def test_export_import_merges_only_known_favorites(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto(f"{self.base}/export.html", wait_until="networkidle")
+        known = page.evaluate("fetch('./data/sources.json').then(r => r.json()).then(x => x[0].id)")
+        page.locator("#fav-import").set_input_files({
+            "name": "favorites.json",
+            "mimeType": "application/json",
+            "buffer": b'{"schema":"gkd-hub-favorites.v1","favorites":["' + known.encode() + b'","not-a-real-source"]}'
+        })
+        stored = page.evaluate("JSON.parse(localStorage.getItem('gkd-hub-favorites') || '[]')")
+        self.assertEqual(stored, [known])
+        self.assertIn("已恢复并合并收藏", page.locator("#fav-count").inner_text())
+        page.close()
+
+    def test_comparison_page_builds_comparison_for_selected_sources(self):
+        page = self.browser.new_page(viewport={"width": 1440, "height": 900})
+        page.goto(f"{self.base}/compare.html", wait_until="networkidle")
+        page.wait_for_function("document.querySelector('#a').options.length > 2")
+        values = page.locator("#a option").evaluate_all("(xs) => xs.slice(1,3).map(x => x.value)")
+        page.locator("#a").select_option(values[0])
+        page.locator("#b").select_option(values[1])
+        page.locator("#compare").click()
+        self.assertGreater(page.locator("#result table tbody tr").count(), 5)
+        page.close()
+
+    def test_directory_copy_button_obeys_verified_entry_gate(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto(f"{self.base}/index.html", wait_until="networkidle")
+        rows = page.locator(".dashboard-catalog .source-item")
+        for row in rows.all():
+            verified = row.get_attribute("data-verification")
+            if verified != "verified":
+                self.assertEqual(row.locator("[data-copy]").count(), 0)
         page.close()
 
     def test_homepage_quick_download_stays_a_direct_asset_link(self):
