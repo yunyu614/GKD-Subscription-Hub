@@ -6,6 +6,7 @@ on:
     paths:
       - "index.html"
       - "download.html"
+      - "favorites.html"
       - "source.html"
       - "history.html"
       - "candidates.html"
@@ -82,7 +83,7 @@ jobs:
                       self.in_script = False
                       self.current = []
 
-          for page in ("index.html", "download.html", "source.html", "candidates.html", "history.html", "status.html", "guide.html", "ecosystem.html"):
+          for page in ("index.html", "download.html", "favorites.html", "source.html", "candidates.html", "history.html", "status.html", "guide.html", "ecosystem.html"):
               parser = InlineScripts()
               parser.feed(Path(page).read_text(encoding="utf-8"))
               for number, script in enumerate(parser.scripts, 1):
