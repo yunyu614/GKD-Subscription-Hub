@@ -147,6 +147,14 @@ class BrowserSmokeTests(unittest.TestCase):
         self.assertEqual(page.locator(".fav-row").count(), 0)
         page.close()
 
+    def test_download_center_uses_cached_external_script(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto(f"{self.base}/download.html", wait_until="networkidle")
+        self.assertEqual(page.locator('script[src="./assets/download.js"]').count(), 1)
+        self.assertEqual(page.locator("script:not([src])").count(), 0)
+        self.assertGreater(page.locator(".release-item").count(), 0)
+        page.close()
+
     def test_download_center_displays_official_apk_links(self):
         page = self.browser.new_page(viewport={"width": 390, "height": 844})
         page.goto(f"{self.base}/download.html", wait_until="networkidle")
