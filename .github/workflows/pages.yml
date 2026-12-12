@@ -29,6 +29,7 @@ on:
   workflow_run:
     workflows:
       - Discover GKD subscription candidates
+      - Sync official GKD releases
     types: [completed]
     branches: [main]
 
