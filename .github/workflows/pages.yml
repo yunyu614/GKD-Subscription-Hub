@@ -11,6 +11,8 @@ on:
       - "status.html"
       - "guide.html"
       - "compare.html"
+      - "lineage.html"
+      - "export.html"
       - "assets/**"
       - "scripts/**"
       - "tests/**"
@@ -101,6 +103,8 @@ jobs:
           assert isinstance(candidates.get("candidates", []), list), "candidate list must be a list"
           print(f"Index data OK: {len(sources)} sources; restricted links: 0")
           PY
+      - name: Build RSS feed
+        run: python scripts/build_feed.py
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
