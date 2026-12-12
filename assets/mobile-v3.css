@@ -14,7 +14,7 @@ a,code,pre,.repo,.value,.url code{overflow-wrap:anywhere;word-break:break-word}
 .hub-btn,.btn,.candidate-cta,.filter,.tag,.badge{max-width:100%;white-space:normal}
 .hub-tablewrap{max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain}
 .hub-table{max-width:100%}
-.mobile-dock,.hub-mobile-nav{display:none}
+.mobile-dock,.hub-mobile-nav{display:none}.compare-cards{display:none}
 @media(max-width:760px){
  html,body{overflow-x:clip}
  .hub-shell,.shell,.wrap,.main,.container{width:calc(100% - 28px);max-width:100%;padding-left:0;padding-right:0}
