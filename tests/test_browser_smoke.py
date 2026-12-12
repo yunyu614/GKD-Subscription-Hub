@@ -168,9 +168,8 @@ class BrowserSmokeTests(unittest.TestCase):
         page.goto(f"{self.base}/index.html", wait_until="networkidle")
         rows = page.locator(".dashboard-catalog .source-item")
         for row in rows.all():
-            verified = row.get_attribute("data-verification")
-            if verified != "verified":
-                self.assertEqual(row.locator("[data-copy]").count(), 0)
+            eligible = row.get_attribute("data-copy-eligible") == "true"
+            self.assertEqual(row.locator("[data-copy]").count(), 1 if eligible else 0)
         page.close()
 
     def test_homepage_quick_download_stays_a_direct_asset_link(self):
