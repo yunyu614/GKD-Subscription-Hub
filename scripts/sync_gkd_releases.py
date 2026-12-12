@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
 
-API = "https://api.github.com/repos/gkd-kit/gkd/releases?per_page=30&page={}"
+API = "https://api.github.com/repos/gkd-kit/gkd/releases?per_page=100&page={}"
 OUT = Path("data/gkd-releases.json")
 
 def fetch(page: int) -> list[dict]:
@@ -37,7 +37,7 @@ def arch(name: str) -> str:
 
 def main() -> None:
     releases: list[dict] = []
-    for page in range(1, 5):
+    for page in range(1, 11):
         batch = fetch(page)
         if not batch:
             break
@@ -65,7 +65,7 @@ def main() -> None:
                 "body": rel.get("body") or "",
                 "assets": assets,
             })
-        if len(batch) < 30:
+        if len(batch) < 100:
             break
     if not releases:
         raise RuntimeError("No releases received; refusing to overwrite existing manifest")
