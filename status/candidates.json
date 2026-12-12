@@ -53,7 +53,12 @@
       "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "Luoyoooo/my-gkd-hub",
@@ -71,10 +76,15 @@
         "GKD 订阅 in:readme",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
-      "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_status": "not_subscription",
+      "relevance": "tool_or_template",
+      "relevance_note": "已复核 README：项目定位与订阅入口已核对，按下方结论处理。",
+      "review_note": "复审（2026-12-13）：README 说明这是用户自行部署的 GitHub Actions 多源故障转移/订阅生成工具，按 Lin-arm → 奥怪 → 甘霖顺序拉取并重写统一订阅 ID/version。它不是作者公开托管、可供第三方直接导入的独立订阅源；聚合再分发还需逐一核验上游授权。可作为工具线索保留，不进入订阅源正式目录。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "复审（2026-12-13）：README 说明这是用户自行部署的 GitHub Actions 多源故障转移/订阅生成工具，按 Lin-arm → 奥怪 → 甘霖顺序拉取并重写统一订阅 ID/version。它不是作者公开托管、可供第三方直接导入的独立订阅源；聚合再分发还需逐一核验上游授权。可作为工具线索保留，不进入订阅源正式目录。",
+      "promotion_eligible": false
     },
     {
       "full_name": "xiaobaiba999/Skip-Ad",
@@ -112,7 +122,12 @@
       "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是 GKD 内核融合的 Android 广告跳过应用，README 说明内置社区 id667 订阅；不是独立订阅源，不纳入订阅候选。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是 GKD 内核融合的 Android 广告跳过应用，README 说明内置社区 id667 订阅；不是独立订阅源，不纳入订阅候选。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是 GKD 内核融合的 Android 广告跳过应用，README 说明内置社区 id667 订阅；不是独立订阅源，不纳入订阅候选。",
+      "promotion_eligible": false
     },
     {
       "full_name": "mmvsboy/gkd-merged",
@@ -135,7 +150,12 @@
       "review_status": "policy_limited",
       "relevance": "unclear",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确聚合 Lin-arm、梦念逍遥、甘霖、奥怪等来源；未见 Lin-arm 公开再分发授权依据。仅保留仓库索引，不提供聚合产物直链，也不作为推荐订阅源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确聚合 Lin-arm、梦念逍遥、甘霖、奥怪等来源；未见 Lin-arm 公开再分发授权依据。仅保留仓库索引，不提供聚合产物直链，也不作为推荐订阅源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确聚合 Lin-arm、梦念逍遥、甘霖、奥怪等来源；未见 Lin-arm 公开再分发授权依据。仅保留仓库索引，不提供聚合产物直链，也不作为推荐订阅源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "TopAltman/gkd-subscription",
@@ -157,8 +177,13 @@
       ],
       "review_status": "not_subscription",
       "relevance": "tool_or_template",
-      "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "relevance_note": "已复核 README：项目定位与订阅入口已核对，按下方结论处理。",
+      "review_note": "复审（2026-12-13）：README 定位为自建广告跳过/规则自动修复流水线交接包，包含 GKD fork、聚合器、校验器和服务端，并非独立公开订阅维护仓库。其文档中聚合社区上游的授权边界也不能仅凭仓库自身说明推定。作为开发工具线索，不进入订阅源目录。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "复审（2026-12-13）：README 定位为自建广告跳过/规则自动修复流水线交接包，包含 GKD fork、聚合器、校验器和服务端，并非独立公开订阅维护仓库。其文档中聚合社区上游的授权边界也不能仅凭仓库自身说明推定。作为开发工具线索，不进入订阅源目录。",
+      "promotion_eligible": false
     },
     {
       "full_name": "aumaraalee/gkd-subscription",
@@ -177,10 +202,15 @@
         "GKD 规则 in:readme",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
-      "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_status": "template_fork",
+      "relevance": "tool_or_template",
+      "relevance_note": "已复核 README：项目定位与订阅入口已核对，按下方结论处理。",
+      "review_note": "复审（2026-12-13）：README 与 gkd-kit/subscription-template 官方模板说明一致，内容是教用户自行初始化、编写和构建订阅，没有作者维护的独立规则集或现成订阅入口。归类为模板，不作为订阅源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "复审（2026-12-13）：README 与 gkd-kit/subscription-template 官方模板说明一致，内容是教用户自行初始化、编写和构建订阅，没有作者维护的独立规则集或现成订阅入口。归类为模板，不作为订阅源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "youshu2008/gkd-subscription",
@@ -199,10 +229,15 @@
         "GKD 规则 in:readme",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
-      "review_status": "needs_review",
+      "review_status": "policy_limited",
       "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "relevance_note": "已复核 README：项目定位与订阅入口已核对，按下方结论处理。",
+      "review_note": "复审（2026-12-13）：README 提供 gkd.json5 导入地址，但作者明确声明个人自用、仅用于个人、不对外分发。尊重作者的非公开分发声明，仅保留仓库线索，不提供导入直链、不转正。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "复审（2026-12-13）：README 提供 gkd.json5 导入地址，但作者明确声明个人自用、仅用于个人、不对外分发。尊重作者的非公开分发声明，仅保留仓库线索，不提供导入直链、不转正。",
+      "promotion_eligible": false
     },
     {
       "full_name": "mrlctate/gkd-mrlc",
@@ -230,7 +265,12 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "promotion_eligible": false
     },
     {
       "full_name": "wapython/gkd_rule_private",
@@ -253,7 +293,12 @@
       "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "finchcode-sudo/gkd",
@@ -274,7 +319,12 @@
       "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是 GKD-Plus 客户端增强分支，提供 AI 规则生成等应用功能，不是独立订阅源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是 GKD-Plus 客户端增强分支，提供 AI 规则生成等应用功能，不是独立订阅源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是 GKD-Plus 客户端增强分支，提供 AI 规则生成等应用功能，不是独立订阅源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "wait1258/gkd-rules",
@@ -294,10 +344,15 @@
         "GKD rules in:readme",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
-      "review_status": "needs_review",
+      "review_status": "policy_limited",
       "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "relevance_note": "已复核 README：项目定位与订阅入口已核对，按下方结论处理。",
+      "review_note": "复审（2026-12-13）：README 声明基于 Lin-arm/GKD_subscription v658 精简，并明确引用其上游来源；Lin-arm 上游 README 声明禁止在国内平台传播。该项目没有独立授权证据，且 README 自述仍有旧格式规则、空规则组、错误结构和宽泛全局选择器等已知问题。仅保留仓库线索，不提供订阅直链，不转正。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "复审（2026-12-13）：README 声明基于 Lin-arm/GKD_subscription v658 精简，并明确引用其上游来源；Lin-arm 上游 README 声明禁止在国内平台传播。该项目没有独立授权证据，且 README 自述仍有旧格式规则、空规则组、错误结构和宽泛全局选择器等已知问题。仅保留仓库线索，不提供订阅直链，不转正。",
+      "promotion_eligible": false
     },
     {
       "full_name": "jarodbloch/GenAI_TeacherStudentDistillation",
@@ -313,10 +368,15 @@
       "discovery_sources": [
         "GKD rules in:readme"
       ],
-      "review_status": "needs_review",
-      "relevance": "unclear",
-      "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_status": "not_subscription",
+      "relevance": "tool_or_template",
+      "relevance_note": "已复核 README：项目定位与订阅入口已核对，按下方结论处理。",
+      "review_note": "复审（2026-12-13）：README 明确这是 Carnegie Mellon University 的数学推理模型蒸馏课程项目，GKD 指 generalized knowledge distillation，与 Android GKD 订阅无关。属于搜索关键词误命中，排除。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "复审（2026-12-13）：README 明确这是 Carnegie Mellon University 的数学推理模型蒸馏课程项目，GKD 指 generalized knowledge distillation，与 Android GKD 订阅无关。属于搜索关键词误命中，排除。",
+      "promotion_eligible": false
     },
     {
       "full_name": "yf9571341941-cmd/My-GKD-Subscription",
@@ -340,7 +400,12 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "promotion_eligible": false
     },
     {
       "full_name": "10268697/GKD-XAP",
@@ -373,7 +438,12 @@
       "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "Dear-Ded/gkd-subscription",
@@ -397,7 +467,12 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "promotion_eligible": false
     },
     {
       "full_name": "briamafo/gkd-merge",
@@ -419,7 +494,12 @@
       "review_status": "policy_limited",
       "relevance": "unclear",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 项目定位为本地 / Actions 多源订阅合并工具，不是独立规则维护者；同时配置含授权边界待核验的上游来源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 项目定位为本地 / Actions 多源订阅合并工具，不是独立规则维护者；同时配置含授权边界待核验的上游来源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 项目定位为本地 / Actions 多源订阅合并工具，不是独立规则维护者；同时配置含授权边界待核验的上游来源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "Reev3sX/gkd-personal-subscription",
@@ -442,7 +522,12 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "promotion_eligible": false
     },
     {
       "full_name": "2186748980/GKD-Merged",
@@ -466,7 +551,12 @@
       "review_status": "policy_limited",
       "relevance": "unclear",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与 docs/sources.md 明确聚合 Lin-arm、甘霖、AIsouler、Adpro 等上游；未见 Lin-arm 公开再分发授权依据。仅保留仓库索引，不提供聚合产物直链，也不作为推荐订阅源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与 docs/sources.md 明确聚合 Lin-arm、甘霖、AIsouler、Adpro 等上游；未见 Lin-arm 公开再分发授权依据。仅保留仓库索引，不提供聚合产物直链，也不作为推荐订阅源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与 docs/sources.md 明确聚合 Lin-arm、甘霖、AIsouler、Adpro 等上游；未见 Lin-arm 公开再分发授权依据。仅保留仓库索引，不提供聚合产物直链，也不作为推荐订阅源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "Sun-7706/gkd-merged-subscription",
@@ -489,7 +579,12 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "promotion_eligible": false
     },
     {
       "full_name": "assassin002/gkd-sub",
@@ -512,7 +607,12 @@
       "review_status": "policy_limited",
       "relevance": "unclear",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确为多上游合并并提供 CDN 产物；构建脚本拉取 Lin-arm(id667)、甘霖和梦念逍遥，但未见 Lin-arm 授权依据或独立许可证声明。仅保留仓库索引，不提供导入直链；待补齐授权证据再评估。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确为多上游合并并提供 CDN 产物；构建脚本拉取 Lin-arm(id667)、甘霖和梦念逍遥，但未见 Lin-arm 授权依据或独立许可证声明。仅保留仓库索引，不提供导入直链；待补齐授权证据再评估。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确为多上游合并并提供 CDN 产物；构建脚本拉取 Lin-arm(id667)、甘霖和梦念逍遥，但未见 Lin-arm 授权依据或独立许可证声明。仅保留仓库索引，不提供导入直链；待补齐授权证据再评估。",
+      "promotion_eligible": false
     },
     {
       "full_name": "iluvboi/GKD_subscription",
@@ -534,7 +634,12 @@
       "review_status": "pending_entry_authorization",
       "relevance": "unclear",
       "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 定位为跟踪 Lin-arm 上游并维护独立订阅，但未提供清晰的公开导入 URL，且未声明许可证；需作者明确订阅入口、授权范围及上游规则来源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 定位为跟踪 Lin-arm 上游并维护独立订阅，但未提供清晰的公开导入 URL，且未声明许可证；需作者明确订阅入口、授权范围及上游规则来源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "hold_evidence",
+      "audit_label": "入口、许可或来源证据待补",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 定位为跟踪 Lin-arm 上游并维护独立订阅，但未提供清晰的公开导入 URL，且未声明许可证；需作者明确订阅入口、授权范围及上游规则来源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "gekkxxlloxo/gkd-subscription-aggregator",
@@ -558,7 +663,12 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "promotion_eligible": false
     },
     {
       "full_name": "ltt2077/gkd-merged",
@@ -581,7 +691,12 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "promotion_eligible": false
     },
     {
       "full_name": "NikulausRui/gkd_subscription",
@@ -601,7 +716,12 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "promotion_eligible": false
     },
     {
       "full_name": "hkx521/gkd-custom-subscription",
@@ -625,7 +745,12 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "promotion_eligible": false
     },
     {
       "full_name": "ningsixuan/my-gkd-sub",
@@ -647,7 +772,12 @@
       "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "endlesswxk/gkd-ad-clean",
@@ -670,7 +800,12 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "promotion_eligible": false
     },
     {
       "full_name": "zxMjQ/gkd-rules",
@@ -689,7 +824,12 @@
       "review_status": "no_remote_entry",
       "relevance": "unclear",
       "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 仓库刚创建，README 只有项目名，没有可确认的规则说明、远程订阅入口、订阅 ID 或许可证；保留观察，不作为可导入订阅候选。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 仓库刚创建，README 只有项目名，没有可确认的规则说明、远程订阅入口、订阅 ID 或许可证；保留观察，不作为可导入订阅候选。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 仓库刚创建，README 只有项目名，没有可确认的规则说明、远程订阅入口、订阅 ID 或许可证；保留观察，不作为可导入订阅候选。",
+      "promotion_eligible": false
     },
     {
       "full_name": "deguuuu/GKD_subscription",
@@ -712,7 +852,12 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 作者 README 明确声明禁止在中国境内平台传播；本导航仅保留仓库索引供用户查看作者原始说明，不提供订阅直链，也不将其标记为推荐。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 作者 README 明确声明禁止在中国境内平台传播；本导航仅保留仓库索引供用户查看作者原始说明，不提供订阅直链，也不将其标记为推荐。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 作者 README 明确声明禁止在中国境内平台传播；本导航仅保留仓库索引供用户查看作者原始说明，不提供订阅直链，也不将其标记为推荐。",
+      "promotion_eligible": false
     },
     {
       "full_name": "Song-xuan-xuan/gkd-sub",
@@ -734,7 +879,12 @@
       "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 GitHub 元数据标记为 gkd-kit/subscription-template 的模板派生仓库；README 仍是官方模板使用说明，要求用户自行创建订阅并修改 ID，没有作者维护的规则说明或实际订阅源。归类为模板，不作为订阅候选。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 GitHub 元数据标记为 gkd-kit/subscription-template 的模板派生仓库；README 仍是官方模板使用说明，要求用户自行创建订阅并修改 ID，没有作者维护的规则说明或实际订阅源。归类为模板，不作为订阅候选。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 GitHub 元数据标记为 gkd-kit/subscription-template 的模板派生仓库；README 仍是官方模板使用说明，要求用户自行创建订阅并修改 ID，没有作者维护的规则说明或实际订阅源。归类为模板，不作为订阅候选。",
+      "promotion_eligible": false
     },
     {
       "full_name": "changeyao2/gkd-subscription",
@@ -757,7 +907,12 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "promotion_eligible": false
     },
     {
       "full_name": "yuangr/gkd-subscription",
@@ -780,7 +935,12 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "promotion_eligible": false
     },
     {
       "full_name": "tgmzo/gkd-one-link",
@@ -802,7 +962,12 @@
       "review_status": "pending_authorization",
       "relevance": "unclear",
       "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供可导入的合并订阅及 ID 199427417，并声明 Lin-arm 部分依据作者授权；但授权记录是仓库维护者转述的会话声明，并非 Lin-arm 上游发布的标准许可证。需核实授权真实性、范围和是否允许公开聚合分发，确认前不进入正式目录。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供可导入的合并订阅及 ID 199427417，并声明 Lin-arm 部分依据作者授权；但授权记录是仓库维护者转述的会话声明，并非 Lin-arm 上游发布的标准许可证。需核实授权真实性、范围和是否允许公开聚合分发，确认前不进入正式目录。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "hold_evidence",
+      "audit_label": "入口、许可或来源证据待补",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供可导入的合并订阅及 ID 199427417，并声明 Lin-arm 部分依据作者授权；但授权记录是仓库维护者转述的会话声明，并非 Lin-arm 上游发布的标准许可证。需核实授权真实性、范围和是否允许公开聚合分发，确认前不进入正式目录。",
+      "promotion_eligible": false
     },
     {
       "full_name": "LL8194/gkd-rules",
@@ -825,7 +990,12 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "promotion_eligible": false
     },
     {
       "full_name": "lhj3432/GGKD",
@@ -853,7 +1023,12 @@
       "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "youhunmo/gkd-wechat-hongbao",
@@ -873,7 +1048,12 @@
       "review_status": "no_remote_entry",
       "relevance": "unclear",
       "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 定位为微信红包自动领取的本地规则，但未提供可直接导入的远程订阅 URL；不作为正式远程订阅源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 定位为微信红包自动领取的本地规则，但未提供可直接导入的远程订阅 URL；不作为正式远程订阅源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 定位为微信红包自动领取的本地规则，但未提供可直接导入的远程订阅 URL；不作为正式远程订阅源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "san333-SAN/gkd-mirror",
@@ -895,7 +1075,12 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "promotion_eligible": false
     },
     {
       "full_name": "Fugui0903/gkd-subscription",
@@ -916,7 +1101,12 @@
       "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "angussleeping/gkd-subscription-watch",
@@ -939,7 +1129,12 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "promotion_eligible": false
     },
     {
       "full_name": "lancy69/gkd-subscription",
@@ -962,7 +1157,12 @@
       "review_status": "id_conflict",
       "relevance": "unclear",
       "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 该仓库公开订阅文件 id=0，可能与 GKD 内置默认订阅冲突；待确认前不建议导入。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 该仓库公开订阅文件 id=0，可能与 GKD 内置默认订阅冲突；待确认前不建议导入。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "hold_evidence",
+      "audit_label": "入口、许可或来源证据待补",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 该仓库公开订阅文件 id=0，可能与 GKD 内置默认订阅冲突；待确认前不建议导入。",
+      "promotion_eligible": false
     },
     {
       "full_name": "Alone-show/gkd-douyin-playlet-ad-skip",
@@ -981,7 +1181,12 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "promotion_eligible": false
     },
     {
       "full_name": "jjjj31/gkd-rule-studio",
@@ -1000,7 +1205,12 @@
       "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "625045508/GKD-",
@@ -1019,7 +1229,12 @@
       "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "zkj124578963/GKD_subscription_zkj",
@@ -1039,7 +1254,12 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "promotion_eligible": false
     },
     {
       "full_name": "zhaodebing/shunqi",
@@ -1071,7 +1291,12 @@
       "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "hopol/gkd-sub-mirror",
@@ -1091,7 +1316,12 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "promotion_eligible": false
     },
     {
       "full_name": "Farley-Chen/gkd-rule-companion",
@@ -1110,7 +1340,12 @@
       "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "ccav14/gkd_subscription",
@@ -1129,7 +1364,12 @@
       "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "Clear3939/GKD_subscription_for_Quzhi_campus_Wechat_mini_program",
@@ -1149,7 +1389,12 @@
       "review_status": "no_remote_entry",
       "relevance": "unclear",
       "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 仅说明针对趣智校园小程序的单一规则，未提供远程订阅导入 URL；虽然仓库元数据标注 MIT，仍需作者提供正式订阅入口及 ID 后再考虑收录。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 仅说明针对趣智校园小程序的单一规则，未提供远程订阅导入 URL；虽然仓库元数据标注 MIT，仍需作者提供正式订阅入口及 ID 后再考虑收录。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 仅说明针对趣智校园小程序的单一规则，未提供远程订阅导入 URL；虽然仓库元数据标注 MIT，仍需作者提供正式订阅入口及 ID 后再考虑收录。",
+      "promotion_eligible": false
     },
     {
       "full_name": "Hastur0451/GKDSelf",
@@ -1168,7 +1413,12 @@
       "review_status": "pending_license_id",
       "relevance": "unclear",
       "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供 Raw 与 jsDelivr 订阅入口，项目定位为小米 / HyperOS 自用规则；未见明确许可证、公开再分发声明或订阅 ID。保留待核验，不推定作者允许第三方目录收录。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供 Raw 与 jsDelivr 订阅入口，项目定位为小米 / HyperOS 自用规则；未见明确许可证、公开再分发声明或订阅 ID。保留待核验，不推定作者允许第三方目录收录。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "hold_evidence",
+      "audit_label": "入口、许可或来源证据待补",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供 Raw 与 jsDelivr 订阅入口，项目定位为小米 / HyperOS 自用规则；未见明确许可证、公开再分发声明或订阅 ID。保留待核验，不推定作者允许第三方目录收录。",
+      "promotion_eligible": false
     },
     {
       "full_name": "gmyboy/GKDmy",
@@ -1188,7 +1438,12 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "promotion_eligible": false
     },
     {
       "full_name": "HikarierNiko/GKD_kit",
@@ -1207,7 +1462,12 @@
       "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。",
+      "promotion_eligible": false
     },
     {
       "full_name": "emptylight370/gkd-subscription",
@@ -1227,7 +1487,12 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "promotion_eligible": false
     },
     {
       "full_name": "175cc/my-gkd-rules",
@@ -1246,7 +1511,12 @@
       "review_status": "no_remote_entry",
       "relevance": "unclear",
       "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 将项目定位为 id667 的个人补充订阅，但没有提供 GKD 可直接导入的远程 URL，也未见许可证；暂不提供导入入口。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 将项目定位为 id667 的个人补充订阅，但没有提供 GKD 可直接导入的远程 URL，也未见许可证；暂不提供导入入口。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 将项目定位为 id667 的个人补充订阅，但没有提供 GKD 可直接导入的远程 URL，也未见许可证；暂不提供导入入口。",
+      "promotion_eligible": false
     },
     {
       "full_name": "a39908646/gkd-subscription",
@@ -1266,7 +1536,12 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "promotion_eligible": false
     },
     {
       "full_name": "cooly0531-beep/gkdkukude",
@@ -1285,7 +1560,12 @@
       "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。",
+      "promotion_eligible": false
     },
     {
       "full_name": "zhaodebing/lingxi-jump",
@@ -1325,7 +1605,12 @@
       "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "84593320z/GKD-XA",
@@ -1355,7 +1640,12 @@
       "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是 GKD-XA Android 客户端分支，不是独立订阅源；README 说明可兼容社区订阅。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是 GKD-XA Android 客户端分支，不是独立订阅源；README 说明可兼容社区订阅。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是 GKD-XA Android 客户端分支，不是独立订阅源；README 说明可兼容社区订阅。",
+      "promotion_eligible": false
     },
     {
       "full_name": "cjy0812/gkd-subscription-hub",
@@ -1381,7 +1671,12 @@
       "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "xchhhh22222/QingPing-GKD-Rules",
@@ -1400,7 +1695,12 @@
       "review_status": "archived_gkd_backup",
       "relevance": "unclear",
       "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明示旧 GKD 订阅 ID 20261023、Raw / jsDelivr 入口，并说明旧规则来自 ganlinte/GKD-subscription 的 MIT 许可版本，仓库保留 THIRD_PARTY_LICENSE.txt；但 README 已明确当前主力转为李跳跳，GKD 规则仅作旧版备份且停止维护。降为待确认并标记为历史 GKD 备份，不作为活跃订阅候选。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明示旧 GKD 订阅 ID 20261023、Raw / jsDelivr 入口，并说明旧规则来自 ganlinte/GKD-subscription 的 MIT 许可版本，仓库保留 THIRD_PARTY_LICENSE.txt；但 README 已明确当前主力转为李跳跳，GKD 规则仅作旧版备份且停止维护。降为待确认并标记为历史 GKD 备份，不作为活跃订阅候选。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明示旧 GKD 订阅 ID 20261023、Raw / jsDelivr 入口，并说明旧规则来自 ganlinte/GKD-subscription 的 MIT 许可版本，仓库保留 THIRD_PARTY_LICENSE.txt；但 README 已明确当前主力转为李跳跳，GKD 规则仅作旧版备份且停止维护。降为待确认并标记为历史 GKD 备份，不作为活跃订阅候选。",
+      "promotion_eligible": false
     },
     {
       "full_name": "ywt1539/gkd-subscription",
@@ -1421,7 +1721,12 @@
       "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "yxgooo/sample-app",
@@ -1448,7 +1753,12 @@
       "review_status": "policy_limited",
       "relevance": "unclear",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确称规则内容来自 Lin-arm id667，并进行结构修复和再分发；未见上游作者公开授权依据。仅保留项目仓库线索供用户核对，不提供衍生规则直链。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确称规则内容来自 Lin-arm id667，并进行结构修复和再分发；未见上游作者公开授权依据。仅保留项目仓库线索供用户核对，不提供衍生规则直链。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确称规则内容来自 Lin-arm id667，并进行结构修复和再分发；未见上游作者公开授权依据。仅保留项目仓库线索供用户核对，不提供衍生规则直链。",
+      "promotion_eligible": false
     },
     {
       "full_name": "nisconder/Nisconder-GKD-Subscription",
@@ -1473,7 +1783,12 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "promotion_eligible": false
     },
     {
       "full_name": "xiake910/gdk-rules",
@@ -1502,7 +1817,12 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "promotion_eligible": false
     },
     {
       "full_name": "winter-icecoke/gkd-subscription",
@@ -1521,7 +1841,12 @@
       "review_status": "pending_license",
       "relevance": "unclear",
       "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供公开 Raw / jsDelivr 入口并声明订阅 ID 123321256，但定位为自用规则且未见明确许可证；需确认作者是否允许公开目录收录及当前维护状态。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供公开 Raw / jsDelivr 入口并声明订阅 ID 123321256，但定位为自用规则且未见明确许可证；需确认作者是否允许公开目录收录及当前维护状态。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "hold_evidence",
+      "audit_label": "入口、许可或来源证据待补",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供公开 Raw / jsDelivr 入口并声明订阅 ID 123321256，但定位为自用规则且未见明确许可证；需确认作者是否允许公开目录收录及当前维护状态。",
+      "promotion_eligible": false
     },
     {
       "full_name": "adproqwq/MikuMagicWand",
@@ -1544,7 +1869,12 @@
       "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是用于 GKD 网页审查工具的用户脚本，提供开发辅助功能，并非 GKD 远程订阅源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是用于 GKD 网页审查工具的用户脚本，提供开发辅助功能，并非 GKD 远程订阅源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是用于 GKD 网页审查工具的用户脚本，提供开发辅助功能，并非 GKD 远程订阅源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "cuppur/bypass-ads",
@@ -1573,7 +1903,12 @@
       "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是基于 GKD 的 Android 广告跳过应用。README 明确公开 APK 不含完整第三方规则包，完整规则需用户自行准备；不是独立远程订阅源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是基于 GKD 的 Android 广告跳过应用。README 明确公开 APK 不含完整第三方规则包，完整规则需用户自行准备；不是独立远程订阅源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是基于 GKD 的 Android 广告跳过应用。README 明确公开 APK 不含完整第三方规则包，完整规则需用户自行准备；不是独立远程订阅源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "dlzbm/gkd-merged-subscription",
@@ -1601,7 +1936,12 @@
       "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "restricted_hold",
+      "audit_label": "传播 / 上游授权边界受限",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 本项目因传播限制或上游来源授权边界不清而单独标记；请查看作者原始说明，不应将本站收录理解为授权或推荐。",
+      "promotion_eligible": false
     },
     {
       "full_name": "wjz983/gkd-subscription",
@@ -1620,7 +1960,12 @@
       "review_status": "pending_license",
       "relevance": "unclear",
       "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供 Gitee 主源和 GitHub 备份导入入口，但未见明确许可证或订阅元数据 ID；需补充授权与元数据证据。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供 Gitee 主源和 GitHub 备份导入入口，但未见明确许可证或订阅元数据 ID；需补充授权与元数据证据。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "hold_evidence",
+      "audit_label": "入口、许可或来源证据待补",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供 Gitee 主源和 GitHub 备份导入入口，但未见明确许可证或订阅元数据 ID；需补充授权与元数据证据。",
+      "promotion_eligible": false
     },
     {
       "full_name": "RickLisfdsdf/phone-ad-cleanup",
@@ -1648,7 +1993,12 @@
       "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是通过 ADB 清理 Android 广告的 Claude Code 插件，可配置 GKD 订阅，但不是独立订阅源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是通过 ADB 清理 Android 广告的 Claude Code 插件，可配置 GKD 订阅，但不是独立订阅源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是通过 ADB 清理 Android 广告的 Claude Code 插件，可配置 GKD 订阅，但不是独立订阅源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "bingguang1/GKD-tetiao",
@@ -1675,7 +2025,12 @@
       "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是 GKD 的非官方 Android 客户端分支，内置规则和防护功能，不是独立远程订阅源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是 GKD 的非官方 Android 客户端分支，内置规则和防护功能，不是独立远程订阅源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是 GKD 的非官方 Android 客户端分支，内置规则和防护功能，不是独立远程订阅源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "kunkai2002/splash-clean",
@@ -1701,7 +2056,12 @@
       "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是集成 GKD 规则与 OCR 的 Android 广告跳过应用，不是独立订阅源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是集成 GKD 规则与 OCR 的 Android 广告跳过应用，不是独立订阅源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是集成 GKD 规则与 OCR 的 Android 广告跳过应用，不是独立订阅源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "yzxr123/QuNiDeGuangGao",
@@ -1730,7 +2090,12 @@
       "review_status": "not_subscription",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：项目定位为 GKD 工具、规则生成器或自动化流水线，不是可直接导入的独立订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是本地广告识别与自动跳过 Android 应用，使用打包的第三方规则子集，不是独立订阅源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是本地广告识别与自动跳过 Android 应用，使用打包的第三方规则子集，不是独立订阅源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是本地广告识别与自动跳过 Android 应用，使用打包的第三方规则子集，不是独立订阅源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "YuukiAS/GKD_Rules",
@@ -1749,7 +2114,12 @@
       "review_status": "pending_license_id",
       "relevance": "unclear",
       "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供 JD / 美团专项订阅 JSON 入口，但未见明确许可证或订阅 ID；需确认订阅元数据、维护状态和公开收录边界。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供 JD / 美团专项订阅 JSON 入口，但未见明确许可证或订阅 ID；需确认订阅元数据、维护状态和公开收录边界。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "hold_evidence",
+      "audit_label": "入口、许可或来源证据待补",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供 JD / 美团专项订阅 JSON 入口，但未见明确许可证或订阅 ID；需确认订阅元数据、维护状态和公开收录边界。",
+      "promotion_eligible": false
     },
     {
       "full_name": "Trrrrw/GKD_subscription",
@@ -1768,7 +2138,12 @@
       "review_status": "pending_license_id",
       "relevance": "unclear",
       "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供 Raw / jsDelivr 订阅入口，项目为个人订阅构建流程；未见明确许可证或 README 中的订阅 ID。公开入口不等于授权目录转载或再分发，暂待补证。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供 Raw / jsDelivr 订阅入口，项目为个人订阅构建流程；未见明确许可证或 README 中的订阅 ID。公开入口不等于授权目录转载或再分发，暂待补证。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "hold_evidence",
+      "audit_label": "入口、许可或来源证据待补",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供 Raw / jsDelivr 订阅入口，项目为个人订阅构建流程；未见明确许可证或 README 中的订阅 ID。公开入口不等于授权目录转载或再分发，暂待补证。",
+      "promotion_eligible": false
     },
     {
       "full_name": "kira-kasum/AAA",
@@ -1789,7 +2164,12 @@
       "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。",
+      "promotion_eligible": false
     },
     {
       "full_name": "ACGZOOM/subscription-template",
@@ -1810,7 +2190,12 @@
       "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "Breathe0503/GKD_subscription",
@@ -1831,7 +2216,12 @@
       "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "fengxuewu-gif/GKD-rules",
@@ -1850,7 +2240,12 @@
       "review_status": "pending_license_id",
       "relevance": "unclear",
       "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供个人自动打卡订阅 Raw 地址，但未见明确许可证或订阅 ID；专项自动化规则需进一步核实作者授权与维护状态。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供个人自动打卡订阅 Raw 地址，但未见明确许可证或订阅 ID；专项自动化规则需进一步核实作者授权与维护状态。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "hold_evidence",
+      "audit_label": "入口、许可或来源证据待补",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供个人自动打卡订阅 Raw 地址，但未见明确许可证或订阅 ID；专项自动化规则需进一步核实作者授权与维护状态。",
+      "promotion_eligible": false
     },
     {
       "full_name": "wongchao-IG/subscription",
@@ -1871,7 +2266,12 @@
       "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "kkyoung2025/kkyoung",
@@ -1892,7 +2292,12 @@
       "review_status": "template_fork",
       "relevance": "unclear",
       "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 仓库仍使用 GKD 官方模板 README，未找到作者明确给出的订阅导入说明或许可证；虽有自定义构建产物，仍需作者说明后再考虑收录。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 仓库仍使用 GKD 官方模板 README，未找到作者明确给出的订阅导入说明或许可证；虽有自定义构建产物，仍需作者说明后再考虑收录。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 仓库仍使用 GKD 官方模板 README，未找到作者明确给出的订阅导入说明或许可证；虽有自定义构建产物，仍需作者说明后再考虑收录。",
+      "promotion_eligible": false
     },
     {
       "full_name": "Liangism/gkd",
@@ -1913,7 +2318,12 @@
       "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。",
+      "promotion_eligible": false
     },
     {
       "full_name": "shixv/subscription-template",
@@ -1934,7 +2344,12 @@
       "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。",
+      "promotion_eligible": false
     },
     {
       "full_name": "panglw/gkd",
@@ -1955,7 +2370,12 @@
       "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "QING-XIAO/subscription-template",
@@ -1976,7 +2396,12 @@
       "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "DevlMeIKraI/gkd-subscription",
@@ -1997,7 +2422,12 @@
       "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "Linjoeel/8417",
@@ -2018,7 +2448,12 @@
       "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。",
+      "promotion_eligible": false
     },
     {
       "full_name": "ACG-Q/gkd-rules",
@@ -2037,7 +2472,12 @@
       "review_status": "pending_license_id",
       "relevance": "unclear",
       "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供 Raw 订阅入口，但仓库最后推送时间较早，且未见明确许可证或订阅 ID；暂列低优先级待核验。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供 Raw 订阅入口，但仓库最后推送时间较早，且未见明确许可证或订阅 ID；暂列低优先级待核验。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "hold_evidence",
+      "audit_label": "入口、许可或来源证据待补",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供 Raw 订阅入口，但仓库最后推送时间较早，且未见明确许可证或订阅 ID；暂列低优先级待核验。",
+      "promotion_eligible": false
     },
     {
       "full_name": "sinchan3001/gkd",
@@ -2058,7 +2498,12 @@
       "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。",
+      "promotion_eligible": false
     },
     {
       "full_name": "MINIPuffer/GKD_subscription",
@@ -2079,7 +2524,12 @@
       "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "0123z/gkd-subscription",
@@ -2100,7 +2550,12 @@
       "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "xedmondy/gkd",
@@ -2121,7 +2576,12 @@
       "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "promotion_eligible": false
     },
     {
       "full_name": "fifizy/gkd",
@@ -2142,7 +2602,30 @@
       "review_status": "template_fork",
       "relevance": "tool_or_template",
       "relevance_note": "已人工抽查：README 仍为 GKD 官方 subscription-template 模板说明，未提供明确的作者订阅导入入口；暂不视为可用订阅源。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。"
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "exclude",
+      "audit_label": "不符合独立订阅源收录条件",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。",
+      "promotion_eligible": false
     }
-  ]
+  ],
+  "audit": {
+    "checked_at": "2026-12-13",
+    "total_reviewed": 93,
+    "policy": "仅依据仓库公开 README / 描述 / 已有人工核验记录及来源声明；不下载、不解析第三方规则文件。没有明确许可或公开导入证据时不转正。",
+    "promotion_count": 0,
+    "status_counts": {
+      "template_fork": 26,
+      "not_subscription": 20,
+      "policy_limited": 32,
+      "pending_entry_authorization": 1,
+      "no_remote_entry": 4,
+      "pending_authorization": 1,
+      "id_conflict": 1,
+      "pending_license_id": 5,
+      "archived_gkd_backup": 1,
+      "pending_license": 2
+    }
+  }
 }
