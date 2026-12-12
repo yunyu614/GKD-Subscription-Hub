@@ -180,3 +180,63 @@ body:has(#healthy) #rows .listing-row .secondary{display:none}
 
 /* The old mobile stylesheet reserved space for a dock that no longer exists. */
 body:has(.workspace-topbar) main{padding-bottom:36px!important}
+
+/* v7 visual refinement: clearer navigation and a deliberate visual hierarchy */
+:root{--w-bg:#f3f5f7;--w-surface:#fff;--w-surface-2:#f8f9fa;--w-brand:#a64b16;--w-brand-soft:#fff0e4;--w-line:#e3e7eb;--w-shadow:0 10px 30px rgba(34,45,56,.055)}
+body{background:radial-gradient(ellipse at 88% 0%,rgba(229,151,93,.075),transparent 34rem),linear-gradient(180deg,#f7f8fa 0%,var(--w-bg) 48rem)}
+.workspace-sidebar{background:rgba(255,255,255,.98);box-shadow:5px 0 22px rgba(28,39,50,.025)}
+.workspace-sidebar-brand{position:relative}
+.workspace-sidebar-brand:after{content:"";position:absolute;left:22px;right:22px;bottom:-1px;height:2px;background:linear-gradient(90deg,#c56a32,transparent)}
+.workspace-nav{gap:21px;padding-top:22px}
+.workspace-nav-group{gap:5px}
+.workspace-nav-label{padding:0 12px 8px;letter-spacing:1.35px;color:#969da6}
+.workspace-nav a{min-height:43px;padding:10px 12px;border:1px solid transparent;transition:background .16s,border-color .16s,transform .16s}
+.workspace-nav a .nav-icon{width:24px;height:24px;border-radius:7px;display:grid;place-items:center;background:#f2f4f5;color:#69737d;font-size:14px}
+.workspace-nav a:hover{background:#f8f3ef;border-color:#f1e4d9;transform:translateX(2px)}
+.workspace-nav a[aria-current=page]{background:linear-gradient(100deg,#fff0e5,#fff8f3);border-color:#f1dfd1;color:#93430f}
+.workspace-nav a[aria-current=page] .nav-icon{background:#f7dfce;color:#984311}
+.workspace-topbar{background:rgba(255,255,255,.95);box-shadow:0 3px 14px rgba(28,39,50,.025)}
+.workspace-menu-button{gap:9px!important;width:auto!important;min-width:116px;height:42px!important;padding:0 13px!important;border:1px solid #ead9ca!important;border-radius:11px!important;background:linear-gradient(135deg,#fff8f2,#fff)!important;color:#8e4316!important;font-size:12px!important;font-weight:750!important;box-shadow:0 3px 10px rgba(166,75,22,.07)}
+.menu-glyph{display:flex;flex-direction:column;gap:4px;width:17px}
+.menu-glyph i{display:block;height:2px;width:17px;border-radius:3px;background:currentColor}
+.menu-label{letter-spacing:.3px}
+body.workspace-menu-open .workspace-menu-button{background:#fbe9dc!important;border-color:#d9a77f!important}
+.workspace-overlay{backdrop-filter:blur(2px)}
+.workspace-sidebar{box-shadow:10px 0 34px rgba(25,32,42,.12)}
+body:has(.workspace-topbar) .pagehead{position:relative;border-bottom:0;padding-bottom:25px}
+body:has(.workspace-topbar) .pagehead:after{content:"";position:absolute;bottom:0;left:0;width:68px;height:3px;border-radius:5px;background:linear-gradient(90deg,#b75b25,#e9b58f)}
+body:has(.workspace-topbar) .sectionhead h2{display:flex;align-items:center;gap:10px}
+body:has(.workspace-topbar) .sectionhead h2:before{content:"";width:4px;height:19px;border-radius:4px;background:#b75b25}
+body:has(.workspace-topbar) .dashboard-panel,body:has(.workspace-topbar) .dashboard-stat{border-radius:14px;box-shadow:0 5px 18px rgba(33,45,57,.035)}
+body:has(.workspace-topbar) .dashboard-panel-head{background:linear-gradient(90deg,#fffaf6,#fff)}
+body:has(.workspace-topbar) .dashboard-stat{position:relative;overflow:hidden}
+body:has(.workspace-topbar) .dashboard-stat:before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#b75b25,#edc2a1)}
+body:has(.workspace-topbar) .dashboard-action{transition:background .16s}
+body:has(.workspace-topbar) .dashboard-action:hover{background:#fff8f3}
+body:has(.workspace-topbar) .dashboard-action-icon{background:#fff0e5;color:#9b4c1b}
+body:has(.workspace-topbar) .dashboard-search input{box-shadow:0 3px 12px rgba(33,45,57,.025)}
+body:has(.workspace-topbar) .dashboard-search button{background:linear-gradient(135deg,#a64b16,#bd672f);box-shadow:0 5px 13px rgba(166,75,22,.17)}
+/* Homepage download is a shortcut to the dedicated download center. */
+.dashboard-release{padding:0!important}
+.dashboard-release .dashboard-panel-head{padding:16px 18px}
+.download-entry{display:flex;align-items:center;gap:14px;padding:17px 18px;text-decoration:none;color:var(--w-ink);transition:background .16s}
+.download-entry:hover{background:#fff8f3;color:var(--w-ink)}
+.download-entry-mark{width:43px;height:43px;display:grid;place-items:center;border-radius:12px;background:#fff0e5;color:#a64b16;font-size:22px;font-weight:700;flex-shrink:0}
+.download-entry-copy{display:grid;gap:3px;min-width:0}
+.download-entry-copy strong{font-size:13px}
+.download-entry-copy small{font-size:10px;color:var(--w-muted);line-height:1.5}
+.download-entry-copy .download-entry-note{color:#a15a2b}
+.download-entry-arrow{margin-left:auto;color:#a64b16;font-size:20px}
+.download-entry-foot{margin:0;padding:0 18px 16px;color:var(--w-muted);font-size:10px;line-height:1.6}
+@media(max-width:720px){
+ .workspace-menu-button{min-width:112px!important;height:42px!important}
+ .workspace-topbar{gap:10px}
+ .workspace-topbar>.workspace-brand{margin-right:auto}
+ .workspace-brand{font-size:14px}
+ .workspace-mark{width:33px;height:33px}
+ .workspace-sidebar{border-radius:0 16px 16px 0}
+ .workspace-sidebar-brand{height:64px}
+ .workspace-nav{padding:17px 13px 22px}
+ body:has(.workspace-topbar) .dashboard-columns{gap:13px}
+}
+@media(max-width:390px){.workspace-menu-button{min-width:100px!important;padding-inline:10px!important}.menu-label{font-size:11px}.workspace-topbar{padding-inline:11px}}

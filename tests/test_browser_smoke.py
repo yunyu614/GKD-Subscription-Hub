@@ -172,12 +172,24 @@ class BrowserSmokeTests(unittest.TestCase):
             self.assertEqual(row.locator("[data-copy]").count(), 1 if eligible else 0)
         page.close()
 
-    def test_homepage_quick_download_stays_a_direct_asset_link(self):
+    def test_homepage_download_is_a_clear_entry_to_dedicated_center(self):
         page = self.browser.new_page(viewport={"width": 390, "height": 844})
         page.goto(f"{self.base}/index.html", wait_until="networkidle")
-        apk = page.locator("[data-gkd-release] [data-apk]")
-        self.assertTrue(apk.is_visible())
-        self.assertTrue(apk.get_attribute("href").startswith("https://github.com/gkd-kit/gkd/releases/download/"))
+        entry = page.locator(".download-entry[data-gkd-release]")
+        self.assertTrue(entry.is_visible())
+        self.assertEqual(entry.get_attribute("href"), "./download.html")
+        self.assertIn("GKD 应用下载中心", entry.inner_text())
+        self.assertFalse(entry.locator("[data-apk]").count())
+        self.assertIn("正式版", entry.locator("[data-version]").inner_text())
+        page.close()
+
+    def test_mobile_navigation_control_is_visibly_labeled(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto(f"{self.base}/index.html", wait_until="networkidle")
+        button = page.locator(".workspace-menu-button")
+        self.assertTrue(button.is_visible())
+        self.assertIn("导航菜单", button.inner_text())
+        self.assertGreaterEqual(button.bounding_box()["height"], 40)
         page.close()
 
 if __name__ == "__main__":
