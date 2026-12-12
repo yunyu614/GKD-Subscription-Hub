@@ -1,3 +1,15 @@
+
+.audit-summary{margin:14px 0 18px;padding:15px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface,#fff);box-shadow:var(--shadow,0 8px 28px rgba(20,35,60,.05));min-width:0}
+.audit-title{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.audit-count{font-size:12px;font-weight:750;color:var(--brand,#315fbd)}
+.audit-summary p{margin:8px 0;color:var(--muted);font-size:12px}
+.audit-breakdown{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}
+.audit-breakdown span{display:inline-flex;gap:4px;padding:5px 8px;border-radius:8px;background:var(--surface-2,#f4f6fa);font-size:11px}
+.audit-summary details{margin-top:8px;border-top:1px solid var(--line);padding-top:9px;font-size:12px}
+.audit-summary summary{font-weight:750;cursor:pointer}
+.audit-summary li{margin:5px 0}
+.audit-tag{background:#eef3ff!important;color:#315fbd!important}
+
 /* GKD Subscription Hub · mobile-first responsive layer v3
    No page-level horizontal scrolling. Desktop layout remains unchanged. */
 :root{--mobile-gutter:16px;--mobile-nav-height:66px}
