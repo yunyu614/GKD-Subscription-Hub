@@ -4,7 +4,8 @@ on:
   push:
     branches: [main]
     paths:
-      - "index.html"\n      - "download.html"
+      - "index.html"
+      - "download.html"
       - "source.html"
       - "history.html"
       - "candidates.html"
