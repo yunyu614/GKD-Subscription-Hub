@@ -81,6 +81,14 @@ def validate():
         warnings.append("status contains stale source IDs: " + ", ".join(sorted(extra_status)))
 
     candidates = candidates_doc.get("candidates", []) if isinstance(candidates_doc, dict) else []
+    audit = candidates_doc.get("audit", {}) if isinstance(candidates_doc, dict) else {}
+    if not isinstance(audit, dict):
+        errors.append("status/candidates.json audit summary must be an object")
+        audit = {}
+    if audit.get("total_reviewed") != len(candidates):
+        errors.append("candidate audit total_reviewed must match candidate count")
+    if audit.get("promotion_count") != sum(1 for x in candidates if isinstance(x, dict) and x.get("promotion_eligible") is True):
+        errors.append("candidate audit promotion_count mismatch")
     candidate_names = set()
     for index, candidate in enumerate(candidates):
         if not isinstance(candidate, dict):
@@ -98,6 +106,12 @@ def validate():
             errors.append(f"candidate {name}: invalid repository URL")
         if candidate.get("subscription_urls") or candidate.get("import_url"):
             errors.append(f"candidate {name}: candidate must not expose import URLs")
+        if candidate.get("audit_decision") not in {"exclude", "restricted_hold", "hold_evidence", "eligible"}:
+            errors.append(f"candidate {name}: missing or invalid audit_decision")
+        if not candidate.get("audit_reason"):
+            errors.append(f"candidate {name}: missing audit_reason")
+        if candidate.get("promotion_eligible") is True and candidate.get("audit_decision") != "eligible":
+            errors.append(f"candidate {name}: promotion flag conflicts with audit decision")
     known_repos = {str(x.get("repository", "")).rstrip("/").lower() for x in sources if isinstance(x, dict)}
     for candidate in candidates:
         if isinstance(candidate, dict) and str(candidate.get("repository", "")).rstrip("/").lower() in known_repos:
