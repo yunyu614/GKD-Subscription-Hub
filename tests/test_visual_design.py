@@ -26,7 +26,7 @@ class VisualDesignTests(unittest.TestCase):
    parser=References(); parser.feed(page.read_text(encoding="utf-8"))
    for value in parser.values:
     parsed=urlsplit(value)
-    if parsed.scheme or parsed.netloc or not parsed.path or parsed.path=="feed.xml": continue
+    if parsed.scheme or parsed.netloc or not parsed.path or Path(parsed.path).name=="feed.xml": continue
     target=(ROOT/parsed.path).resolve()
     self.assertTrue(target.is_relative_to(ROOT), f"{page}: unsafe local reference {value}")
     self.assertTrue(target.exists(), f"{page}: missing local reference {value}")
