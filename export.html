@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-theme="auto"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f6fa"><meta name="description" content="导出 GKD Subscription Hub 公开目录、状态、历史和本地收藏"><title>数据导出 · GKD Subscription Hub</title><link rel="stylesheet" href="./assets/hub-v2.css"><link rel="alternate" type="application/rss+xml" title="GKD Subscription Hub · 维护动态" href="./feed.xml">
 <link rel="stylesheet" href="./assets/mobile-v3.css">
 <link rel="stylesheet" href="./assets/visual-v4.css">
-<link rel="stylesheet" href="./assets/rebuild-v5.css"></head>
+<link rel="stylesheet" href="./assets/rebuild-v5.css"><link rel="stylesheet" href="./assets/workspace-v6.css"></head>
 <body><header class="hub-top"><div class="hub-shell hub-topin"><a class="hub-brand" href="./"><span class="hub-mark">G</span><span>GKD 订阅导航<small>SUBSCRIPTION HUB</small></span></a><nav class="hub-nav"><a href="./">订阅目录</a><a href="./status.html">状态中心</a><a href="./lineage.html">来源关系</a><a href="./guide.html">项目指南</a><a href="./ecosystem.html">GKD 工具</a></nav></div></header>
 <main class="hub-shell hub-main"><section class="hub-hero"><div class="hub-kicker">DATA PORTABILITY</div><h1>数据导出与收藏迁移</h1><p>下载本站公开索引数据，或备份 / 恢复保存在当前浏览器中的收藏。收藏数据只保存在本地，不会上传到服务器。</p></section>
 <div class="hub-grid">
@@ -26,4 +26,4 @@ $("fav-export").addEventListener("click",()=>download("gkd-hub-favorites.json",J
 $("fav-import").addEventListener("change",async e=>{const file=e.target.files?.[0];if(!file)return;try{const d=JSON.parse(await file.text()),list=Array.isArray(d)?d:d.favorites;if(!Array.isArray(list))throw Error("收藏文件格式不正确");const known=new Set(sources.map(x=>x.id)),merged=new Set([...favs(),...list.filter(x=>known.has(x))]);localStorage.setItem(KEY,JSON.stringify([...merged]));updateCount();$("fav-count").textContent="已恢复并合并收藏，共 "+merged.size+" 个"}catch(err){$("fav-count").textContent="导入失败："+err.message}e.target.value=""});
 $("csv").addEventListener("click",()=>{const cols=["id","name","category","kind","status","repository","verification_status","recommendation_status","notes"];const q=v=>'"'+String(v??"").replace(/"/g,'""')+'"';download("gkd-subscription-sources.csv","\ufeff"+[cols.join(","),...sources.map(x=>cols.map(k=>q(x[k])).join(","))].join("\r\n"),"text/csv;charset=utf-8")});
 fetch("./data/sources.json").then(r=>{if(!r.ok)throw Error();return r.json()}).then(x=>{sources=x;updateCount()}).catch(()=>{$("fav-count").textContent="项目数据读取失败，无法安全校验收藏 ID"});
-</script><script src="./assets/site-nav.js"></script></body></html>
+</script><script src="./assets/workspace-v6.js"></script></body></html>
