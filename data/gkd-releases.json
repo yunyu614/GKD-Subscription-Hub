@@ -1,0 +1,579 @@
+{
+  "schema": "gkd-release-index.v1",
+  "source": "https://api.github.com/repos/gkd-kit/gkd/releases",
+  "repository": "https://github.com/gkd-kit/gkd",
+  "synced_at": "2026-12-12T19:45:22.245Z",
+  "latest_stable_tag": "v1.13.2",
+  "releases": [
+    {
+      "tag": "v1.13.2",
+      "name": "Release v1.13.2",
+      "published_at": "2026-11-13T07:44:00Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.13.2",
+      "body": "# 更新内容\n\n- 应用内安装更新前，在无需申请存储权限时自动备份数据到下载目录\n- 优化快照节点树的层级缩进与连接线，方便查看节点关系\n- 优化屏蔽应用及系统界面的节点读取与前台识别，减少不必要的无障碍访问\n- 修复迁移应用数据到内部存储时同名文件冲突的问题\n- 完善启动阶段的崩溃日志保存，限制连续崩溃后的自动重启\n- 日志导出改用 JSON 保存数据库记录，方便排查问题\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.13.2.apk",
+          "architecture": "未区分架构",
+          "size": 4519928,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.13.2/gkd-v1.13.2.apk",
+          "digest": "sha256:1f66ec8f832dafcb32f97c501aad964398a335862691752fa29a15fa91d724e2"
+        }
+      ]
+    },
+    {
+      "tag": "v1.13.1",
+      "name": "Release v1.13.1",
+      "published_at": "2026-11-12T09:11:53Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.13.1",
+      "body": "# 更新内容\n\n- 新增「界面设置」与应用语言切换，优化常驻通知文案配置\n- 快照预览新增节点检查，可从截图定位对应节点并查看节点属性\n- 「诊断」移到「工具」首项，优化诊断通知的返回路径、采集保存提示、日志体积及历史记录保留策略\n- Android 应用数据迁入内部存储，升级时自动迁移已有数据\n- 优化保活悬浮窗与伴生无障碍的配合，首页新增「忽略电池优化」提醒，点击可进入「保活策略」\n- 首页预加载订阅和应用列表，减少首次切换标签时的等待\n- 优化 Shizuku 接入和特权服务断线恢复，修复部分设备上的窗口监听和特权点击问题\n- 优化无障碍节点读取，修复启动器事件迟到时前台应用识别错误\n- 修复跨订阅复制同 key 规则组时丢失规则的问题\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.13.1.apk",
+          "architecture": "未区分架构",
+          "size": 4517024,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.13.1/gkd-v1.13.1.apk",
+          "digest": "sha256:8b90bb9e24e51255bb374367e43c41d0f62d835431e848ae0645c409452cb015"
+        }
+      ]
+    },
+    {
+      "tag": "v1.13.0",
+      "name": "Release v1.13.0",
+      "published_at": "2026-11-06T06:37:25Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.13.0",
+      "body": "# 更新内容\n\n- 重做特权服务，不强依赖 Shizuku，支持 Root、ADB 和手动启动，提供授权管理与断线恢复\n- 新增「触摸优化」，支持通过特权服务执行点击和滑动，减少部分设备上的触摸卡顿\n- 自动化模式新增「伴生无障碍」及按应用暂停功能，移除「局部无障碍」和「局部自动化」\n- 重写选择器引擎，优化匹配调度与窗口识别，支持中断失效规则正在执行的滑动\n- 新增匹配运行诊断，支持采集与分享诊断记录，完善崩溃记录管理和日志导出\n- 新增持久化触发统计，支持按应用筛选触发记录及查看规则组最近触发时间\n- 新增应用规则分类标签、显示方式切换与本地规则组拖动排序，完善全局规则应用范围设置和状态说明\n- 调整全局订阅字段：`matchAnyApp`、`matchSystemApp`、`matchLauncher` 和 `apps[].enable` 仅在规则组层级生效；子规则 `apps` 改为按应用覆盖页面与版本限制，不再控制应用启用范围\n- 重做快照浏览、设置与分享流程，支持分组浏览和批量操作，截图改用 WebP 压缩以减少存储占用\n- 支持通过特权服务安装更新并自动重启，提供安装前备份入口\n- 新增外部调用设置页与 HTTP 规则管理接口，支持快照命令及本地、内存订阅的规则读写\n- 优化服务控制与保活引导，新增透明悬浮窗保活开关、通知栏快捷方式引导和事件悬浮窗紧凑模式\n- 新增 Windows 预览版，仅供电脑体验界面\n- 适配 Android 17 网络权限，修复部分 Android 16 系统的截图兼容问题\n- 修复订阅备份数据不一致、追加规则组时 `scopeKeys` 引用错误及「最近使用」漏记等问题\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.13.0.apk",
+          "architecture": "未区分架构",
+          "size": 4387009,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.13.0/gkd-v1.13.0.apk",
+          "digest": "sha256:584f3261e350bc72f0b773d7a50aea406eefe0e31a0bbaa8481004d551003027"
+        }
+      ]
+    },
+    {
+      "tag": "v1.13.0-beta-7",
+      "name": "Release v1.13.0-beta-7",
+      "published_at": "2026-11-03T16:09:55Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.13.0-beta-7",
+      "body": "# 更新内容\n\n- 新增「触摸优化」，可查看和关闭无障碍手势服务。连接特权服务后，GKD 可通过特权服务执行点击和滑动，减少部分设备上的触摸卡顿。\n- 自动化模式新增「伴生无障碍」，改善部分应用的兼容性和后台运行。可在「暂停伴生」中选择进入后需要暂停该服务的应用。\n- 移除「局部无障碍」和「局部自动化」。\n- 改进无障碍开启引导和服务切换，支持在特权服务意外断开后尝试恢复连接。\n- 修复从 GKD 分享文件到其他应用后，局部关闭的无障碍或自动化服务可能未及时恢复的问题。\n- 通知区分服务「已关闭」和总开关开启但服务「未运行」的状态。\n- 修复「最近使用」可能漏记系统分享面板或短暂打开的应用的问题。\n- 修复悬浮窗和快照在部分场景下使用不一致的前台应用信息的问题。\n- 优化更新提示，提供安装前备份入口。\n- 统一远程订阅的错误处理，日志导出新增结构化诊断信息，并恢复导航日志中的路由参数。\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.13.0-beta-7.apk",
+          "architecture": "未区分架构",
+          "size": 4383977,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.13.0-beta-7/gkd-v1.13.0-beta-7.apk",
+          "digest": "sha256:8caf549991092f2da4b4b318ec4a6fb86e10944067b0577bd3e31683501e9ce8"
+        }
+      ]
+    },
+    {
+      "tag": "v1.13.0-beta-5",
+      "name": "Release v1.13.0-beta-5",
+      "published_at": "2026-11-01T13:58:47Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.13.0-beta-5",
+      "body": "# 更新内容\n\n- 支持通过特权服务安装应用更新，并在更新完成后自动重启\n- 完善更新安装进度与失败原因提示，保留外部安装入口\n- 修复局部关闭时的界面记录问题，并标识任务栈来源\n- 修复特权服务清理时因连接失效导致的异常\n- 修复导航日志中的页面名称\n- 完善错误反馈中的诊断信息提交指引\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.13.0-beta-5.apk",
+          "architecture": "未区分架构",
+          "size": 4359889,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.13.0-beta-5/gkd-v1.13.0-beta-5.apk",
+          "digest": "sha256:3a90b23eea47f77a74d759afc6aa718c7e4a6012e7b85a6d467beede33cfe084"
+        }
+      ]
+    },
+    {
+      "tag": "v1.13.0-beta-4",
+      "name": "Release v1.13.0-beta-4",
+      "published_at": "2026-10-31T16:26:16Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.13.0-beta-4",
+      "body": "# 更新内容\n\n- 支持在规则组弹窗中查看最近一次触发的精确时间\n- 完善匹配诊断中的无障碍事件与节点摘要关联，方便追踪节点来源\n- 调整工作模式切换时机，切换应用后再交接服务\n- 修复部分仅产生内容变化事件的窗口识别问题\n- 完善无障碍服务启用流程与开机恢复\n- 修复透明悬浮窗保活因窗口令牌失效而无法添加的问题\n- 修复可编辑排序列表的数据同步问题\n- 统一页面加载提示，保留加载失败的具体错误信息\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.13.0-beta-4.apk",
+          "architecture": "未区分架构",
+          "size": 4375512,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.13.0-beta-4/gkd-v1.13.0-beta-4.apk",
+          "digest": "sha256:ba5c763c05a307abd9e32b3c10c94a311ec8bcfd3f619a541b800f7907599554"
+        }
+      ]
+    },
+    {
+      "tag": "v1.13.0-beta-3",
+      "name": "Release v1.13.0-beta-3",
+      "published_at": "2026-10-30T15:11:10Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.13.0-beta-3",
+      "body": "# 更新内容\n\n- 新增匹配运行诊断，支持采集、管理和分享诊断记录，方便排查规则未生效、误触及执行缓慢等问题\n- 新增透明悬浮窗保活开关，完善保活策略引导与状态展示\n- 新增本地订阅应用规则组拖动排序\n- 支持中断正在执行的滑动，避免页面切换或规则失效后继续滑动\n- 优化匹配调度与窗口识别，减少应用切换时的匹配延迟，修复重复窗口事件导致匹配中断的问题\n- 完善规则坐标表达式校验与错误提示\n- 优化订阅下载进度提示、类别状态图标及帮助说明\n- 优化设置页面布局、日志导出与分享体验\n- 调整快照卡片缩略图比例\n- 修复追加规则组时 `scopeKeys` 引用未同步更新的问题\n- 修复应用 ID 列表编辑与保存问题\n- 限制普通提示仅在应用前台显示，减少后台打扰\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.13.0-beta-3.apk",
+          "architecture": "未区分架构",
+          "size": 4371620,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.13.0-beta-3/gkd-v1.13.0-beta-3.apk",
+          "digest": "sha256:8674e2bd3672063f374d8baab60abd27dbefd3dc3e97386159192cb84127b527"
+        }
+      ]
+    },
+    {
+      "tag": "v1.13.0-beta-2",
+      "name": "Release v1.13.0-beta-2",
+      "published_at": "2026-10-15T12:32:17Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.13.0-beta-2",
+      "body": "# 更新内容\n\n- 新增持久化触发统计，应用、订阅和规则组统一显示累计触发次数\n- 新增外部调用设置页，支持复制抓取快照的命令\n- 新增通知栏快捷方式引导页，说明各磁贴用途与添加方式\n- 优化页面状态保留与列表交互\n- 修复应用列表刷新、订阅更新提示等问题\n- 适配 Android 17 网络权限\n- 简化并固定特权服务手动启动脚本路径\n- 特权服务页面新增教程按钮\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.13.0-beta-2.apk",
+          "architecture": "未区分架构",
+          "size": 4125865,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.13.0-beta-2/gkd-v1.13.0-beta-2.apk",
+          "digest": "sha256:118647bbc46aa47257fa9cd03c43f8ec323de761393eee24645bcf3ba430ef5c"
+        }
+      ]
+    },
+    {
+      "tag": "v1.13.0-beta-1",
+      "name": "Release v1.13.0-beta-1",
+      "published_at": "2026-10-11T16:45:01Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.13.0-beta-1",
+      "body": "# 更新内容\n\n- 重做特权服务，不强依赖 Shizuku。支持 Root、ADB 和手动启动\n- 新增特权服务管理页面，支持授权管理与受限原因查看\n- 重写选择器引擎\n- 重做快照浏览与分享流程，支持批量分享和取消准备\n- 新增独立快照设置页，集中管理触发方式、截图处理与导出\n- 快照支持按应用或时间分组，支持批量保存到下载目录或相册\n- 快照截图改用 WebP 压缩，减少存储占用\n- 新增应用规则分类标签，支持切换显示方式\n- 完善全局规则应用范围设置，支持单独开启或关闭应用\n- 完善规则状态说明，展示配置来源与生效限制\n- 调整全局订阅字段：`matchAnyApp`、`matchSystemApp`、`matchLauncher` 和 `apps[].enable` 仅在规则组层级生效\n- 子规则 `apps` 改为按应用覆盖页面与版本限制，不再控制应用启用范围\n- 订阅解析错误显示具体字段路径\n- 新增触发记录按应用多选筛选\n- 新增事件悬浮窗紧凑模式\n- 新增 HTTP 规则管理接口，支持本地与内存订阅的规则读写及开关设置\n- 调整首页服务控制与常驻通知，支持开机启动状态服务\n- 完善崩溃记录管理、启动诊断与日志导出\n- 新增 Windows 预览版，仅供电脑体验界面\n- 修复部分 Android 16 系统的截图兼容问题\n- 完善本地网络与存储权限处理\n- 修复部分场景下订阅自动更新未触发的问题\n- 修复三态开关的无障碍操作问题\n- 修复更新下载失败处理、订阅备份数据不一致等问题\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.13.0-beta-1.apk",
+          "architecture": "未区分架构",
+          "size": 4090289,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.13.0-beta-1/gkd-v1.13.0-beta-1.apk",
+          "digest": "sha256:4b170ea0a44e4272388b605f11e4d42382dce57464f4934059490233c967ef14"
+        }
+      ]
+    },
+    {
+      "tag": "v1.12.1",
+      "name": "Release v1.12.1",
+      "published_at": "2026-05-20T09:43:34Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.12.1",
+      "body": "# 更新内容\n\n- 优化快照结果提示文案\n- 修复某些场景无障碍服务状态判断错误\n- 修复某些设备新安装应用后对应规则不启用\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.12.1.apk",
+          "architecture": "未区分架构",
+          "size": 3287479,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.12.1/gkd-v1.12.1.apk",
+          "digest": "sha256:edcc03be24bc54d44c04746b46e2e33244120638e2199450b4407195447466a6"
+        }
+      ]
+    },
+    {
+      "tag": "v1.12.0",
+      "name": "Release v1.12.0",
+      "published_at": "2026-05-15T10:23:33Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.12.0",
+      "body": "# 更新内容\n\n- 新增自动化工作模式\n- 新增滑动操作\n- 新增显示触发位置\n- 新增备份和恢复功能\n- 新增toast显示模板\n- 新增崩溃重启错误报告页\n- 新增订阅分类规则列表页\n- 新增订阅分类描述字段\n- 新增订阅点击位置xy字段\n- 新增规则触发位置可使用屏幕宽高\n- 新增应用规则列表可隐藏未启用\n- 新增后台隐藏开启提示\n- 新增快照按钮可长按关闭\n- 优化互换应用图标深浅主题色\n- 优化局部关闭为不检测其它无障碍\n- 优化截屏快照为总是截图\n- 优化更新订阅时移除无用配置\n- 优化图片预览页\n- 优化部分文案和布局\n- 优化快照隐藏状态栏全屏不裁剪\n- 优化无网络环境下提示\n- 优化添加或编辑规则时自动设置 key\n- 修复提权自身不生效\n- 修复android17部分问题\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.12.0.apk",
+          "architecture": "未区分架构",
+          "size": 3287471,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.12.0/gkd-v1.12.0.apk",
+          "digest": "sha256:6b4490f87b9648a59b62dc635e60f730665182825c2e0ab9300b125a861c98e6"
+        }
+      ]
+    },
+    {
+      "tag": "v1.12.0-beta.9",
+      "name": "Release v1.12.0-beta.9",
+      "published_at": "2026-05-09T03:24:13Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.12.0-beta.9",
+      "body": "# 更新内容\n\n- 修复某些场景下界面识别更新不及时导致的规则误触\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.12.0-beta.9.apk",
+          "architecture": "未区分架构",
+          "size": 3370079,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.12.0-beta.9/gkd-v1.12.0-beta.9.apk",
+          "digest": "sha256:ac17d87efd4326e022c803bc59a0d0e1d9290bb87a06adbd75afa7f8289d03f8"
+        }
+      ]
+    },
+    {
+      "tag": "v1.12.0-beta.8",
+      "name": "Release v1.12.0-beta.8",
+      "published_at": "2026-04-29T12:28:41Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.12.0-beta.8",
+      "body": "# 更新内容\n\n- 修复副屏导致的状态异常\n- 修复轨迹服务导致某些应用无法使用\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.12.0-beta.8.apk",
+          "architecture": "未区分架构",
+          "size": 3370083,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.12.0-beta.8/gkd-v1.12.0-beta.8.apk",
+          "digest": "sha256:9d4320b227894a6ba0510470aa8cb31641ced820b2fd9737f031cf1794f54ff4"
+        }
+      ]
+    },
+    {
+      "tag": "v1.12.0-beta.7",
+      "name": "Release v1.12.0-beta.7",
+      "published_at": "2026-04-23T02:43:51Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.12.0-beta.7",
+      "body": "# 更新内容\n\n- 修复部分 android14 调用接口失败\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.12.0-beta.7.apk",
+          "architecture": "未区分架构",
+          "size": 3353623,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.12.0-beta.7/gkd-v1.12.0-beta.7.apk",
+          "digest": "sha256:c7ed96b1cb84b6622ebfc41d8c461a918fd48da9ccb2fcce4219d0d85c2fe3de"
+        }
+      ]
+    },
+    {
+      "tag": "v1.12.0-beta.6",
+      "name": "Release v1.12.0-beta.6",
+      "published_at": "2026-04-22T12:46:04Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.12.0-beta.6",
+      "body": "# 更新内容\n\n- 修复应用规则列表筛选不生效\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.12.0-beta.6.apk",
+          "architecture": "未区分架构",
+          "size": 3353615,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.12.0-beta.6/gkd-v1.12.0-beta.6.apk",
+          "digest": "sha256:4527b5bd7fc20bd041e85cb76eba10167a4c582eba5df38263d4593afa737f06"
+        }
+      ]
+    },
+    {
+      "tag": "v1.12.0-beta.5",
+      "name": "Release v1.12.0-beta.5",
+      "published_at": "2026-04-21T06:48:56Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.12.0-beta.5",
+      "body": "# 更新内容\n\n- 修复关闭的全局规则仍然显示在应用列表页\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.12.0-beta.5.apk",
+          "architecture": "未区分架构",
+          "size": 3353627,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.12.0-beta.5/gkd-v1.12.0-beta.5.apk",
+          "digest": "sha256:700af598b2438f8b2cc8387ed4f52aa53c56348f967d0c799433073f5fa1b57f"
+        }
+      ]
+    },
+    {
+      "tag": "v1.12.0-beta.4",
+      "name": "Release v1.12.0-beta.4",
+      "published_at": "2026-04-21T03:49:24Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.12.0-beta.4",
+      "body": "# 更新内容\r\n\r\n- 修复应用规则列表筛选不生效\r\n\r\n## 更新方式\r\n\r\n- GKD - 设置 - 关于 - 检测更新\r\n- 下列方式之一\r\n\r\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.12.0-beta.4.apk",
+          "architecture": "未区分架构",
+          "size": 3353619,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.12.0-beta.4/gkd-v1.12.0-beta.4.apk",
+          "digest": "sha256:289f0e393ad23a54c062a731ba40cc64ad5f0dcee0e9d2e2d0aa84d50845a494"
+        }
+      ]
+    },
+    {
+      "tag": "v1.12.0-beta.3",
+      "name": "Release v1.12.0-beta.3",
+      "published_at": "2026-04-20T04:07:27Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.12.0-beta.3",
+      "body": "# 更新内容\n\n- 优化无网络环境下提示\n- 优化添加或编辑规则时自动设置 key\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.12.0-beta.3.apk",
+          "architecture": "未区分架构",
+          "size": 3353623,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.12.0-beta.3/gkd-v1.12.0-beta.3.apk",
+          "digest": "sha256:b4e1622556221ae26f8f63f00ce8b1a2965b8908668e9efbed4d9b168ace6dfb"
+        }
+      ]
+    },
+    {
+      "tag": "v1.12.0-beta.2",
+      "name": "Release v1.12.0-beta.2",
+      "published_at": "2026-04-14T13:24:30Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.12.0-beta.2",
+      "body": "# 更新内容\n\n- 优化位置字段定位组合方式\n- 修复位置字段 screenHeight/screenWidth 不生效\n- 修复滑动触发异常\n- 修复某些设备无法访问外置目录\n- 修复某些页面滑动状态异常重置\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.12.0-beta.2.apk",
+          "architecture": "未区分架构",
+          "size": 3353619,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.12.0-beta.2/gkd-v1.12.0-beta.2.apk",
+          "digest": "sha256:e7059039b3c5d4fe937cc59a6663455fc46cbd8d2f8372183aa66130a4daf860"
+        }
+      ]
+    },
+    {
+      "tag": "v1.12.0-beta.1",
+      "name": "Release v1.12.0-beta.1",
+      "published_at": "2026-04-05T10:35:15Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.12.0-beta.1",
+      "body": "# 更新内容\n\n- 新增自动化工作模式\n- 新增滑动操作\n- 新增显示触发位置\n- 新增备份和恢复功能\n- 新增toast显示模板\n- 新增崩溃重启错误报告页\n- 新增订阅分类规则列表页\n- 新增订阅分类描述字段\n- 新增订阅点击位置xy字段\n- 新增规则触发位置可使用屏幕宽高\n- 新增应用规则列表可隐藏未启用\n- 新增后台隐藏开启提示\n- 新增快照按钮可长按关闭\n- 优化互换应用图标深浅主题色\n- 优化局部关闭为不检测其它无障碍\n- 优化截屏快照为总是截图\n- 优化更新订阅时移除无用配置\n- 优化图片预览页\n- 优化部分文案和布局\n- 优化快照隐藏状态栏全屏不裁剪\n- 修复提权自身不生效\n- 修复android17部分问题\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.12.0-beta.1.apk",
+          "architecture": "未区分架构",
+          "size": 3353891,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.12.0-beta.1/gkd-v1.12.0-beta.1.apk",
+          "digest": "sha256:aed487c0eb7080045c0a943cf4de41280cba7e2598f6b6ebbf84edcc4be8a63f"
+        }
+      ]
+    },
+    {
+      "tag": "v1.11.6",
+      "name": "Release v1.11.6",
+      "published_at": "2025-12-13T18:03:36Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.11.6",
+      "body": "# v1.11.6\r\n\r\n以下是本次更新的主要内容\r\n\r\n## 优化和修复\r\n\r\n- 新增权限受限提示\r\n- 新增应用列表分组筛选\r\n- 新增图标按钮长按提示\r\n- 优化触发记录日期显示\r\n- 修复某些情况下界面背景颜色异常\r\n\r\n## 更新方式\r\n\r\n- GKD - 设置 - 关于 - 检测更新\r\n- 下列方式之一\r\n\r\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\r\n",
+      "assets": [
+        {
+          "name": "gkd-v1.11.6.apk",
+          "architecture": "未区分架构",
+          "size": 4057956,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.11.6/gkd-v1.11.6.apk",
+          "digest": "sha256:4bb0da6b60cfe16e090e18f00cdf6e232851df0f20e7036726c6cb64e559a8e4"
+        }
+      ]
+    },
+    {
+      "tag": "v1.11.4",
+      "name": "Release v1.11.4",
+      "published_at": "2025-11-20T11:17:33Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.11.4",
+      "body": "# v1.11.4\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 修复部分设备调用接口失败\n- 增加读取应用列表权限异常提示\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.11.4.apk",
+          "architecture": "未区分架构",
+          "size": 4039155,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.11.4/gkd-v1.11.4.apk",
+          "digest": "sha256:99bc9c3c86833aed39271cd4728c82088c96310d4c0d9d23bdfcfd2f847c8342"
+        }
+      ]
+    },
+    {
+      "tag": "v1.11.3",
+      "name": "Release v1.11.3",
+      "published_at": "2025-11-17T07:54:08Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.11.3",
+      "body": "# v1.11.3\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 修复部分设备调用接口失败\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.11.3.apk",
+          "architecture": "未区分架构",
+          "size": 4039163,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.11.3/gkd-v1.11.3.apk",
+          "digest": "sha256:ef1bc39a3a320857470a7f8d33d443b2d5dcf2deec2dea45a6fb3df2eeccedbe"
+        }
+      ]
+    },
+    {
+      "tag": "v1.11.2",
+      "name": "Release v1.11.2",
+      "published_at": "2025-11-15T16:40:35Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.11.2",
+      "body": "# v1.11.2\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 修复某些设备上获取应用列表失败\n- 修复首页最近记录文本过长显示效果\n- 修复执行内置脚本失败\n- 变更应用列表白名单为默认显示\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.11.2.apk",
+          "architecture": "未区分架构",
+          "size": 4039159,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.11.2/gkd-v1.11.2.apk",
+          "digest": "sha256:4f0fb3e2b0b2e7a01388f21939cfa89c7c03fccd33a238faf91b39e740e4310f"
+        }
+      ]
+    },
+    {
+      "tag": "v1.11.1",
+      "name": "Release v1.11.1",
+      "published_at": "2025-11-13T11:46:28Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.11.1",
+      "body": "# v1.11.1\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 修复规则状态异常导致重复执行\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.11.1.apk",
+          "architecture": "未区分架构",
+          "size": 4039163,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.11.1/gkd-v1.11.1.apk",
+          "digest": "sha256:fa301c459faedb558376597535cccda12a4ab31e01b5a6e63da28cfed918d879"
+        }
+      ]
+    },
+    {
+      "tag": "v1.11.0",
+      "name": "Release v1.11.0",
+      "published_at": "2025-11-12T08:01:16Z",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.11.0",
+      "body": "# v1.11.0\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 优化视力障碍用户体验\n- 优化多个页面的显示和使用体验\n- 优化规则编辑弹窗为页面并支持代码高亮\n- 重构应用列表移除部分排序筛选，增加按最近使用排序，显示冻结应用，隐藏无界面应用，支持下拉刷新\n- 新增多个通知栏开关\n- 新增使用协议和隐私政策\n- 新增通知文案支持主标题和副标题\n- 优化任意悬浮窗支持保存上次位置\n- 优化悬浮窗内可点击图标关闭\n- 新增无障碍事件悬浮窗及日志页面\n- 新增截屏快照的应用ID和特征事件选择器\n- 新增应用白名单内暂停匹配\n- 新增局部关闭，在无障碍白名单内关闭无障碍\n- 新增界面服务悬浮窗显示 Activity\n- 重构 Shizuku 授权为单个 启用优化 开关，所有功能内部自动判断开启\n- 优化连接 Shizuku 后自动给 GKD 授权\n- 优化通知管理，服务类常驻通知均增加关闭按钮\n- 优化关于页面反馈提示\n- 优化空白截图增加文字提示\n- 优化所有列表页面点击标题返回顶部\n- 优化规则执行逻辑\n- 新增订阅字段 versionCode 和 versionName\n- 新增订阅字段值 action:'none'\n- 修复在设备重启时启动常驻通知报错\n- 修复 resetMatch=app 且 activityIds 有值时匹配异常\n- 修复选择器 isMatchRoot 不生效的问题\n- 修复 com.android.systemui 系统界面识别异常\n- 修复重新打开屏幕时规则概率不执行\n- 其它多个优化和修复\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.11.0.apk",
+          "architecture": "未区分架构",
+          "size": 4039171,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.11.0/gkd-v1.11.0.apk",
+          "digest": "sha256:e5b46362f1694131766a04f7903448f01b75d56e4adeaa3c043f93c5f6fb9003"
+        }
+      ]
+    },
+    {
+      "tag": "v1.11.0-beta.7",
+      "name": "Release v1.11.0-beta.7",
+      "published_at": "2025-11-05T10:23:51Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.11.0-beta.7",
+      "body": "# v1.11.0-beta.7\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 修复某些设备加载应用列表失败\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.11.0-beta.7.apk",
+          "architecture": "未区分架构",
+          "size": 4025111,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.11.0-beta.7/gkd-v1.11.0-beta.7.apk",
+          "digest": "sha256:8b3d26b8702193c02e4cc9a7e48081f37bad574483702038947577aac294d930"
+        }
+      ]
+    },
+    {
+      "tag": "v1.11.0-beta.6",
+      "name": "Release v1.11.0-beta.6",
+      "published_at": "2025-11-02T16:18:34Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.11.0-beta.6",
+      "body": "# v1.11.0-beta.6\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 优化视力障碍用户体验\n- 优化悬浮窗内可点击图标关闭\n- 优化应用列表中禁用应用的显示\n- 修复选择器 isMatchRoot 不生效的问题\n- 修复从通知栏打开应用时报错的问题\n- 修复HTTP服务快照列表缺失部分信息\n- 其他优化和修复\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.11.0-beta.6.apk",
+          "architecture": "未区分架构",
+          "size": 4008731,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.11.0-beta.6/gkd-v1.11.0-beta.6.apk",
+          "digest": "sha256:7a60de97c211739f23f3e5e1702fa12095356d9f864a7aecf19a4391c32a28f7"
+        }
+      ]
+    },
+    {
+      "tag": "v1.11.0-beta.3",
+      "name": "Release v1.11.0-beta.3",
+      "published_at": "2025-10-17T12:51:04Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.11.0-beta.3",
+      "body": "# v1.11.0-beta.3\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 修复某些设备应用列表加载失败\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.11.0-beta.3.apk",
+          "architecture": "未区分架构",
+          "size": 4008735,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.11.0-beta.3/gkd-v1.11.0-beta.3.apk",
+          "digest": "sha256:3caa1bb40db448301816159dce6969b7841611cadba0067b91b9f32a4c73a393"
+        }
+      ]
+    },
+    {
+      "tag": "v1.11.0-beta.2",
+      "name": "Release v1.11.0-beta.2",
+      "published_at": "2025-10-16T13:30:02Z",
+      "prerelease": true,
+      "draft": false,
+      "html_url": "https://github.com/gkd-kit/gkd/releases/tag/v1.11.0-beta.2",
+      "body": "# v1.11.0-beta.2\n\n以下是本次更新的主要内容\n\n## 优化和修复\n\n- 优化高级授权流程\n- 优化本地图片的显示\n- 优化无应用列表权限提示\n- 修复应用规则概览错误\n- 修复重新打开屏幕时规则概率不执行\n- 其它优化和修复\n\n## 更新方式\n\n- GKD - 设置 - 关于 - 检测更新\n- 下列方式之一\n\n<a href=\"https://gkd.li/guide/\"><img src=\"https://e.gkd.li/f23b704d-d781-494b-9719-393f95683b89\" alt=\"Download from GKD.LI\" width=\"32%\" /></a><a href=\"https://play.google.com/store/apps/details?id=li.songe.gkd\"><img src=\"https://e.gkd.li/f63fabeb-0342-4961-a46d-cac61b0f8856\" alt=\"Download from Google Play\" width=\"32%\" /></a><a href=\"https://github.com/gkd-kit/gkd/releases\"><img src=\"https://e.gkd.li/c1ef2bb9-7472-46d5-9806-81b4c37e5b4d\" alt=\"Download from GitHub releases\" width=\"32%\" /></a>\n",
+      "assets": [
+        {
+          "name": "gkd-v1.11.0-beta.2.apk",
+          "architecture": "未区分架构",
+          "size": 4008735,
+          "content_type": "application/vnd.android.package-archive",
+          "download_url": "https://github.com/gkd-kit/gkd/releases/download/v1.11.0-beta.2/gkd-v1.11.0-beta.2.apk",
+          "digest": "sha256:0dfcac89cb8cdce71541baded075a808535af2794861b8e196db35fd515fa591"
+        }
+      ]
+    }
+  ]
+}
