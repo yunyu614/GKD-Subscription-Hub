@@ -12,7 +12,7 @@
 
 ---
 
-## 先安装 GKD
+## 先安装 GKD\n\n[打开本站 GKD 下载中心](https://yunyu614.github.io/GKD-Subscription-Hub/download.html)：直接查看正式版、预览版、历史 APK 和文件架构信息，下载按钮直达官方 APK 资产。
 
 GKD 是 Android 自动点击应用，基于无障碍能力、选择器和订阅规则工作。**GKD 默认不内置第三方规则**，安装应用后需要自行添加可信订阅。
 
