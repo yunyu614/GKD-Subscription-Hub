@@ -32,6 +32,15 @@ class WorkspaceV6Tests(unittest.TestCase):
         self.assertIn("@media(max-width:720px)", css)
         self.assertIn("prefers-reduced-motion:reduce", css)
 
+    def test_legacy_pages_share_palette_and_no_longer_reserve_mobile_dock(self):
+        css = (ROOT / "assets/workspace-v6.css").read_text(encoding="utf-8")
+        self.assertIn("--line:var(--w-line)", css)
+        self.assertIn("main>header>.nav", css)
+        self.assertIn("padding-bottom:36px!important", css)
+        js = (ROOT / "assets/workspace-v6.js").read_text(encoding="utf-8")
+        self.assertIn("aria-controls", js)
+        self.assertIn("document.body.style.overflow='hidden'", js)
+
     def test_download_center_uses_local_manifest_and_official_asset_urls(self):
         html = (ROOT / "download.html").read_text(encoding="utf-8")
         manifest = json.loads((ROOT / "data/gkd-releases.json").read_text(encoding="utf-8"))
