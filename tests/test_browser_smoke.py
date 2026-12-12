@@ -201,6 +201,7 @@ class BrowserSmokeTests(unittest.TestCase):
         page = self.browser.new_page(viewport={"width": 390, "height": 844})
         page.goto(f"{self.base}/export.html", wait_until="networkidle")
         known = page.evaluate("fetch('./data/sources.json').then(r => r.json()).then(x => x[0].id)")
+        page.evaluate("localStorage.setItem('gkd-hub-favorites', JSON.stringify(['stale-old-id']))")
         page.locator("#fav-import").set_input_files({
             "name": "favorites.json",
             "mimeType": "application/json",
