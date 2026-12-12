@@ -28,7 +28,7 @@ GKD 默认不内置第三方规则。本站不会因为某个项目可访问、S
 | 数据管理 | [候选审核](https://yunyu614.github.io/GKD-Subscription-Hub/candidates.html) | 查看自动发现线索、审核结论、排除原因和复审条件 |
 | 数据管理 | [来源档案](https://yunyu614.github.io/GKD-Subscription-Hub/lineage.html) | 查看作者披露或人工核验的来源链，不对未披露关系作推断 |
 | 数据管理 | [订阅对比](https://yunyu614.github.io/GKD-Subscription-Hub/compare.html) | 最多选择三个正式目录项目并排比较 |
-| 数据管理 | [收藏与数据迁移](https://yunyu614.github.io/GKD-Subscription-Hub/export.html) | 备份/恢复本地收藏，导出 JSON 与 CSV 数据 |
+| 数据管理 | [我的收藏](https://yunyu614.github.io/GKD-Subscription-Hub/favorites.html) | 添加/取消收藏、查看本地收藏项目 |\n| 数据管理 | [收藏与数据迁移](https://yunyu614.github.io/GKD-Subscription-Hub/export.html) | 备份/恢复本地收藏，导出 JSON 与 CSV 数据 |
 | 运行维护 | [运行状态](https://yunyu614.github.io/GKD-Subscription-Hub/status.html) | 分别查看订阅线路 HTTP 检查与上游仓库维护状态 |
 | 运行维护 | [维护历史](https://yunyu614.github.io/GKD-Subscription-Hub/history.html) | 查看线路可用性、响应头、仓库推送与归档变化 |
 | 运行维护 | [RSS 维护动态](https://yunyu614.github.io/GKD-Subscription-Hub/feed.xml) | 订阅公开维护事件 |
