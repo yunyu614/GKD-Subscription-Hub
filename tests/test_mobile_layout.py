@@ -44,7 +44,7 @@ class ProductRebuildTests(unittest.TestCase):
         html=(ROOT/"guide.html").read_text(encoding="utf-8")
         js=(ROOT/"assets/gkd-release.js").read_text(encoding="utf-8")
         self.assertIn("data-gkd-release",html)
-        self.assertIn("api.github.com/repos/gkd-kit/gkd/releases/latest",js)
+        self.assertIn("./data/gkd-releases.json",js)
         self.assertIn("browser_download_url",js)
         self.assertIn("Google Play",html)
         self.assertIn("默认不内置第三方规则",html)
