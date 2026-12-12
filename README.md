@@ -1,78 +1,101 @@
-<div align="center">
+# GKD 订阅中心
 
-# GKD 订阅索引
+**查找社区订阅、核对来源说明、查看线路状态，并直接下载 GKD Android 安装包。**
 
-**查找社区订阅 · 查看来源说明 · 检查线路状态**
+GKD 订阅中心是一个独立的中文社区资源工作台。它整理公开的 GKD 第三方订阅项目和周边工具，提供订阅检索、来源审核、线路监测、候选发现、维护记录、数据导出与使用手册。
 
-一个面向 GKD 用户的中文社区目录。把订阅、本体安装、使用说明、候选审核与维护状态放在同一个入口。
+- **[打开 GKD 订阅中心](https://yunyu614.github.io/GKD-Subscription-Hub/)**
+- **[GKD 应用下载中心](https://yunyu614.github.io/GKD-Subscription-Hub/download.html)**
+- **[中文使用手册](https://yunyu614.github.io/GKD-Subscription-Hub/guide.html)**
+- **[工具生态](https://yunyu614.github.io/GKD-Subscription-Hub/ecosystem.html)**
 
-[打开网站](https://yunyu614.github.io/GKD-Subscription-Hub/) · [安装与使用手册](https://yunyu614.github.io/GKD-Subscription-Hub/guide.html) · [工具生态](https://yunyu614.github.io/GKD-Subscription-Hub/ecosystem.html)
+## 快速开始
 
-</div>
+1. 打开[本站 GKD 下载中心](https://yunyu614.github.io/GKD-Subscription-Hub/download.html)，选择正式版 APK 并直接下载。
+2. 安装 GKD，按系统提示启用无障碍服务。
+3. 返回订阅中心，检索并阅读订阅项目的用途、作者声明、许可证和行为提示。
+4. 仅对已核验且允许展示导入入口的项目复制订阅地址，再到 GKD 中添加。
+5. 初次使用建议先观察规则行为，不要一次性启用不熟悉的规则组。
 
----
+GKD 默认不内置第三方规则。本站不会因为某个项目可访问、Star 数较高或最近有更新，就自动将它认定为安全、有效或获得再分发授权。
 
-## 先安装 GKD\n\n[打开本站 GKD 下载中心](https://yunyu614.github.io/GKD-Subscription-Hub/download.html)：直接查看正式版、预览版、历史 APK 和文件架构信息，下载按钮直达官方 APK 资产。
+## 功能导航
 
-GKD 是 Android 自动点击应用，基于无障碍能力、选择器和订阅规则工作。**GKD 默认不内置第三方规则**，安装应用后需要自行添加可信订阅。
+| 模块 | 页面 | 功能 |
+|---|---|---|
+| 工作台 | [订阅目录](https://yunyu614.github.io/GKD-Subscription-Hub/#catalog) | 搜索名称、作者、仓库和用途；按分类/状态筛选；查看详情与复制已核验入口 |
+| 订阅详情 | [项目详情页](https://yunyu614.github.io/GKD-Subscription-Hub/source.html) | 查看作者声明、许可、行为提示、来源信息和订阅线路 |
+| 数据管理 | [候选审核](https://yunyu614.github.io/GKD-Subscription-Hub/candidates.html) | 查看自动发现线索、审核结论、排除原因和复审条件 |
+| 数据管理 | [来源档案](https://yunyu614.github.io/GKD-Subscription-Hub/lineage.html) | 查看作者披露或人工核验的来源链，不对未披露关系作推断 |
+| 数据管理 | [订阅对比](https://yunyu614.github.io/GKD-Subscription-Hub/compare.html) | 最多选择三个正式目录项目并排比较 |
+| 数据管理 | [收藏与数据迁移](https://yunyu614.github.io/GKD-Subscription-Hub/export.html) | 备份/恢复本地收藏，导出 JSON 与 CSV 数据 |
+| 运行维护 | [运行状态](https://yunyu614.github.io/GKD-Subscription-Hub/status.html) | 分别查看订阅线路 HTTP 检查与上游仓库维护状态 |
+| 运行维护 | [维护历史](https://yunyu614.github.io/GKD-Subscription-Hub/history.html) | 查看线路可用性、响应头、仓库推送与归档变化 |
+| 运行维护 | [RSS 维护动态](https://yunyu614.github.io/GKD-Subscription-Hub/feed.xml) | 订阅公开维护事件 |
+| GKD 工具 | [应用下载](https://yunyu614.github.io/GKD-Subscription-Hub/download.html) | 查看正式版、预览版、历史版本和 APK 资产，直达官方文件 |
+| GKD 工具 | [使用手册](https://yunyu614.github.io/GKD-Subscription-Hub/guide.html) | 安装、订阅导入、规则管理、选择器、快照和隐私说明 |
+| GKD 工具 | [工具生态](https://yunyu614.github.io/GKD-Subscription-Hub/ecosystem.html) | GKD 本体、快照审查、规则制作和社区工具索引 |
 
-- [在本站 GKD 下载中心直接下载 APK](https://yunyu614.github.io/GKD-Subscription-Hub/download.html)
-- [Google Play 安装](https://play.google.com/store/apps/details?id=li.songe.gkd)
-- [在本站阅读完整中文安装与使用手册](https://yunyu614.github.io/GKD-Subscription-Hub/guide.html#install)
+## GKD 下载说明
 
-> 本站定期同步官方 Release 元数据，在本站展示版本和 APK 资产并提供直链下载；文件仍由官方发布，不重新打包、不镜像托管。
+下载中心定期同步 GKD 官方 GitHub Releases 的版本元数据，并在本站展示版本号、发布时间、APK 文件名、架构标记、文件大小和可用的摘要信息。
 
-## 网站导航
+- 用户在本站选择版本和 APK，不需要先进入 Releases 页面寻找安装包。
+- 下载按钮直接指向对应的官方 Release APK 资产。
+- APK 不由本站重新打包、修改或镜像托管。
+- 如果官方发布暂时没有 APK 资产，页面会如实显示，不会伪造下载入口。
+- Google Play 入口和本站中文安装说明也在下载中心提供。
 
-| 页面 | 用途 |
-|---|---|
-| [订阅目录](https://yunyu614.github.io/GKD-Subscription-Hub/) | 搜索订阅、按类型筛选、查看说明并复制已核验的公开入口 |
-| [运行状态](https://yunyu614.github.io/GKD-Subscription-Hub/status.html) | 查看订阅线路 HTTP 状态、仓库归档状态与最近推送时间 |
-| [候选项目](https://yunyu614.github.io/GKD-Subscription-Hub/candidates.html) | 查看尚未收录项目及逐项审核理由 |
-| [GKD 应用下载](https://yunyu614.github.io/GKD-Subscription-Hub/download.html) | 在本站查看正式版、历史版本与 APK 直链下载 |\n| [使用手册](https://yunyu614.github.io/GKD-Subscription-Hub/guide.html) | 安装、添加订阅、规则管理、选择器、快照与隐私说明 |
-| [工具生态](https://yunyu614.github.io/GKD-Subscription-Hub/ecosystem.html) | GKD 本体、快照审查、规则制作与社区工具 |
-| [订阅对比](https://yunyu614.github.io/GKD-Subscription-Hub/compare.html) | 对比正式目录中的订阅定位与公开信息 |
-| [维护历史](https://yunyu614.github.io/GKD-Subscription-Hub/history.html) | 查看上游仓库与线路变化记录 |
-| [数据导出](https://yunyu614.github.io/GKD-Subscription-Hub/export.html) | 导出目录、状态和候选数据 |
-
-## 收录与审核原则
+## 收录、审核与检测边界
 
 - 只整理公开项目元数据和作者公开发布的入口，不下载、修改或托管第三方规则文件。
-- 只有确认订阅用途、公开入口和来源证据的项目才进入正式目录。
-- 传播受限、作者自用、来源授权边界不清或已归档的项目，不提供订阅复制入口。
-- 候选项目是待审核线索，不是推荐列表；自动发现不会自动转正。
-- HTTP 请求成功只表示线路在检测时可访问，不代表规则安全、有效或兼容。
-- 仓库许可证不自动覆盖整合进来的第三方规则；来源链和再分发许可必须分别核对。
-- 对自动权限处理、自动确认、坐标点击、领取奖励等高影响行为单独提示，不用“去广告”概括其实际行为。
+- 只有核对订阅用途、公开入口和来源证据后，才考虑进入正式目录。
+- 作者自用、明确限制传播、来源授权边界不清或已归档的项目，不提供订阅复制入口。
+- 候选项目是待审核线索，不是推荐榜单；自动发现不会自动转正。
+- 仓库许可证不自动覆盖整合进来的第三方规则；上游来源和再分发许可需要分别核对。
+- HTTP 检测只用于观察线路可访问性，不下载或解析订阅正文，也不构成规则安全审计。
+- 仓库归档、最近推送时间和订阅线路健康是不同事实，不应混为一个“安全评分”。
 
-## 候选审核
+## 数据与自动化
 
-候选库按审核结论组织，不按 Star 数做推荐排名。每条记录提供项目地址、发现线索、复审结论和理由。审核结论主要分为：
+- `data/sources.json`：正式目录及订阅来源元数据。
+- `status/status.json`：最近一次仓库与订阅线路检查结果。
+- `status/candidates.json`：候选发现与人工审核记录。
+- `status/history.json`：维护变化事件。
+- `data/gkd-releases.json`：从官方 Releases 同步的 GKD 版本与 APK 资产清单。
 
-- **不符合独立订阅源条件**：例如官方模板、客户端、规则编辑器、自动化流水线或纯镜像工具。
-- **传播 / 来源授权受限**：作者明确限制传播，或整合内容的上游授权证据不足。
-- **证据不足**：缺少明确订阅入口、订阅标识、许可证或必要的作者说明。
+GitHub Actions 负责定期检查订阅线路、发现候选、生成 RSS、同步 GKD 发布信息和部署网站。数据校验与浏览器测试用于防止结构和交互回归。
 
-只有在来源、授权、入口和维护信息达到审核门槛后，才会考虑纳入正式目录。
+## 本地检查
 
-## 状态检测范围
+```bash
+python scripts/validate_data.py
+python scripts/check_sources.py
+python -m unittest discover -s tests -v
+python scripts/build_feed.py
+```
 
-自动检查会访问登记的仓库页面和订阅 URL。订阅 URL 使用 HTTP HEAD 请求并记录响应状态及可用响应头；不下载或解析订阅内容。仓库维护状态参考公开的归档标记、最近推送时间等元数据。检测结果只用于维护观察，不构成安全审计。
+浏览器冒烟测试使用 Playwright Chromium；在本地运行前安装：
 
-## 本地运行检查
-
-- `python scripts/check_sources.py`
-- `python scripts/validate_data.py`
-- `python -m unittest discover -s tests`
+```bash
+python -m pip install playwright
+python -m playwright install chromium
+```
 
 ## 反馈与贡献
 
-欢迎提交新订阅线索、修正失效链接或补充作者公开声明。请提供上游仓库地址、作者公开发布的完整订阅入口及出处、订阅用途与 ID、许可证和传播限制、已知默认启用范围与高影响操作。
+欢迎提交新订阅线索、修正失效入口或补充作者公开声明。请尽量提供：
+
+- 上游仓库地址；
+- 作者公开发布的完整订阅入口及出处；
+- 订阅用途与 ID；
+- 许可证文件和传播限制；
+- 已知默认启用范围与高影响操作。
 
 请勿提交私有订阅地址、个人快照或未经授权转载的规则内容。
 
-## 声明
+## 项目声明
 
 本项目是独立社区索引，与 GKD 官方项目没有隶属或背书关系。GKD 应用及各订阅源的版权、许可和维护责任归其各自权利人。本站不保证任何第三方规则的安全性、准确性、有效性或兼容性。
 
-官方项目：[gkd-kit/gkd](https://github.com/gkd-kit/gkd) · [GKD 网站](https://gkd.li/)
+官方项目：[GKD GitHub 仓库](https://github.com/gkd-kit/gkd) · [GKD 网站与文档](https://gkd.li/)
