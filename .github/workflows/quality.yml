@@ -30,6 +30,15 @@ jobs:
         run: python scripts/validate_data.py
       - name: Run unit tests
         run: python -m unittest discover -s tests -v
+      - name: Build and validate RSS feed
+        run: |
+          python scripts/build_feed.py
+          python - <<'PY'
+          import xml.etree.ElementTree as ET
+          root = ET.parse("feed.xml").getroot()
+          assert root.tag == "rss" and root.find("channel") is not None
+          print("RSS XML OK")
+          PY
       - name: Compile Python scripts
         run: python -m compileall -q scripts tests
       - name: Check inline JavaScript syntax
