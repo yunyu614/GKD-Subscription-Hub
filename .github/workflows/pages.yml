@@ -94,8 +94,8 @@ jobs:
                       subprocess.run(["node", "--check", handle.name], check=True)
               print(f"JavaScript syntax OK: {page} ({len(parser.scripts)} inline script blocks)")
 
-          for script in ("assets/gkd-release.js", "assets/site-nav.js", "assets/workspace-v6.js"):
-              subprocess.run(["node", "--check", script], check=True)
+          for script in Path("assets").rglob("*.js"):
+              subprocess.run(["node", "--check", str(script)], check=True)
               print(f"JavaScript syntax OK: {script}")
 
           sources = json.loads(Path("data/sources.json").read_text(encoding="utf-8"))
