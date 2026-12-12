@@ -1,0 +1,53 @@
+name: 订阅源信息反馈
+description: 报告订阅线路、仓库地址、维护状态或公开声明信息问题
+title: "[反馈] "
+labels: ["source-feedback"]
+body:
+  - type: dropdown
+    id: feedback_type
+    attributes:
+      label: 反馈类型
+      options:
+        - 订阅线路失效
+        - 仓库迁移或删除
+        - 维护状态不准确
+        - 作者或项目资料错误
+        - 许可证 / 传播声明更正
+        - 风险或行为提示补充
+        - 重复项目 / 来源关系
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: source_id
+    attributes:
+      label: 项目 ID 或仓库名称
+      description: 可填写详情页中的项目 ID，或 owner/repository。
+      placeholder: owner/repository
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 问题说明
+      description: 请说明观察到的问题、复现条件和建议修正内容。
+      placeholder: 请尽量提供可核验的信息。
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: 证据链接
+      description: 作者 README、LICENSE、公告或可公开访问的相关页面。
+      placeholder: https://...
+    validations:
+      required: false
+  - type: checkboxes
+    id: policy
+    attributes:
+      label: 提交确认
+      options:
+        - label: 我没有提交私有订阅地址、未公开文件或第三方规则内容。
+          required: true
+        - label: 我理解反馈需要人工核验，不会自动修改正式目录。
+          required: true
