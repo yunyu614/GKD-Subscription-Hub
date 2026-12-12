@@ -30,7 +30,7 @@
   "excluded_archived": 1,
   "excluded_low_signal": 113,
   "excluded_by_policy": 4,
-  "included_policy_limited": 30,
+  "included_policy_limited": 32,
   "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。传播限制或来源授权边界不清的项目会保留仓库线索供用户自行查看，但不提供订阅直链、不自动写入 data/sources.json，也不代表获得作者授权。",
   "candidates": [
     {
