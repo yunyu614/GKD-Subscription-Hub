@@ -21,5 +21,5 @@
  overlay.addEventListener('click',close);
  document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
  aside.addEventListener('click',e=>{if(e.target.closest('a')&&innerWidth<=720){close();button.focus()}});
- window.addEventListener('resize',()=>{if(innerWidth>720)close()});
+ window.addEventListener('resize',()=>{if(innerWidth>720){close();aside.setAttribute('aria-hidden','false')}else if(!document.body.classList.contains('workspace-menu-open'))aside.setAttribute('aria-hidden','true')});
 })();
