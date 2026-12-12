@@ -22,9 +22,10 @@ h2{font-size:17px;margin:0 0 10px}.grid{display:grid;grid-template-columns:1fr 1
 <div id="content"><div class="empty">正在加载…</div></div>
 <footer class="footer">本页展示目录已核验的公开元数据、作者声明线索和 HTTP 维护检测结果，不构成规则安全审计、有效性或兼容性保证。不会下载、解析或保存第三方订阅规则内容。</footer>
 </main>
+<script src="./assets/favorites-store.js"></script>
 <script>
-const $=id=>document.getElementById(id),params=new URLSearchParams(location.search),id=params.get("id"),FAV_KEY="gkd-hub-favorites";
-function favorites(){try{const value=JSON.parse(localStorage.getItem(FAV_KEY)||"[]");return Array.isArray(value)?value.filter(x=>typeof x==="string"):[]}catch{return[]}}
+const $=id=>document.getElementById(id),params=new URLSearchParams(location.search),id=params.get("id");
+function favorites(){return GKDFavorites.read()}
 function updateFavoriteButton(sourceId){const active=favorites().includes(sourceId),b=$("favoriteToggle");b.textContent=active?"已收藏 · 取消收藏":"收藏";b.setAttribute("aria-pressed",String(active))}
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const date=v=>v?String(v).replace("T"," ").replace("Z"," UTC").slice(0,19):"未知";
@@ -70,6 +71,6 @@ out+='</section>';$("content").innerHTML=out;
 $("content").addEventListener("click",async e=>{const b=e.target.closest("button[data-url]");if(!b)return;const url=b.dataset.url;try{if(navigator.clipboard&&window.isSecureContext)await navigator.clipboard.writeText(url);else{const t=document.createElement("textarea");t.value=url;t.style.position="fixed";t.style.opacity="0";document.body.appendChild(t);t.select();const ok=document.execCommand("copy");t.remove();if(!ok)throw Error("copy failed")}const old=b.textContent;b.textContent="✓ 已复制";setTimeout(()=>b.textContent=old,1600)}catch{b.textContent="复制失败，请手动复制";}});
 async function init(){if(!id){$("name").textContent="未指定订阅源";$("content").innerHTML='<div class="empty">请从导航首页打开具体项目详情。</div>';return}try{const [a,b,c]=await Promise.all([fetch("./data/sources.json"),fetch("./status/status.json").catch(()=>null),fetch("./status/history.json").catch(()=>null)]);if(!a.ok)throw Error("订阅索引加载失败");const sources=await a.json(),source=sources.find(x=>x.id===id);if(!source)throw Error("未找到该订阅源");const st=b&&b.ok?await b.json():null,h=c&&c.ok?await c.json():null;render(source,(st?.results||[]).find(x=>x.id===id),h);$("favoriteToggle").hidden=false;updateFavoriteButton(id)}catch(e){$("name").textContent="详情加载失败";$("content").innerHTML='<div class="empty">'+esc(e.message)+'</div>'}}
 init();
-$("favoriteToggle").addEventListener("click",()=>{const s=new Set(favorites());s.has(id)?s.delete(id):s.add(id);localStorage.setItem(FAV_KEY,JSON.stringify([...s]));updateFavoriteButton(id)});
+$("favoriteToggle").addEventListener("click",()=>{GKDFavorites.toggle(id);updateFavoriteButton(id)});
 </script>
 <script src="./assets/workspace-v6.js"></script></body></html>
