@@ -81,7 +81,7 @@ jobs:
                       self.in_script = False
                       self.current = []
 
-          for page in ("index.html", "source.html", "candidates.html", "history.html"):
+          for page in ("index.html", "source.html", "candidates.html", "history.html", "status.html", "guide.html", "ecosystem.html"):
               parser = InlineScripts()
               parser.feed(Path(page).read_text(encoding="utf-8"))
               for number, script in enumerate(parser.scripts, 1):
@@ -90,6 +90,10 @@ jobs:
                       handle.flush()
                       subprocess.run(["node", "--check", handle.name], check=True)
               print(f"JavaScript syntax OK: {page} ({len(parser.scripts)} inline script blocks)")
+
+          for script in ("assets/gkd-release.js", "assets/site-nav.js"):
+              subprocess.run(["node", "--check", script], check=True)
+              print(f"JavaScript syntax OK: {script}")
 
           sources = json.loads(Path("data/sources.json").read_text(encoding="utf-8"))
           status = json.loads(Path("status/status.json").read_text(encoding="utf-8"))
