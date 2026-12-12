@@ -43,8 +43,10 @@ class WorkspaceV6Tests(unittest.TestCase):
 
     def test_download_center_uses_local_manifest_and_official_asset_urls(self):
         html = (ROOT / "download.html").read_text(encoding="utf-8")
+        script = (ROOT / "assets/download.js").read_text(encoding="utf-8")
         manifest = json.loads((ROOT / "data/gkd-releases.json").read_text(encoding="utf-8"))
-        self.assertIn("./data/gkd-releases.json", html)
+        self.assertIn("./assets/download.js", html)
+        self.assertIn("./data/gkd-releases.json", script)
         self.assertEqual(manifest["schema"], "gkd-release-index.v1")
         self.assertTrue(manifest["releases"])
         stable = next(x for x in manifest["releases"] if not x["prerelease"] and not x["draft"])
