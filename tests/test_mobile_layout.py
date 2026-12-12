@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = ["index.html","candidates.html","source.html","status.html","history.html","guide.html","lineage.html","export.html","compare.html","ecosystem.html","download.html"]
+PAGES = ["index.html","candidates.html","source.html","status.html","history.html","guide.html","lineage.html","export.html","compare.html","ecosystem.html","download.html","favorites.html"]
 
 class ProductRebuildTests(unittest.TestCase):
     def test_all_pages_use_shared_design_and_no_floating_dock(self):
