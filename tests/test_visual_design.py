@@ -1,4 +1,6 @@
 from pathlib import Path
+from html.parser import HTMLParser
+from urllib.parse import urlsplit
 import unittest
 ROOT=Path(__file__).resolve().parents[1]
 class VisualDesignTests(unittest.TestCase):
@@ -13,6 +15,24 @@ class VisualDesignTests(unittest.TestCase):
  def test_download_filters_never_include_draft_releases(self):
   page=(ROOT/'download.html').read_text(encoding='utf-8')
   self.assertIn("releases.filter(r=>!r.draft&&(filter==='all'||(filter==='stable'?!r.prerelease:!!r.prerelease)))",page)
+ def test_local_page_and_asset_references_resolve(self):
+  class References(HTMLParser):
+   def __init__(self):
+    super().__init__(); self.values=[]
+   def handle_starttag(self, tag, attrs):
+    for key,value in attrs:
+     if key in {"href","src"} and value: self.values.append(value)
+  for page in ROOT.glob("*.html"):
+   parser=References(); parser.feed(page.read_text(encoding="utf-8"))
+   for value in parser.values:
+    parsed=urlsplit(value)
+    if parsed.scheme or parsed.netloc or not parsed.path or parsed.path=="feed.xml": continue
+    target=(ROOT/parsed.path).resolve()
+    self.assertTrue(target.is_relative_to(ROOT), f"{page}: unsafe local reference {value}")
+    self.assertTrue(target.exists(), f"{page}: missing local reference {value}")
+ def test_workspace_has_keyboard_focus_indicators(self):
+  css=(ROOT/'assets/workspace-v6.css').read_text(encoding='utf-8')
+  self.assertIn(':focus-visible',css)
  def test_responsive_and_motion_preferences(self):
   css=(ROOT/'assets/rebuild-v5.css').read_text(encoding='utf-8')
   self.assertIn('@media(max-width:800px)',css)
