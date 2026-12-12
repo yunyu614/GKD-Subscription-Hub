@@ -42,6 +42,17 @@ class WorkspaceV6Tests(unittest.TestCase):
         self.assertTrue(stable["assets"])
         for asset in stable["assets"]:
             self.assertTrue(asset["download_url"].startswith("https://github.com/gkd-kit/gkd/releases/download/"))
+            self.assertTrue(asset["name"].lower().endswith(".apk"))
+            self.assertTrue(asset.get("digest", "").startswith("sha256:"))
+
+    def test_favorites_page_is_part_of_navigation_and_local_data_flow(self):
+        html = (ROOT / "favorites.html").read_text(encoding="utf-8")
+        nav = (ROOT / "assets/workspace-v6.js").read_text(encoding="utf-8")
+        export = (ROOT / "export.html").read_text(encoding="utf-8")
+        self.assertIn('gkd-hub-favorites', html)
+        self.assertIn('favorites.html', nav)
+        self.assertIn('known.has(x)', export)
+        self.assertIn('gkd-hub-favorites.v1', export)
 
     def test_release_sync_script_is_present(self):
         script = (ROOT / "scripts/sync_gkd_releases.py").read_text(encoding="utf-8")
@@ -49,6 +60,8 @@ class WorkspaceV6Tests(unittest.TestCase):
         self.assertIn("No releases received", script)
         self.assertIn("schedule:", workflow)
         self.assertIn("GITHUB_TOKEN", workflow)
+        self.assertIn("per_page=100", script)
+        self.assertIn("range(1, 11)", script)
 
 if __name__ == "__main__":
     unittest.main()
