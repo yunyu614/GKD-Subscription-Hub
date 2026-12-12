@@ -14,10 +14,11 @@
 .detail{font-size:13px;color:var(--muted);margin-top:10px;overflow-wrap:anywhere}.detail code{color:#d6e2f1}.empty{padding:30px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:12px}.foot{font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;margin-top:28px}
 @media(max-width:650px){.toolbar{grid-template-columns:1fr}.stats{gap:8px}.stat{padding:10px}.stat strong{font-size:20px}}
 .mobile-dock{display:none}@media(max-width:650px){.mobile-dock{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;z-index:20;left:10px;right:10px;bottom:calc(9px + env(safe-area-inset-bottom));padding:7px;background:rgba(21,29,41,.96);border:1px solid #273447;border-radius:15px;box-shadow:0 8px 28px rgba(0,0,0,.25);backdrop-filter:blur(14px)}.mobile-dock a{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;padding:5px 0;color:#9eacbf;font-size:10px}body{padding-bottom:calc(80px + env(safe-area-inset-bottom))}}
-</style></head>
+</style><link rel="alternate" type="application/rss+xml" title="GKD Subscription Hub · 维护动态" href="./feed.xml">
+</head>
 <body><main class="wrap">
 <header><h1>维护历史</h1><div class="muted">追踪公开订阅入口与上游仓库的元数据变化 · 自动每日更新</div>
-<div class="nav"><a href="./">← 返回订阅导航</a><a href="./candidates.html">待审核候选</a><a href="./status.html">状态中心</a><a href="./guide.html">项目指南</a><a href="./compare.html">订阅对比</a><a href="https://github.com/yunyu614/GKD-Subscription-Hub" target="_blank" rel="noopener">GitHub 仓库 ↗</a></div></header>
+<div class="nav"><a href="./">← 返回订阅导航</a><a href="./candidates.html">待审核候选</a><a href="./status.html">状态中心</a><a href="./guide.html">项目指南</a><a href="./compare.html">订阅对比</a><a href="./lineage.html">来源关系</a><a href="./export.html">数据导出</a><a href="https://github.com/yunyu614/GKD-Subscription-Hub" target="_blank" rel="noopener">GitHub 仓库 ↗</a></div></header>
 <section class="stats"><div class="stat"><strong id="count">—</strong><span>保留事件</span></div><div class="stat"><strong id="headers">—</strong><span>响应头变化</span></div><div class="stat"><strong id="availability">—</strong><span>线路状态变化</span></div></section>
 <section class="toolbar"><input id="search" type="search" placeholder="搜索项目、仓库或事件…"><select id="type"><option value="">全部事件类型</option><option value="endpoint_headers">订阅响应头变化</option><option value="endpoint_availability">线路可用状态变化</option><option value="repository_push">仓库有新推送</option><option value="repository_archive">仓库归档状态变化</option></select></section>
 <div id="events"><div class="empty">正在加载历史记录…</div></div>

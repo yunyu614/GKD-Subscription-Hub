@@ -14,8 +14,20 @@
 - [维护历史](https://yunyu614.github.io/GKD-Subscription-Hub/history.html)
 - [订阅对比](https://yunyu614.github.io/GKD-Subscription-Hub/compare.html)
 - [项目指南](https://yunyu614.github.io/GKD-Subscription-Hub/guide.html)
+- [来源关系](https://yunyu614.github.io/GKD-Subscription-Hub/lineage.html)
+- [数据导出与收藏迁移](https://yunyu614.github.io/GKD-Subscription-Hub/export.html)
+- [RSS 维护动态](https://yunyu614.github.io/GKD-Subscription-Hub/feed.xml)
 
 在线导航：[https://yunyu614.github.io/GKD-Subscription-Hub/](https://yunyu614.github.io/GKD-Subscription-Hub/)。网站现包含订阅目录、候选发现、状态中心、维护历史、订阅对比和项目指南六个入口。订阅目录支持搜索、分类筛选、维护状态筛选和链接状态展示，并提示订阅线路响应头是否发生变化；新增[维护历史页](https://yunyu614.github.io/GKD-Subscription-Hub/history.html)，可追踪线路状态及上游仓库元数据变化；仅对已核验的公开订阅入口提供「➕ 复制订阅地址」按钮；待核验、传播受限、已归档或来源授权边界不明的条目只提供上游仓库入口。页面顶部也提供「🌟 给导航项目点 Star」入口。数据源为 [data/sources.json](data/sources.json)。
+
+## 2.0 新增功能
+
+- 状态中心：分别展示订阅线路 HTTP 状态与上游仓库维护元数据。
+- 订阅对比：并排比较最多三个正式目录项目，不生成安全或质量评分。
+- 来源关系：只展示作者公开披露或人工核验记录中明确的来源链，不推断未披露关系。
+- 数据导出：支持目录、状态、历史、候选 JSON，目录 CSV，以及本地收藏备份 / 恢复。
+- RSS：将公开维护历史生成为 `feed.xml`，仅包含元数据事件。
+- 反馈 Issue：提供线路、仓库、作者声明、风险提示和来源关系的结构化反馈入口。
 
 ## 项目原则
 
