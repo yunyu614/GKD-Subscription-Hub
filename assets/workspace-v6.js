@@ -20,7 +20,16 @@
  function close(){document.body.classList.remove('workspace-menu-open');button.setAttribute('aria-expanded','false');aside.setAttribute('aria-hidden','true');document.body.style.overflow='';if(aside.contains(document.activeElement))button.focus();}
  button.addEventListener('click',()=>{const open=!document.body.classList.contains('workspace-menu-open');if(open){document.body.classList.add('workspace-menu-open');document.body.style.overflow='hidden';aside.setAttribute('aria-hidden','false');button.setAttribute('aria-expanded','true');const first=aside.querySelector('a');if(first)first.focus()}else close()});
  overlay.addEventListener('click',close);
- document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+ document.addEventListener('keydown',e=>{
+  const isOpen=document.body.classList.contains('workspace-menu-open');
+  if(e.key==='Escape'&&isOpen){close();return}
+  if(e.key!=='Tab'||!isOpen)return;
+  const focusable=[...aside.querySelectorAll('a[href],button:not([disabled]),[tabindex]:not([tabindex="-1"])')].filter(el=>el.getClientRects().length);
+  if(!focusable.length)return;
+  const first=focusable[0],last=focusable[focusable.length-1];
+  if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
+  else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
+ });
  aside.addEventListener('click',e=>{if(e.target.closest('a')&&innerWidth<=720){close();button.focus()}});
  window.addEventListener('resize',()=>{if(innerWidth>720){close();aside.setAttribute('aria-hidden','false')}else if(!document.body.classList.contains('workspace-menu-open'))aside.setAttribute('aria-hidden','true')});
 })();
