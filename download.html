@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="在本站查看 GKD 官方 Android 安装包、正式版本、预览版本和历史 APK 下载。">
+<meta name="theme-color" content="#f5f6f8">
+<title>GKD 应用下载 · GKD 订阅中心</title>
+<link rel="stylesheet" href="./assets/rebuild-v5.css">
+<link rel="stylesheet" href="./assets/workspace-v6.css">
+<style>
+.download-layout{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:22px;align-items:start}
+.download-main,.download-side{background:#fff;border:1px solid var(--w-line);border-radius:13px;overflow:hidden}
+.download-section{padding:20px;border-bottom:1px solid var(--w-line)}
+.download-section:last-child{border-bottom:0}
+.download-section h2{font-size:17px;margin:0 0 5px}
+.download-section>p{margin:0;color:var(--w-muted);font-size:12px}
+.release-item{padding:17px 20px;border-top:1px solid var(--w-line)}
+.release-item:first-child{border-top:0}
+.release-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px}
+.release-head h3{margin:0;font-size:15px}
+.release-meta{color:var(--w-muted);font-size:11px;margin-top:4px}
+.release-assets{display:grid;gap:8px;margin-top:13px}
+.asset-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 12px;border:1px solid var(--w-line);border-radius:9px;background:#fff}
+.asset-info{min-width:0}
+.asset-name{font-size:12px;font-weight:700;overflow-wrap:anywhere}
+.asset-detail{font-size:10px;color:var(--w-muted);margin-top:3px}
+.asset-download{flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:7px 12px;border-radius:8px;background:#273d34;color:#fff;font-size:11px;font-weight:700;text-decoration:none}
+.asset-download:hover{color:#fff;background:#1f322b}
+.release-side-row{padding:12px 16px;border-top:1px solid var(--w-line);font-size:12px}
+.release-side-row:first-child{border-top:0}
+.release-side-row strong{display:block;margin-bottom:3px}
+.release-side-row span{color:var(--w-muted)}
+.release-filter{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.release-filter button{border:1px solid var(--w-line);background:#fff;border-radius:8px;padding:7px 11px;font-size:11px;color:#535d68}
+.release-filter button[aria-pressed=true]{background:var(--w-brand-soft);border-color:#efc6a9;color:#91410f;font-weight:700}
+.release-error{padding:18px;color:var(--w-bad);background:var(--w-bad-bg);border-radius:9px;font-size:12px}
+@media(max-width:760px){.download-layout{grid-template-columns:1fr}.download-side{order:-1}.download-section{padding:16px}.release-item{padding:15px}.asset-row{align-items:flex-start}.asset-download{white-space:nowrap}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<section class="pagehead"><div class="eyebrow">OFFICIAL ANDROID RELEASES</div><h1>GKD 应用下载</h1><p>在本站查看版本、发布时间和 APK 资产。下载按钮直接指向 GKD 官方发布文件，不需要先进入 GitHub Releases 页面寻找安装包。</p></section>
+<div class="download-layout">
+<section class="download-main">
+<div class="download-section"><h2>版本列表</h2><p id="syncInfo">正在读取本站同步的官方版本索引…</p><div class="release-filter" role="group" aria-label="版本筛选"><button type="button" data-filter="stable" aria-pressed="true">正式版</button><button type="button" data-filter="preview" aria-pressed="false">预览版</button><button type="button" data-filter="all" aria-pressed="false">全部版本</button></div></div>
+<div id="releaseList"><div class="empty">正在加载版本…</div></div>
+</section>
+<aside class="download-side">
+<div class="download-section"><h2>安装说明</h2><p>首次使用建议先阅读安装步骤和权限说明。</p><div style="margin-top:12px"><a class="btn primary" href="./guide.html#install">阅读本站安装手册</a></div></div>
+<div class="release-side-row"><strong>下载来源</strong><span>GKD 官方 GitHub Release 资产</span></div>
+<div class="release-side-row"><strong>文件处理</strong><span>本站不重新打包、不修改、不托管 APK 文件。</span></div>
+<div class="release-side-row"><strong>安装渠道</strong><span><a href="https://play.google.com/store/apps/details?id=li.songe.gkd" target="_blank" rel="noopener">Google Play</a></span></div>
+<div class="release-side-row"><strong>官方项目</strong><span><a href="https://github.com/gkd-kit/gkd" target="_blank" rel="noopener">GKD 官方仓库 ↗</a></span></div>
+</aside>
+</div>
+</main>
+<footer class="sitefoot wrap"><span>GKD 订阅索引 · 独立社区项目，与 GKD 官方无隶属关系</span><span>版本数据定期同步，下载文件由官方发布</span></footer>
+<script>
+const list=document.getElementById('releaseList'),sync=document.getElementById('syncInfo');let releases=[],filter='stable';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const size=n=>n==null?'大小未知':n>=1048576?(n/1048576).toFixed(2)+' MB':(n/1024).toFixed(0)+' KB';
+const date=s=>s?new Date(s).toLocaleString('zh-CN',{hour12:false}):'发布时间未知';
+function draw(){const rows=releases.filter(r=>filter==='all'||(filter==='stable'?!r.prerelease:!!r.prerelease));list.innerHTML=rows.length?rows.map((r,i)=>'<article class="release-item"><div class="release-head"><div><h3>'+esc(r.name||r.tag)+'</h3><div class="release-meta">'+esc(r.tag)+' · '+date(r.published_at)+'</div></div><span class="tag '+(r.prerelease?'warn':'ok')+'">'+(r.prerelease?'预览版':'正式版')+'</span></div><div class="release-assets">'+(r.assets||[]).map(a=>'<div class="asset-row"><div class="asset-info"><div class="asset-name">'+esc(a.name)+'</div><div class="asset-detail">'+esc(a.architecture||'未区分架构')+' · '+size(a.size)+(a.digest?' · SHA 摘要可核验':'')+'</div></div><a class="asset-download" href="'+esc(a.download_url)+'" target="_blank" rel="noopener">下载 APK</a></div>').join('')+'</div></article>').join(''):'<div class="empty">当前筛选下没有可展示的版本。</div>'}
+document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw()}));
+fetch('./data/gkd-releases.json').then(r=>{if(!r.ok)throw Error('本站版本索引暂不可用');return r.json()}).then(d=>{releases=d.releases||[];sync.textContent='最近同步：'+date(d.synced_at)+' · '+releases.length+' 个版本 · 最新正式版 '+(d.latest_stable_tag||'未知');draw()}).catch(e=>{list.innerHTML='<div class="release-error">'+esc(e.message)+'。请稍后重试；页面不会要求你跳转到 Releases 页面寻找 APK。</div>';sync.textContent='无法读取本站版本索引。'});
+</script>
+<script src="./assets/workspace-v6.js"></script>
+</body></html>
