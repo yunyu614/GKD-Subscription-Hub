@@ -14,7 +14,9 @@ class VisualDesignTests(unittest.TestCase):
   self.assertNotIn('}background:#fff;border-bottom:1px solid var(--line)',css)
  def test_download_filters_never_include_draft_releases(self):
   page=(ROOT/'download.html').read_text(encoding='utf-8')
-  self.assertIn("releases.filter(r=>!r.draft&&(filter==='all'||(filter==='stable'?!r.prerelease:!!r.prerelease)))",page)
+  script=(ROOT/'assets/download.js').read_text(encoding='utf-8')
+  self.assertIn('./assets/download.js',page)
+  self.assertIn("releases.filter(r=>!r.draft&&(filter==='all'||(filter==='stable'?!r.prerelease:!!r.prerelease)))",script)
  def test_local_page_and_asset_references_resolve(self):
   class References(HTMLParser):
    def __init__(self):
