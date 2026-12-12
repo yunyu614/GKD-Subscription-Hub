@@ -16,6 +16,7 @@
  const overlay=document.createElement('div');overlay.className='workspace-overlay';overlay.setAttribute('aria-hidden','true');
  document.body.insertBefore(aside,document.body.firstChild);document.body.insertBefore(top,document.body.firstChild);document.body.appendChild(overlay);
  const button=top.querySelector('button');
+ aside.setAttribute('aria-hidden',String(window.innerWidth<=720));
  function close(){document.body.classList.remove('workspace-menu-open');button.setAttribute('aria-expanded','false');aside.setAttribute('aria-hidden','true');document.body.style.overflow='';if(aside.contains(document.activeElement))button.focus();}
  button.addEventListener('click',()=>{const open=!document.body.classList.contains('workspace-menu-open');if(open){document.body.classList.add('workspace-menu-open');document.body.style.overflow='hidden';aside.setAttribute('aria-hidden','false');button.setAttribute('aria-expanded','true');const first=aside.querySelector('a');if(first)first.focus()}else close()});
  overlay.addEventListener('click',close);
