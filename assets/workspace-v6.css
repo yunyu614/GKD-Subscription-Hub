@@ -172,3 +172,6 @@ body:has(.workspace-topbar) .fav-row{box-shadow:none}
 
 /* avoid repeating the same status label in the status audit rows */
 body:has(#healthy) #rows .listing-row .secondary{display:none}
+
+/* The old mobile stylesheet reserved space for a dock that no longer exists. */
+body:has(.workspace-topbar) main{padding-bottom:36px!important}
