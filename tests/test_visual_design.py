@@ -30,6 +30,28 @@ class VisualDesignTests(unittest.TestCase):
     target=(ROOT/parsed.path).resolve()
     self.assertTrue(target.is_relative_to(ROOT), f"{page}: unsafe local reference {value}")
     self.assertTrue(target.exists(), f"{page}: missing local reference {value}")
+ def test_shared_storage_and_clipboard_are_centralized(self):
+  store=(ROOT/'assets/favorites-store.js').read_text(encoding='utf-8')
+  clipboard=(ROOT/'assets/clipboard.js').read_text(encoding='utf-8')
+  self.assertIn('mergeKnown',store)
+  self.assertIn('QuotaExceeded',clipboard) if 'QuotaExceeded' in clipboard else self.assertIn('execCommand',clipboard)
+  for page in ('index.html','source.html','favorites.html','export.html'):
+   html=(ROOT/page).read_text(encoding='utf-8')
+   self.assertIn('./assets/favorites-store.js',html)
+   self.assertNotIn('localStorage.',html)
+  for page in ('index.html','source.html','favorites.html'):
+   self.assertIn('./assets/clipboard.js',(ROOT/page).read_text(encoding='utf-8'))
+ def test_download_logic_is_an_external_asset(self):
+  page=(ROOT/'download.html').read_text(encoding='utf-8')
+  script=(ROOT/'assets/download.js').read_text(encoding='utf-8')
+  self.assertIn('./assets/download.js',page)
+  self.assertIn('isOfficialApk',script)
+ def test_navigation_and_homepage_use_svg_icons(self):
+  nav=(ROOT/'assets/workspace-v6.js').read_text(encoding='utf-8')
+  home=(ROOT/'index.html').read_text(encoding='utf-8')
+  self.assertIn('iconPaths',nav)
+  self.assertIn('iconSvg(key)',nav)
+  self.assertIn('<svg viewBox="0 0 24 24"',home)
  def test_workspace_has_keyboard_focus_indicators(self):
   css=(ROOT/'assets/workspace-v6.css').read_text(encoding='utf-8')
   self.assertIn(':focus-visible',css)
