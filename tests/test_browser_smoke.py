@@ -201,9 +201,9 @@ class BrowserSmokeTests(unittest.TestCase):
         last = links.last
         first.focus()
         page.keyboard.press("Shift+Tab")
-        self.assertEqual(page.evaluate("document.activeElement"), last.evaluate("el => el"))
+        self.assertTrue(last.evaluate("el => el === document.activeElement"))
         page.keyboard.press("Tab")
-        self.assertEqual(page.evaluate("document.activeElement"), first.evaluate("el => el"))
+        self.assertTrue(first.evaluate("el => el === document.activeElement"))
         page.close()
 
 if __name__ == "__main__":
