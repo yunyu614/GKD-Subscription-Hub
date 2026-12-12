@@ -3,7 +3,7 @@
  const path=(location.pathname.split('/').pop()||'index.html').toLowerCase();
  const groups=[
   {label:'工作台',items:[['index.html#catalog','订阅目录','▦','home'],['source.html','订阅详情','◫','source']]},
-  {label:'数据管理',items:[['candidates.html','候选审核','⌕','candidates'],['lineage.html','来源档案','⌘','lineage'],['compare.html','订阅对比','⇄','compare'],['export.html#favorites','我的收藏','♡','export']]},
+  {label:'数据管理',items:[['candidates.html','候选审核','⌕','candidates'],['lineage.html','来源档案','⌘','lineage'],['compare.html','订阅对比','⇄','compare'],['favorites.html','我的收藏','♡','favorites']]},
   {label:'运行维护',items:[['status.html','运行状态','◉','status'],['history.html','维护历史','↻','history'],['feed.xml','RSS 维护动态','≋','feed']]},
   {label:'GKD 工具',items:[['download.html','应用下载','↓','download'],['guide.html','使用文档','▤','guide'],['ecosystem.html','工具生态','◇','ecosystem']]},
   {label:'项目与设置',items:[['https://github.com/yunyu614/GKD-Subscription-Hub#收录与审核原则','收录规则','✓','rules'],[repo,'GitHub 项目仓库','↗','github']]}
