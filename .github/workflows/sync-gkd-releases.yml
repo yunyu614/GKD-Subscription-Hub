@@ -1,0 +1,38 @@
+name: Sync official GKD releases
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */6 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/sync_gkd_releases.py"
+      - ".github/workflows/sync-gkd-releases.yml"
+permissions:
+  contents: write
+concurrency:
+  group: sync-gkd-releases
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Sync official release metadata
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/sync_gkd_releases.py
+      - name: Commit release index
+        run: |
+          git add data/gkd-releases.json
+          if git diff --cached --quiet; then
+            echo "Release index is unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: sync official GKD release index"
+          git push

@@ -17,7 +17,7 @@
 </style><link rel="alternate" type="application/rss+xml" title="GKD Subscription Hub · 维护动态" href="./feed.xml">
 <link rel="stylesheet" href="./assets/mobile-v3.css">
 <link rel="stylesheet" href="./assets/visual-v4.css">
-<link rel="stylesheet" href="./assets/rebuild-v5.css"></head>
+<link rel="stylesheet" href="./assets/rebuild-v5.css"><link rel="stylesheet" href="./assets/workspace-v6.css"></head>
 <body><main class="wrap">
 <header><h1>维护历史</h1><div class="muted">追踪公开订阅入口与上游仓库的元数据变化 · 自动每日更新</div>
 <div class="nav"><a href="./">← 返回订阅导航</a><a href="./candidates.html">待审核候选</a><a href="./status.html">状态中心</a><a href="./guide.html">项目指南</a><a href="./compare.html">订阅对比</a><a href="./feed.xml">RSS 订阅</a><a href="./lineage.html">来源关系</a><a href="./export.html">数据导出</a><a href="./ecosystem.html">GKD 工具</a><a href="https://github.com/yunyu614/GKD-Subscription-Hub" target="_blank" rel="noopener">GitHub 仓库 ↗</a></div></header>
@@ -35,4 +35,4 @@ function render(){const q=$("search").value.trim().toLowerCase(),type=$("type").
 async function init(){try{const r=await fetch("./status/history.json");if(!r.ok)throw Error("历史数据尚未生成");const data=await r.json();events=data.events||[];$("count").textContent=events.length;$("headers").textContent=events.filter(e=>e.type==="endpoint_headers").length;$("availability").textContent=events.filter(e=>e.type==="endpoint_availability").length;$("updated").textContent="最近生成："+stamp(data.generated_at)+" · 最多保留 "+(data.retained_events??events.length)+" 条";render()}catch(e){$("events").innerHTML='<div class="empty">'+esc(e.message)+'。完成下一轮自动检测后会生成历史数据。</div>'}}
 $("search").addEventListener("input",render);$("type").addEventListener("change",render);init();
 </script>
-<script src="./assets/site-nav.js"></script></body></html>
+<script src="./assets/workspace-v6.js"></script></body></html>

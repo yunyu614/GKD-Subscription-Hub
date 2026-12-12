@@ -1,0 +1,184 @@
+import functools
+import threading
+import unittest
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+
+from playwright.sync_api import sync_playwright
+
+ROOT = Path(__file__).resolve().parents[1]
+PAGES = [
+    "index.html", "status.html", "candidates.html", "source.html",
+    "history.html", "compare.html", "lineage.html", "export.html",
+    "guide.html", "ecosystem.html", "download.html", "favorites.html",
+]
+
+class QuietHandler(SimpleHTTPRequestHandler):
+    def log_message(self, *_args):
+        pass
+
+class BrowserSmokeTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        handler = functools.partial(QuietHandler, directory=str(ROOT))
+        cls.server = ThreadingHTTPServer(("127.0.0.1", 0), handler)
+        cls.thread = threading.Thread(target=cls.server.serve_forever, daemon=True)
+        cls.thread.start()
+        cls.base = f"http://127.0.0.1:{cls.server.server_port}"
+        cls.pw = sync_playwright().start()
+        cls.browser = cls.pw.chromium.launch(headless=True)
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.browser.close()
+        cls.pw.stop()
+        cls.server.shutdown()
+        cls.thread.join(timeout=2)
+
+    def test_all_pages_render_without_horizontal_page_overflow(self):
+        for width in (360, 390, 430, 768, 1280, 1440):
+            page = self.browser.new_page(viewport={"width": width, "height": 900})
+            errors = []
+            page.on("pageerror", lambda error: errors.append(str(error)))
+            for path in PAGES:
+                response = page.goto(f"{self.base}/{path}", wait_until="networkidle")
+                self.assertIsNotNone(response, path)
+                self.assertEqual(response.status, 200, path)
+                page.wait_for_timeout(100)
+                overflow = page.evaluate("document.documentElement.scrollWidth > window.innerWidth")
+                self.assertFalse(overflow, f"{path} overflows at {width}px")
+            self.assertEqual(errors, [])
+            page.close()
+
+    def test_mobile_drawer_opens_and_closes(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto(f"{self.base}/index.html", wait_until="networkidle")
+        button = page.locator(".workspace-menu-button")
+        button.click()
+        self.assertEqual(button.get_attribute("aria-expanded"), "true")
+        self.assertEqual(button.get_attribute("aria-controls"), "workspace-sidebar")
+        self.assertEqual(page.locator("body").evaluate("el => el.style.overflow"), "hidden")
+        self.assertFalse(page.locator(".workspace-sidebar").evaluate("el => el.getAttribute('aria-hidden') === 'true'"))
+        self.assertTrue(page.locator("body").evaluate("el => el.classList.contains('workspace-menu-open')"))
+        page.keyboard.press("Escape")
+        self.assertEqual(button.get_attribute("aria-expanded"), "false")
+        self.assertEqual(page.locator("body").evaluate("el => el.style.overflow"), "")
+        self.assertTrue(button.evaluate("el => el === document.activeElement"))
+        button.click()
+        page.locator(".workspace-overlay").click(position={"x": 350, "y": 400})
+        self.assertEqual(button.get_attribute("aria-expanded"), "false")
+        page.close()
+
+    def test_source_detail_favorite_is_explicit(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto(f"{self.base}/index.html", wait_until="networkidle")
+        source_id = page.locator("[data-fav]").first.get_attribute("data-fav")
+        page.goto(f"{self.base}/source.html?id={source_id}", wait_until="networkidle")
+        button = page.locator("#favoriteToggle")
+        self.assertEqual(button.get_attribute("aria-pressed"), "false")
+        stored = page.evaluate("JSON.parse(localStorage.getItem('gkd-hub-favorites') || '[]')")
+        self.assertNotIn(source_id, stored)
+        button.click()
+        self.assertEqual(button.get_attribute("aria-pressed"), "true")
+        page.close()
+
+    def test_favorites_can_be_added_listed_and_removed(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto(f"{self.base}/index.html", wait_until="networkidle")
+        favorite = page.locator("[data-fav]").first
+        source_id = favorite.get_attribute("data-fav")
+        favorite.click()
+        stored = page.evaluate("JSON.parse(localStorage.getItem('gkd-hub-favorites') || '[]')")
+        self.assertIn(source_id, stored)
+        page.goto(f"{self.base}/favorites.html", wait_until="networkidle")
+        self.assertEqual(page.locator(".fav-row").count(), 1)
+        page.locator("[data-remove]").click()
+        self.assertEqual(page.locator(".fav-row").count(), 0)
+        page.close()
+
+    def test_download_center_displays_official_apk_links(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto(f"{self.base}/download.html", wait_until="networkidle")
+        manifest = page.evaluate("fetch('./data/gkd-releases.json').then(r => r.json())")
+        stable = next(x for x in manifest["releases"] if not x["prerelease"] and not x["draft"])
+        self.assertIn(manifest["latest_stable_tag"], page.locator("#syncInfo").inner_text())
+        links = page.locator(".asset-download")
+        self.assertGreater(links.count(), 0)
+        for link in links.all():
+            href = link.get_attribute("href")
+            self.assertTrue(href.startswith("https://github.com/gkd-kit/gkd/releases/download/"))
+            self.assertTrue(href.lower().endswith(".apk"))
+            self.assertIsNone(link.get_attribute("target"))
+        self.assertIn(stable["tag"], page.locator(".release-item").first.inner_text())
+        self.assertIn("SHA-256", page.locator(".release-item").first.inner_text())
+        page.locator('[data-filter="preview"]').click()
+        self.assertTrue(all("预览版" in x.inner_text() for x in page.locator(".release-item").all()))
+        page.locator('[data-filter="all"]').click()
+        self.assertGreater(page.locator(".release-item").count(), len(manifest["releases"]) - 1)
+        page.close()
+
+    def test_candidate_summary_is_derived_from_audit_records(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto(f"{self.base}/candidates.html", wait_until="networkidle")
+        expected = page.evaluate("fetch('./status/candidates.json').then(r => r.json()).then(d => ({total:d.candidates.length, eligible:d.candidates.filter(x => x.audit_decision === 'eligible').length, excluded:d.candidates.filter(x => x.audit_decision === 'exclude').length}))")
+        self.assertEqual(page.locator("#total").inner_text(), str(expected["total"]))
+        self.assertEqual(page.locator("#eligibleCount").inner_text(), str(expected["eligible"]))
+        self.assertEqual(page.locator("#excludeCount").inner_text(), str(expected["excluded"]))
+        page.locator("#decision").select_option("restricted_hold")
+        self.assertIn("显示", page.locator("#count").inner_text())
+        page.close()
+
+    def test_status_filter_separates_archived_repositories_from_line_failures(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto(f"{self.base}/status.html", wait_until="networkidle")
+        page.locator("#filter").select_option("archived")
+        rows = page.locator("#rows .listing-row")
+        self.assertGreater(rows.count(), 0)
+        for row in rows.all():
+            self.assertIn("上游仓库已归档", row.inner_text())
+        page.close()
+
+    def test_export_import_merges_only_known_favorites(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto(f"{self.base}/export.html", wait_until="networkidle")
+        known = page.evaluate("fetch('./data/sources.json').then(r => r.json()).then(x => x[0].id)")
+        page.locator("#fav-import").set_input_files({
+            "name": "favorites.json",
+            "mimeType": "application/json",
+            "buffer": b'{"schema":"gkd-hub-favorites.v1","favorites":["' + known.encode() + b'","not-a-real-source"]}'
+        })
+        stored = page.evaluate("JSON.parse(localStorage.getItem('gkd-hub-favorites') || '[]')")
+        self.assertEqual(stored, [known])
+        self.assertIn("已恢复并合并收藏", page.locator("#fav-count").inner_text())
+        page.close()
+
+    def test_comparison_page_builds_comparison_for_selected_sources(self):
+        page = self.browser.new_page(viewport={"width": 1440, "height": 900})
+        page.goto(f"{self.base}/compare.html", wait_until="networkidle")
+        page.wait_for_function("document.querySelector('#a').options.length > 2")
+        values = page.locator("#a option").evaluate_all("(xs) => xs.slice(1,3).map(x => x.value)")
+        page.locator("#a").select_option(values[0])
+        page.locator("#b").select_option(values[1])
+        page.locator("#compare").click()
+        self.assertGreater(page.locator("#result table tbody tr").count(), 5)
+        page.close()
+
+    def test_directory_copy_button_obeys_verified_entry_gate(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto(f"{self.base}/index.html", wait_until="networkidle")
+        rows = page.locator(".dashboard-catalog .source-item")
+        for row in rows.all():
+            eligible = row.get_attribute("data-copy-eligible") == "true"
+            self.assertEqual(row.locator("[data-copy]").count(), 1 if eligible else 0)
+        page.close()
+
+    def test_homepage_quick_download_stays_a_direct_asset_link(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto(f"{self.base}/index.html", wait_until="networkidle")
+        apk = page.locator("[data-gkd-release] [data-apk]")
+        self.assertTrue(apk.is_visible())
+        self.assertTrue(apk.get_attribute("href").startswith("https://github.com/gkd-kit/gkd/releases/download/"))
+        page.close()
+
+if __name__ == "__main__":
+    unittest.main()

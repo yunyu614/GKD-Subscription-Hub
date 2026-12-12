@@ -28,7 +28,11 @@ jobs:
           node-version: "22"
       - name: Validate source, candidate, status and history data
         run: python scripts/validate_data.py
-      - name: Run unit tests
+      - name: Install browser test runtime
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Run unit tests and browser smoke tests
         run: python -m unittest discover -s tests -v
       - name: Build and validate RSS feed
         run: |
