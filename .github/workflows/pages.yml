@@ -91,7 +91,11 @@ jobs:
                       subprocess.run(["node", "--check", handle.name], check=True)
               print(f"JavaScript syntax OK: {page} ({len(parser.scripts)} inline script blocks)")
 
-          for script in ("assets/gkd-release.js", "assets/site-nav.js"):\n    subprocess.run(["node", "--check", script], check=True)\n    print(f"JavaScript syntax OK: {script}")\n\nsources = json.loads(Path("data/sources.json").read_text(encoding="utf-8"))
+          for script in ("assets/gkd-release.js", "assets/site-nav.js"):
+              subprocess.run(["node", "--check", script], check=True)
+              print(f"JavaScript syntax OK: {script}")
+
+          sources = json.loads(Path("data/sources.json").read_text(encoding="utf-8"))
           status = json.loads(Path("status/status.json").read_text(encoding="utf-8"))
           history = json.loads(Path("status/history.json").read_text(encoding="utf-8"))
           candidates = json.loads(Path("status/candidates.json").read_text(encoding="utf-8"))
