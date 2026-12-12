@@ -16,7 +16,7 @@
     "repository": {
       "type": "string",
       "format": "uri",
-      "pattern": "^https://github\\\\.com/[^/]+/[^/]+/?$"
+      "pattern": "^https://github\\.com/[^/]+/[^/]+/?$"
     },
     "review_status": {
       "type": "string",
