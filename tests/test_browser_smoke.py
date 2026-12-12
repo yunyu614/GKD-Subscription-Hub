@@ -36,7 +36,7 @@ class BrowserSmokeTests(unittest.TestCase):
         cls.thread.join(timeout=2)
 
     def test_all_pages_render_without_horizontal_page_overflow(self):
-        for width in (390, 768, 1440):
+        for width in (360, 390, 430, 768, 1280, 1440):
             page = self.browser.new_page(viewport={"width": width, "height": 900})
             errors = []
             page.on("pageerror", lambda error: errors.append(str(error)))
