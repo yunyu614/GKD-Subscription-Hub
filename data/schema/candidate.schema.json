@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GKD Subscription Hub candidate record",
+  "type": "object",
+  "required": [
+    "full_name",
+    "repository",
+    "review_status",
+    "relevance"
+  ],
+  "properties": {
+    "full_name": {
+      "type": "string",
+      "minLength": 3
+    },
+    "repository": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://github\\\\.com/[^/]+/[^/]+/?$"
+    },
+    "review_status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "relevance": {
+      "type": "string",
+      "minLength": 1
+    },
+    "discovery_sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "subscription_urls": {
+      "type": "array",
+      "maxItems": 0
+    },
+    "import_url": {
+      "type": "null"
+    }
+  },
+  "additionalProperties": true
+}
