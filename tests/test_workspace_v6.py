@@ -43,8 +43,10 @@ class WorkspaceV6Tests(unittest.TestCase):
 
     def test_download_center_uses_local_manifest_and_official_asset_urls(self):
         html = (ROOT / "download.html").read_text(encoding="utf-8")
+        script = (ROOT / "assets/download.js").read_text(encoding="utf-8")
         manifest = json.loads((ROOT / "data/gkd-releases.json").read_text(encoding="utf-8"))
-        self.assertIn("./data/gkd-releases.json", html)
+        self.assertIn("./assets/download.js", html)
+        self.assertIn("./data/gkd-releases.json", script)
         self.assertEqual(manifest["schema"], "gkd-release-index.v1")
         self.assertTrue(manifest["releases"])
         stable = next(x for x in manifest["releases"] if not x["prerelease"] and not x["draft"])
@@ -58,9 +60,11 @@ class WorkspaceV6Tests(unittest.TestCase):
         html = (ROOT / "favorites.html").read_text(encoding="utf-8")
         nav = (ROOT / "assets/workspace-v6.js").read_text(encoding="utf-8")
         export = (ROOT / "export.html").read_text(encoding="utf-8")
-        self.assertIn('gkd-hub-favorites', html)
+        store = (ROOT / "assets/favorites-store.js").read_text(encoding="utf-8")
+        self.assertIn('GKDFavorites.read()', html)
+        self.assertIn('gkd-hub-favorites', store)
         self.assertIn('favorites.html', nav)
-        self.assertIn('known.has(x)', export)
+        self.assertIn('GKDFavorites.mergeKnown', export)
         self.assertIn('gkd-hub-favorites.v1', export)
 
     def test_release_sync_script_is_present(self):
