@@ -36,6 +36,10 @@ HIDDEN_BY_AUTHOR_POLICY = {
     # Authors explicitly prohibit dissemination on domestic platforms; keep out of public indexes.
     "cjy0812/ling033_gkd_rules",
     "yanmuq/muqi_gkd",
+    "lin-arm/gkd_subscription",
+    "antiwall/gkd-subs",
+    "aliuscode/gkd-subscription",
+    "yachengmu/gkd_subscription_min",
     # This author explicitly prohibits any form of public display or dissemination.
     "mrlctate/gkd-mrlc",
     # This author explicitly requests no promotion beyond search-engine indexing.
@@ -287,7 +291,7 @@ def apply_audit_metadata(candidates, previous_doc):
     return candidates
 
 
-def build_audit_summary(candidates, previous_doc):
+def build_audit_summary(candidates, previous_doc, hidden_by_author_policy):
     """Rebuild machine-checked counters while retaining cumulative manual notes."""
     old = previous_doc.get("audit", {}) if isinstance(previous_doc, dict) else {}
     status_counts = {}
@@ -306,9 +310,9 @@ def build_audit_summary(candidates, previous_doc):
         "detailed_readme_reviews": old.get("detailed_readme_reviews", 0),
         "reviewed_sources": old.get("reviewed_sources", ["候选仓库 README", "GitHub 仓库元数据"]),
         "note": old.get("note", "自动发现不会自动转正；新增项目需要人工复核。"),
-        "total_examined": max(int(old.get("total_examined", 0) or 0), len(candidates)),
+        "total_examined": max(int(old.get("total_examined", 0) or 0), len(candidates) + int(old.get("promoted_count", 0) or 0) + hidden_by_author_policy),
         "promoted_count": int(old.get("promoted_count", 0) or 0),
-        "hidden_by_author_policy": int(old.get("hidden_by_author_policy", 0) or 0),
+        "hidden_by_author_policy": hidden_by_author_policy,
     }
 
 
@@ -448,7 +452,20 @@ def main():
         except (OSError, json.JSONDecodeError):
             previous_doc = {}
     candidates = apply_audit_metadata(candidates, previous_doc)
-    audit = build_audit_summary(candidates, previous_doc)
+    hidden_candidates = [
+        item for item in candidates
+        if item.get("audit_decision") == "restricted_hold"
+        or item.get("review_status") == "pending_author_confirmation"
+    ]
+    old_hidden = int(previous_doc.get("audit", {}).get("hidden_by_author_policy", 0) or 0)
+    hidden_by_author_policy = max(old_hidden, excluded_count + len(hidden_candidates))
+    # Do not expose repositories with explicit author/publication restrictions or unresolved author permission.
+    candidates = [
+        item for item in candidates
+        if item.get("audit_decision") != "restricted_hold"
+        and item.get("review_status") != "pending_author_confirmation"
+    ]
+    audit = build_audit_summary(candidates, previous_doc, hidden_by_author_policy)
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps({
         "discovered_at": datetime.now(timezone.utc).isoformat(),
@@ -461,9 +478,9 @@ def main():
         "excluded_known": known_count,
         "excluded_archived": archived_count,
         "excluded_low_signal": low_signal_count,
-        "excluded_by_policy": excluded_count,
-        "included_policy_limited": policy_limited_count,
-        "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。作者明确禁止公开展示的项目不会进入候选列表；来源限制或授权边界不清的项目不会提供订阅直链或自动转正。",
+        "excluded_by_policy": excluded_count + len(hidden_candidates),
+        "included_policy_limited": 0,
+        "note": "候选清单不代表已审核或推荐。作者明确限制公开展示/传播、或尚未确认允许公开展示的项目会从公开候选中排除；受限来源不会提供订阅直链。",
         "audit": audit,
         "candidates": candidates,
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
