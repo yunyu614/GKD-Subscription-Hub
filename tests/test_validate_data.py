@@ -39,6 +39,8 @@ class ValidationTests(unittest.TestCase):
     def test_publication_exclusion_set(self):
         self.assertIn("aoguai/subscription", module.HIDDEN_PUBLICATION_EXCLUSIONS)
         self.assertIn("cjy0812/ling033_gkd_rules", module.HIDDEN_PUBLICATION_EXCLUSIONS)
+        self.assertIn("aisouler/gkd_subscription", module.HIDDEN_PUBLICATION_EXCLUSIONS)
+        self.assertIn("lin-arm/gkd-rules", module.HIDDEN_PUBLICATION_EXCLUSIONS)
 
     def test_promoted_sources_have_public_import_metadata_and_risk_disclosures(self):
         sources = module.read_json(module.ROOT / "data" / "sources.json", [])
@@ -57,9 +59,9 @@ class ValidationTests(unittest.TestCase):
         names = {item["full_name"].lower() for item in candidates}
         self.assertNotIn("mrlctate/gkd-mrlc", names)
         self.assertNotIn("emptylight370/gkd-subscription", names)
-        private_candidate = next(item for item in candidates if item["full_name"] == "ys8952/gkd-subscription")
-        self.assertEqual(private_candidate["audit_decision"], "hold_evidence")
-        self.assertFalse(private_candidate["promotion_eligible"])
+        self.assertNotIn("ys8952/gkd-subscription", names)
+        audit = module.read_json(module.ROOT / "status" / "candidates.json", {}).get("audit", {})
+        self.assertGreaterEqual(audit.get("hidden_by_author_policy", 0), 1)
 
     def test_discovery_refresh_preserves_manual_audit_and_initializes_new_candidates(self):
         previous = {
@@ -88,6 +90,54 @@ class ValidationTests(unittest.TestCase):
         self.assertEqual(summary["status_counts"], {"policy_limited": 1, "needs_review": 1})
         self.assertEqual(summary["promoted_count"], 2)
         self.assertEqual(summary["hidden_by_author_policy"], 1)
+
+    def test_noncommercial_source_is_labeled_and_linked_without_mirroring(self):
+        sources = module.read_json(module.ROOT / "data" / "sources.json", [])
+        source = next(item for item in sources if item["id"] == "chiyu33-community")
+        self.assertEqual(source["status"], "listed")
+        self.assertEqual(source["subscription_id"], 888)
+        self.assertEqual(source["special_badges"], ["非商业使用", "维护较慢"])
+        self.assertEqual(source["review"]["author_restriction"], "non_commercial")
+        self.assertEqual(len(source["subscription_urls"]), 1)
+        self.assertIn("raw.githubusercontent.com/chiyu33/GKD-CY", source["subscription_urls"][0]["url"])
+
+    def test_new_personal_sources_have_clear_safety_badges(self):
+        sources = module.read_json(module.ROOT / "data" / "sources.json", [])
+        because = next(item for item in sources if item["id"] == "becauseiloveyo-personal")
+        shock = next(item for item in sources if item["id"] == "shockbladenull-niche")
+        self.assertEqual(because["special_badges"], ["默认仅开屏", "高风险动作默认关闭"])
+        self.assertEqual(because["subscription_id"], 2026061301)
+        self.assertEqual(shock["special_badges"], ["小众专项", "含自动签到"])
+        self.assertEqual(shock["subscription_id"], 1864279031)
+        self.assertEqual(because["status"], "listed")
+        self.assertEqual(shock["status"], "listed")
+
+    def test_personal_learning_only_source_is_not_promoted(self):
+        sources = module.read_json(module.ROOT / "data" / "sources.json", [])
+        source = next(item for item in sources if item["id"] == "yandongxu")
+        self.assertEqual(source["status"], "needs_review")
+        self.assertFalse(source["subscription_urls"])
+
+    def test_public_candidate_index_hides_restricted_and_unconfirmed_entries(self):
+        candidates = module.read_json(module.ROOT / "status" / "candidates.json", {}).get("candidates", [])
+        self.assertFalse(any(item.get("audit_decision") == "restricted_hold" for item in candidates))
+        self.assertFalse(any(item.get("review_status") == "pending_author_confirmation" for item in candidates))
+
+    def test_public_index_contains_no_restricted_status_entries(self):
+        sources = module.read_json(module.ROOT / "data" / "sources.json", [])
+        self.assertFalse(any(source.get("status") == "restricted" for source in sources))
+        listed = [source for source in sources if source.get("status") == "listed"]
+        self.assertTrue(all(source.get("verification_status") == "verified" for source in listed))
+        self.assertTrue(all(source.get("subscription_urls") for source in listed))
+
+    def test_private_subscription_links_are_browser_local_only(self):
+        root = module.ROOT
+        page = (root / "index.html").read_text(encoding="utf-8")
+        script = (root / "assets" / "index-page.js").read_text(encoding="utf-8")
+        self.assertIn("本机私藏链接", page)
+        self.assertIn("PRIVATE_LINKS_KEY", script)
+        self.assertIn("localStorage.setItem(PRIVATE_LINKS_KEY", script)
+        self.assertIn("不会上传到公开目录", script)
 
     def test_real_repository_data(self):
         errors, warnings = module.validate()

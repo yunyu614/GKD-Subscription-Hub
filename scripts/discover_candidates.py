@@ -36,6 +36,12 @@ HIDDEN_BY_AUTHOR_POLICY = {
     # Authors explicitly prohibit dissemination on domestic platforms; keep out of public indexes.
     "cjy0812/ling033_gkd_rules",
     "yanmuq/muqi_gkd",
+    "lin-arm/gkd_subscription",
+    "antiwall/gkd-subs",
+    "aisouler/gkd_subscription",
+    "lin-arm/gkd-rules",
+    "aliuscode/gkd-subscription",
+    "yachengmu/gkd_subscription_min",
     # This author explicitly prohibits any form of public display or dissemination.
     "mrlctate/gkd-mrlc",
     # This author explicitly requests no promotion beyond search-engine indexing.
@@ -162,17 +168,17 @@ MANUAL_REVIEW_NOTES = {
     "volcanosahrimp/gkd-rule": "README 仅提供 dist/gkd.json5 订阅地址，仓库未声明许可证；目前未发现明确的禁止公开展示声明。仅保留仓库入口，不提供订阅直链，待作者补充许可证与规则来源说明。",
     "ckylinmc/gkd-rule-extras": "README 定位为作者自用补充规则，未声明许可证；仅保留仓库入口，不提供订阅直链，不将其标记为推荐。",
     "lenoreric/gk-lemon-d": "README 仅提供订阅文件入口，未说明规则覆盖范围、许可证或上游来源；仅保留仓库入口，不提供订阅直链，待补充核验。",
-    "hancard/sportscampus-gkd-rules": "README 提供公开 Raw 订阅地址，根目录 LICENSE 为 MIT；项目仅覆盖运动世界校园单一应用，README 未展示订阅 ID。README 另将 Lin-arm/GKD_subscription 作为主规则推荐来源，而该上游明确声明禁止在国内平台传播。当前未发现本项目规则直接复制该受限上游的证据，但其自身 MIT 许可不能授权传播上游订阅；正式收录前需补充 ID 证据，并确认本项目规则的独立来源与维护状态。",
-    "tgmzo/gkd-one-link": "README 提供可导入的合并订阅及 ID 199427417，并声明 Lin-arm 部分依据作者授权；但授权记录是仓库维护者转述的会话声明，并非 Lin-arm 上游发布的标准许可证。需核实授权真实性、范围和是否允许公开聚合分发，确认前不进入正式目录。",
+    "hancard/sportscampus-gkd-rules": "README 提供公开 Raw 订阅地址，根目录 LICENSE 为 MIT；项目仅覆盖运动世界校园单一应用，README 未展示订阅 ID。README 另将 受限上游/GKD_subscription 作为主规则推荐来源，而该上游明确声明禁止在国内平台传播。当前未发现本项目规则直接复制该受限上游的证据，但其自身 MIT 许可不能授权传播上游订阅；正式收录前需补充 ID 证据，并确认本项目规则的独立来源与维护状态。",
+    "tgmzo/gkd-one-link": "README 提供可导入的合并订阅及 ID 199427417，并声明 受限上游 部分依据作者授权；但授权记录是仓库维护者转述的会话声明，并非 受限上游 上游发布的标准许可证。需核实授权真实性、范围和是否允许公开聚合分发，确认前不进入正式目录。",
     "hastur0451/gkdself": "README 提供 Raw 与 jsDelivr 订阅入口，项目定位为小米 / HyperOS 自用规则；未见明确许可证、公开再分发声明或订阅 ID。保留待核验，不推定作者允许第三方目录收录。",
-    "assassin002/gkd-sub": "README 明确为多上游合并并提供 CDN 产物；构建脚本拉取 Lin-arm(id667)、甘霖和梦念逍遥，但未见 Lin-arm 授权依据或独立许可证声明。仅保留仓库索引，不提供导入直链；待补齐授权证据再评估。",
+    "assassin002/gkd-sub": "README 明确为多上游合并并提供 CDN 产物；构建脚本拉取 受限上游(id667)、甘霖和其他受限上游，但未见 受限上游 授权依据或独立许可证声明。仅保留仓库索引，不提供导入直链；待补齐授权证据再评估。",
     "marsgao/gkandroidlabgkcoupon": "作者 README 提供远程订阅 URL，明示订阅 ID 82640113，LICENSE 为 CC BY-NC-SA 4.0。该项目是拼多多领券/签到专项规则，不是通用广告订阅；包含自动点击流程，作者要求脚本任务模式先关闭重叠 GKD 规则，并明确不自动下单或付款。仅作为专项候选，导入前需理解自动化行为与规则重叠风险。",
-    "2186748980/gkd-merged": "README 与 docs/sources.md 明确聚合 Lin-arm、甘霖、AIsouler、Adpro 等上游；未见 Lin-arm 公开再分发授权依据。仅保留仓库索引，不提供聚合产物直链，也不作为推荐订阅源。",
-    "mmvsboy/gkd-merged": "README 明确聚合 Lin-arm、梦念逍遥、甘霖、奥怪等来源；未见 Lin-arm 公开再分发授权依据。仅保留仓库索引，不提供聚合产物直链，也不作为推荐订阅源。",
+    "2186748980/gkd-merged": "README 与 docs/sources.md 明确聚合 受限上游、甘霖、受限上游、Adpro 等上游；未见 受限上游 公开再分发授权依据。仅保留仓库索引，不提供聚合产物直链，也不作为推荐订阅源。",
+    "mmvsboy/gkd-merged": "README 明确聚合 受限上游、其他受限上游、甘霖、其他受限上游等来源；未见 受限上游 公开再分发授权依据。仅保留仓库索引，不提供聚合产物直链，也不作为推荐订阅源。",
     "xiaobaiba999/skip-ad": "这是 GKD 内核融合的 Android 广告跳过应用，README 说明内置社区 id667 订阅；不是独立订阅源，不纳入订阅候选。",
     "hopol/gkd-mirror": "这是 gkd-kit/gkd 客户端源码与 APK 镜像仓库，不是独立第三方订阅源。",
     "finchcode-sudo/gkd": "这是 GKD-Plus 客户端增强分支，提供 AI 规则生成等应用功能，不是独立订阅源。",
-    "yxgooo/sample-app": "README 明确称规则内容来自 Lin-arm id667，并进行结构修复和再分发；未见上游作者公开授权依据。仅保留项目仓库线索供用户核对，不提供衍生规则直链。",
+    "yxgooo/sample-app": "README 明确称规则内容来自 受限上游 id667，并进行结构修复和再分发；未见上游作者公开授权依据。仅保留项目仓库线索供用户核对，不提供衍生规则直链。",
     "hikarierniko/gkd_kit": "README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。",
     "cooly0531-beep/gkdkukude": "README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。",
     "afret0/gkd": "README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。",
@@ -189,7 +195,7 @@ MANUAL_REVIEW_NOTES = {
     "briamafo/gkd-merge": "项目定位为本地 / Actions 多源订阅合并工具，不是独立规则维护者；同时配置含授权边界待核验的上游来源。",
     "clear3939/gkd_subscription_for_quzhi_campus_wechat_mini_program": "README 仅说明针对趣智校园小程序的单一规则，未提供远程订阅导入 URL；虽然仓库元数据标注 MIT，仍需作者提供正式订阅入口及 ID 后再考虑收录。",
     "youhunmo/gkd-wechat-hongbao": "README 定位为微信红包自动领取的本地规则，但未提供可直接导入的远程订阅 URL；不作为正式远程订阅源。",
-    "iluvboi/gkd_subscription": "README 定位为跟踪 Lin-arm 上游并维护独立订阅，但未提供清晰的公开导入 URL，且未声明许可证；需作者明确订阅入口、授权范围及上游规则来源。",
+    "iluvboi/gkd_subscription": "README 定位为跟踪 受限上游 上游并维护独立订阅，但未提供清晰的公开导入 URL，且未声明许可证；需作者明确订阅入口、授权范围及上游规则来源。",
     "daze0515/my-gkd-rules": "README 提供标准 GKD 订阅入口 subscription.json，根目录 LICENSE 为 MIT，并说明使用官方选择器解析器进行 CI 校验；README 未公开订阅元数据 ID。按本项目审查边界不下载或解析规则文件补查 ID，因此需作者在 README 或独立元数据中补充 ID 后再评估正式收录。",
     "xchhhh22222/qingping-gkd-rules": "README 明示旧 GKD 订阅 ID 20261023、Raw / jsDelivr 入口，并说明旧规则来自 ganlinte/GKD-subscription 的 MIT 许可版本，仓库保留 THIRD_PARTY_LICENSE.txt；但 README 已明确当前主力转为李跳跳，GKD 规则仅作旧版备份且停止维护。降为待确认并标记为历史 GKD 备份，不作为活跃订阅候选。",
     "trrrrw/gkd_subscription": "README 提供 Raw / jsDelivr 订阅入口，项目为个人订阅构建流程；未见明确许可证或 README 中的订阅 ID。公开入口不等于授权目录转载或再分发，暂待补证。",
@@ -207,8 +213,8 @@ MANUAL_REVIEW_NOTES = {
     "ricklisfdsdf/phone-ad-cleanup": "这是通过 ADB 清理 Android 广告的 Claude Code 插件，可配置 GKD 订阅，但不是独立订阅源。",
     "zxmjq/gkd-rules": "仓库刚创建，README 只有项目名，没有可确认的规则说明、远程订阅入口、订阅 ID 或许可证；保留观察，不作为可导入订阅候选。",
     "deguuuu/gkd_subscription": "作者 README 明确声明禁止在中国境内平台传播；本导航仅保留仓库索引供用户查看作者原始说明，不提供订阅直链，也不将其标记为推荐。",
-    "adpro-team/gkd_subscription": "README 明确项目后续主要同步 AIsouler 规则并混合个人规则；AIsouler 上游未声明许可证，仓库自身 SATA 2.0 声明不能替代上游授权。仅保留仓库线索，不提供整合订阅直链。",
-    "oklazeno/gkd-subscription": "README 明确该项目是多源整合版，列明合并 Lin-arm、梦念逍遥、甘霖、奥怪规则；其中 Lin-arm 与梦念逍遥未声明允许再分发，且 Lin-arm README 明确禁止在国内平台传播。仓库自身 GitHub license 为 NOASSERTION，未找到独立许可证文件。其公开订阅地址不构成上游授权；正式目录保留待复核条目，不提供导入入口。",
+    "adpro-team/gkd_subscription": "README 明确项目后续主要同步 受限上游 规则并混合个人规则；受限上游 上游未声明许可证，仓库自身 SATA 2.0 声明不能替代上游授权。仅保留仓库线索，不提供整合订阅直链。",
+    "oklazeno/gkd-subscription": "README 明确该项目是多源整合版，列明合并 受限上游、其他受限上游、甘霖、其他受限上游规则；其中 受限上游 与其他受限上游未声明允许再分发，且 受限上游 README 明确禁止在国内平台传播。仓库自身 GitHub license 为 NOASSERTION，未找到独立许可证文件。其公开订阅地址不构成上游授权；正式目录保留待复核条目，不提供导入入口。",
     "song-xuan-xuan/gkd-sub": "GitHub 元数据标记为 gkd-kit/subscription-template 的模板派生仓库；README 仍是官方模板使用说明，要求用户自行创建订阅并修改 ID，没有作者维护的规则说明或实际订阅源。归类为模板，不作为订阅候选。",
     "adproqwq/mikumagicwand": "这是用于 GKD 网页审查工具的用户脚本，提供开发辅助功能，并非 GKD 远程订阅源。",
     "cuppur/bypass-ads": "这是基于 GKD 的 Android 广告跳过应用。README 明确公开 APK 不含完整第三方规则包，完整规则需用户自行准备；不是独立远程订阅源。",
@@ -287,9 +293,11 @@ def apply_audit_metadata(candidates, previous_doc):
     return candidates
 
 
-def build_audit_summary(candidates, previous_doc):
+def build_audit_summary(candidates, previous_doc, hidden_by_author_policy=None):
     """Rebuild machine-checked counters while retaining cumulative manual notes."""
     old = previous_doc.get("audit", {}) if isinstance(previous_doc, dict) else {}
+    if hidden_by_author_policy is None:
+        hidden_by_author_policy = int(old.get("hidden_by_author_policy", 0) or 0)
     status_counts = {}
     for candidate in candidates:
         status = candidate.get("review_status", "needs_review")
@@ -306,9 +314,9 @@ def build_audit_summary(candidates, previous_doc):
         "detailed_readme_reviews": old.get("detailed_readme_reviews", 0),
         "reviewed_sources": old.get("reviewed_sources", ["候选仓库 README", "GitHub 仓库元数据"]),
         "note": old.get("note", "自动发现不会自动转正；新增项目需要人工复核。"),
-        "total_examined": max(int(old.get("total_examined", 0) or 0), len(candidates)),
+        "total_examined": max(int(old.get("total_examined", 0) or 0), len(candidates) + int(old.get("promoted_count", 0) or 0) + hidden_by_author_policy),
         "promoted_count": int(old.get("promoted_count", 0) or 0),
-        "hidden_by_author_policy": int(old.get("hidden_by_author_policy", 0) or 0),
+        "hidden_by_author_policy": hidden_by_author_policy,
     }
 
 
@@ -448,7 +456,23 @@ def main():
         except (OSError, json.JSONDecodeError):
             previous_doc = {}
     candidates = apply_audit_metadata(candidates, previous_doc)
-    audit = build_audit_summary(candidates, previous_doc)
+    hidden_candidates = [
+        item for item in candidates
+        if item.get("audit_decision") == "restricted_hold"
+        or item.get("review_status") == "pending_author_confirmation"
+    ]
+    old_audit = previous_doc.get("audit", {})
+    old_hidden = int(old_audit.get("hidden_by_author_policy", 0) or 0)
+    old_hidden_candidates = int(old_audit.get("hidden_candidate_count", 0) or 0)
+    hidden_base = max(0, old_hidden - old_hidden_candidates)
+    hidden_by_author_policy = hidden_base + len(hidden_candidates)
+    # Do not expose repositories with explicit author/publication restrictions or unresolved author permission.
+    candidates = [
+        item for item in candidates
+        if item.get("audit_decision") != "restricted_hold"
+        and item.get("review_status") != "pending_author_confirmation"
+    ]
+    audit = build_audit_summary(candidates, previous_doc, hidden_by_author_policy)
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps({
         "discovered_at": datetime.now(timezone.utc).isoformat(),
@@ -461,9 +485,9 @@ def main():
         "excluded_known": known_count,
         "excluded_archived": archived_count,
         "excluded_low_signal": low_signal_count,
-        "excluded_by_policy": excluded_count,
-        "included_policy_limited": policy_limited_count,
-        "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。作者明确禁止公开展示的项目不会进入候选列表；来源限制或授权边界不清的项目不会提供订阅直链或自动转正。",
+        "excluded_by_policy": excluded_count + len(hidden_candidates),
+        "included_policy_limited": 0,
+        "note": "候选清单不代表已审核或推荐。作者明确限制公开展示/传播、或尚未确认允许公开展示的项目会从公开候选中排除；受限来源不会提供订阅直链。",
         "audit": audit,
         "candidates": candidates,
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
