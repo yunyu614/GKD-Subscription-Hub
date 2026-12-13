@@ -431,3 +431,20 @@ body:has(.workspace-topbar) .lineage-toolbar{grid-template-columns:minmax(220px,
   .workspace-brand .brand-name{font-size:11.5px;letter-spacing:-.45px}
   .workspace-top-actions .workspace-star-cta{gap:4px;padding-inline:6px;font-size:10px}
 }
+
+
+/* v18 — improve mobile project-title legibility without sacrificing narrow-screen fit. */
+@media(max-width:720px){
+  .workspace-topbar{gap:6px;padding-inline:8px}
+  .workspace-menu-button{min-width:90px!important;padding-inline:7px!important;gap:6px!important}
+  .workspace-top-actions>a:not(.workspace-star-cta){display:none}
+  .workspace-top-actions .workspace-star-cta{gap:4px;padding:6px 7px;font-size:10px}
+  .workspace-top-actions .workspace-star-cta svg{width:16px;height:16px}
+  .workspace-brand .brand-name{font-size:clamp(14px,3.4vw,15px);letter-spacing:-.25px}
+}
+@media(max-width:360px){
+  .workspace-brand .brand-name{font-size:14px;letter-spacing:-.3px}
+}
+@media(max-width:340px){
+  .workspace-brand .brand-name{font-size:14px;letter-spacing:-.3px}
+}

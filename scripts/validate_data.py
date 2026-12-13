@@ -11,6 +11,7 @@ VALID_SOURCE_STATUS = {"listed", "needs_review", "archived", "restricted", "brok
 HIDDEN_PUBLICATION_EXCLUSIONS = {
     "shichunlai/gkd-rules", "aoguai/subscription",
     "cjy0812/ling033_gkd_rules", "yanmuq/muqi_gkd",
+    "mrlctate/gkd-mrlc",
 }
 REPO_RE = re.compile(r"^https://github\.com/[^/]+/[^/]+/?$", re.I)
 
@@ -113,6 +114,9 @@ def validate():
         errors.append("candidate audit total_reviewed must match candidate count")
     if audit.get("promotion_count") != sum(1 for x in candidates if isinstance(x, dict) and x.get("promotion_eligible") is True):
         errors.append("candidate audit promotion_count mismatch")
+    status_counts = audit.get("status_counts", {})
+    if not isinstance(status_counts, dict) or sum(int(value) for value in status_counts.values()) != len(candidates):
+        errors.append("candidate audit status_counts must sum to candidate count")
     candidate_names = set()
     for index, candidate in enumerate(candidates):
         if not isinstance(candidate, dict):

@@ -7,6 +7,11 @@ spec = importlib.util.spec_from_file_location("validate_data", SCRIPT)
 module = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(module)
 
+DISCOVERY_SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "discover_candidates.py"
+discovery_spec = importlib.util.spec_from_file_location("discover_candidates", DISCOVERY_SCRIPT)
+discovery_module = importlib.util.module_from_spec(discovery_spec)
+discovery_spec.loader.exec_module(discovery_module)
+
 
 class ValidationTests(unittest.TestCase):
     def test_repository_pattern(self):
@@ -34,6 +39,54 @@ class ValidationTests(unittest.TestCase):
     def test_publication_exclusion_set(self):
         self.assertIn("aoguai/subscription", module.HIDDEN_PUBLICATION_EXCLUSIONS)
         self.assertIn("cjy0812/ling033_gkd_rules", module.HIDDEN_PUBLICATION_EXCLUSIONS)
+
+    def test_promoted_sources_have_public_import_metadata_and_risk_disclosures(self):
+        sources = module.read_json(module.ROOT / "data" / "sources.json", [])
+        by_id = {source["id"]: source for source in sources}
+        for source_id in ("hastur-hyperos", "trrrrw-personal"):
+            source = by_id[source_id]
+            self.assertEqual(source["status"], "listed")
+            self.assertTrue(source["subscription_urls"])
+            self.assertEqual(source["verification_status"], "verified")
+            self.assertIn("未找到明确许可证", source["review"]["risk_flags"])
+        self.assertEqual(by_id["hastur-hyperos"]["subscription_id"], 826401)
+        self.assertEqual(by_id["trrrrw-personal"]["subscription_id"], 54883026)
+
+    def test_author_prohibited_display_is_removed_and_private_marker_is_held(self):
+        candidates = module.read_json(module.ROOT / "status" / "candidates.json", {}).get("candidates", [])
+        names = {item["full_name"].lower() for item in candidates}
+        self.assertNotIn("mrlctate/gkd-mrlc", names)
+        private_candidate = next(item for item in candidates if item["full_name"] == "ys8952/gkd-subscription")
+        self.assertEqual(private_candidate["audit_decision"], "hold_evidence")
+        self.assertFalse(private_candidate["promotion_eligible"])
+
+    def test_discovery_refresh_preserves_manual_audit_and_initializes_new_candidates(self):
+        previous = {
+            "candidates": [{
+                "full_name": "owner/existing",
+                "audit_checked_at": "2026-12-13",
+                "audit_decision": "restricted_hold",
+                "audit_label": "传播 / 来源受限",
+                "audit_reason": "已有人工审核结论",
+                "promotion_eligible": False,
+            }],
+            "audit": {"promoted_count": 2, "hidden_by_author_policy": 1, "detailed_readme_reviews": 48},
+        }
+        candidates = [
+            {"full_name": "owner/existing", "review_status": "policy_limited"},
+            {"full_name": "owner/new", "review_status": "needs_review", "review_note": "等待补证"},
+        ]
+        merged = discovery_module.apply_audit_metadata(candidates, previous)
+        summary = discovery_module.build_audit_summary(merged, previous)
+        self.assertEqual(merged[0]["audit_decision"], "restricted_hold")
+        self.assertEqual(merged[0]["audit_reason"], "已有人工审核结论")
+        self.assertEqual(merged[1]["audit_decision"], "hold_evidence")
+        self.assertFalse(merged[1]["promotion_eligible"])
+        self.assertEqual(summary["total_reviewed"], 2)
+        self.assertEqual(summary["promotion_count"], 0)
+        self.assertEqual(summary["status_counts"], {"policy_limited": 1, "needs_review": 1})
+        self.assertEqual(summary["promoted_count"], 2)
+        self.assertEqual(summary["hidden_by_author_policy"], 1)
 
     def test_real_repository_data(self):
         errors, warnings = module.validate()

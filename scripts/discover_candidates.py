@@ -36,6 +36,8 @@ HIDDEN_BY_AUTHOR_POLICY = {
     # Authors explicitly prohibit dissemination on domestic platforms; keep out of public indexes.
     "cjy0812/ling033_gkd_rules",
     "yanmuq/muqi_gkd",
+    # This author explicitly prohibits any form of public display or dissemination.
+    "mrlctate/gkd-mrlc",
 }
 
 POLICY_EXCLUSIONS = {
@@ -100,7 +102,7 @@ MANUAL_REPOSITORY_SEEDS = {
     "ghosttsm/gkd-rules", "winter-icecoke/gkd-subscription",
     "wjz983/gkd-subscription", "yuukias/gkd_rules",
     "acg-q/gkd-rules", "fengxuewu-gif/gkd-rules",
-    "adproqwq/MikuMagicWand", "cuppur/bypass-ads",
+    "adproqwq/MikuMagicWand", "cuppur/bypass-ads", "ys8952/gkd-subscription",
     "VolcanoSAhrimp/gkd-rule", "CKylinMC/gkd-rule-extras",
     "LenorEric/GK-Lemon-D",
 }
@@ -132,6 +134,7 @@ MANUAL_REVIEW_STATUS = {
     "youhunmo/gkd-wechat-hongbao": "no_remote_entry",
     "iluvboi/gkd_subscription": "pending_entry_authorization",
     "lancy69/gkd-subscription": "id_conflict",
+    "ys8952/gkd-subscription": "pending_author_confirmation",
     "clear3939/gkd_subscription_for_quzhi_campus_wechat_mini_program": "no_remote_entry",
     "hastur0451/gkdself": "pending_license_id",
     "kkyoung2025/kkyoung": "template_fork",
@@ -243,6 +246,69 @@ def classify(repo):
         relevance = "unclear"
         note = "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。"
     return relevance, note
+
+
+def apply_audit_metadata(candidates, previous_doc):
+    """Preserve manual review decisions across automated discovery refreshes."""
+    previous = {
+        str(item.get("full_name", "")).lower(): item
+        for item in previous_doc.get("candidates", [])
+        if isinstance(item, dict) and item.get("full_name")
+    }
+    audit_fields = (
+        "audit_checked_at", "audit_decision", "audit_label",
+        "audit_reason", "promotion_eligible",
+    )
+    today = datetime.now(timezone.utc).date().isoformat()
+    for candidate in candidates:
+        old = previous.get(str(candidate.get("full_name", "")).lower())
+        if old:
+            for field in audit_fields:
+                if field in old:
+                    candidate[field] = old[field]
+            continue
+
+        status = candidate.get("review_status", "needs_review")
+        if status in {"template_fork", "not_subscription", "no_remote_entry"}:
+            decision, label = "exclude", "不符合独立订阅源收录条件"
+        elif status in {"policy_limited", "archived_gkd_backup"}:
+            decision, label = "restricted_hold", "传播 / 来源受限"
+        else:
+            decision, label = "hold_evidence", "证据不足"
+        candidate.update({
+            "audit_checked_at": today,
+            "audit_decision": decision,
+            "audit_label": label,
+            "audit_reason": candidate.get("review_note") or candidate.get("relevance_note") or "新发现候选，等待人工核验。",
+            "promotion_eligible": False,
+        })
+    return candidates
+
+
+def build_audit_summary(candidates, previous_doc):
+    """Rebuild machine-checked counters while retaining cumulative manual notes."""
+    old = previous_doc.get("audit", {}) if isinstance(previous_doc, dict) else {}
+    status_counts = {}
+    for candidate in candidates:
+        status = candidate.get("review_status", "needs_review")
+        status_counts[status] = status_counts.get(status, 0) + 1
+    return {
+        "checked_at": datetime.now(timezone.utc).date().isoformat(),
+        "total_reviewed": len(candidates),
+        "policy": old.get(
+            "policy",
+            "新发现候选默认进入待审；正式收录必须有作者公开导入入口和可核验来源信息。",
+        ),
+        "promotion_count": sum(1 for item in candidates if item.get("promotion_eligible") is True),
+        "status_counts": status_counts,
+        "detailed_readme_reviews": old.get("detailed_readme_reviews", 0),
+        "reviewed_sources": old.get("reviewed_sources", ["候选仓库 README", "GitHub 仓库元数据"]),
+        "note": old.get("note", "自动发现不会自动转正；新增项目需要人工复核。"),
+        "total_examined": max(int(old.get("total_examined", 0) or 0), len(candidates)),
+        "promoted_count": int(old.get("promoted_count", 0) or 0),
+        "hidden_by_author_policy": int(old.get("hidden_by_author_policy", 0) or 0),
+    }
+
 
 
 def main():
@@ -373,6 +439,14 @@ def main():
         })
 
     candidates.sort(key=lambda x: (x["pushed_at"] or "", x["stars"]), reverse=True)
+    previous_doc = {}
+    if OUTPUT.exists():
+        try:
+            previous_doc = json.loads(OUTPUT.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            previous_doc = {}
+    candidates = apply_audit_metadata(candidates, previous_doc)
+    audit = build_audit_summary(candidates, previous_doc)
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps({
         "discovered_at": datetime.now(timezone.utc).isoformat(),
@@ -387,7 +461,8 @@ def main():
         "excluded_low_signal": low_signal_count,
         "excluded_by_policy": excluded_count,
         "included_policy_limited": policy_limited_count,
-        "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。传播限制或来源授权边界不清的项目会保留仓库线索供用户自行查看，但不提供订阅直链、不自动写入 data/sources.json，也不代表获得作者授权。",
+        "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。作者明确禁止公开展示的项目不会进入候选列表；来源限制或授权边界不清的项目不会提供订阅直链或自动转正。",
+        "audit": audit,
         "candidates": candidates,
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Searches succeeded: {len(successful_queries)}/{len(SEARCH_QUERIES)}; "

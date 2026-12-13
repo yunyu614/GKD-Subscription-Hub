@@ -70,6 +70,25 @@ class BrowserSmokeTests(unittest.TestCase):
             self.assertEqual(console_errors, [], f"{path} console errors")
             page.close()
 
+    def test_brand_title_is_readable_across_phone_widths(self):
+        for width in (320, 340, 360, 390, 430):
+            page = self.browser.new_page(viewport={"width": width, "height": 844})
+            page.goto(f"{self.base}/index.html", wait_until="networkidle")
+            title = page.locator(".workspace-topbar .brand-name")
+            self.assertTrue(title.is_visible(), f"brand title hidden at {width}px")
+            size = page.locator(".workspace-topbar .brand-name").evaluate("el => parseFloat(getComputedStyle(el).fontSize)")
+            self.assertGreaterEqual(size, 14, f"brand title too small at {width}px: {size}px")
+            self.assertLessEqual(size, 16, f"brand title too large at {width}px: {size}px")
+            page.close()
+
+    def test_candidate_queue_reports_promoted_sources(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto(f"{self.base}/candidates.html", wait_until="networkidle")
+        self.assertEqual(page.locator("#promotedCount").inner_text(), "2")
+        self.assertEqual(page.locator("#total").inner_text(), "91")
+        self.assertEqual(page.locator("#rows").get_by_text("mrlctate/gkd-mrlc").count(), 0)
+        page.close()
+
     def test_mobile_drawer_opens_and_closes(self):
         page = self.browser.new_page(viewport={"width": 390, "height": 844})
         page.goto(f"{self.base}/index.html", wait_until="networkidle")
