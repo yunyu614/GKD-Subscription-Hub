@@ -52,7 +52,7 @@ class ProductRebuildTests(unittest.TestCase):
         for name in PAGES:
             html = (ROOT / name).read_text(encoding="utf-8")
             with self.subTest(page=name):
-                self.assertNotRegex(html, r"\\sstyle=['\\\"]")
+                self.assertNotRegex(html, r"\sstyle=['\\\"]")
 
     def test_responsive_page_layouts_are_defined_in_shared_stylesheet(self):
         css = (ROOT / "assets/workspace-v6.css").read_text(encoding="utf-8")
