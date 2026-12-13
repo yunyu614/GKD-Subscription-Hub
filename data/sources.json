@@ -993,5 +993,87 @@
     "author_statement_url": "https://github.com/YaChengMu/gkd_subscription_min#readme",
     "verification_status": "needs_review",
     "verification_note": "已确认作者传播限制、项目沿革及订阅元数据；因作者限制与许可边界，不提供订阅复制地址。"
+  },
+  {
+    "id": "hastur-hyperos",
+    "name": "Hastur0451 小米 / HyperOS GKD 订阅",
+    "repository": "https://github.com/Hastur0451/GKDSelf",
+    "category": "专项订阅",
+    "kind": "personal",
+    "status": "listed",
+    "subscription_id": 826401,
+    "subscription_urls": [
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/Hastur0451/GKDSelf/main/dist/gkd.json5"
+      }
+    ],
+    "notes": "面向小米 / Redmi / HyperOS 的个人规则工程。README 声明覆盖小米系统与生态应用，并提供在线导入入口；线上订阅元数据已核对为 ID 826401、version 1。默认开启全局开屏、全屏及青少年模式相关规则，规则产物未发现 snapshotUrls 快照证据；建议先在测试环境导入并按需关闭规则组。",
+    "verified_from": "上游 README 与线上订阅元数据",
+    "verified_at": "2026-12-13",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [
+        "broad_default_scope"
+      ],
+      "risk_flags": [
+        "默认开启全局开屏 / 全屏 / 青少年模式规则",
+        "订阅产物未发现 snapshotUrls 快照证据",
+        "未找到明确许可证"
+      ],
+      "evidence_note": "README 明确提供 Raw 与 jsDelivr 订阅入口；线上产物确认 ID 826401、version 1。未找到 LICENSE 文件。README 未披露合并第三方完整订阅的来源；此结论不代表逐条规则溯源或安全保证。"
+    },
+    "author_statement_url": "https://github.com/Hastur0451/GKDSelf#readme",
+    "source_chain_review": {
+      "checked_at": "2026-12-13",
+      "status": "no_external_rule_merge_disclosed",
+      "summary": "README 将项目描述为基于官方 subscription-template 独立编写的小米 / HyperOS 规则工程，未披露合并第三方完整订阅。该结论仅基于公开 README，不代表逐条规则溯源。",
+      "sources": []
+    },
+    "verification_status": "verified",
+    "verification_note": "已核对作者 README 的公开导入入口，并读取线上订阅元数据确认 ID 826401、version 1；仅确认入口与元数据，不代表规则安全、有效或兼容。"
+  },
+  {
+    "id": "trrrrw-personal",
+    "name": "Trrrrw 个人 GKD 补充订阅",
+    "repository": "https://github.com/Trrrrw/GKD_subscription",
+    "category": "个人订阅",
+    "kind": "personal",
+    "status": "listed",
+    "subscription_id": 54883026,
+    "subscription_urls": [
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/Trrrrw/GKD_subscription/main/dist/gkd.json5"
+      }
+    ],
+    "notes": "作者 README 明确提供 Raw 与 jsDelivr 在线导入入口；线上产物 ID 54883026、version 7，包含 12 个应用的专项规则且没有全局规则。当前产物未发现 snapshotUrls 快照证据，根目录未找到 LICENSE；仓库最近推送为 2026-07-18，维护活跃性需要观察，适合作为低优先级个人补充源。",
+    "verified_from": "上游 README、GitHub 仓库元数据与线上订阅文件",
+    "verified_at": "2026-12-13",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [],
+      "risk_flags": [
+        "订阅产物未发现 snapshotUrls 快照证据",
+        "最近推送时间为 2026-07-18，维护活跃性待观察",
+        "未找到明确许可证"
+      ],
+      "evidence_note": "README 明确提供公开 Raw / jsDelivr 导入地址；线上产物确认 ID 54883026、version 7、12 个应用且无全局规则。未发现 LICENSE 文件或 snapshotUrls。公开链接仅用于指向作者自行托管的文件，不代表允许本站转载或再分发规则内容。"
+    },
+    "author_statement_url": "https://github.com/Trrrrw/GKD_subscription#readme",
+    "source_chain_review": {
+      "checked_at": "2026-12-13",
+      "status": "no_external_rule_merge_disclosed",
+      "summary": "README 描述规则由作者根据项目快照维护并通过 GKD 官方工具链构建，未披露聚合其他第三方完整订阅；此结论仅基于公开 README，不代表逐条规则溯源。",
+      "sources": []
+    },
+    "verification_status": "verified",
+    "verification_note": "已核对作者 README 提供的公开导入入口，并读取线上订阅文件确认 ID 54883026、version 7；仅确认入口与元数据，不代表规则安全、有效或兼容。"
   }
 ]
