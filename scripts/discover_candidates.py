@@ -293,6 +293,12 @@ def apply_audit_metadata(candidates, previous_doc):
                     "audit_reason": candidate.get("review_note") or candidate.get("relevance_note") or "项目不是可独立导入的 GKD 订阅源。",
                     "promotion_eligible": False,
                 })
+            elif candidate.get("review_status") == "policy_limited" and "自动发现候选" in str(old.get("audit_reason", "")):
+                candidate.update({
+                    "audit_label": "多来源授权待核验",
+                    "audit_reason": candidate.get("review_note") or candidate.get("relevance_note") or "多来源规则的授权与再分发边界尚未核实。",
+                    "promotion_eligible": False,
+                })
             continue
 
         status = candidate.get("review_status", "needs_review")
@@ -312,7 +318,7 @@ def apply_audit_metadata(candidates, previous_doc):
     return candidates
 
 
-def build_audit_summary(candidates, previous_doc, hidden_by_author_policy=None):
+def build_audit_summary(candidates, previous_doc, hidden_by_author_policy=None, hidden_candidate_count=0):
     """Rebuild machine-checked counters while retaining cumulative manual notes."""
     old = previous_doc.get("audit", {}) if isinstance(previous_doc, dict) else {}
     if hidden_by_author_policy is None:
@@ -336,6 +342,7 @@ def build_audit_summary(candidates, previous_doc, hidden_by_author_policy=None):
         "total_examined": max(int(old.get("total_examined", 0) or 0), len(candidates) + int(old.get("promoted_count", 0) or 0) + hidden_by_author_policy),
         "promoted_count": int(old.get("promoted_count", 0) or 0),
         "hidden_by_author_policy": hidden_by_author_policy,
+        "hidden_candidate_count": hidden_candidate_count,
     }
 
 
@@ -491,7 +498,7 @@ def main():
         if item.get("audit_decision") != "restricted_hold"
         and item.get("review_status") != "pending_author_confirmation"
     ]
-    audit = build_audit_summary(candidates, previous_doc, hidden_by_author_policy)
+    audit = build_audit_summary(candidates, previous_doc, hidden_by_author_policy, len(hidden_candidates))
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps({
         "discovered_at": datetime.now(timezone.utc).isoformat(),
