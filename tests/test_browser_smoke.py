@@ -77,7 +77,7 @@ class BrowserSmokeTests(unittest.TestCase):
             title = page.locator(".brand-name")
             self.assertTrue(title.is_visible(), f"brand title hidden at {width}px")
             size = page.locator(".brand-name").evaluate("el => parseFloat(getComputedStyle(el).fontSize)")
-            self.assertGreaterEqual(size, 13, f"brand title too small at {width}px: {size}px")
+            self.assertGreaterEqual(size, 14, f"brand title too small at {width}px: {size}px")
             self.assertLessEqual(size, 16, f"brand title too large at {width}px: {size}px")
             page.close()
 
