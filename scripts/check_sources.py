@@ -59,16 +59,18 @@ def check_repository_metadata(repository, previous=None):
         return {"ok": False, "error": str(error), "previous": previous}
 
 def check(url):
-    request = Request(url, headers={"User-Agent": "GKD-Subscription-Hub-LinkChecker/1.1"})
+    """Check endpoint availability with HEAD only; never fall back to GET."""
+    request = Request(url, headers={"User-Agent": "GKD-Subscription-Hub-LinkChecker/1.2"}, method="HEAD")
     try:
         with urlopen(request, timeout=18) as response:
-            return {"ok": 200 <= response.status < 400, "http_status": response.status,
-                    "final_url": response.geturl(),
+            return {"ok": 200 <= response.status < 400, "method": "HEAD",
+                    "http_status": response.status, "final_url": response.geturl(),
                     "content_type": response.headers.get("Content-Type", "")}
     except HTTPError as error:
-        return {"ok": False, "http_status": error.code, "error": str(error)}
+        return {"ok": False, "method": "HEAD", "http_status": error.code,
+                "error": str(error), "availability": "unknown" if error.code in {405, 501} else "failed"}
     except (URLError, TimeoutError, OSError) as error:
-        return {"ok": False, "error": str(error)}
+        return {"ok": False, "method": "HEAD", "availability": "unknown", "error": str(error)}
 
 def check_endpoint_metadata(url, previous=None):
     """Read response headers only; never download or store subscription content."""
@@ -143,9 +145,13 @@ def main():
             current["checked_at"] = checked_at
             checks.append(current)
             time.sleep(0.15)
+        repository_checks = [item for item in checks if item.get("type") == "repository"]
+        subscription_checks = [item for item in checks if item.get("type") == "subscription"]
         results.append({"id": source["id"], "declared_status": source["status"],
                         "repo_metadata": repo_metadata,
                         "checks": checks,
+                        "repository_checks_ok": all(item["ok"] for item in repository_checks) if repository_checks else None,
+                        "subscription_checks_ok": all(item["ok"] for item in subscription_checks) if subscription_checks else None,
                         "all_checks_ok": all(item["ok"] for item in checks) if checks else None})
     # Append metadata-only change events. Never fetch or store subscription bodies.
     history = {"events": []}
@@ -201,7 +207,7 @@ def main():
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps({
         "checked_at": checked_at,
-        "note": "GitHub repository metadata tracks archive state and maintenance timestamps. Subscription endpoint monitoring uses HEAD response headers only (ETag, Last-Modified, Content-Length); it does not download, parse, or store subscription content. Header changes indicate possible upstream changes, not rule counts or safety. HTTP availability checks do not test rule correctness or compatibility. failure_streak counts consecutive failed checks.",
+        "note": "GitHub repository metadata tracks archive state and maintenance timestamps. All public URL availability checks use HEAD only and never fall back to GET. Subscription endpoint metadata uses HEAD response headers only (ETag, Last-Modified, Content-Length); it does not download, parse, or store subscription content. HEAD 405/501 and network failures are marked unknown rather than retried with GET. Header changes indicate possible upstream changes, not rule counts or safety. HTTP availability checks do not test rule correctness or compatibility. failure_streak counts consecutive failed checks.",
         "results": results
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Validated {len(sources)} sources; checked {sum(len(x['checks']) for x in results)} URLs.")
