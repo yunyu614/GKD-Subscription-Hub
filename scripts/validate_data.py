@@ -11,6 +11,7 @@ VALID_SOURCE_STATUS = {"listed", "needs_review", "archived", "broken"}
 HIDDEN_PUBLICATION_EXCLUSIONS = {
     "shichunlai/gkd-rules", "aoguai/subscription",
     "cjy0812/ling033_gkd_rules", "yanmuq/muqi_gkd",
+    "aisouler/gkd_subscription", "lin-arm/gkd-rules",
     "mrlctate/gkd-mrlc", "emptylight370/gkd-subscription",
 }
 REPO_RE = re.compile(r"^https://github\.com/[^/]+/[^/]+/?$", re.I)
