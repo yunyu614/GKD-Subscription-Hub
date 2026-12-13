@@ -136,6 +136,40 @@ class BrowserSmokeTests(unittest.TestCase):
             self.assertEqual(page.locator('script[src="./assets/clipboard.js"]').count(), 1, path)
             page.close()
 
+    def test_private_subscription_links_are_local_and_copyable(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto(f"{self.base}/index.html", wait_until="networkidle")
+        url = "https://example.com/gkd.json5"
+        page.locator("#privateLinkInput").fill(url)
+        page.locator("#privateLinkAdd").click()
+        self.assertTrue(page.locator(".private-link-row").is_visible())
+        stored = page.evaluate("localStorage.getItem('gkd-hub-private-links-v1')")
+        self.assertEqual(json.loads(stored), [url])
+
+        page.evaluate("""() => {
+            Object.defineProperty(window, 'GKDCopy', {
+                configurable: true,
+                value: {
+                    writeText: async value => {
+                        window.__privateCopied = value;
+                        return true;
+                    }
+                }
+            });
+        }""")
+        page.locator('[data-private-copy="0"]').click()
+        page.wait_for_function("window.__privateCopied === 'https://example.com/gkd.json5'")
+        self.assertEqual(page.evaluate("window.__privateCopied"), url)
+
+        page.reload(wait_until="networkidle")
+        self.assertTrue(page.locator(".private-link-row").is_visible())
+        page.locator('[data-private-remove="0"]').click()
+        self.assertEqual(
+            page.evaluate("localStorage.getItem('gkd-hub-private-links-v1')"),
+            "[]",
+        )
+        page.close()
+
     def test_source_detail_favorite_is_explicit(self):
         page = self.browser.new_page(viewport={"width": 390, "height": 844})
         page.goto(f"{self.base}/index.html", wait_until="networkidle")
