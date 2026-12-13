@@ -202,5 +202,5 @@ if __name__ == "__main__":
         print("WARNING:", warning)
     for error in errors:
         print("ERROR:", error)
-    print(f"Validation finished: {len(errors)} errors, {len(warnings)} warnings; {len(rule_items)} app-level rule entries")
+    print(f"Validation finished: {len(errors)} errors, {len(warnings)} warnings")
     sys.exit(1 if errors else 0)
