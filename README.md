@@ -63,6 +63,7 @@ GKD 默认不内置第三方规则。本站不会因为某个项目可访问、S
 ## 数据与自动化
 
 - `data/sources.json`：正式目录及订阅来源元数据。
+- `data/rules.json`：逐应用的专项规则索引（当前 64 条），仅保存公开元数据与作者原始订阅链接，不复制规则正文。
 - `status/status.json`：最近一次仓库与订阅线路检查结果。
 - `status/candidates.json`：候选发现与人工审核记录。
 - `status/history.json`：维护变化事件。
