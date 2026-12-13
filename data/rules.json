@@ -769,7 +769,7 @@
     },
     {
       "id": "search-history-27",
-      "app": "拼多多。",
+      "app": "拼多多",
       "package": "",
       "rule": "搜索页 / 历史记录页清理搜索历史",
       "category": "搜索历史清理",
