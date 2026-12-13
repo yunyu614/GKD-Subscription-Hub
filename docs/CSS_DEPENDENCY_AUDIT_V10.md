@@ -35,3 +35,10 @@ The page-specific stylesheets on source and history remain before the compatibil
 - A second test verifies all five pages load the bundle exactly once and no longer load the four source files separately.
 - Local asset resolution checks continue to cover every page.
 - The next step is selector-level dependency analysis and screenshot comparison before removing any legacy rules. This PR does not claim that unused CSS has been safely deleted.
+
+## Follow-up inspection
+
+- The legacy compatibility bundle contains 437 CSS rule blocks and 341 unique selector tokens; 14 exact selectors also appear in workspace-v6. The overlap is concentrated in global resets and shell bridge selectors such as `:root`, `*`, `html`, `body`, `button`, `input`, `select`, and legacy topbar/navigation hooks. These are intentional cascade boundaries pending visual comparison, not safe deletion candidates yet.
+- The legacy bundle itself contains repeated selectors (for example `.hub-stat`, `.hub-stats`, `.hub-panel`, and `.hub-card`) because later generations override earlier ones. Removing them without computed-style and screenshot coverage would risk regressions.
+- Removed the remaining HTML `style=` attributes from all 12 pages. The compare and lineage toolbars now collapse to one column at the 720px breakpoint; export input visibility, export note spacing and download-guide spacing are represented by named CSS classes.
+- Added tests for zero inline style attributes, mobile single-column behavior, stylesheet ordering and exact compatibility bundle reconstruction.
