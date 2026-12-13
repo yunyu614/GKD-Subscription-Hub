@@ -147,10 +147,15 @@ class BrowserSmokeTests(unittest.TestCase):
         self.assertEqual(json.loads(stored), [url])
 
         page.evaluate("""() => {
-            GKDCopy.writeText = async value => {
-                window.__privateCopied = value;
-                return true;
-            };
+            Object.defineProperty(window, 'GKDCopy', {
+                configurable: true,
+                value: {
+                    writeText: async value => {
+                        window.__privateCopied = value;
+                        return true;
+                    }
+                }
+            });
         }""")
         page.locator('[data-private-copy="0"]').click()
         page.wait_for_function("window.__privateCopied === 'https://example.com/gkd.json5'")
