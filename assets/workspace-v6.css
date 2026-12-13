@@ -296,3 +296,52 @@ body:has(.workspace-topbar) .lineage-toolbar{grid-template-columns:minmax(220px,
 .star-guide-dismiss:hover{color:#a64b16;text-decoration:underline}
 @media(max-width:720px){.workspace-top-actions{gap:6px}.workspace-top-actions>a:first-child{display:none}.workspace-top-actions .workspace-star-cta{min-height:37px;padding:7px 10px;font-size:11px}.star-guide-card{grid-template-columns:40px minmax(0,1fr);gap:12px;margin:14px 0 18px;padding:16px}.star-guide-icon{width:40px;height:40px;border-radius:12px}.star-guide-copy h2{font-size:14px}.star-guide-copy p{font-size:11px}.star-guide-actions{grid-column:1/-1;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px}.star-guide-button{min-height:40px}}
 @media(max-width:360px){.workspace-brand small{letter-spacing:1px}.workspace-top-actions .workspace-star-cta{gap:5px;padding-inline:8px}}
+
+
+/* v14 — prevent topbar and navigation icons from flex compression. */
+.workspace-mark,
+.workspace-menu-button,
+.menu-glyph,
+.workspace-nav a .nav-icon,
+.workspace-top-actions svg,
+.workspace-star-cta svg,
+.star-guide-icon,
+.star-guide-icon svg,
+.dashboard-action-icon,
+.dashboard-action-icon svg,
+.download-entry-mark,
+.download-entry-mark svg{
+  flex-shrink:0;
+}
+.workspace-mark{flex:0 0 36px;min-width:36px}
+.workspace-menu-button{flex:0 0 auto}
+.menu-glyph{flex:0 0 17px}
+.workspace-brand{flex:0 0 auto;min-width:0}
+.workspace-brand>span:last-child{min-width:0}
+.workspace-nav a .nav-icon{flex:0 0 24px}
+.workspace-nav a .nav-icon svg,
+.workspace-top-actions svg,
+.workspace-star-cta svg,
+.star-guide-icon svg,
+.dashboard-action-icon svg,
+.download-entry-mark svg{flex:0 0 auto;max-width:none}
+@media(max-width:720px){
+  .workspace-topbar{min-width:0}
+  .workspace-topbar>.workspace-brand{flex:0 1 auto;min-width:0}
+  .workspace-top-actions{flex:0 0 auto;min-width:0}
+  .workspace-top-actions .workspace-star-cta{flex:0 0 auto}
+}
+@media(max-width:390px){
+  .workspace-topbar{gap:8px;padding-inline:10px}
+  .workspace-menu-button{width:40px!important;min-width:40px!important;height:40px!important;padding:0!important;gap:0!important}
+  .workspace-menu-button .menu-label{display:none}
+  .workspace-brand{gap:7px}
+  .workspace-brand{font-size:13px}
+  .workspace-brand small{font-size:8px;letter-spacing:.7px}
+  .workspace-mark{width:32px;height:32px;min-width:32px;flex-basis:32px}
+  .workspace-top-actions .workspace-star-cta{min-height:36px;padding:7px 9px;font-size:10px}
+}
+@media(max-width:340px){
+  .workspace-brand small{display:none}
+  .workspace-top-actions .workspace-star-cta{gap:4px;padding-inline:7px}
+}
