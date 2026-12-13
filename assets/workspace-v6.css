@@ -392,3 +392,31 @@ body:has(.workspace-topbar) .lineage-toolbar{grid-template-columns:minmax(220px,
   .workspace-brand small{display:none}
   .workspace-menu-button{min-width:96px!important;padding-inline:8px!important}
 }
+
+
+/* v16 — allocate mobile header space to the complete project name. */
+.workspace-brand{flex:0 1 auto;min-width:0}
+.workspace-brand>span:last-child{min-width:0}
+.workspace-brand .brand-name{display:block;white-space:nowrap}
+.workspace-brand .brand-subtitle{display:block}
+.workspace-star-short{display:none}
+@media(max-width:720px){
+  .workspace-topbar{justify-content:space-between;gap:8px;padding-inline:10px}
+  .workspace-menu-button{flex:0 0 auto;min-width:100px!important;padding-inline:9px!important}
+  .workspace-topbar>.workspace-brand{flex:1 1 auto;min-width:0;gap:7px;margin:0}
+  .workspace-brand .brand-name{overflow:visible;text-overflow:clip;font-size:13px;letter-spacing:-.25px}
+  .workspace-brand .brand-subtitle{display:none}
+  .workspace-mark{flex:0 0 32px;width:32px;height:32px}
+  .workspace-top-actions{flex:0 0 auto;min-width:0}
+  .workspace-top-actions .workspace-star-cta{gap:6px;padding:7px 9px;font-size:11px}
+  .workspace-star-cta .star-cta-arrow{display:none}
+}
+@media(max-width:360px){
+  .workspace-menu-button{min-width:94px!important;padding-inline:7px!important;gap:6px!important}
+  .workspace-topbar{gap:6px;padding-inline:8px}
+  .workspace-brand{gap:6px}
+  .workspace-brand .brand-name{font-size:12px;letter-spacing:-.35px}
+  .workspace-star-full{display:none}
+  .workspace-star-short{display:inline}
+  .workspace-top-actions .workspace-star-cta{padding-inline:8px}
+}

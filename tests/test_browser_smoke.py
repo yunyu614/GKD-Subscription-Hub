@@ -340,5 +340,24 @@ class BrowserSmokeTests(unittest.TestCase):
         page.close()
 
 
+    def test_mobile_header_preserves_full_brand_name_without_overflow(self):
+        for width in (320, 340, 360, 390, 430):
+            page = self.browser.new_page(viewport={"width": width, "height": 844})
+            page.goto(f"{self.base}/index.html", wait_until="networkidle")
+            brand = page.locator(".workspace-topbar > .workspace-brand")
+            self.assertTrue(brand.is_visible(), f"brand hidden at {width}px")
+            self.assertEqual(brand.locator(".brand-name").inner_text(), "GKD 订阅中心")
+            self.assertTrue(brand.locator(".brand-name").is_visible())
+            self.assertFalse(brand.locator(".brand-name").evaluate(
+                "el => el.scrollWidth > el.clientWidth + 1"
+            ), f"brand name clipped at {width}px")
+            self.assertTrue(page.locator(".workspace-menu-button .menu-label").is_visible())
+            self.assertTrue(page.locator(".workspace-star-cta").is_visible())
+            self.assertFalse(page.evaluate(
+                "document.documentElement.scrollWidth > window.innerWidth"
+            ), f"page overflows at {width}px")
+            page.close()
+
+
 if __name__ == "__main__":
     unittest.main()
