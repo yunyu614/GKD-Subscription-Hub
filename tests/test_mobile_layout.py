@@ -60,7 +60,7 @@ class ProductRebuildTests(unittest.TestCase):
             with self.subTest(selector=selector):
                 self.assertIn(selector, css)
         self.assertIn("@media(max-width:720px)", css)
-        self.assertIn(".compare-toolbar,.lineage-toolbar{grid-template-columns:minmax(0,1fr)}", css)
+        self.assertIn("body:has(.workspace-topbar) .compare-toolbar,body:has(.workspace-topbar) .lineage-toolbar{grid-template-columns:minmax(0,1fr)!important}", css)
 
     def test_legacy_cascade_order_is_preserved(self):
         for name in ["source.html", "history.html", "compare.html", "export.html", "lineage.html"]:
