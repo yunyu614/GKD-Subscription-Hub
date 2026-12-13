@@ -225,7 +225,7 @@
     {
       "full_name": "Luoyoooo/my-gkd-hub",
       "repository": "https://github.com/Luoyoooo/my-gkd-hub",
-      "description": "S24 GKD Auto-Failover Subscription Hub (Lin-arm -> Aoguai -> Ganlin)",
+      "description": "S24 GKD Auto-Failover Subscription Hub (受限上游 -> 其他受限上游 -> Ganlin)",
       "stars": 0,
       "forks": 0,
       "pushed_at": "2026-12-13T08:48:16Z",
@@ -245,7 +245,7 @@
       "audit_checked_at": "2026-12-13",
       "audit_decision": "exclude",
       "audit_label": "订阅生成工具",
-      "audit_reason": "复审（2026-12-13）：README 说明这是用户自行部署的 GitHub Actions 多源故障转移 / 订阅生成工具，按 受限上游 → 其他受限上游 → 甘霖顺序拉取并重写统一订阅 ID/version。它不是作者公开托管、可供第三方直接导入的独立订阅源；聚合再分发还需逐一核验上游授权。作为工具线索保留，不进入订阅源正式目录。",
+      "audit_reason": "复审（2026-12-13）：README 说明这是用户自行部署的 GitHub Actions 多源故障转移 / 订阅生成工具，按 受限上游 → 其他受限上游 → 其他上游顺序拉取并重写统一订阅 ID/version。它不是作者公开托管、可供第三方直接导入的独立订阅源；聚合再分发还需逐一核验上游授权。作为工具线索保留，不进入订阅源正式目录。",
       "promotion_eligible": false
     },
     {
@@ -297,7 +297,7 @@
       "audit_checked_at": "2026-12-13",
       "audit_decision": "hold_evidence",
       "audit_label": "上游授权待独立确认",
-      "audit_reason": "复审（2026-12-13）：README 提供可导入合并订阅 ID 199427417，仓库有 GPL-3.0-only 合并工具及 NOTICE、来源映射和上游源码归档；但 受限上游 部分授权仅为维护者在仓库内转述的会话文字，尚无上游可独立核验的授权记录。其他受限上游、甘霖、其他受限上游部分分别声明 GPL/MIT。需独立确认 受限上游 授权范围及公开聚合分发许可后再评估；当前不提供导入直链。",
+      "audit_reason": "复审（2026-12-13）：README 提供可导入合并订阅 ID 199427417，仓库有 GPL-3.0-only 合并工具及 NOTICE、来源映射和上游源码归档；但 受限上游 部分授权仅为维护者在仓库内转述的会话文字，尚无上游可独立核验的授权记录。其他受限上游、其他上游、其他受限上游部分分别声明 GPL/MIT。需独立确认 受限上游 授权范围及公开聚合分发许可后再评估；当前不提供导入直链。",
       "promotion_eligible": false
     },
     {
@@ -1052,11 +1052,11 @@
       "review_status": "archived_gkd_backup",
       "relevance": "unclear",
       "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明示旧 GKD 订阅 ID 20261023、Raw / jsDelivr 入口，并说明旧规则来自 ganlinte/GKD-subscription 的 MIT 许可版本，仓库保留 THIRD_PARTY_LICENSE.txt；但 README 已明确当前主力转为李跳跳，GKD 规则仅作旧版备份且停止维护。降为待确认并标记为历史 GKD 备份，不作为活跃订阅候选。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明示旧 GKD 订阅 ID 20261023、Raw / jsDelivr 入口，并说明旧规则来自 其他上游/GKD-subscription 的 MIT 许可版本，仓库保留 THIRD_PARTY_LICENSE.txt；但 README 已明确当前主力转为李跳跳，GKD 规则仅作旧版备份且停止维护。降为待确认并标记为历史 GKD 备份，不作为活跃订阅候选。",
       "audit_checked_at": "2026-12-13",
       "audit_decision": "exclude",
       "audit_label": "不符合独立订阅源收录条件",
-      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明示旧 GKD 订阅 ID 20261023、Raw / jsDelivr 入口，并说明旧规则来自 ganlinte/GKD-subscription 的 MIT 许可版本，仓库保留 THIRD_PARTY_LICENSE.txt；但 README 已明确当前主力转为李跳跳，GKD 规则仅作旧版备份且停止维护。降为待确认并标记为历史 GKD 备份，不作为活跃订阅候选。",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明示旧 GKD 订阅 ID 20261023、Raw / jsDelivr 入口，并说明旧规则来自 其他上游/GKD-subscription 的 MIT 许可版本，仓库保留 THIRD_PARTY_LICENSE.txt；但 README 已明确当前主力转为李跳跳，GKD 规则仅作旧版备份且停止维护。降为待确认并标记为历史 GKD 备份，不作为活跃订阅候选。",
       "promotion_eligible": false
     },
     {
