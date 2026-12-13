@@ -294,5 +294,24 @@ class BrowserSmokeTests(unittest.TestCase):
         self.assertTrue(first.evaluate("el => el === document.activeElement"))
         page.close()
 
+    def test_first_party_runtime_resources_load_without_http_errors(self):
+        for path in PAGES:
+            page = self.browser.new_page(viewport={"width": 390, "height": 844})
+            failures = []
+            page.on("response", lambda response: failures.append(
+                f"{response.status} {response.url}"
+            ) if response.url.startswith(self.base) and response.status >= 400
+              and response.request.resource_type in {"document", "script", "stylesheet", "xhr", "fetch"} else None)
+            page.on("requestfailed", lambda request: failures.append(
+                f"failed {request.url}: {request.failure}"
+            ) if request.url.startswith(self.base)
+              and request.resource_type in {"document", "script", "stylesheet", "xhr", "fetch"} else None)
+            response = page.goto(f"{self.base}/{path}", wait_until="networkidle")
+            self.assertIsNotNone(response, path)
+            self.assertEqual(response.status, 200, path)
+            page.wait_for_timeout(150)
+            self.assertEqual(failures, [], f"{path} has broken first-party runtime resources")
+            page.close()
+
 if __name__ == "__main__":
     unittest.main()
