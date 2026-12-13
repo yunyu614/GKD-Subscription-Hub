@@ -38,25 +38,25 @@
     "policy": "优先收录作者明确公开提供的导入入口、可核验订阅 ID 与来源说明。未发现许可证时，仅在作者公开提供导入入口且未声明禁止目录展示的情况下，才考虑以风险提示方式链接作者托管文件；本站不复制或再分发规则文件。缺少公开导入证据、作者传播边界不清或存在明确展示限制时不转正。",
     "promotion_count": 0,
     "status_counts": {
-      "template_fork": 25,
-      "not_subscription": 19,
-      "needs_review": 7,
-      "policy_limited": 25,
+      "template_fork": 26,
+      "not_subscription": 21,
+      "policy_limited": 28,
       "pending_entry_authorization": 2,
       "pending_authorization": 1,
+      "needs_review": 1,
       "no_remote_entry": 2,
       "pending_author_confirmation": 3,
       "id_conflict": 1,
       "archived_gkd_backup": 1,
       "pending_license_id": 2
     },
-    "detailed_readme_reviews": 67,
+    "detailed_readme_reviews": 68,
     "reviewed_sources": [
       "候选仓库 README",
       "候选仓库描述与 GitHub 元数据",
       "既有人工来源链 / 许可审查记录"
     ],
-    "note": "本轮继续逐项核验近期活跃与高关注候选：新增 a39908646 两应用个人规则源（带脱敏快照静态回归）进入正式目录；其余多源聚合项目因上游许可/传播限制不开放导入，LL8194 因自动同意 USB 安装的高风险动作暂缓，Alone-show 因个人研究声明与滑动动作暂缓。此前新增的 Winter-Icecoke、wjz983、YuukiAS 仍保留许可证、元数据或维护时效风险提示。本站只链接作者公开自托管入口，不复制或再分发规则文件。",
+    "note": "本轮继续逐项核验近期活跃与高关注候选：新增 a39908646 两应用个人规则源（带脱敏快照静态回归）进入正式目录；其余多源聚合项目因上游许可/传播限制不开放导入，LL8194 因自动同意 USB 安装的高风险动作暂缓，Alone-show 因个人研究声明与滑动动作暂缓。此前新增的 Winter-Icecoke、wjz983、YuukiAS 仍保留许可证、元数据或维护时效风险提示。本站只链接作者公开自托管入口，不复制或再分发规则文件。 另复核 dlbzm/gkd-merged-subscription：虽采用 GPL-3.0 声明，但聚合来源含明确限制传播的 Lin-arm、mrlctate 与 AIsouler，不能以聚合仓库自身许可证覆盖上游权利，因此继续限制展示。",
     "total_examined": 94,
     "promoted_count": 6,
     "hidden_by_author_policy": 1
@@ -148,14 +148,14 @@
         "GKD 订阅 in:readme",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
-      "review_status": "needs_review",
+      "review_status": "not_subscription",
       "relevance": "likely_subscription",
       "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
       "audit_checked_at": "2026-12-13",
       "audit_decision": "exclude",
-      "audit_label": "不符合独立订阅源收录条件",
-      "audit_reason": "复审（2026-12-13）：README 说明这是用户自行部署的 GitHub Actions 多源故障转移/订阅生成工具，按 Lin-arm → 奥怪 → 甘霖顺序拉取并重写统一订阅 ID/version。它不是作者公开托管、可供第三方直接导入的独立订阅源；聚合再分发还需逐一核验上游授权。可作为工具线索保留，不进入订阅源正式目录。",
+      "audit_label": "订阅生成工具",
+      "audit_reason": "复审（2026-12-13）：README 说明这是用户自行部署的 GitHub Actions 多源故障转移 / 订阅生成工具，按 Lin-arm → 奥怪 → 甘霖顺序拉取并重写统一订阅 ID/version。它不是作者公开托管、可供第三方直接导入的独立订阅源；聚合再分发还需逐一核验上游授权。作为工具线索保留，不进入订阅源正式目录。",
       "promotion_eligible": false
     },
     {
@@ -959,13 +959,13 @@
         "GKD 规则 in:readme",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
-      "review_status": "needs_review",
+      "review_status": "template_fork",
       "relevance": "likely_subscription",
       "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
       "audit_checked_at": "2026-12-13",
       "audit_decision": "exclude",
-      "audit_label": "不符合独立订阅源收录条件",
+      "audit_label": "官方模板派生",
       "audit_reason": "复审（2026-12-13）：README 与 gkd-kit/subscription-template 官方模板说明一致，内容是教用户自行初始化、编写和构建订阅，没有作者维护的独立规则集或现成订阅入口。归类为模板，不作为订阅源。",
       "promotion_eligible": false
     },
@@ -986,13 +986,13 @@
         "GKD 规则 in:readme",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
-      "review_status": "needs_review",
+      "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
       "audit_checked_at": "2026-12-13",
       "audit_decision": "restricted_hold",
-      "audit_label": "传播 / 上游授权边界受限",
+      "audit_label": "作者明确仅供个人使用",
       "audit_reason": "复审（2026-12-13）：README 提供 gkd.json5 导入地址，但作者明确声明个人自用、仅用于个人、不对外分发。尊重作者的非公开分发声明，仅保留仓库线索，不提供导入直链、不转正。",
       "promotion_eligible": false
     },
@@ -1014,13 +1014,13 @@
         "GKD rules in:readme",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
-      "review_status": "needs_review",
+      "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
       "audit_checked_at": "2026-12-13",
       "audit_decision": "restricted_hold",
-      "audit_label": "传播 / 上游授权边界受限",
+      "audit_label": "上游传播限制与规则质量风险",
       "audit_reason": "复审（2026-12-13）：README 声明基于 Lin-arm/GKD_subscription v658 精简，并明确引用其上游来源；Lin-arm 上游 README 声明禁止在国内平台传播。该项目没有独立授权证据，且 README 自述仍有旧格式规则、空规则组、错误结构和宽泛全局选择器等已知问题。仅保留仓库线索，不提供订阅直链，不转正。",
       "promotion_eligible": false
     },
@@ -1038,13 +1038,13 @@
       "discovery_sources": [
         "GKD rules in:readme"
       ],
-      "review_status": "needs_review",
+      "review_status": "not_subscription",
       "relevance": "unclear",
       "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
       "audit_checked_at": "2026-12-13",
       "audit_decision": "exclude",
-      "audit_label": "不符合独立订阅源收录条件",
+      "audit_label": "关键词误命中",
       "audit_reason": "复审（2026-12-13）：README 明确这是 Carnegie Mellon University 的数学推理模型蒸馏课程项目，GKD 指 generalized knowledge distillation，与 Android GKD 订阅无关。属于搜索关键词误命中，排除。",
       "promotion_eligible": false
     },
@@ -1914,14 +1914,14 @@
         "topic:gkd",
         "policy_review_seed"
       ],
-      "review_status": "needs_review",
+      "review_status": "policy_limited",
       "relevance": "likely_subscription",
       "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
       "audit_checked_at": "2026-12-13",
-      "audit_decision": "hold_evidence",
-      "audit_label": "证据不足",
-      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "audit_decision": "restricted_hold",
+      "audit_label": "多源聚合授权受限",
+      "audit_reason": "复审（2026-12-13）：README 提供 10 源合并订阅，来源表包含 Lin-arm、mrlctate/gkd-mrlc、AIsouler、奥怪、甘霖、梦念逍遥等。Lin-arm 有明确传播限制，mrlctate 作者明确禁止展示和传播，AIsouler 也声明仅供本人学习并禁止在国内平台传播；仓库自己的 GPL-3.0 声明不能替代各上游许可。即使默认只开启开屏类规则，也不开放聚合产物导入直链。",
       "promotion_eligible": false
     },
     {
