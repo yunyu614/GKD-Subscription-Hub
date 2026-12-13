@@ -13,7 +13,7 @@
 <section class="dashboard-head"><div><div class="eyebrow">GKD COMMUNITY WORKSPACE</div><h1>工作台</h1><p>订阅检索、来源审核与运行维护集中在这里。</p></div><div class="dashboard-date" id="today"></div></section>
 <form class="dashboard-search" id="quickSearch"><input id="search" name="q" placeholder="搜索订阅名称、作者、仓库或用途" autocomplete="off"><button type="submit">搜索订阅</button></form>
 <section class="dashboard-stats" aria-label="资源概览">
- <div class="dashboard-stat"><div class="dashboard-stat-label">正式目录</div><div class="dashboard-stat-value" id="sourceCount">—</div><div class="dashboard-stat-note">已收录项目</div></div>
+ <div class="dashboard-stat"><div class="dashboard-stat-label">正式目录</div><div class="dashboard-stat-value" id="sourceCount">—</div><div class="dashboard-stat-note">可复制导入入口</div></div>
  <div class="dashboard-stat"><div class="dashboard-stat-label">候选审核</div><div class="dashboard-stat-value" id="candidateCount">—</div><div class="dashboard-stat-note">尚未正式收录</div></div>
  <div class="dashboard-stat"><div class="dashboard-stat-label">线路异常</div><div class="dashboard-stat-value" id="failedCount">—</div><div class="dashboard-stat-note">最近一次检测结果</div></div>
  <div class="dashboard-stat"><div class="dashboard-stat-label">GKD 正式版</div><div class="dashboard-stat-value" id="releaseTag">—</div><div class="dashboard-stat-note">官方版本索引</div></div>
@@ -45,6 +45,7 @@
  <div class="toolbar"><input class="field" id="catalogSearch" placeholder="输入名称、仓库或关键词"><select class="field" id="category"><option value="">所有类型</option></select><select class="field" id="state"><option value="">所有状态</option><option value="listed">可查看导入入口</option><option value="restricted">传播受限</option><option value="archived">已归档</option><option value="needs_review">待核验</option></select></div>
  <div id="catalogRows" class="source-grid"><div class="empty">正在加载目录…</div></div>
 </section>
+<section class="private-catalog" aria-labelledby="privateLinksTitle"><div class="private-catalog-head"><div><span class="eyebrow">LOCAL ONLY</span><h2 id="privateLinksTitle">本机私藏链接</h2><p>作者限制公开展示的来源，不放进公开目录。你可以把自己已取得、且有权个人使用的 HTTPS 订阅地址保存在当前浏览器；只显示链接，不上传、不同步。</p></div><span class="tag private-only-tag">仅本机可见</span></div><div class="private-link-entry"><input id="privateLinkInput" type="url" inputmode="url" placeholder="粘贴 HTTPS 订阅链接" autocomplete="off"><button id="privateLinkAdd" type="button" class="btn primary">保存到本机</button></div><p id="privateLinkHint" class="private-link-hint" aria-live="polite">本机列表使用浏览器本地存储；清除浏览器数据会一并清除。</p><div id="privateLinkRows" class="private-link-rows"></div></section>
 </main>
 <footer class="sitefoot wrap"><span>GKD 订阅索引 · 独立社区项目，与 GKD 官方无隶属关系</span><span>数据以公开仓库与作者声明为准 · <a href="./guide.html#review">收录规则</a></span></footer>
 <script src="./assets/favorites-store.js"></script><script src="./assets/clipboard.js"></script>
