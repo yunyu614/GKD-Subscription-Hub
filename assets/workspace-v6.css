@@ -420,3 +420,14 @@ body:has(.workspace-topbar) .lineage-toolbar{grid-template-columns:minmax(220px,
   .workspace-star-short{display:inline}
   .workspace-top-actions .workspace-star-cta{padding-inline:8px}
 }
+
+
+/* v17 — keep the complete brand visible on extra-narrow phones (320–340px). */
+@media(max-width:340px){
+  .workspace-topbar{gap:4px;padding-inline:6px}
+  .workspace-menu-button{min-width:90px!important;padding-inline:6px!important;gap:5px!important}
+  .workspace-brand{gap:5px}
+  .workspace-mark{flex:0 0 28px;width:28px;height:28px;min-width:28px}
+  .workspace-brand .brand-name{font-size:11.5px;letter-spacing:-.45px}
+  .workspace-top-actions .workspace-star-cta{gap:4px;padding-inline:6px;font-size:10px}
+}

@@ -341,22 +341,34 @@ class BrowserSmokeTests(unittest.TestCase):
 
 
     def test_mobile_header_preserves_full_brand_name_without_overflow(self):
-        for width in (320, 340, 360, 390, 430):
-            page = self.browser.new_page(viewport={"width": width, "height": 844})
-            page.goto(f"{self.base}/index.html", wait_until="networkidle")
-            brand = page.locator(".workspace-topbar > .workspace-brand")
-            self.assertTrue(brand.is_visible(), f"brand hidden at {width}px")
-            self.assertEqual(brand.locator(".brand-name").inner_text(), "GKD 订阅中心")
-            self.assertTrue(brand.locator(".brand-name").is_visible())
-            self.assertFalse(brand.locator(".brand-name").evaluate(
-                "el => el.scrollWidth > el.clientWidth + 1"
-            ), f"brand name clipped at {width}px")
-            self.assertTrue(page.locator(".workspace-menu-button .menu-label").is_visible())
-            self.assertTrue(page.locator(".workspace-star-cta").is_visible())
-            self.assertFalse(page.evaluate(
-                "document.documentElement.scrollWidth > window.innerWidth"
-            ), f"page overflows at {width}px")
-            page.close()
+        # Check every page because homepage-only CSS is loaded after the shared shell.
+        for width in (320, 390):
+            for path in PAGES:
+                page = self.browser.new_page(viewport={"width": width, "height": 844})
+                page.goto(f"{self.base}/{path}", wait_until="networkidle")
+                brand = page.locator(".workspace-topbar > .workspace-brand")
+                name = brand.locator(".brand-name")
+                menu = page.locator(".workspace-menu-button")
+                actions = page.locator(".workspace-top-actions")
+                self.assertTrue(brand.is_visible(), f"{path}: brand hidden at {width}px")
+                self.assertEqual(name.inner_text(), "GKD 订阅中心", path)
+                self.assertTrue(name.is_visible(), f"{path}: brand title hidden at {width}px")
+                self.assertFalse(name.evaluate(
+                    "el => el.scrollWidth > el.clientWidth + 1"
+                ), f"{path}: brand name clipped at {width}px")
+                self.assertTrue(menu.locator(".menu-label").is_visible(), f"{path}: menu label hidden")
+                self.assertTrue(page.locator(".workspace-star-cta").is_visible(), f"{path}: Star hidden")
+                menu_box = menu.bounding_box()
+                brand_box = brand.bounding_box()
+                actions_box = actions.bounding_box()
+                self.assertLessEqual(menu_box["x"] + menu_box["width"], brand_box["x"] + 1,
+                                     f"{path}: menu overlaps brand at {width}px")
+                self.assertLessEqual(brand_box["x"] + brand_box["width"], actions_box["x"] + 1,
+                                     f"{path}: brand overlaps actions at {width}px")
+                self.assertFalse(page.evaluate(
+                    "document.documentElement.scrollWidth > window.innerWidth"
+                ), f"{path}: page overflows at {width}px")
+                page.close()
 
 
 if __name__ == "__main__":
