@@ -1162,5 +1162,95 @@
     ],
     "recommendation_status": "caution",
     "recommendation_note": "只适合需要对应应用规则的用户；自动签到/奖励操作请谨慎启用。"
+  },
+  {
+    "id": "zhang-fuxing-ad-skip",
+    "name": "张复兴 GKD 广告跳过订阅",
+    "repository": "https://github.com/zhang-fuxing/gkd-rule",
+    "category": "综合广告订阅",
+    "kind": "independent",
+    "status": "listed",
+    "subscription_urls": [
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/zhang-fuxing/gkd-rule/main/dist/gkd.json5"
+      },
+      {
+        "label": "jsDelivr",
+        "url": "https://cdn.jsdelivr.net/gh/zhang-fuxing/gkd-rule@main/dist/gkd.json5"
+      }
+    ],
+    "notes": "作者 README 提供明确导入入口；当前介绍为 638 个应用、827 个规则组，包含开屏广告与全屏广告，两个类别均默认开启。作者说明规则主要从 Lin-arm/GKD_subscription 摘取，部分应用做本地调整。两类默认开启范围较大，建议先检查规则类别并逐步启用。",
+    "verified_from": "上游 README",
+    "verified_at": "2026-12-14",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [
+        "开屏广告与全屏广告类别默认开启"
+      ],
+      "risk_flags": [
+        "两个广告类别均默认开启，默认触发范围较广",
+        "规则主体摘取自 Lin-arm 上游，可能与其他订阅重复",
+        "未找到明确许可证"
+      ],
+      "evidence_note": "作者 README 明确给出 GitHub Raw 与 jsDelivr 入口，公开介绍覆盖 638 个应用、827 个规则组；并说明规则主要从 Lin-arm/GKD_subscription 摘取。此处仅链接作者托管文件，不复制规则内容。未找到明确 LICENSE。"
+    },
+    "author_statement_url": "https://github.com/zhang-fuxing/gkd-rule#readme",
+    "verification_status": "verified",
+    "verification_note": "已核对作者 README 的订阅入口及公开覆盖说明；verified 仅表示入口可追溯，不代表逐条规则经过真机验证。"
+  },
+  {
+    "id": "nisconder",
+    "name": "Nisconder GKD 订阅",
+    "repository": "https://github.com/nisconder/Nisconder-GKD-Subscription",
+    "category": "个人订阅",
+    "kind": "personal",
+    "status": "listed",
+    "subscription_urls": [
+      {
+        "label": "作者 Pages 订阅入口",
+        "url": "https://nisconder.pages.dev/gkd/subscription.json5"
+      }
+    ],
+    "notes": "作者 README 提供独立 Pages 订阅地址，定位为开屏广告与广告弹窗处理；规则基于 Lin-arm id667 v632。订阅托管于作者 Pages，更新记录与使用说明见作者博客。未找到明确许可证；与其他 id667 系列订阅可能存在大量重复。",
+    "verified_from": "上游 README",
+    "verified_at": "2026-12-14",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [
+        "开屏广告与广告弹窗处理"
+      ],
+      "risk_flags": [
+        "基于 Lin-arm id667 上游，可能与同系订阅重复",
+        "未找到明确许可证",
+        "规则未逐条进行本目录真机验证"
+      ],
+      "evidence_note": "作者 README 明确提供 Pages 订阅 URL、反馈入口和更新历史，并注明规则基于 Lin-arm id667 v632。本目录只链接作者托管入口，不镜像订阅内容。"
+    },
+    "author_statement_url": "https://github.com/nisconder/Nisconder-GKD-Subscription#readme",
+    "source_chain_review": {
+      "checked_at": "2026-12-14",
+      "status": "upstream_based_subscription",
+      "summary": "作者明确说明规则基于 Lin-arm id667 v632；本目录仅记录其独立托管入口，不复制规则文件。未找到可明确覆盖规则内容的许可证。",
+      "sources": [
+        {
+          "name": "Lin-arm/GKD_subscription",
+          "repository": "https://github.com/Lin-arm/GKD_subscription",
+          "role": "作者声明的规则基础来源",
+          "license": "未在本次核验中确认规则再分发授权",
+          "author_notice": "作者 README 标注基于 id667 v632",
+          "handling": "仅链接 Nisconder 作者自行托管的订阅入口，不从上游抓取或镜像规则",
+          "evidence_url": "https://github.com/nisconder/Nisconder-GKD-Subscription#readme"
+        }
+      ]
+    },
+    "verification_status": "verified",
+    "verification_note": "已核对作者 README 中的订阅入口；verified 仅表示入口出处可追溯，不代表规则安全或兼容性保证。"
   }
 ]
