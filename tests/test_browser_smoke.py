@@ -235,8 +235,7 @@ class BrowserSmokeTests(unittest.TestCase):
             "buffer": json.dumps({"favorites": [known]}).encode("utf-8"),
         })
         page.wait_for_function(
-            "JSON.parse(localStorage.getItem('gkd-hub-favorites') || '[]').includes(arguments[0])",
-            arg=known,
+            "JSON.parse(localStorage.getItem('gkd-hub-favorites') || '[]').includes(" + json.dumps(known) + ")"
         )
         stored = page.evaluate("JSON.parse(localStorage.getItem('gkd-hub-favorites') || '[]')")
         self.assertEqual(stored, ["existing-id", known])
