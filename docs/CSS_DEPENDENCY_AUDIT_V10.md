@@ -44,3 +44,5 @@ The page-specific stylesheets on source and history remain before the compatibil
 - Added tests for zero inline style attributes, mobile single-column behavior, stylesheet ordering and exact compatibility bundle reconstruction.
 
 - Added a Playwright regression test that checks computed grid column counts for compare and lineage toolbars at 390px and 1440px, rather than relying only on static CSS assertions.
+
+- During computed-style test preparation, found that the workspace shell's higher-specificity `.hub-toolbar` rules could override the new page classes. The v10 utility selectors now scope through `body:has(.workspace-topbar)` and intentionally win at the same cascade layer; mobile single-column overrides are explicit. The Playwright test checks computed columns, so this regression is caught behaviorally.
