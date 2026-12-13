@@ -138,6 +138,10 @@ def main():
                 current["failure_streak"] = 0
                 current["first_failed_at"] = None
                 current["last_success_at"] = checked_at
+            elif current.get("availability") == "unknown":
+                current["failure_streak"] = int(old.get("failure_streak", 0))
+                current["first_failed_at"] = old.get("first_failed_at")
+                current["last_success_at"] = old.get("last_success_at")
             else:
                 current["failure_streak"] = int(old.get("failure_streak", 0)) + 1
                 current["first_failed_at"] = old.get("first_failed_at") or checked_at
