@@ -57,8 +57,7 @@
     "note": "本轮扩大检索并复核候选。公开候选页仅保留未触发作者展示/传播限制、且仍需补充证据的项目；作者明确禁止公开展示或传播、或尚未确认允许展示的候选全部从公开数据中移除。另有高风险金融/订单/授权和自动抢票类项目仅作为内部审查结论，不提供公开导入入口。",
     "total_examined": 99,
     "promoted_count": 6,
-    "hidden_by_author_policy": 32,
-    "hidden_candidate_count": 30
+    "hidden_by_author_policy": 32
   },
   "candidates": [
     {
