@@ -435,11 +435,11 @@ body:has(.workspace-topbar) .lineage-toolbar{grid-template-columns:minmax(220px,
 
 /* v18 — improve mobile project-title legibility without sacrificing narrow-screen fit. */
 @media(max-width:720px){
-  .workspace-brand .brand-name{font-size:clamp(13px,3.8vw,16px);letter-spacing:-.2px}
+  .workspace-brand .brand-name{font-size:clamp(14px,3.8vw,16px);letter-spacing:-.2px}
 }
 @media(max-width:360px){
-  .workspace-brand .brand-name{font-size:clamp(13px,3.8vw,14px);letter-spacing:-.3px}
+  .workspace-brand .brand-name{font-size:14px;letter-spacing:-.3px}
 }
 @media(max-width:340px){
-  .workspace-brand .brand-name{font-size:13px;letter-spacing:-.3px}
+  .workspace-brand .brand-name{font-size:14px;letter-spacing:-.3px}
 }
