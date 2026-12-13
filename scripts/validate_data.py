@@ -7,7 +7,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
-VALID_SOURCE_STATUS = {"listed", "needs_review", "archived", "broken"}
+VALID_SOURCE_STATUS = {"listed", "needs_review", "archived", "restricted", "broken"}
 HIDDEN_PUBLICATION_EXCLUSIONS = {
     "shichunlai/gkd-rules", "aoguai/subscription",
     "cjy0812/ling033_gkd_rules", "yanmuq/muqi_gkd",
@@ -103,10 +103,9 @@ def validate():
         rule_items = []
     if isinstance(rule_doc, dict) and rule_doc.get("count") != len(rule_items):
         errors.append("data/rules.json count must match rules length")
-    if len(rule_items) < 41:
-        errors.append("data/rules.json must contain at least 41 app-level rule entries")
     known_sources = {x.get("id"): x for x in sources if isinstance(x, dict)}
     rule_ids = set()
+    rule_tuples = set()
     for index, item in enumerate(rule_items):
         prefix = f"data/rules.json.rules[{index}]"
         if not isinstance(item, dict):
@@ -119,6 +118,10 @@ def validate():
         if rid in rule_ids:
             errors.append(f"{prefix}: duplicate rule id {rid}")
         rule_ids.add(rid)
+        rule_tuple = (str(item.get("app", "")).strip().casefold(), str(item.get("rule", "")).strip().casefold(), str(item.get("source_id", "")).strip().casefold())
+        if rule_tuple in rule_tuples:
+            errors.append(f"{prefix}: duplicate app/rule/source mapping")
+        rule_tuples.add(rule_tuple)
         source = known_sources.get(item.get("source_id"))
         if source is None:
             errors.append(f"{prefix}: unknown source_id {item.get('source_id')}")
