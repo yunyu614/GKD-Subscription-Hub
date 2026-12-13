@@ -45,6 +45,13 @@
  <div class="toolbar"><input class="field" id="catalogSearch" placeholder="输入名称、仓库或关键词"><select class="field" id="category"><option value="">所有类型</option></select><select class="field" id="state"><option value="listed" selected>可用订阅（默认）</option><option value="">所有状态</option><option value="archived">已归档</option><option value="needs_review">待核验</option></select></div>
  <div id="catalogRows" class="source-grid"><div class="empty">正在加载目录…</div></div>
 </section>
+
+<section class="dashboard-catalog" id="ruleCatalog">
+ <div class="sectionhead"><div><h2>专项规则索引</h2><p>按应用查找具体规则；复制按钮始终指向规则作者原始订阅，不在本站托管规则文件。</p></div><strong id="ruleResultCount">正在读取规则索引…</strong></div>
+ <div class="toolbar"><input class="field" id="ruleSearch" placeholder="搜索应用名称、包名或规则用途"><select class="field" id="ruleCategory"><option value="">全部规则类型</option></select></div>
+ <div id="ruleRows" class="source-grid"><div class="empty">正在加载专项规则…</div></div>
+</section>
+
 <section class="private-catalog" aria-labelledby="privateLinksTitle"><div class="private-catalog-head"><div><span class="eyebrow">LOCAL ONLY</span><h2 id="privateLinksTitle">本机私藏链接</h2><p>作者限制公开展示的来源，不放进公开目录。你可以把自己已取得、且有权个人使用的 HTTPS 订阅地址保存在当前浏览器；只显示链接，不上传、不同步。</p></div><span class="tag private-only-tag">仅本机可见</span></div><div class="private-link-entry"><input id="privateLinkInput" type="url" inputmode="url" placeholder="粘贴 HTTPS 订阅链接" autocomplete="off"><button id="privateLinkAdd" type="button" class="btn primary">保存到本机</button></div><p id="privateLinkHint" class="private-link-hint" aria-live="polite">本机列表使用浏览器本地存储；清除浏览器数据会一并清除。</p><div id="privateLinkRows" class="private-link-rows"></div></section>
 </main>
 <footer class="sitefoot wrap"><span>GKD 订阅索引 · 独立社区项目，与 GKD 官方无隶属关系</span><span>数据以公开仓库与作者声明为准 · <a href="./guide.html#review">收录规则</a></span></footer>
