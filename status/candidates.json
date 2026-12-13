@@ -264,7 +264,7 @@
       "audit_checked_at": "2026-12-13",
       "audit_decision": "restricted_hold",
       "audit_label": "多源聚合授权待核验",
-      "audit_reason": "复审（2026-12-13）：README 声明聚合 9 个上游，其中包括 Lin-arm、AIsouler、mrlctate/gkd-mrlc 和官方默认源；多个上游没有可核验再分发授权，且 mrlctate 作者明确禁止展示和传播。README 还说明全局规则对所有已安装 App 生效。来源授权与默认行为风险均未解决，不提供导入直链。",
+      "audit_reason": "复审（2026-12-13）：README 声明聚合 9 个上游，其中包括 Lin-arm、AIsouler、官方默认源及其他个人规则库；多个上游没有可核验再分发授权，且来源集合中包含作者明确禁止公开展示的项目。README 还说明全局规则对所有已安装 App 生效。来源授权与默认行为风险均未解决，不提供导入直链。",
       "promotion_eligible": false
     },
     {
@@ -544,7 +544,7 @@
       "audit_checked_at": "2026-12-13",
       "audit_decision": "restricted_hold",
       "audit_label": "多源聚合授权待核验",
-      "audit_reason": "复审（2026-12-13）：README 声明合并 AIsouler、Lin-arm、奥怪、甘霖、梦念逍遥、mrlctate 等 15 个来源，并每日生成大规模整合订阅；其中 AIsouler / Lin-arm 的传播限制及 mrlctate 作者禁止展示规则尚未解决。仓库自己的开源声明不能替代各上游许可，暂不提供聚合产物直链。",
+      "audit_reason": "复审（2026-12-13）：README 声明合并 AIsouler、Lin-arm、奥怪、甘霖、梦念逍遥等 15 个来源，并每日生成大规模整合订阅；其中部分上游存在传播限制或明确禁止公开展示的声明。仓库自己的开源声明不能替代各上游许可，暂不提供聚合产物直链。",
       "promotion_eligible": false
     },
     {
@@ -573,7 +573,7 @@
       "audit_checked_at": "2026-12-13",
       "audit_decision": "restricted_hold",
       "audit_label": "上游授权 / 传播边界受限",
-      "audit_reason": "复审（2026-12-13）：README 提供订阅 ID 957134 和公开 Raw 地址，但来源明确包含 Lin-arm id667 与 mrlctate/gkd-mrlc；mrlctate 作者禁止任何形式展示和传播，Lin-arm 也有传播限制。自有补丁与选择器校验不能替代上游授权，不提供聚合订阅直链。",
+      "audit_reason": "复审（2026-12-13）：README 提供订阅 ID 957134 和公开 Raw 地址，但来源明确包含 Lin-arm id667 及作者明确禁止公开展示的上游规则。自有补丁与选择器校验不能替代上游授权，不提供聚合订阅直链。",
       "promotion_eligible": false
     },
     {
@@ -1892,7 +1892,7 @@
       "audit_checked_at": "2026-12-13",
       "audit_decision": "restricted_hold",
       "audit_label": "多源聚合授权受限",
-      "audit_reason": "复审（2026-12-13）：README 提供 10 源合并订阅，来源表包含 Lin-arm、mrlctate/gkd-mrlc、AIsouler、奥怪、甘霖、梦念逍遥等。Lin-arm 有明确传播限制，mrlctate 作者明确禁止展示和传播，AIsouler 也声明仅供本人学习并禁止在国内平台传播；仓库自己的 GPL-3.0 声明不能替代各上游许可。即使默认只开启开屏类规则，也不开放聚合产物导入直链。",
+      "audit_reason": "复审（2026-12-13）：README 提供 10 源合并订阅，来源表包含 Lin-arm、AIsouler、奥怪、甘霖、梦念逍遥及其他第三方项目。Lin-arm 有明确传播限制，部分上游作者明确禁止公开展示和传播，AIsouler 也声明仅供本人学习并禁止在国内平台传播；仓库自己的 GPL-3.0 声明不能替代各上游许可。即使默认只开启开屏类规则，也不开放聚合产物导入直链。",
       "promotion_eligible": false
     },
     {
