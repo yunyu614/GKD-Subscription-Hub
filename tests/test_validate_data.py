@@ -59,9 +59,9 @@ class ValidationTests(unittest.TestCase):
         names = {item["full_name"].lower() for item in candidates}
         self.assertNotIn("mrlctate/gkd-mrlc", names)
         self.assertNotIn("emptylight370/gkd-subscription", names)
-        private_candidate = next(item for item in candidates if item["full_name"] == "ys8952/gkd-subscription")
-        self.assertEqual(private_candidate["audit_decision"], "hold_evidence")
-        self.assertFalse(private_candidate["promotion_eligible"])
+        self.assertNotIn("ys8952/gkd-subscription", names)
+        audit = module.read_json(module.ROOT / "status" / "candidates.json", {}).get("audit", {})
+        self.assertGreaterEqual(audit.get("hidden_by_author_policy", 0), 1)
 
     def test_discovery_refresh_preserves_manual_audit_and_initializes_new_candidates(self):
         previous = {
