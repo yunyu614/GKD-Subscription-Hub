@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-14",
-  "count": 64,
+  "count": 63,
   "note": "此索引逐条列出上游 README 公开列明的应用规则。导入链接仍指向规则作者原始托管地址；索引条目不代表逐条真机验证。",
   "rules": [
     {
@@ -263,18 +263,6 @@
     },
     {
       "id": "ckylin-22",
-      "app": "肯德基",
-      "package": "com.yek.android.kfc.activitys",
-      "rule": "启动广告",
-      "category": "广告处理",
-      "source_id": "ckylin-extras",
-      "source_name": "CKylin GKD 补充规则",
-      "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
-      "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
-    },
-    {
-      "id": "ckylin-23",
       "app": "肯德基",
       "package": "com.yek.android.kfc.activitys",
       "rule": "启动广告",
