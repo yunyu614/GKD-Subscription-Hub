@@ -27,7 +27,7 @@
  };
  const iconSvg=key=>'<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">'+(iconPaths[key]||iconPaths.source)+'</svg>';
  const brand='<a class="workspace-brand" href="./"><span class="workspace-mark">G</span><span><span class="brand-name">GKD 订阅中心</span><small class="brand-subtitle">COMMUNITY WORKSPACE</small></span></a>';
- const aside=document.createElement('aside');aside.className='workspace-sidebar';aside.id='workspace-sidebar';aside.setAttribute('aria-label','主导航');aside.setAttribute('aria-hidden','true');
+ const aside=document.createElement('aside');aside.className='workspace-sidebar';aside.id='workspace-sidebar';aside.setAttribute('aria-label','主导航');
  aside.innerHTML='<div class="workspace-sidebar-brand">'+brand+'</div><nav class="workspace-nav">'+groups.map(g=>'<section class="workspace-nav-group"><div class="workspace-nav-label">'+g.label+'</div>'+g.items.map(([href,label,icon,key])=>'<a href="'+href+'" '+(key===active?'aria-current="page"':'')+'><span class="nav-icon">'+iconSvg(key)+'</span><span>'+label+'</span></a>').join('')+'</section>').join('')+'</nav><div class="workspace-sidebar-foot">独立社区索引 · 与 GKD 官方无隶属关系<br>数据以公开仓库与作者声明为准</div>';
  const top=document.createElement('header');top.className='workspace-topbar';top.innerHTML='<button class="workspace-menu-button" type="button" aria-label="打开站点导航菜单" aria-expanded="false" aria-controls="workspace-sidebar"><span class="menu-glyph" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-label">导航菜单</span></button>'+brand+'<div class="workspace-top-actions"><a href="./">工作台</a><a class="workspace-github workspace-star-cta" data-star-cta href="'+repo+'" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 打开项目并点 Star"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L3 9.4l6.3-.9z"/></svg><span class="workspace-star-full">给项目 Star</span><span class="workspace-star-short">Star</span><span class="star-cta-arrow" aria-hidden="true">↗</span></a></div>';
  const overlay=document.createElement('div');overlay.className='workspace-overlay';overlay.setAttribute('aria-hidden','true');
@@ -35,7 +35,7 @@
  const button=top.querySelector('button');
  aside.setAttribute('aria-hidden',String(window.innerWidth<=720));
  aside.inert=window.innerWidth<=720;
- function close(){document.body.classList.remove('workspace-menu-open');button.setAttribute('aria-expanded','false');aside.setAttribute('aria-hidden','true');aside.inert=true;document.body.style.overflow='';if(aside.contains(document.activeElement))button.focus();}
+ function close(){document.body.classList.remove('workspace-menu-open');button.setAttribute('aria-expanded','false');const mobile=window.innerWidth<=720;aside.setAttribute('aria-hidden',String(mobile));aside.inert=mobile;document.body.style.overflow='';if(aside.contains(document.activeElement))button.focus();}
  button.addEventListener('click',()=>{const open=!document.body.classList.contains('workspace-menu-open');if(open){document.body.classList.add('workspace-menu-open');document.body.style.overflow='hidden';aside.setAttribute('aria-hidden','false');aside.inert=false;button.setAttribute('aria-expanded','true');const first=aside.querySelector('a');if(first)first.focus()}else close()});
  overlay.addEventListener('click',close);
  document.addEventListener('keydown',e=>{
@@ -49,7 +49,7 @@
   else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
  });
  aside.addEventListener('click',e=>{if(e.target.closest('a')&&innerWidth<=720){close();button.focus()}});
- window.addEventListener('resize',()=>{if(innerWidth>720){close();aside.setAttribute('aria-hidden','false');aside.inert=false}else if(!document.body.classList.contains('workspace-menu-open')){aside.setAttribute('aria-hidden','true');aside.inert=true}});
+ window.addEventListener('resize',()=>{if(innerWidth>720){close()}else if(!document.body.classList.contains('workspace-menu-open')){aside.setAttribute('aria-hidden','true');aside.inert=true}});
 
  // Homepage feature card: visible until the visitor dismisses it.
  if(path==='index.html'){
