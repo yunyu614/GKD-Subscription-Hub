@@ -1710,32 +1710,6 @@
         }
       ],
       "all_checks_ok": true
-    },
-    {
-      "id": "zhang-fuxing-ad-skip",
-      "declared_status": "listed",
-      "repo_metadata": {
-        "ok": true,
-        "archived": false,
-        "default_branch": "main",
-        "initial_metadata_lookup": true
-      },
-      "checks": [],
-      "all_checks_ok": null,
-      "monitoring_note": "已确认 GitHub 仓库存在；订阅线路尚未进入下一轮自动 HTTP 检测。"
-    },
-    {
-      "id": "nisconder",
-      "declared_status": "listed",
-      "repo_metadata": {
-        "ok": true,
-        "archived": false,
-        "default_branch": "main",
-        "initial_metadata_lookup": true
-      },
-      "checks": [],
-      "all_checks_ok": null,
-      "monitoring_note": "已确认 GitHub 仓库存在；订阅线路尚未进入下一轮自动 HTTP 检测。"
     }
   ]
 }
