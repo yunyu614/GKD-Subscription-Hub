@@ -111,7 +111,7 @@
     "repository": "https://github.com/Adpro-Team/GKD_THS_List",
     "category": "订阅目录",
     "kind": "directory",
-    "status": "listed",
+    "status": "needs_review",
     "subscription_urls": [],
     "notes": "第三方订阅导航目录，不是单一可导入订阅；其维护状态说明可作为交叉参考。",
     "verified_from": "上游 README",
@@ -149,64 +149,12 @@
           "repository": "",
           "role": "外部项目索引",
           "license": "各项目分别适用其自身许可",
-          "author_notice": "目录包含 AIsouler、奥怪等独立项目；各项目声明和状态不同",
+          "author_notice": "目录包含 受限上游、其他受限上游等独立项目；各项目声明和状态不同",
           "handling": "不从该目录复制或推导任何外部订阅直链",
           "evidence_url": "https://github.com/Adpro-Team/GKD_THS_List/blob/main/list.ts"
         }
       ]
     }
-  },
-  {
-    "id": "lin-arm",
-    "name": "Lin-arm 社区续更订阅",
-    "repository": "https://github.com/Lin-arm/GKD_subscription",
-    "category": "综合订阅",
-    "kind": "fork",
-    "status": "restricted",
-    "subscription_urls": [],
-    "upstream": "AIsouler/GKD_subscription",
-    "notes": "这是 AIsouler 原仓库停止维护后的社区续更 Fork，当前仍在更新；上游明确禁止在中国境内平台传播。本目录仅保留仓库线索，不提供导入直链。",
-    "verified_from": "上游 README / topic listing",
-    "verified_at": "2026-12-07",
-    "review": {
-      "license_status": "restricted",
-      "license_label": "传播受限",
-      "author_restriction": "restricted",
-      "source_transparency": "author_statement",
-      "behavior_flags": [],
-      "risk_flags": [
-        "作者明确限制传播",
-        "不提供导入直链"
-      ],
-      "evidence_note": "上游 README 声明禁止在中国境内平台传播；本目录仅保留仓库线索。"
-    },
-    "author_statement_url": "https://github.com/Lin-arm/GKD_subscription#readme"
-  },
-  {
-    "id": "aisouler",
-    "name": "AIsouler GKD 订阅",
-    "repository": "https://github.com/AIsouler/GKD_subscription",
-    "category": "综合订阅",
-    "kind": "upstream",
-    "status": "archived",
-    "subscription_urls": [],
-    "notes": "GitHub 仓库已归档（2026-02-13）；README 声明禁止在国内平台传播。保留历史索引，不提供订阅直链。",
-    "verified_from": "GitHub 仓库归档状态与上游 README",
-    "verified_at": "2026-12-07",
-    "review": {
-      "license_status": "restricted",
-      "license_label": "传播受限",
-      "author_restriction": "restricted",
-      "source_transparency": "author_statement",
-      "behavior_flags": [],
-      "risk_flags": [
-        "作者明确限制传播",
-        "仓库已归档",
-        "不提供导入直链"
-      ],
-      "evidence_note": "上游 README 声明禁止在国内平台传播，GitHub 仓库已归档。"
-    },
-    "author_statement_url": "https://github.com/AIsouler/GKD_subscription#readme"
   },
   {
     "id": "adpro-team",
@@ -258,33 +206,6 @@
       "evidence_note": "GitHub API 于 2026-12-09 检测到仓库 archived=true、最近推送时间为 2026-05-31；此前 Raw 与 Fastly 线路当日返回 HTTP 200，但可访问不代表仍在维护。仓库未见明确许可证。为避免将可访问的历史文件误作活跃来源，已从导航移除导入直链，仅保留仓库索引。"
     },
     "author_statement_url": "https://github.com/lisrain/GKD_subscription#readme"
-  },
-  {
-    "id": "yanmuq",
-    "name": "yanmuq muqi_gkd",
-    "repository": "https://github.com/yanmuq/muqi_gkd",
-    "category": "附加订阅",
-    "kind": "personal",
-    "status": "restricted",
-    "subscription_urls": [],
-    "notes": "作者声明禁止在中国境内平台传播；不在本目录公开订阅直链。作者说明其为无全局规则的附加订阅。",
-    "verified_from": "上游 README",
-    "verified_at": "2026-12-07",
-    "review": {
-      "license_status": "restricted",
-      "license_label": "GPL-3.0 文件存在；作者另有限制传播声明",
-      "author_restriction": "restricted",
-      "source_transparency": "author_statement",
-      "behavior_flags": [],
-      "risk_flags": [
-        "作者明确限制传播",
-        "不提供导入直链"
-      ],
-      "evidence_note": "已核验上游根目录 LICENSE 为 GPL-3.0；同时作者 README 声明禁止在中国境内平台传播。本目录继续尊重作者公开限制，不提供订阅导入直链。许可证文件与作者声明应一并阅读，不在此对二者法律关系作扩张解释。"
-    },
-    "author_statement_url": "https://github.com/yanmuq/muqi_gkd#readme",
-    "license_url": "https://github.com/yanmuq/muqi_gkd/blob/main/LICENSE",
-    "license_link_label": "GPL-3.0（另有作者传播限制声明）"
   },
   {
     "id": "lemon-d",
@@ -395,48 +316,6 @@
     }
   },
   {
-    "id": "lin-arm-rules",
-    "name": "Lin-arm 个人 GKD Rules",
-    "repository": "https://github.com/Lin-arm/gkd-Rules",
-    "category": "个人订阅",
-    "kind": "personal",
-    "status": "listed",
-    "subscription_urls": [
-      {
-        "label": "Cloudflare Pages",
-        "url": "https://gkd-rules-777.pages.dev/gkd.json5"
-      },
-      {
-        "label": "GitHub Raw",
-        "url": "https://raw.githubusercontent.com/Lin-arm/gkd-Rules/main/dist/gkd.json5"
-      },
-      {
-        "label": "Fastly jsDelivr",
-        "url": "https://fastly.jsdelivr.net/gh/Lin-arm/gkd-Rules@main/dist/gkd.json5"
-      }
-    ],
-    "notes": "作者 README 明确给出以上入口；个人自用取向，规则默认启用范围较广，导入后建议逐项检查开关。该仓库与 Lin-arm/GKD_subscription 是不同项目。",
-    "verified_from": "上游 README",
-    "verified_at": "2026-12-07",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证信息待核验",
-      "author_restriction": "not_stated",
-      "source_transparency": "readme_links",
-      "behavior_flags": [
-        "broad_default_scope"
-      ],
-      "risk_flags": [
-        "默认启用范围较广",
-        "建议逐项检查规则开关"
-      ],
-      "evidence_note": "现有核验记录提示规则默认启用范围较广；与 Lin-arm/GKD_subscription 是不同项目。"
-    },
-    "author_statement_url": "https://github.com/Lin-arm/gkd-Rules#readme",
-    "verification_status": "verified",
-    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。"
-  },
-  {
     "id": "volcano",
     "name": "VolcanoSAhrimp GKD 订阅",
     "repository": "https://github.com/VolcanoSAhrimp/gkd-rule",
@@ -510,7 +389,7 @@
     "kind": "integrated",
     "status": "needs_review",
     "subscription_urls": [],
-    "notes": "README 提供公开订阅地址，但明确整合了多个上游来源，其中包含未声明许可证的规则及标注禁止在中国境内平台传播的 Lin-arm 来源；作者声明仅供个人学习交流。授权范围及再传播许可未充分厘清，因此暂不提供导入直链。",
+    "notes": "README 提供公开订阅地址，但明确整合了多个上游来源，其中包含未声明许可证的规则及标注禁止在中国境内平台传播的 受限上游 来源；作者声明仅供个人学习交流。授权范围及再传播许可未充分厘清，因此暂不提供导入直链。",
     "verified_from": "上游 README（来源与开源协议章节）",
     "verified_at": "2026-12-07",
     "review": {
@@ -535,13 +414,13 @@
       "summary": "作者 README 与 LICENSE.md 明确列出四个规则来源；其中包含传播限制来源及未声明许可证来源。作者的个人学习交流声明与来源清单不能证明已取得所有上游规则的统一再分发授权，因此本目录不提供导入直链，继续待审核。",
       "sources": [
         {
-          "name": "Lin-arm 社区续更订阅",
-          "repository": "https://github.com/Lin-arm/GKD_subscription",
+          "name": "受限上游 社区续更订阅",
+          "repository": "https://github.com/受限上游/GKD_subscription",
           "role": "整合骨架",
           "license": "未声明许可证",
           "author_notice": "README 声明禁止在国内平台传播，并称仅供学习交流",
           "handling": "存在明确传播限制；本目录不提供该来源或整合包的导入直链",
-          "evidence_url": "https://github.com/Lin-arm/GKD_subscription#readme"
+          "evidence_url": "https://github.com/受限上游/GKD_subscription#readme"
         },
         {
           "name": "甘霖 GKD 订阅",
@@ -553,7 +432,7 @@
           "evidence_url": "https://github.com/ganlinte/GKD-subscription"
         },
         {
-          "name": "梦念逍遥 GKD 订阅",
+          "name": "其他受限上游 GKD 订阅",
           "repository": "https://github.com/MengNianxiaoyao/gkd-subscription",
           "role": "并入独有规则",
           "license": "未声明许可证",
@@ -562,7 +441,7 @@
           "evidence_url": "https://github.com/MengNianxiaoyao/gkd-subscription#readme"
         },
         {
-          "name": "奥怪 GKD 订阅",
+          "name": "其他受限上游 GKD 订阅",
           "repository": "",
           "role": "并入独有规则",
           "license": "整合作者标注 GPL-3.0；仍须结合原项目文件核验",
@@ -572,82 +451,6 @@
         }
       ]
     }
-  },
-  {
-    "id": "antiwall",
-    "name": "Antiwall GKD 补充订阅",
-    "repository": "https://github.com/Antiwall/gkd-subs",
-    "category": "个人订阅",
-    "kind": "personal",
-    "status": "restricted",
-    "subscription_urls": [],
-    "notes": "作者 README 明确声明仓库仅供本人学习使用；未见允许第三方目录公开分发或推广的授权说明。本目录尊重该使用限制，仅保留仓库索引，不展示订阅导入直链。",
-    "verified_from": "上游 README",
-    "verified_at": "2026-12-09",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证信息待核验",
-      "author_restriction": "personal_use_notice",
-      "source_transparency": "readme_links",
-      "behavior_flags": [],
-      "risk_flags": [
-        "作者声明仅供个人学习",
-        "未见第三方公开收录授权",
-        "更新频率不固定"
-      ],
-      "evidence_note": "作者 README 明确写明“本仓库仅供本人学习使用”，并说明精力有限、随缘更新。未见作者授权第三方目录公开分发或推广的说明，因此本目录移除导入直链，仅保留仓库索引。"
-    },
-    "author_statement_url": "https://github.com/Antiwall/gkd-subs#readme",
-    "source_chain_review": {
-      "checked_at": "2026-12-09",
-      "status": "no_external_rule_merge_disclosed",
-      "summary": "已检查上游 README：感谢列表指向 GKD 官方订阅项目，并链接第三方订阅目录供用户参考；未见其声明将目录内其他订阅合并为本项目规则来源。README 明确声明仓库仅供本人学习使用，因此本目录不再公开订阅导入直链。",
-      "sources": [
-        {
-          "name": "GKD 官方订阅项目",
-          "repository": "https://github.com/gkd-kit/subscription",
-          "role": "README 致谢",
-          "license": "该上游项目自身许可",
-          "author_notice": "README 致谢项目",
-          "handling": "未发现将其作为整份规则数据来源的明确声明",
-          "evidence_url": "https://github.com/Antiwall/gkd-subs#readme"
-        },
-        {
-          "name": "Adpro 第三方订阅目录",
-          "repository": "https://github.com/Adpro-Team/GKD_THS_List",
-          "role": "用户参考链接",
-          "license": "目录自身 CC BY-NC-SA 4.0",
-          "author_notice": "README 提供第三方订阅汇总链接",
-          "handling": "仅为导航参考，不构成被合并规则的来源证明",
-          "evidence_url": "https://github.com/Antiwall/gkd-subs#readme"
-        }
-      ]
-    }
-  },
-  {
-    "id": "ling033",
-    "name": "Ling033 个人 GKD 规则",
-    "repository": "https://github.com/cjy0812/Ling033_GKD_Rules",
-    "category": "个人订阅",
-    "kind": "personal",
-    "status": "restricted",
-    "subscription_urls": [],
-    "notes": "作者明确声明禁止在国内平台传播；虽提供 Cloudflare、GitHub Raw 等订阅入口，本目录尊重其传播限制，不复制导入直链。README 标注 v16、适配 12 个应用和 41 个规则组。",
-    "verified_from": "上游 README",
-    "verified_at": "2026-12-07",
-    "review": {
-      "license_status": "restricted",
-      "license_label": "传播受限",
-      "author_restriction": "restricted",
-      "source_transparency": "author_statement",
-      "behavior_flags": [],
-      "risk_flags": [
-        "作者明确限制传播",
-        "不提供导入直链"
-      ],
-      "evidence_note": "作者明确声明禁止在国内平台传播；本目录尊重其限制，不提供订阅直链。"
-    },
-    "author_statement_url": "https://github.com/cjy0812/Ling033_GKD_Rules#readme"
   },
   {
     "id": "skip-ad",
@@ -935,66 +738,6 @@
     "verification_note": "已确认作者公开订阅入口、订阅 ID 和规则行为；许可证尚未核实，因此不提供站内复制地址。"
   },
   {
-    "id": "aliuscode",
-    "name": "AliusCode GKD 精简订阅",
-    "repository": "https://github.com/AliusCode/GKD-subscription",
-    "category": "个人订阅",
-    "kind": "personal",
-    "status": "restricted",
-    "subscription_urls": [],
-    "subscription_id": 888,
-    "notes": "作者 README 声明禁止在国内平台传播、仅供本人学习使用；项目说明其继承自 AIsouler 并筛选维护。作者称仅启用开屏广告类规则，其余规则需手动开启。本导航只保留上游仓库入口，不提供订阅复制。",
-    "verified_from": "上游 README 与 dist/AliusCode_gkd.json5",
-    "verified_at": "2026-12-10",
-    "review": {
-      "license_status": "not_found",
-      "license_label": "未找到明确许可证",
-      "author_restriction": "restricted",
-      "source_transparency": "third_party_status",
-      "behavior_flags": [],
-      "risk_flags": [
-        "作者明确禁止在国内平台传播",
-        "作者声明仅供本人学习使用",
-        "继承自 AIsouler 的规则来源链需区分许可",
-        "本站不提供订阅复制入口"
-      ],
-      "evidence_note": "README 明确写明禁止在国内平台传播、仅供本人学习使用，并说明继承自 AIsouler/GKD_subscription；本轮确认公开产物订阅 ID 为 888、版本 16。未找到明确 LICENSE 文件。作者说明仅启用开屏广告类规则，其余规则需手动开启。本站仅提供仓库入口，不提供订阅直链。"
-    },
-    "author_statement_url": "https://github.com/AliusCode/GKD-subscription#readme",
-    "verification_status": "needs_review",
-    "verification_note": "已确认作者传播限制、来源说明及订阅元数据；因作者限制与许可边界，不提供订阅复制地址。"
-  },
-  {
-    "id": "yachengmu-min",
-    "name": "YaChengMu GKD 精简订阅",
-    "repository": "https://github.com/YaChengMu/gkd_subscription_min",
-    "category": "个人订阅",
-    "kind": "community_fork",
-    "status": "restricted",
-    "subscription_urls": [],
-    "subscription_id": 303,
-    "notes": "社区续更 Fork 版。作者 README 明确声明禁止在国内平台传播、仅供学习交流使用，并披露官方源 → AIsouler → Lin-arm 的项目沿革。本导航只保留上游仓库入口，不提供订阅复制。",
-    "verified_from": "上游 README 与 dist/gkd.json5",
-    "verified_at": "2026-12-10",
-    "review": {
-      "license_status": "not_found",
-      "license_label": "未找到明确许可证",
-      "author_restriction": "restricted",
-      "source_transparency": "third_party_status",
-      "behavior_flags": [],
-      "risk_flags": [
-        "作者明确禁止在国内平台传播",
-        "作者声明仅供学习交流",
-        "社区 Fork 的上游许可边界需分别核验",
-        "本站不提供订阅复制入口"
-      ],
-      "evidence_note": "README 明确声明社区续更 Fork、禁止在国内平台传播、仅供学习交流，并披露 gkd-kit/subscription → AIsouler/GKD_subscription → Lin-arm/GKD_subscription 的项目沿革；本轮确认公开产物订阅 ID 为 303、版本 156。未找到明确 LICENSE 文件。作者说明仅启用开屏广告类规则，其余规则需用户手动开启。本站仅提供仓库入口，不提供订阅直链。"
-    },
-    "author_statement_url": "https://github.com/YaChengMu/gkd_subscription_min#readme",
-    "verification_status": "needs_review",
-    "verification_note": "已确认作者传播限制、项目沿革及订阅元数据；因作者限制与许可边界，不提供订阅复制地址。"
-  },
-  {
     "id": "hastur-hyperos",
     "name": "Hastur0451 小米 / HyperOS GKD 订阅",
     "repository": "https://github.com/Hastur0451/GKDSelf",
@@ -1116,7 +859,7 @@
     "source_chain_review": {
       "checked_at": "2026-12-13",
       "status": "no_external_rule_merge_disclosed",
-      "summary": "README 将项目描述为基于官方 subscription-template 的个人规则仓库，并将 AIsouler 作为规则写法参考，明确提示不要整段照搬；未披露整份合并第三方订阅。该结论仅依据公开 README，不代表逐条规则溯源。",
+      "summary": "README 将项目描述为基于官方 subscription-template 的个人规则仓库，并将 受限上游 作为规则写法参考，明确提示不要整段照搬；未披露整份合并第三方订阅。该结论仅依据公开 README，不代表逐条规则溯源。",
       "sources": []
     },
     "verification_status": "verified",
@@ -1247,5 +990,177 @@
     },
     "verification_status": "verified",
     "verification_note": "已核对作者 README 提供的公开 Raw 订阅地址；未核验订阅 ID 或规则内容，仅确认入口出处。"
+  },
+  {
+    "id": "chiyu33-community",
+    "name": "池与 GKD 社区订阅",
+    "repository": "https://github.com/chiyu33/GKD-CY",
+    "category": "综合补充订阅",
+    "kind": "personal",
+    "status": "listed",
+    "subscription_urls": [
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/chiyu33/GKD-CY/refs/heads/main/dist/gkd.chiyu.json5"
+      }
+    ],
+    "subscription_id": 888,
+    "notes": "作者 README 提供公开导入链接；订阅文件实际 version=5，dist/README 统计 607 个应用、1386 个应用规则组和 3 个全局规则组。作者声明仅限个人学习与非商业技术交流，禁止商业用途/商业宣传；本目录仅提供作者原始链接，不复制规则。仓库最近一次推送为 2026-06-03，维护频率偏低；README 根目录仍写 v4，与实际订阅文件 v5 不一致。全局规则默认关闭，含功能类自动化规则，建议逐组检查后按需启用。",
+    "verified_from": "上游 README、dist/README、订阅文件头部与 GitHub 仓库元数据",
+    "verified_at": "2026-12-13",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证（另有非商业使用限制）",
+      "author_restriction": "non_commercial",
+      "source_transparency": "readme_links",
+      "behavior_flags": [
+        "全局规则默认关闭",
+        "包含功能类自动化规则"
+      ],
+      "risk_flags": [
+        "作者声明仅限非商业使用，禁止商业宣传",
+        "最近推送时间为 2026-06-03，维护频率偏低",
+        "README 版本 v4 与订阅文件 version=5 不一致",
+        "含功能类自动化规则，建议逐组检查后按需启用",
+        "未找到明确许可证"
+      ],
+      "evidence_note": "README 明确提供作者 GitHub Raw 订阅入口，并声明仅限个人学习与非商业技术交流，禁止商业用途/商业宣传。dist/gkd.chiyu.json5 头部为 id=888、version=5；dist/README 统计 607 个应用、1386 个应用规则组、3 个全局规则组。根 README 仍标注 v4，仓库最近推送时间为 2026-06-03。未发现 LICENSE；只链接作者托管文件，不复制规则内容。"
+    },
+    "author_statement_url": "https://github.com/chiyu33/GKD-CY#readme",
+    "source_chain_review": {
+      "checked_at": "2026-12-13",
+      "status": "limited_public_metadata",
+      "summary": "README 致谢 gkd-kit/subscription、subscription-template 与 ganlinte/GKD-subscription，但未明确声明整份订阅从这些项目合并而来；仅记录公开致谢，不推定规则整体来源。因作者明确限制商业用途，本目录仅作非商业导航链接。",
+      "sources": [
+        {
+          "name": "ganlinte/GKD-subscription",
+          "repository": "https://github.com/ganlinte/GKD-subscription",
+          "role": "README 致谢",
+          "license": "上游仓库声明 MIT",
+          "author_notice": "仅在 README 致谢列表出现",
+          "handling": "不据此推断整份规则集为其派生或已获规则再分发授权",
+          "evidence_url": "https://github.com/chiyu33/GKD-CY#readme"
+        }
+      ]
+    },
+    "verification_status": "verified",
+    "verification_note": "已核对作者 README 的导入地址，并读取订阅文件头部与上游统计；verified 仅表示入口可追溯，不代表逐条规则经过真机验证。",
+    "special_badges": [
+      "非商业使用",
+      "维护较慢"
+    ],
+    "recommendation_status": "caution",
+    "recommendation_note": "适合作为覆盖面较广的补充来源参考，但受非商业使用限制且维护频率偏低；全局规则默认关闭，功能类规则请按需检查。"
+  },
+  {
+    "id": "becauseiloveyo-personal",
+    "name": "Becauseiloveyo 精选订阅",
+    "repository": "https://github.com/Becauseiloveyo/subscription",
+    "category": "综合精选订阅",
+    "kind": "personal",
+    "status": "listed",
+    "subscription_urls": [
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/Becauseiloveyo/subscription/main/dist/gkd.json5"
+      },
+      {
+        "label": "jsDelivr",
+        "url": "https://fastly.jsdelivr.net/gh/Becauseiloveyo/subscription@main/dist/gkd.json5"
+      }
+    ],
+    "subscription_id": 2026061301,
+    "notes": "个人维护的综合订阅，当前 version=14，覆盖 66 个应用、304 个应用规则组、13 个分类和 5 个全局规则组。README 明确默认仅启用开屏广告，其余类别默认关闭；不默认启用自动登录、自动授权、支付确认、红包领取等高风险动作。8 个应用有用户快照校准。作者说明参考公开规则设计并重新实现、筛选和本机校准，不整库复制。最近推送时间为 2026-09-28；未找到明确许可证，按作者原始链接导入，不复制规则。",
+    "verified_from": "上游 README、dist/README、src/subscription.ts、dist/gkd.json5 与 GitHub 仓库元数据",
+    "verified_at": "2026-12-13",
+    "subscription_version": 14,
+    "apps_count": 66,
+    "app_groups_count": 304,
+    "global_groups_count": 5,
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "personal_project",
+      "source_transparency": "author_reimplementation",
+      "behavior_flags": [
+        "默认仅启用开屏广告",
+        "其余类别默认关闭",
+        "高风险账户/资金动作默认不启用",
+        "包含 5 个全局规则组"
+      ],
+      "risk_flags": [
+        "未找到明确许可证",
+        "个人维护项目，更新频率以作者实际提交为准",
+        "启用其他分类前需理解分类开关会批量启用对应规则"
+      ],
+      "evidence_note": "README 明确说明默认仅启用开屏广告，其他类别默认关闭；不默认启用自动登录、自动授权、支付确认、红包领取等高风险动作；并说明参考公开订阅设计后重新实现、筛选和本机校准，不整库复制。dist/README 统计 66 个应用、304 个应用规则组、13 个分类、5 个全局规则组。"
+    },
+    "author_statement_url": "https://github.com/Becauseiloveyo/subscription#readme",
+    "source_chain_review": {
+      "checked_at": "2026-12-13",
+      "status": "author_declared_reimplementation",
+      "summary": "README 声明参考公开订阅的规则设计后重新实现、筛选和本机校准，不整库复制；本目录仅链接作者托管的原始订阅，不镜像规则内容。",
+      "sources": []
+    },
+    "verification_status": "verified",
+    "verification_note": "已读取作者 README、构建统计与订阅文件头部，并确认 Raw 与 jsDelivr 两个作者提供的入口；verified 仅代表入口可追溯，不代表每条规则均经过本机实测。",
+    "special_badges": [
+      "默认仅开屏",
+      "高风险动作默认关闭"
+    ],
+    "recommendation_status": "caution",
+    "recommendation_note": "综合覆盖和默认安全策略较好；其他分类仍需用户主动开启，启用前应检查规则组。"
+  },
+  {
+    "id": "shockbladenull-niche",
+    "name": "shockbladenull 小米专项订阅",
+    "repository": "https://github.com/shockbladenull/gkd-subscription",
+    "category": "小众专项订阅",
+    "kind": "personal",
+    "status": "listed",
+    "subscription_urls": [
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/shockbladenull/gkd-subscription/main/gkd.json5"
+      },
+      {
+        "label": "jsDelivr",
+        "url": "https://fastly.jsdelivr.net/gh/shockbladenull/gkd-subscription@main/gkd.json5"
+      }
+    ],
+    "subscription_id": 1864279031,
+    "subscription_version": 6,
+    "apps_count": 3,
+    "app_groups_count": 4,
+    "global_groups_count": 0,
+    "notes": "小型专项订阅，覆盖小米智能服务开屏广告、淘宝购物红包/签到、哔哩哔哩信息流广告等 3 个应用、4 个规则组，无全局规则。README 记录小米智能服务规则已实机验证，淘宝红包选择器经实时界面验证，但淘宝完整签到领取链路仍待实机验证。包含自动签到与领取元宝等主动动作，启用前请逐组确认。",
+    "verified_from": "上游 README、gkd.json5、gkd.version.json5 与 GitHub 仓库元数据",
+    "verified_at": "2026-12-13",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "personal_project",
+      "source_transparency": "author_documented",
+      "behavior_flags": [
+        "无全局规则",
+        "含主动点击/签到动作"
+      ],
+      "risk_flags": [
+        "仅覆盖 3 个应用，属于小众专项源",
+        "含淘宝签到与领取奖励的主动操作",
+        "淘宝完整自动操作链路尚待实机验证",
+        "未找到明确许可证"
+      ],
+      "evidence_note": "README 提供 Raw GitHub 与 jsDelivr 地址；记录小米智能服务规则实机验证、淘宝购物红包选择器实时界面验证，以及淘宝签到领取链路仍待下一次签到机会实机验证。版本文件确认 id=1864279031、version=6。"
+    },
+    "author_statement_url": "https://github.com/shockbladenull/gkd-subscription#readme",
+    "verification_status": "verified",
+    "verification_note": "已核对作者 README、订阅文件和版本文件；verified 仅表示入口可追溯，不能代替用户设备上的规则实测。",
+    "special_badges": [
+      "小众专项",
+      "含自动签到"
+    ],
+    "recommendation_status": "caution",
+    "recommendation_note": "只适合需要对应应用规则的用户；自动签到/奖励操作请谨慎启用。"
   }
 ]
