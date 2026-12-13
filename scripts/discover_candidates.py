@@ -38,6 +38,8 @@ HIDDEN_BY_AUTHOR_POLICY = {
     "yanmuq/muqi_gkd",
     # This author explicitly prohibits any form of public display or dissemination.
     "mrlctate/gkd-mrlc",
+    # This author explicitly requests no promotion beyond search-engine indexing.
+    "emptylight370/gkd-subscription",
 }
 
 POLICY_EXCLUSIONS = {

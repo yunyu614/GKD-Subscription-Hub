@@ -56,6 +56,7 @@ class ValidationTests(unittest.TestCase):
         candidates = module.read_json(module.ROOT / "status" / "candidates.json", {}).get("candidates", [])
         names = {item["full_name"].lower() for item in candidates}
         self.assertNotIn("mrlctate/gkd-mrlc", names)
+        self.assertNotIn("emptylight370/gkd-subscription", names)
         private_candidate = next(item for item in candidates if item["full_name"] == "ys8952/gkd-subscription")
         self.assertEqual(private_candidate["audit_decision"], "hold_evidence")
         self.assertFalse(private_candidate["promotion_eligible"])

@@ -84,8 +84,9 @@ class BrowserSmokeTests(unittest.TestCase):
     def test_candidate_queue_reports_promoted_sources(self):
         page = self.browser.new_page(viewport={"width": 390, "height": 844})
         page.goto(f"{self.base}/candidates.html", wait_until="networkidle")
-        self.assertEqual(page.locator("#promotedCount").inner_text(), "2")
-        self.assertEqual(page.locator("#total").inner_text(), "91")
+        audit = json.loads((ROOT / "status/candidates.json").read_text(encoding="utf-8"))["audit"]
+        self.assertEqual(page.locator("#promotedCount").inner_text(), str(audit["promoted_count"]))
+        self.assertEqual(page.locator("#total").inner_text(), str(audit["total_reviewed"]))
         self.assertEqual(page.locator("#rows").get_by_text("mrlctate/gkd-mrlc").count(), 0)
         page.close()
 
