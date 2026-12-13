@@ -1247,5 +1247,66 @@
     },
     "verification_status": "verified",
     "verification_note": "已核对作者 README 提供的公开 Raw 订阅地址；未核验订阅 ID 或规则内容，仅确认入口出处。"
+  },
+  {
+    "id": "chiyu33-community",
+    "name": "池与 GKD 社区订阅",
+    "repository": "https://github.com/chiyu33/GKD-CY",
+    "category": "综合补充订阅",
+    "kind": "personal",
+    "status": "listed",
+    "subscription_urls": [
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/chiyu33/GKD-CY/refs/heads/main/dist/gkd.chiyu.json5"
+      }
+    ],
+    "subscription_id": 888,
+    "notes": "作者 README 提供公开导入链接；订阅文件实际 version=5，dist/README 统计 607 个应用、1386 个应用规则组和 3 个全局规则组。作者声明仅限个人学习与非商业技术交流，禁止商业用途/商业宣传；本目录仅提供作者原始链接，不复制规则。仓库最近一次推送为 2026-06-03，维护频率偏低；README 根目录仍写 v4，与实际订阅文件 v5 不一致。全局规则默认关闭，含功能类自动化规则，建议逐组检查后按需启用。",
+    "verified_from": "上游 README、dist/README、订阅文件头部与 GitHub 仓库元数据",
+    "verified_at": "2026-12-13",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证（另有非商业使用限制）",
+      "author_restriction": "non_commercial",
+      "source_transparency": "readme_links",
+      "behavior_flags": [
+        "全局规则默认关闭",
+        "包含功能类自动化规则"
+      ],
+      "risk_flags": [
+        "作者声明仅限非商业使用，禁止商业宣传",
+        "最近推送时间为 2026-06-03，维护频率偏低",
+        "README 版本 v4 与订阅文件 version=5 不一致",
+        "含功能类自动化规则，建议逐组检查后按需启用",
+        "未找到明确许可证"
+      ],
+      "evidence_note": "README 明确提供作者 GitHub Raw 订阅入口，并声明仅限个人学习与非商业技术交流，禁止商业用途/商业宣传。dist/gkd.chiyu.json5 头部为 id=888、version=5；dist/README 统计 607 个应用、1386 个应用规则组、3 个全局规则组。根 README 仍标注 v4，仓库最近推送时间为 2026-06-03。未发现 LICENSE；只链接作者托管文件，不复制规则内容。"
+    },
+    "author_statement_url": "https://github.com/chiyu33/GKD-CY#readme",
+    "source_chain_review": {
+      "checked_at": "2026-12-13",
+      "status": "limited_public_metadata",
+      "summary": "README 致谢 gkd-kit/subscription、subscription-template 与 ganlinte/GKD-subscription，但未明确声明整份订阅从这些项目合并而来；仅记录公开致谢，不推定规则整体来源。因作者明确限制商业用途，本目录仅作非商业导航链接。",
+      "sources": [
+        {
+          "name": "ganlinte/GKD-subscription",
+          "repository": "https://github.com/ganlinte/GKD-subscription",
+          "role": "README 致谢",
+          "license": "上游仓库声明 MIT",
+          "author_notice": "仅在 README 致谢列表出现",
+          "handling": "不据此推断整份规则集为其派生或已获规则再分发授权",
+          "evidence_url": "https://github.com/chiyu33/GKD-CY#readme"
+        }
+      ]
+    },
+    "verification_status": "verified",
+    "verification_note": "已核对作者 README 的导入地址，并读取订阅文件头部与上游统计；verified 仅表示入口可追溯，不代表逐条规则经过真机验证。",
+    "special_badges": [
+      "非商业使用",
+      "维护较慢"
+    ],
+    "recommendation_status": "caution",
+    "recommendation_note": "适合作为覆盖面较广的补充来源参考，但受非商业使用限制且维护频率偏低；全局规则默认关闭，功能类规则请按需检查。"
   }
 ]
