@@ -95,6 +95,38 @@ def validate():
             if not route.get("label"):
                 errors.append(f"{prefix}.subscription_urls[{route_index}]: missing label")
 
+    # Validate the searchable app-level rule index. It links to author-hosted subscriptions only.
+    rule_doc = read_json(ROOT / "data/rules.json", {})
+    rule_items = rule_doc.get("rules", []) if isinstance(rule_doc, dict) else []
+    if not isinstance(rule_items, list):
+        errors.append("data/rules.json rules must be an array")
+        rule_items = []
+    if isinstance(rule_doc, dict) and rule_doc.get("count") != len(rule_items):
+        errors.append("data/rules.json count must match rules length")
+    if len(rule_items) < 41:
+        errors.append("data/rules.json must contain at least 41 app-level rule entries")
+    known_sources = {x.get("id"): x for x in sources if isinstance(x, dict)}
+    rule_ids = set()
+    for index, item in enumerate(rule_items):
+        prefix = f"data/rules.json.rules[{index}]"
+        if not isinstance(item, dict):
+            errors.append(f"{prefix}: record must be an object")
+            continue
+        for field in ("id", "app", "rule", "category", "source_id", "source_url"):
+            if not item.get(field):
+                errors.append(f"{prefix}: missing {field}")
+        rid = item.get("id")
+        if rid in rule_ids:
+            errors.append(f"{prefix}: duplicate rule id {rid}")
+        rule_ids.add(rid)
+        source = known_sources.get(item.get("source_id"))
+        if source is None:
+            errors.append(f"{prefix}: unknown source_id {item.get('source_id')}")
+        if not is_public_https_url(item.get("source_url")):
+            errors.append(f"{prefix}.source_url: URL must be absolute HTTPS")
+        elif source and item.get("source_url") not in [x.get("url") for x in source.get("subscription_urls", []) if isinstance(x, dict)]:
+            errors.append(f"{prefix}: source_url is not one of the source's declared import URLs")
+
     status_results = status.get("results", []) if isinstance(status, dict) else []
     status_ids = [x.get("id") for x in status_results if isinstance(x, dict)]
     if len(status_ids) != len(set(status_ids)):
@@ -170,5 +202,5 @@ if __name__ == "__main__":
         print("WARNING:", warning)
     for error in errors:
         print("ERROR:", error)
-    print(f"Validation finished: {len(errors)} errors, {len(warnings)} warnings")
+    print(f"Validation finished: {len(errors)} errors, {len(warnings)} warnings; {len(rule_items)} app-level rule entries")
     sys.exit(1 if errors else 0)
