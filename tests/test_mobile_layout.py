@@ -22,18 +22,18 @@ class ProductRebuildTests(unittest.TestCase):
             with self.subTest(page=name):
                 inline_scripts = [
                     body for attrs, body in re.findall(
-                        r"<script\\b([^>]*)>([\\s\\S]*?)</script\\s*>", html, re.I
+                        r"<script\b([^>]*)>([\s\S]*?)</script\s*>", html, re.I
                     )
                     if "src=" not in attrs.lower() and body.strip()
                 ]
                 self.assertEqual(inline_scripts, [], "page contains inline JavaScript")
-                self.assertNotRegex(html, r"<style\\b")
+                self.assertNotRegex(html, r"<style\b")
                 self.assertIn(f"./assets/{name.removesuffix('.html')}-page.js", html)
 
     def test_local_script_and_stylesheet_references_exist(self):
         for name in PAGES:
             html = (ROOT / name).read_text(encoding="utf-8")
-            refs = re.findall(r"<(?:script|link)\\b[^>]*(?:src|href)=['\"]([^'\"]+)['\"][^>]*>", html, re.I)
+            refs = re.findall(r"<(?:script|link)\b[^>]*(?:src|href)=['\"]([^'\"]+)['\"][^>]*>", html, re.I)
             for ref in refs:
                 if ref.startswith(("./", "../")) and not ref.startswith(("//",)):
                     path = (ROOT / name).parent / ref
