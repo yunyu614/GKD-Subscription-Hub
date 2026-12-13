@@ -431,3 +431,15 @@ body:has(.workspace-topbar) .lineage-toolbar{grid-template-columns:minmax(220px,
   .workspace-brand .brand-name{font-size:11.5px;letter-spacing:-.45px}
   .workspace-top-actions .workspace-star-cta{gap:4px;padding-inline:6px;font-size:10px}
 }
+
+
+/* v18 — improve mobile project-title legibility without sacrificing narrow-screen fit. */
+@media(max-width:720px){
+  .workspace-brand .brand-name{font-size:clamp(13px,3.8vw,16px);letter-spacing:-.2px}
+}
+@media(max-width:360px){
+  .workspace-brand .brand-name{font-size:clamp(13px,3.8vw,14px);letter-spacing:-.3px}
+}
+@media(max-width:340px){
+  .workspace-brand .brand-name{font-size:13px;letter-spacing:-.3px}
+}
