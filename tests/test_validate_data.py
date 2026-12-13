@@ -42,6 +42,24 @@ class ValidationTests(unittest.TestCase):
         self.assertIn("aisouler/gkd_subscription", module.HIDDEN_PUBLICATION_EXCLUSIONS)
         self.assertIn("lin-arm/gkd-rules", module.HIDDEN_PUBLICATION_EXCLUSIONS)
 
+    def test_rule_index_has_unique_mappings_and_matching_count(self):
+        rule_doc = module.read_json(module.ROOT / "data" / "rules.json", {})
+        rules = rule_doc.get("rules", [])
+        self.assertEqual(rule_doc.get("count"), len(rules))
+        keys = [(item.get("app", "").strip().casefold(), item.get("rule", "").strip().casefold(), item.get("source_id", "").strip().casefold()) for item in rules]
+        self.assertEqual(len(keys), len(set(keys)))
+
+    def test_candidate_queue_never_exposes_import_links_or_auto_promotes(self):
+        document = module.read_json(module.ROOT / "status" / "candidates.json", {})
+        candidates = document.get("candidates", [])
+        audit = document.get("audit", {})
+        self.assertEqual(audit.get("total_reviewed"), len(candidates))
+        self.assertEqual(sum(audit.get("status_counts", {}).values()), len(candidates))
+        for candidate in candidates:
+            self.assertFalse(candidate.get("subscription_urls"))
+            self.assertFalse(candidate.get("import_url"))
+            self.assertFalse(candidate.get("promotion_eligible"))
+
     def test_promoted_sources_have_public_import_metadata_and_risk_disclosures(self):
         sources = module.read_json(module.ROOT / "data" / "sources.json", [])
         by_id = {source["id"]: source for source in sources}
