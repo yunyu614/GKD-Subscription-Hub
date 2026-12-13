@@ -53,9 +53,9 @@ HIDDEN_BY_AUTHOR_POLICY = {
 
 POLICY_EXCLUSIONS = {
     "mrlctate/gkd-mrlc", "xiake910/gdk-rules",
-    "nisconder/nisconder-gkd-subscription", "dlzbm/gkd-merged-subscription",
+    "nisconder/nisconder-gkd-subscription", "dlbzm/gkd-merged-subscription",
     "aliuscode/gkd-subscription",
-    "dear-ded/gkd-subscription",
+    "dear-ded/gkd-subscription", "hwind2021/gkd_subscription",
     "changeyao2/gkd-subscription", "ltt2077/gkd-merged",
     "nikulausrui/gkd_subscription", "yuangr/gkd-subscription",
     "hkx521/gkd-custom-subscription", "endlesswxk/gkd-ad-clean",
@@ -106,7 +106,7 @@ TOOL_PROJECTS = {
     "hopol/gkd-mirror", "finchcode-sudo/gkd",
     "84593320z/gkd-xa", "bingguang1/gkd-tetiao",
     "kunkai2002/splash-clean", "yzxr123/qunideguanggao",
-    "ricklisfdsdf/phone-ad-cleanup", "adproqwq/mikumagicwand", "cuppur/bypass-ads",
+    "ricklisfdsdf/phone-ad-cleanup", "adproqwq/mikumagicwand", "cuppur/bypass-ads", "wskeei/swipegap",
 }
 MANUAL_REPOSITORY_SEEDS = {
     "xchhhh22222/qingping-gkd-rules", "trrrrw/gkd_subscription",
@@ -286,6 +286,13 @@ def apply_audit_metadata(candidates, previous_doc):
             for field in audit_fields:
                 if field in old:
                     candidate[field] = old[field]
+            if candidate.get("review_status") in {"not_subscription", "template_fork", "no_remote_entry"}:
+                candidate.update({
+                    "audit_decision": "exclude",
+                    "audit_label": "不符合独立订阅源收录条件",
+                    "audit_reason": candidate.get("review_note") or candidate.get("relevance_note") or "项目不是可独立导入的 GKD 订阅源。",
+                    "promotion_eligible": False,
+                })
             continue
 
         status = candidate.get("review_status", "needs_review")
