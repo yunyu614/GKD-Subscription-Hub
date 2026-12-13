@@ -195,24 +195,6 @@
       "all_checks_ok": true
     },
     {
-      "id": "aisouler",
-      "declared_status": "archived",
-      "repo_metadata": {
-        "ok": true,
-        "archived": true,
-        "pushed_at": "2026-11-10T08:20:37Z",
-        "updated_at": "2026-12-13T10:30:02Z",
-        "created_at": "2024-01-03T06:40:13Z",
-        "default_branch": "main",
-        "stars": 12248,
-        "forks": 515,
-        "open_issues": 0,
-        "checked_at": "2026-12-13T11:10:21.025744+00:00"
-      },
-      "checks": [],
-      "all_checks_ok": null
-    },
-    {
       "id": "adpro-team",
       "declared_status": "archived",
       "repo_metadata": {
@@ -408,110 +390,6 @@
           "http_status": 200,
           "final_url": "https://github.com/yandongxu0821/gkd_subscription_rules",
           "content_type": "text/html; charset=utf-8",
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
-        }
-      ],
-      "all_checks_ok": true
-    },
-    {
-      "id": "lin-arm-rules",
-      "declared_status": "listed",
-      "repo_metadata": {
-        "ok": true,
-        "archived": false,
-        "pushed_at": "2026-12-08T17:10:27Z",
-        "updated_at": "2026-12-10T08:43:40Z",
-        "created_at": "2025-10-19T05:33:34Z",
-        "default_branch": "main",
-        "stars": 103,
-        "forks": 3,
-        "open_issues": 0,
-        "checked_at": "2026-12-13T11:10:28.995375+00:00"
-      },
-      "checks": [
-        {
-          "label": "repository",
-          "type": "repository",
-          "url": "https://github.com/Lin-arm/gkd-Rules",
-          "ok": true,
-          "http_status": 200,
-          "final_url": "https://github.com/Lin-arm/gkd-Rules",
-          "content_type": "text/html; charset=utf-8",
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
-        },
-        {
-          "label": "Cloudflare Pages",
-          "type": "subscription",
-          "url": "https://gkd-rules-777.pages.dev/gkd.json5",
-          "ok": true,
-          "http_status": 200,
-          "final_url": "https://gkd-rules-777.pages.dev/gkd.json5",
-          "content_type": "application/json5",
-          "endpoint_metadata": {
-            "ok": true,
-            "http_status": 200,
-            "etag": "\"452b38df2b2370fea195460e4beab139\"",
-            "last_modified": null,
-            "content_length": null,
-            "checked_at": "2026-12-13T11:10:29.938961+00:00",
-            "available": true,
-            "changed": false,
-            "change_state": "unchanged"
-          },
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
-        },
-        {
-          "label": "GitHub Raw",
-          "type": "subscription",
-          "url": "https://raw.githubusercontent.com/Lin-arm/gkd-Rules/main/dist/gkd.json5",
-          "ok": true,
-          "http_status": 200,
-          "final_url": "https://raw.githubusercontent.com/Lin-arm/gkd-Rules/main/dist/gkd.json5",
-          "content_type": "text/plain; charset=utf-8",
-          "endpoint_metadata": {
-            "ok": true,
-            "http_status": 200,
-            "etag": "\"3702f78c51597bfd3a18af755c2a293dc6b265785a5a0de9d89273e89e6d9369\"",
-            "last_modified": null,
-            "content_length": "166616",
-            "checked_at": "2026-12-13T11:10:30.435869+00:00",
-            "available": true,
-            "changed": false,
-            "change_state": "unchanged"
-          },
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
-        },
-        {
-          "label": "Fastly jsDelivr",
-          "type": "subscription",
-          "url": "https://fastly.jsdelivr.net/gh/Lin-arm/gkd-Rules@main/dist/gkd.json5",
-          "ok": true,
-          "http_status": 200,
-          "final_url": "https://fastly.jsdelivr.net/gh/Lin-arm/gkd-Rules@main/dist/gkd.json5",
-          "content_type": "application/json5",
-          "endpoint_metadata": {
-            "ok": true,
-            "http_status": 200,
-            "etag": "W/\"28ad8-3a2682b4d619bff2\"",
-            "last_modified": null,
-            "content_length": "166616",
-            "checked_at": "2026-12-13T11:10:31.041008+00:00",
-            "available": true,
-            "changed": false,
-            "change_state": "unchanged"
-          },
           "failure_streak": 0,
           "first_failed_at": null,
           "last_success_at": "2026-12-13T11:10:13.235619+00:00",
