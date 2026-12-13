@@ -38,6 +38,8 @@ HIDDEN_BY_AUTHOR_POLICY = {
     "yanmuq/muqi_gkd",
     "lin-arm/gkd_subscription",
     "antiwall/gkd-subs",
+    "aisouler/gkd_subscription",
+    "lin-arm/gkd-rules",
     "aliuscode/gkd-subscription",
     "yachengmu/gkd_subscription_min",
     # This author explicitly prohibits any form of public display or dissemination.
