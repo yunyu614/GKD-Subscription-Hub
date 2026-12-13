@@ -34,12 +34,12 @@
   "note": "候选清单不代表已审核或推荐。作者明确限制公开展示/传播、或尚未确认允许公开展示的项目会从公开候选中排除；受限来源不会提供订阅直链。",
   "audit": {
     "checked_at": "2026-12-14",
-    "total_reviewed": 66,
+    "total_reviewed": 67,
     "policy": "优先收录作者明确公开提供的导入入口、可核验订阅 ID 与来源说明。未发现许可证时，仅在作者公开提供导入入口且未声明禁止目录展示的情况下，才考虑以风险提示方式链接作者托管文件；本站不复制或再分发规则文件。缺少公开导入证据、作者传播边界不清或存在明确展示限制时不转正。",
     "promotion_count": 0,
     "status_counts": {
       "not_subscription": 18,
-      "needs_review": 15,
+      "needs_review": 16,
       "template_fork": 24,
       "pending_entry_authorization": 1,
       "policy_limited": 1,
@@ -49,14 +49,14 @@
       "archived_gkd_backup": 1,
       "pending_license_id": 2
     },
-    "detailed_readme_reviews": 78,
+    "detailed_readme_reviews": 79,
     "reviewed_sources": [
       "候选仓库 README",
       "候选仓库描述与 GitHub 元数据",
       "既有人工来源链 / 许可审查记录"
     ],
-    "note": "本轮继续扩展 GitHub 主题与 README 检索，并人工加入两项多来源整合订阅作为待补证据线索。它们的公开入口不等于已获得所有上游授权；候选页不展示订阅直链，不自动转正。作者明确禁止公开展示或传播的项目继续排除。",
-    "total_examined": 122,
+    "note": "本轮扩大 GitHub 主题与 README 检索，人工新增多来源整合订阅及一个入口说明不足的项目作为待补证据线索。所有候选均不展示订阅直链、不自动转正；作者明确禁止公开展示或传播的项目继续排除。",
+    "total_examined": 123,
     "promoted_count": 6,
     "hidden_by_author_policy": 53
   },
@@ -1916,6 +1916,36 @@
       "audit_decision": "hold_evidence",
       "audit_label": "来源许可与维护待核验",
       "audit_reason": "公开 README 提供多来源合并订阅入口，但未能核实各上游来源的许可及整合再分发授权；最近推送时间较早，维护活跃度也需重新确认。未取得证据前不展示导入链接、不转入正式目录。",
+      "promotion_eligible": false,
+      "subscription_urls": [],
+      "import_url": null
+    },
+    {
+      "full_name": "nullptr-leo/gkd-rules",
+      "repository": "https://github.com/nullptr-leo/gkd-rules",
+      "description": "Rules for GKD.",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-09-06T04:20:39Z",
+      "updated_at": "2026-09-06T04:20:43Z",
+      "language": "Python",
+      "topics": [
+        "gkd",
+        "gkd-rules"
+      ],
+      "default_branch": "main",
+      "discovery_sources": [
+        "GitHub repository search: GKD rules",
+        "人工 README 复核"
+      ],
+      "review_status": "needs_review",
+      "relevance": "possible_subscription",
+      "relevance_note": "README 提供了订阅文件入口线索，但项目说明、来源链和授权信息不足。",
+      "review_note": "README 仅给出项目标题和一个订阅文件地址，未说明规则用途、订阅 ID 的冲突情况、上游来源、许可证或传播边界。仓库最近推送时间为 2026-09-06。仅保留仓库审核线索，不展示订阅直链、不提供导入入口；需补充作者说明及授权证据后再评估。",
+      "audit_checked_at": "2026-12-14",
+      "audit_decision": "hold_evidence",
+      "audit_label": "入口说明与授权待核验",
+      "audit_reason": "存在订阅入口线索，但缺少足够的作者说明、规则来源、订阅 ID 和许可证信息，且近期维护情况需确认。证据补齐前不公开导入地址、不进入正式目录。",
       "promotion_eligible": false,
       "subscription_urls": [],
       "import_url": null
