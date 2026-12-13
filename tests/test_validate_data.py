@@ -99,6 +99,17 @@ class ValidationTests(unittest.TestCase):
         self.assertEqual(len(source["subscription_urls"]), 1)
         self.assertIn("raw.githubusercontent.com/chiyu33/GKD-CY", source["subscription_urls"][0]["url"])
 
+    def test_new_personal_sources_have_clear_safety_badges(self):
+        sources = module.read_json(module.ROOT / "data" / "sources.json", [])
+        because = next(item for item in sources if item["id"] == "becauseiloveyo-personal")
+        shock = next(item for item in sources if item["id"] == "shockbladenull-niche")
+        self.assertEqual(because["special_badges"], ["默认仅开屏", "高风险动作默认关闭"])
+        self.assertEqual(because["subscription_id"], 2026061301)
+        self.assertEqual(shock["special_badges"], ["小众专项", "含自动签到"])
+        self.assertEqual(shock["subscription_id"], 1864279031)
+        self.assertEqual(because["status"], "listed")
+        self.assertEqual(shock["status"], "listed")
+
     def test_personal_learning_only_source_is_not_promoted(self):
         sources = module.read_json(module.ROOT / "data" / "sources.json", [])
         source = next(item for item in sources if item["id"] == "yandongxu")
