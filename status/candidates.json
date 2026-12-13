@@ -56,8 +56,8 @@
       "候选仓库描述与 GitHub 元数据",
       "既有人工来源链 / 许可审查记录"
     ],
-    "note": "本轮继续逐项核验近期活跃与高关注候选：新增 a39908646 两应用个人规则源（带脱敏快照静态回归）进入正式目录；其余多源聚合项目因上游许可/传播限制不开放导入，LL8194 因自动同意 USB 安装的高风险动作暂缓，Alone-show 因个人研究声明与滑动动作暂缓。此前新增的 Winter-Icecoke、wjz983、YuukiAS 仍保留许可证、元数据或维护时效风险提示。本站只链接作者公开自托管入口，不复制或再分发规则文件。 另复核 dlbzm/gkd-merged-subscription：虽采用 GPL-3.0 声明，但聚合来源含明确限制传播的 Lin-arm、mrlctate 与 AIsouler，不能以聚合仓库自身许可证覆盖上游权利，因此继续限制展示。 进一步逐项复核 Reev3sX、yf9571341941-cmd、Sun-7706、gekkxxlloxo、changeyao2、gmyboy、nisconder 与 mmvsboy，均涉及 Lin-arm / AIsouler 等上游规则的传播或许可边界，未开放聚合订阅入口。emptylight370 README 明确表示不希望被任何形式推广，已从公开候选中移除并加入永久隐藏策略。",
-    "total_examined": 95,
+    "note": "本轮继续逐项核验近期活跃与高关注候选：新增 a39908646 两应用个人规则源（带脱敏快照静态回归）进入正式目录；其余多源聚合项目因上游许可/传播限制不开放导入，LL8194 因自动同意 USB 安装的高风险动作暂缓，Alone-show 因个人研究声明与滑动动作暂缓。此前新增的 Winter-Icecoke、wjz983、YuukiAS 仍保留许可证、元数据或维护时效风险提示。本站只链接作者公开自托管入口，不复制或再分发规则文件。 另复核 dlbzm/gkd-merged-subscription：虽采用 GPL-3.0 声明，但聚合来源含明确限制传播的 Lin-arm、mrlctate 与 AIsouler，不能以聚合仓库自身许可证覆盖上游权利，因此继续限制展示。 进一步逐项复核 Reev3sX、yf9571341941-cmd、Sun-7706、gekkxxlloxo、changeyao2、gmyboy、nisconder 与 mmvsboy，均涉及 Lin-arm / AIsouler 等上游规则的传播或许可边界，未开放聚合订阅入口。emptylight370 README 明确表示不希望被任何形式推广，已从公开候选中移除并加入永久隐藏策略。 本轮扩展检索新增 azad4ever2nd/subscription 与 ShiroRikka/GKD_subscription 两项候选：前者虽有 152 个应用和 1465 个规则组，但包含银行理财、支付、购买、订单提交、人脸识别及登录授权等主动动作；后者主要涉及自动抢票、选票和提交订单。两者均暂列高风险待审，不进入普通推荐目录。另发现的明确禁止国内平台传播或仅供个人学习的项目未写入公开候选清单。",
+    "total_examined": 97,
     "promoted_count": 6,
     "hidden_by_author_policy": 2
   },
