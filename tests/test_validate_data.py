@@ -116,6 +116,13 @@ class ValidationTests(unittest.TestCase):
         self.assertEqual(source["status"], "needs_review")
         self.assertFalse(source["subscription_urls"])
 
+    def test_public_index_contains_no_restricted_status_entries(self):
+        sources = module.read_json(module.ROOT / "data" / "sources.json", [])
+        self.assertFalse(any(source.get("status") == "restricted" for source in sources))
+        listed = [source for source in sources if source.get("status") == "listed"]
+        self.assertTrue(all(source.get("verification_status") == "verified" for source in listed))
+        self.assertTrue(all(source.get("subscription_urls") for source in listed))
+
     def test_private_subscription_links_are_browser_local_only(self):
         root = module.ROOT
         page = (root / "index.html").read_text(encoding="utf-8")
