@@ -406,7 +406,7 @@ body:has(.workspace-topbar) .lineage-toolbar{grid-template-columns:minmax(220px,
   .workspace-topbar>.workspace-brand{flex:1 1 auto;min-width:0;gap:7px;margin:0}
   .workspace-brand .brand-name{overflow:visible;text-overflow:clip;font-size:13px;letter-spacing:-.25px}
   .workspace-brand .brand-subtitle{display:none}
-  .workspace-mark{flex:0 0 32px;width:32px;height:32px}
+  .workspace-mark{flex:0 0 32px;width:32px;height:32px;min-width:32px}
   .workspace-top-actions{flex:0 0 auto;min-width:0}
   .workspace-top-actions .workspace-star-cta{gap:6px;padding:7px 9px;font-size:11px}
   .workspace-star-cta .star-cta-arrow{display:none}
