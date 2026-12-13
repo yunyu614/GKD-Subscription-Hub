@@ -12,4 +12,4 @@ function draw(){
  }).join(''):'<div class="empty">当前筛选下没有可展示的版本。</div>';
 }
 document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw()}));
-fetch('./data/gkd-releases.json').then(r=>{if(!r.ok)throw Error('本站版本索引暂不可用');return r.json()}).then(d=>{releases=d.releases||[];sync.textContent='最近同步：'+date(d.synced_at)+' · '+releases.length+' 个版本 · 最新正式版 '+(d.latest_stable_tag||'未知');draw()}).catch(e=>{list.innerHTML='<div class="release-error">'+esc(e.message)+'。请稍后重试；页面不会要求你跳转到 Releases 页面寻找 APK。</div>';sync.textContent='无法读取本站版本索引。'});
+fetch('./data/gkd-releases.json').then(r=>{if(!r.ok)throw Error('本站版本索引暂不可用');return r.json()}).then(d=>{releases=d.releases||[];sync.textContent='最近同步：'+date(d.synced_at)+' · '+releases.length+' 个版本 · 最新正式版 '+(d.latest_stable_tag||'未知');draw()}).catch(()=>{list.innerHTML='<div class="release-error">本站版本索引暂不可用。请稍后重试；页面不会要求你跳转到 Releases 页面寻找 APK。</div>';sync.textContent='无法读取本站版本索引。'});
