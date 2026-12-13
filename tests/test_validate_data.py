@@ -105,6 +105,15 @@ class ValidationTests(unittest.TestCase):
         self.assertEqual(source["status"], "needs_review")
         self.assertFalse(source["subscription_urls"])
 
+    def test_private_subscription_links_are_browser_local_only(self):
+        root = module.ROOT
+        page = (root / "index.html").read_text(encoding="utf-8")
+        script = (root / "assets" / "index-page.js").read_text(encoding="utf-8")
+        self.assertIn("本机私藏链接", page)
+        self.assertIn("PRIVATE_LINKS_KEY", script)
+        self.assertIn("localStorage.setItem(PRIVATE_LINKS_KEY", script)
+        self.assertIn("不会上传到公开目录", script)
+
     def test_real_repository_data(self):
         errors, warnings = module.validate()
         self.assertEqual(errors, [], "\n".join(errors))
