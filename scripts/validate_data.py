@@ -7,10 +7,11 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
-VALID_SOURCE_STATUS = {"listed", "needs_review", "archived", "restricted", "broken"}
+VALID_SOURCE_STATUS = {"listed", "needs_review", "archived", "broken"}
 HIDDEN_PUBLICATION_EXCLUSIONS = {
     "shichunlai/gkd-rules", "aoguai/subscription",
     "cjy0812/ling033_gkd_rules", "yanmuq/muqi_gkd",
+    "aisouler/gkd_subscription", "lin-arm/gkd-rules",
     "mrlctate/gkd-mrlc", "emptylight370/gkd-subscription",
 }
 REPO_RE = re.compile(r"^https://github\.com/[^/]+/[^/]+/?$", re.I)
@@ -134,6 +135,8 @@ def validate():
             errors.append(f"candidate {name}: invalid repository URL")
         if candidate.get("subscription_urls") or candidate.get("import_url"):
             errors.append(f"candidate {name}: candidate must not expose import URLs")
+        if candidate.get("audit_decision") == "restricted_hold" or candidate.get("review_status") == "pending_author_confirmation":
+            errors.append(f"author-restricted candidate must not be public: {name}")
         if candidate.get("audit_decision") not in {"exclude", "restricted_hold", "hold_evidence", "eligible"}:
             errors.append(f"candidate {name}: missing or invalid audit_decision")
         if not candidate.get("audit_reason"):
