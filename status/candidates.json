@@ -2581,9 +2581,9 @@
       "relevance_note": "近期有构建产物，覆盖 21 个应用、37 个应用规则组，但项目元数据仍保留模板默认配置。",
       "review_note": "已核对 dist/README 与 src/subscription.ts：构建文件 ID=85415、version=15，统计 21 个应用、37 个应用规则组、无全局规则；但源码 supportUri 仍指向官方模板，未配置明确 updateUrl，README 仍是通用模板说明，未找到作者明确提供的导入地址。先保留候选，等待作者补齐正式入口与支持信息。",
       "audit_checked_at": "2026-12-13",
-      "audit_decision": "pending_entry_authorization",
+      "audit_decision": "hold_evidence",
       "audit_label": "导入入口待确认",
-      "audit_reason": "虽有构建文件和唯一 ID，但缺少作者明确发布的订阅导入地址，且支持地址仍指向模板仓库；确认入口及维护意图后再考虑转正。",
+      "audit_reason": "虽有构建文件和唯一 ID，但缺少作者明确发布的订阅导入地址，支持地址仍指向模板仓库且未配置明确更新入口；确认作者维护意图与正式入口后再考虑转正。",
       "promotion_eligible": false
     }
   ]
