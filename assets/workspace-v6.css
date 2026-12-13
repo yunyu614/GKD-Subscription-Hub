@@ -459,7 +459,7 @@ body:has(.workspace-topbar) .lineage-toolbar{grid-template-columns:minmax(220px,
 .private-catalog-head p{margin:0;max-width:760px;color:#737c85;font-size:11px;line-height:1.7}
 .private-only-tag{background:#f5eee5;color:#98602e;border:1px solid #ead7c5;white-space:nowrap}
 .private-link-entry{display:flex;gap:9px;margin-top:16px}
-.private-link-entry input{flex:1;min-width:0;height:42px;padding:0 12px;border:1px solid #dedfe2;border-radius:8px;background:#fff;font:12px/1.4 inherit}
+.private-link-entry input{flex:1;min-width:0;height:42px;padding:0 12px;border:1px solid #dedfe2;border-radius:8px;background:#fff;font:inherit;font-size:12px;line-height:1.4}
 .private-link-entry .btn{white-space:nowrap}
 .private-link-hint{margin:8px 0 10px;color:#8a929a;font-size:10px;line-height:1.5}
 .private-link-rows{display:grid;gap:7px}
