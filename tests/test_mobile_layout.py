@@ -90,6 +90,12 @@ class ProductRebuildTests(unittest.TestCase):
                         self.assertTrue(path.resolve().is_file(), f"missing local asset: {ref}")
 
 
+    def test_mobile_brand_title_uses_readable_responsive_type(self):
+        css = (ROOT / "assets/workspace-v6.css").read_text(encoding="utf-8")
+        self.assertIn("font-size:clamp(13px,3.8vw,16px)", css)
+        self.assertIn("font-size:13px", css)
+        self.assertIn(".workspace-brand .brand-name", css)
+
     def test_star_guide_is_available_sitewide_and_home_card_is_dismissible(self):
         js = (ROOT / "assets/workspace-v6.js").read_text(encoding="utf-8")
         css = (ROOT / "assets/workspace-v6.css").read_text(encoding="utf-8")
