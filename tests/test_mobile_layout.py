@@ -34,10 +34,10 @@ class ProductRebuildTests(unittest.TestCase):
 
     def test_legacy_css_bundle_preserves_original_cascade_order(self):
         bundle = (ROOT / "assets/legacy-compat-v10.css").read_text(encoding="utf-8")
-        expected = "/* Legacy compatibility bundle v10.\\n * Exact concatenation in original cascade order; do not reorder until visual regressions are covered.\\n */\\n\\n"
+        expected = "/* Legacy compatibility bundle v10.\n * Exact concatenation in original cascade order; do not reorder until visual regressions are covered.\n */\n\n"
         for name in ["hub-v2.css", "mobile-v3.css", "visual-v4.css", "rebuild-v5.css"]:
             source = (ROOT / "assets" / name).read_text(encoding="utf-8").strip()
-            expected += f"/* ===== assets/{name} ===== */\\n{source}\\n\\n"
+            expected += f"/* ===== assets/{name} ===== */\n{source}\n\n"
         self.assertEqual(bundle, expected)
 
     def test_legacy_pages_load_one_compatibility_bundle(self):
