@@ -314,9 +314,9 @@ def build_audit_summary(candidates, previous_doc, hidden_by_author_policy=None):
         "detailed_readme_reviews": old.get("detailed_readme_reviews", 0),
         "reviewed_sources": old.get("reviewed_sources", ["候选仓库 README", "GitHub 仓库元数据"]),
         "note": old.get("note", "自动发现不会自动转正；新增项目需要人工复核。"),
-        "total_examined": max(int(old.get("total_examined", 0) or 0), len(candidates) + int(old.get("promoted_count", 0) or 0) + hidden_by_author_policy),
+        "total_examined": max(int(old.get("total_examined", 0) or 0), len(candidates) + int(old.get("promoted_count", 0) or 0) + max(hidden_by_author_policy, int(old.get("hidden_by_author_policy", 0) or 0))),
         "promoted_count": int(old.get("promoted_count", 0) or 0),
-        "hidden_by_author_policy": hidden_by_author_policy,
+        "hidden_by_author_policy": max(hidden_by_author_policy, int(old.get("hidden_by_author_policy", 0) or 0)),
     }
 
 
