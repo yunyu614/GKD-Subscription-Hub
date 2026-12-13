@@ -34,7 +34,7 @@
   "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。作者明确禁止公开展示的项目不会进入候选列表；来源限制或授权边界不清的项目不会提供订阅直链或自动转正。",
   "audit": {
     "checked_at": "2026-12-13",
-    "total_reviewed": 87,
+    "total_reviewed": 89,
     "policy": "优先收录作者明确公开提供的导入入口、可核验订阅 ID 与来源说明。未发现许可证时，仅在作者公开提供导入入口且未声明禁止目录展示的情况下，才考虑以风险提示方式链接作者托管文件；本站不复制或再分发规则文件。缺少公开导入证据、作者传播边界不清或存在明确展示限制时不转正。",
     "promotion_count": 0,
     "status_counts": {
@@ -47,7 +47,8 @@
       "pending_author_confirmation": 3,
       "id_conflict": 1,
       "archived_gkd_backup": 1,
-      "pending_license_id": 2
+      "pending_license_id": 2,
+      "needs_review": 2
     },
     "detailed_readme_reviews": 76,
     "reviewed_sources": [
@@ -2487,6 +2488,56 @@
       "audit_decision": "exclude",
       "audit_label": "不符合独立订阅源收录条件",
       "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。",
+      "promotion_eligible": false
+    },
+    {
+      "full_name": "azad4ever2nd/subscription",
+      "repository": "https://github.com/azad4ever2nd/subscription",
+      "description": "azad4ever 的 GKD 订阅",
+      "stars": 3,
+      "forks": 0,
+      "pushed_at": "2026-12-13T02:13:43Z",
+      "updated_at": "2026-11-14T16:41:47Z",
+      "language": "TypeScript",
+      "topics": [],
+      "default_branch": "main",
+      "discovery_sources": [
+        "manual_review_seed"
+      ],
+      "review_status": "needs_review",
+      "relevance": "high",
+      "relevance_note": "有公开构建产物和有效订阅 ID，但内容包含大量账户、金融及订单操作，需要逐组风险审计。",
+      "review_note": "已核验 dist/gkd.json5：id=1233、version=335，统计 152 个应用、1465 个应用规则组。规则清单包含银行/理财/支付/购买/兑换/提交订单/人脸识别/登录授权/签到等主动操作，存在误触资金或账户行为风险；暂不作为普通广告过滤订阅推荐，待审查默认启用状态、危险动作和规则准确性。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "hold_evidence",
+      "audit_label": "高风险自动操作待审",
+      "audit_reason": "订阅文件规模较大且有有效 ID，但大量规则涉及银行、理财、支付、购买、兑换、提交订单、人脸识别、登录授权等主动账户/资金操作；未完成逐组安全审计前不进入正式目录。",
+      "promotion_eligible": false
+    },
+    {
+      "full_name": "ShiroRikka/GKD_subscription",
+      "repository": "https://github.com/ShiroRikka/GKD_subscription",
+      "description": "ShiroRikka 的 GKD 订阅",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-06-20T16:07:45Z",
+      "updated_at": "2026-06-20T16:07:48Z",
+      "language": "TypeScript",
+      "topics": [
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "discovery_sources": [
+        "manual_review_seed"
+      ],
+      "review_status": "needs_review",
+      "relevance": "medium",
+      "relevance_note": "存在有效订阅文件，但主要是哔哩哔哩抢票、提交订单等自动操作。",
+      "review_note": "已核验 dist/gkd.json5：id=612、version=45，文件主要包含自动抢票、选择票种、提交订单、重试等动作；README 仍是通用模板说明，缺少实际规则风险说明与完整验证记录。高风险交易/抢票自动操作不适合作为普通广告过滤订阅，暂不收录。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "hold_evidence",
+      "audit_label": "高风险抢票动作",
+      "audit_reason": "主要规则包含自动抢票、选择日期/票种、提交订单及重试等动作，存在自动交易与误操作风险；README 缺少对应风险说明和充分实测证据，暂不提供导入入口。",
       "promotion_eligible": false
     }
   ]
