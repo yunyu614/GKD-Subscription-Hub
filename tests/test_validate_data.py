@@ -39,6 +39,8 @@ class ValidationTests(unittest.TestCase):
     def test_publication_exclusion_set(self):
         self.assertIn("aoguai/subscription", module.HIDDEN_PUBLICATION_EXCLUSIONS)
         self.assertIn("cjy0812/ling033_gkd_rules", module.HIDDEN_PUBLICATION_EXCLUSIONS)
+        self.assertIn("aisouler/gkd_subscription", module.HIDDEN_PUBLICATION_EXCLUSIONS)
+        self.assertIn("lin-arm/gkd-rules", module.HIDDEN_PUBLICATION_EXCLUSIONS)
 
     def test_promoted_sources_have_public_import_metadata_and_risk_disclosures(self):
         sources = module.read_json(module.ROOT / "data" / "sources.json", [])
