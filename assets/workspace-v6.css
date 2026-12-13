@@ -435,6 +435,7 @@ body:has(.workspace-topbar) .lineage-toolbar{grid-template-columns:minmax(220px,
 
 /* v18 — improve mobile project-title legibility without sacrificing narrow-screen fit. */
 @media(max-width:720px){
+  .workspace-top-actions>a:not(.workspace-star-cta){display:none}
   .workspace-brand .brand-name{font-size:clamp(14px,3.8vw,16px);letter-spacing:-.2px}
 }
 @media(max-width:360px){
