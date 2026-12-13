@@ -340,16 +340,19 @@ class BrowserSmokeTests(unittest.TestCase):
         page.close()
 
 
-    def test_mobile_header_preserves_full_brand_name_without_overflow(self):
+    def test_mobile_header_preserves_brand_and_icon_geometry_without_overflow(self):
         # Check every page because homepage-only CSS is loaded after the shared shell.
-        for width in (320, 390):
+        # Intermediate widths catch flex compression that endpoint-only tests can miss.
+        for width in (320, 340, 360, 390, 430):
             for path in PAGES:
                 page = self.browser.new_page(viewport={"width": width, "height": 844})
                 page.goto(f"{self.base}/{path}", wait_until="networkidle")
                 brand = page.locator(".workspace-topbar > .workspace-brand")
                 name = brand.locator(".brand-name")
+                mark = brand.locator(".workspace-mark")
                 menu = page.locator(".workspace-menu-button")
                 actions = page.locator(".workspace-top-actions")
+                star = page.locator(".workspace-star-cta")
                 self.assertTrue(brand.is_visible(), f"{path}: brand hidden at {width}px")
                 self.assertEqual(name.inner_text(), "GKD 订阅中心", path)
                 self.assertTrue(name.is_visible(), f"{path}: brand title hidden at {width}px")
@@ -357,14 +360,30 @@ class BrowserSmokeTests(unittest.TestCase):
                     "el => el.scrollWidth > el.clientWidth + 1"
                 ), f"{path}: brand name clipped at {width}px")
                 self.assertTrue(menu.locator(".menu-label").is_visible(), f"{path}: menu label hidden")
-                self.assertTrue(page.locator(".workspace-star-cta").is_visible(), f"{path}: Star hidden")
+                self.assertTrue(star.is_visible(), f"{path}: Star hidden")
+                mark_box = mark.bounding_box()
+                self.assertIsNotNone(mark_box, f"{path}: brand mark has no layout box")
+                self.assertGreaterEqual(mark_box["width"], 27, f"{path}: brand mark compressed")
+                self.assertLessEqual(abs(mark_box["width"] - mark_box["height"]), 1,
+                                     f"{path}: brand mark is distorted at {width}px")
+                bars = menu.locator(".menu-glyph i").evaluate_all(
+                    "els => els.map(el => { const r = el.getBoundingClientRect(); return {w:r.width,h:r.height}; })"
+                )
+                self.assertEqual(len(bars), 3, f"{path}: menu icon must have three bars")
+                self.assertTrue(all(bar["w"] >= 16 and 1.5 <= bar["h"] <= 2.5 for bar in bars),
+                                f"{path}: menu icon bars are compressed or distorted: {bars}")
+                self.assertLessEqual(max(bar["w"] for bar in bars) - min(bar["w"] for bar in bars), 0.5,
+                                     f"{path}: menu icon bars have inconsistent widths")
                 menu_box = menu.bounding_box()
                 brand_box = brand.bounding_box()
                 actions_box = actions.bounding_box()
+                star_box = star.bounding_box()
                 self.assertLessEqual(menu_box["x"] + menu_box["width"], brand_box["x"] + 1,
                                      f"{path}: menu overlaps brand at {width}px")
                 self.assertLessEqual(brand_box["x"] + brand_box["width"], actions_box["x"] + 1,
                                      f"{path}: brand overlaps actions at {width}px")
+                self.assertGreaterEqual(star_box["x"], actions_box["x"] - 1,
+                                        f"{path}: Star CTA escaped its action area")
                 self.assertFalse(page.evaluate(
                     "document.documentElement.scrollWidth > window.innerWidth"
                 ), f"{path}: page overflows at {width}px")
