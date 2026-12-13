@@ -36,6 +36,8 @@ HIDDEN_BY_AUTHOR_POLICY = {
     # Authors explicitly prohibit dissemination on domestic platforms; keep out of public indexes.
     "cjy0812/ling033_gkd_rules",
     "yanmuq/muqi_gkd",
+    # This author explicitly prohibits any form of public display or dissemination.
+    "mrlctate/gkd-mrlc",
 }
 
 POLICY_EXCLUSIONS = {
@@ -100,7 +102,7 @@ MANUAL_REPOSITORY_SEEDS = {
     "ghosttsm/gkd-rules", "winter-icecoke/gkd-subscription",
     "wjz983/gkd-subscription", "yuukias/gkd_rules",
     "acg-q/gkd-rules", "fengxuewu-gif/gkd-rules",
-    "adproqwq/MikuMagicWand", "cuppur/bypass-ads",
+    "adproqwq/MikuMagicWand", "cuppur/bypass-ads", "ys8952/gkd-subscription",
     "VolcanoSAhrimp/gkd-rule", "CKylinMC/gkd-rule-extras",
     "LenorEric/GK-Lemon-D",
 }
@@ -132,6 +134,7 @@ MANUAL_REVIEW_STATUS = {
     "youhunmo/gkd-wechat-hongbao": "no_remote_entry",
     "iluvboi/gkd_subscription": "pending_entry_authorization",
     "lancy69/gkd-subscription": "id_conflict",
+    "ys8952/gkd-subscription": "pending_author_confirmation",
     "clear3939/gkd_subscription_for_quzhi_campus_wechat_mini_program": "no_remote_entry",
     "hastur0451/gkdself": "pending_license_id",
     "kkyoung2025/kkyoung": "template_fork",
