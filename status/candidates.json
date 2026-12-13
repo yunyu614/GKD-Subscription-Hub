@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-13T17:14:19.554257+00:00",
+  "discovered_at": "2026-12-13T18:55:40.818397+00:00",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
@@ -26,10 +26,10 @@
   "search_errors": [],
   "total_candidates": 61,
   "unique_repositories_found": 235,
-  "excluded_known": 22,
+  "excluded_known": 23,
   "excluded_archived": 1,
   "excluded_low_signal": 113,
-  "excluded_by_policy": 38,
+  "excluded_by_policy": 37,
   "included_policy_limited": 0,
   "note": "候选清单不代表已审核或推荐。作者明确限制公开展示/传播、或尚未确认允许公开展示的项目会从公开候选中排除；受限来源不会提供订阅直链。",
   "audit": {
@@ -56,9 +56,9 @@
       "既有人工来源链 / 许可审查记录"
     ],
     "note": "本轮扩大检索并复核候选。公开候选页仅保留未触发作者展示/传播限制、且仍需补充证据的项目；作者明确禁止公开展示或传播、或尚未确认允许展示的候选全部从公开数据中移除。另有高风险金融/订单/授权和自动抢票类项目仅作为内部审查结论，不提供公开导入入口。",
-    "total_examined": 99,
+    "total_examined": 120,
     "promoted_count": 6,
-    "hidden_by_author_policy": 28
+    "hidden_by_author_policy": 53
   },
   "candidates": [
     {
@@ -67,7 +67,7 @@
       "description": "安卓开屏广告秒跳引擎（无障碍代点「跳过」）· v7.15.14 后台丢功能根治：死透快档闹钟+keepOn 解耦+营销 vid 证据（挂后台长时间不再丢功能/断日志）· JVM 4540 断言 + 服务级 54 项全绿 · APK 870KB 零明文凭据 · 更新链 SHA-256 校验（使用前请阅 README 免责声明）",
       "stars": 33,
       "forks": 4,
-      "pushed_at": "2026-12-13T17:09:54Z",
+      "pushed_at": "2026-12-13T18:36:39Z",
       "updated_at": "2026-12-12T15:35:53Z",
       "language": "Kotlin",
       "topics": [
@@ -110,7 +110,7 @@
       "description": "Open-source focus tools for Android. Keep the apps. Break the scroll.",
       "stars": 5,
       "forks": 0,
-      "pushed_at": "2026-12-13T16:52:15Z",
+      "pushed_at": "2026-12-13T18:16:34Z",
       "updated_at": "2026-12-13T16:53:34Z",
       "language": "Kotlin",
       "topics": [
@@ -973,10 +973,10 @@
       "full_name": "84593320z/GKD-XA",
       "repository": "https://github.com/84593320z/GKD-XA",
       "description": "GKD-X 融合版：界面全面适配 MIUIX 的 GKD-X与GKD-Plus的AI规则生成 App 开屏与弹窗广告（Android / Kotlin Compose）",
-      "stars": 284,
+      "stars": 285,
       "forks": 8,
       "pushed_at": "2026-11-30T03:00:07Z",
-      "updated_at": "2026-12-13T06:11:09Z",
+      "updated_at": "2026-12-13T17:33:39Z",
       "language": "Kotlin",
       "topics": [
         "accessibility",
