@@ -1,4 +1,5 @@
 import functools
+import json
 import threading
 import unittest
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
@@ -210,6 +211,60 @@ class BrowserSmokeTests(unittest.TestCase):
         stored = page.evaluate("JSON.parse(localStorage.getItem('gkd-hub-favorites') || '[]')")
         self.assertEqual(stored, [known])
         self.assertIn("已恢复并合并收藏", page.locator("#fav-count").inner_text())
+        page.close()
+
+    def test_favorite_import_waits_for_source_index_before_filtering(self):
+        catalog = json.loads((ROOT / "data/sources.json").read_text(encoding="utf-8"))
+        known = catalog[0]["id"]
+        existing = next(item["id"] for item in catalog if item["id"] != known)
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.add_init_script("""(() => {
+            const original = window.fetch.bind(window);
+            window.fetch = (input, ...args) => {
+                if (String(input).includes("/data/sources.json")) {
+                    return new Promise((resolve, reject) => {
+                        setTimeout(() => original(input, ...args).then(resolve, reject), 1200);
+                    });
+                }
+                return original(input, ...args);
+            };
+        })();""")
+        page.goto(f"{self.base}/export.html", wait_until="domcontentloaded")
+        page.evaluate("localStorage.setItem('gkd-hub-favorites', JSON.stringify([" + json.dumps(existing) + "]))")
+        page.locator("#fav-import").set_input_files({
+            "name": "favorites.json",
+            "mimeType": "application/json",
+            "buffer": json.dumps({"favorites": [known]}).encode("utf-8"),
+        })
+        page.wait_for_function(
+            "JSON.parse(localStorage.getItem('gkd-hub-favorites') || '[]').includes(" + json.dumps(known) + ")"
+        )
+        stored = page.evaluate("JSON.parse(localStorage.getItem('gkd-hub-favorites') || '[]')")
+        self.assertEqual(stored, [existing, known])
+        self.assertIn("已恢复并合并收藏", page.locator("#fav-count").inner_text())
+        page.close()
+
+    def test_csv_export_waits_for_source_index(self):
+        known = json.loads((ROOT / "data/sources.json").read_text(encoding="utf-8"))[0]["id"]
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.add_init_script("""(() => {
+            const original = window.fetch.bind(window);
+            window.fetch = (input, ...args) => {
+                if (String(input).includes("/data/sources.json")) {
+                    return new Promise((resolve, reject) => {
+                        setTimeout(() => original(input, ...args).then(resolve, reject), 1200);
+                    });
+                }
+                return original(input, ...args);
+            };
+        })();""")
+        page.goto(f"{self.base}/export.html", wait_until="domcontentloaded")
+        with page.expect_download() as pending:
+            page.locator("#csv").click()
+        download = pending.value
+        content = Path(download.path()).read_text(encoding="utf-8-sig")
+        self.assertIn(known, content)
+        self.assertGreater(len(content.splitlines()), 1)
         page.close()
 
     def test_comparison_page_builds_comparison_for_selected_sources(self):
