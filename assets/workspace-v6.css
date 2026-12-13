@@ -263,3 +263,14 @@ body:has(.workspace-topbar) .dashboard-search button{background:linear-gradient(
 }
 .workspace-nav a .nav-icon{flex:0 0 24px}
 .dashboard-action-icon svg{width:20px;height:20px}
+
+
+/* v10 page layout utilities — keep responsive behavior in the stylesheet. */
+body:has(.workspace-topbar) .compare-toolbar{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+body:has(.workspace-topbar) .lineage-toolbar{grid-template-columns:minmax(220px,1fr) 190px!important}
+.export-file-input{display:none}
+.export-note{margin-top:18px}
+.download-guide-link{margin-top:12px}
+@media(max-width:720px){
+  body:has(.workspace-topbar) .compare-toolbar,body:has(.workspace-topbar) .lineage-toolbar{grid-template-columns:minmax(0,1fr)!important}
+}

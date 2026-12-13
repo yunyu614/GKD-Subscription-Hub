@@ -223,6 +223,24 @@ class BrowserSmokeTests(unittest.TestCase):
         self.assertGreater(page.locator("#result table tbody tr").count(), 5)
         page.close()
 
+    def test_compare_and_lineage_toolbars_reflow_on_mobile(self):
+        for width, expected_compare, expected_lineage in (
+            (390, 1, 1),
+            (1440, 3, 2),
+        ):
+            page = self.browser.new_page(viewport={"width": width, "height": 900})
+            page.goto(f"{self.base}/compare.html", wait_until="networkidle")
+            compare_columns = page.locator(".compare-toolbar").evaluate(
+                "el => getComputedStyle(el).gridTemplateColumns.split(' ').length"
+            )
+            self.assertEqual(compare_columns, expected_compare, f"compare at {width}px")
+            page.goto(f"{self.base}/lineage.html", wait_until="networkidle")
+            lineage_columns = page.locator(".lineage-toolbar").evaluate(
+                "el => getComputedStyle(el).gridTemplateColumns.split(' ').length"
+            )
+            self.assertEqual(lineage_columns, expected_lineage, f"lineage at {width}px")
+            page.close()
+
     def test_directory_copy_button_obeys_verified_entry_gate(self):
         page = self.browser.new_page(viewport={"width": 390, "height": 844})
         page.goto(f"{self.base}/index.html", wait_until="networkidle")
