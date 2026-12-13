@@ -46,6 +46,9 @@ HIDDEN_BY_AUTHOR_POLICY = {
     "mrlctate/gkd-mrlc",
     # This author explicitly requests no promotion beyond search-engine indexing.
     "emptylight370/gkd-subscription",
+    # These authors explicitly describe their repositories as personal-use only / not for external distribution.
+    "youshu2008/gkd-subscription",
+    "wait1258/gkd-rules",
 }
 
 POLICY_EXCLUSIONS = {
@@ -219,6 +222,11 @@ MANUAL_REVIEW_NOTES = {
     "song-xuan-xuan/gkd-sub": "GitHub 元数据标记为 gkd-kit/subscription-template 的模板派生仓库；README 仍是官方模板使用说明，要求用户自行创建订阅并修改 ID，没有作者维护的规则说明或实际订阅源。归类为模板，不作为订阅候选。",
     "adproqwq/mikumagicwand": "这是用于 GKD 网页审查工具的用户脚本，提供开发辅助功能，并非 GKD 远程订阅源。",
     "cuppur/bypass-ads": "这是基于 GKD 的 Android 广告跳过应用。README 明确公开 APK 不含完整第三方规则包，完整规则需用户自行准备；不是独立远程订阅源。",
+    "wskeei/swipegap": "这是 GPL-3.0 Android 专注与应用拦截工具，不是 GKD 远程订阅源。",
+    "hwind2021/gkd_subscription": "README 明确整合 Lin-arm/GKD_subscription 与 Lin-arm/gkd-Rules，并声明禁止在国内平台传播原始规则文件；未提供上游授权覆盖整合分发的独立证据。只保留仓库审核线索，不展示订阅直链。",
+    "dlbzm/gkd-merged-subscription": "README 声明下载、合并十份第三方订阅，生成时间为 2026-10-23；多上游许可和再分发授权未逐项核实，且维护状态需复核。只保留仓库审核线索，不展示订阅直链。",
+    "youshu2008/gkd-subscription": "作者 README 明确标注个人自用且不对外分发；依据作者声明从公开候选页移除，不展示仓库入口或订阅链接。",
+    "wait1258/gkd-rules": "作者 README 明确标注个人自用备份、请勿公开传播，且基于声明禁止国内平台传播的上游规则裁剪；依据作者声明从公开候选页移除。",
     "dear-ded/gkd-subscription": "README 声明每日整合多个上游订阅，其中部分上游具有传播限制；逐项授权和整合再分发许可未核实。只保留仓库审核线索，不提供订阅直链。",
     "timyang2005/gkd-merged-subscription": "README 声明合并多个上游订阅，但未提供逐项来源授权或整合许可；最近推送时间较早。只保留仓库审核线索，不提供订阅直链。",
     "nullptr-leo/gkd-rules": "README 仅给出订阅文件入口，缺少用途、来源链、订阅 ID 和许可证说明；只保留仓库审核线索，不提供订阅直链。",
