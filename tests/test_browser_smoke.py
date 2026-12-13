@@ -214,7 +214,9 @@ class BrowserSmokeTests(unittest.TestCase):
         page.close()
 
     def test_favorite_import_waits_for_source_index_before_filtering(self):
-        known = json.loads((ROOT / "data/sources.json").read_text(encoding="utf-8"))[0]["id"]
+        catalog = json.loads((ROOT / "data/sources.json").read_text(encoding="utf-8"))
+        known = catalog[0]["id"]
+        existing = next(item["id"] for item in catalog if item["id"] != known)
         page = self.browser.new_page(viewport={"width": 390, "height": 844})
         page.add_init_script("""(() => {
             const original = window.fetch.bind(window);
@@ -228,7 +230,7 @@ class BrowserSmokeTests(unittest.TestCase):
             };
         })();""")
         page.goto(f"{self.base}/export.html", wait_until="domcontentloaded")
-        page.evaluate("localStorage.setItem('gkd-hub-favorites', JSON.stringify(['existing-id']))")
+        page.evaluate("localStorage.setItem('gkd-hub-favorites', JSON.stringify([" + json.dumps(existing) + "]))")
         page.locator("#fav-import").set_input_files({
             "name": "favorites.json",
             "mimeType": "application/json",
@@ -238,7 +240,7 @@ class BrowserSmokeTests(unittest.TestCase):
             "JSON.parse(localStorage.getItem('gkd-hub-favorites') || '[]').includes(" + json.dumps(known) + ")"
         )
         stored = page.evaluate("JSON.parse(localStorage.getItem('gkd-hub-favorites') || '[]')")
-        self.assertEqual(stored, ["existing-id", known])
+        self.assertEqual(stored, [existing, known])
         self.assertIn("已恢复并合并收藏", page.locator("#fav-count").inner_text())
         page.close()
 
