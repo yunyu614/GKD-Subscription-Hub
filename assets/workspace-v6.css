@@ -448,3 +448,24 @@ body:has(.workspace-topbar) .lineage-toolbar{grid-template-columns:minmax(220px,
 @media(max-width:340px){
   .workspace-brand .brand-name{font-size:14px;letter-spacing:-.3px}
 }
+
+/* Source-level special markers and browser-local private links. */
+.source-tags{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:5px;max-width:190px}
+.source-tags .tag{white-space:nowrap}
+.source-tags .special-tag{background:#f3edf9;color:#70469a;border:1px solid #e4d8ef}
+.private-catalog{margin:34px 0 8px;padding:22px;border:1px dashed #d8c8b9;border-radius:16px;background:linear-gradient(120deg,#fffaf6,#fff)}
+.private-catalog-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px}
+.private-catalog-head h2{margin:4px 0 5px;font-size:19px;color:#30343a}
+.private-catalog-head p{margin:0;max-width:760px;color:#737c85;font-size:11px;line-height:1.7}
+.private-only-tag{background:#f5eee5;color:#98602e;border:1px solid #ead7c5;white-space:nowrap}
+.private-link-entry{display:flex;gap:9px;margin-top:16px}
+.private-link-entry input{flex:1;min-width:0;height:42px;padding:0 12px;border:1px solid #dedfe2;border-radius:8px;background:#fff;font:12px/1.4 inherit}
+.private-link-entry .btn{white-space:nowrap}
+.private-link-hint{margin:8px 0 10px;color:#8a929a;font-size:10px;line-height:1.5}
+.private-link-rows{display:grid;gap:7px}
+.private-link-row{display:flex;align-items:center;gap:12px;padding:9px 10px;border:1px solid #ece4dc;border-radius:9px;background:#fff}
+.private-link-row code{flex:1;min-width:0;overflow-wrap:anywhere;color:#565e67;font-size:10px;line-height:1.6}
+.private-link-actions{display:flex;gap:6px;flex-shrink:0}
+.private-link-actions .btn{min-height:32px;padding:5px 9px;font-size:10px}
+.private-empty{padding:13px;border:1px dashed #e5dcd3;border-radius:8px;color:#9a9fa5;font-size:11px;text-align:center;background:#fff9}
+@media(max-width:600px){.source-tags{justify-content:flex-start;max-width:100%;margin-top:8px}.private-catalog{padding:16px}.private-catalog-head{display:block}.private-only-tag{display:inline-flex;margin-top:9px}.private-link-entry{flex-direction:column}.private-link-entry .btn{width:100%}.private-link-row{align-items:flex-start;flex-direction:column}.private-link-actions{width:100%}.private-link-actions .btn{flex:1}}
