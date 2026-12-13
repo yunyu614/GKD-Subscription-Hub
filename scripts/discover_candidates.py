@@ -458,7 +458,7 @@ def main():
         or item.get("review_status") == "pending_author_confirmation"
     ]
     old_hidden = int(previous_doc.get("audit", {}).get("hidden_by_author_policy", 0) or 0)
-    hidden_by_author_policy = max(old_hidden, excluded_count + len(hidden_candidates))
+    hidden_by_author_policy = old_hidden + len(hidden_candidates)
     # Do not expose repositories with explicit author/publication restrictions or unresolved author permission.
     candidates = [
         item for item in candidates
