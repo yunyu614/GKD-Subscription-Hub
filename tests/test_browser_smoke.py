@@ -177,6 +177,39 @@ class BrowserSmokeTests(unittest.TestCase):
         self.assertGreater(page.locator(".release-item").count(), len(manifest["releases"]) - 1)
         page.close()
 
+    def test_download_center_asset_rows_fit_narrow_mobile_viewports(self):
+        for width in (320, 340, 360, 390, 560, 760, 761):
+            page = self.browser.new_page(viewport={"width": width, "height": 900})
+            page.goto(f"{self.base}/download.html", wait_until="networkidle")
+            self.assertFalse(
+                page.evaluate("document.documentElement.scrollWidth > window.innerWidth"),
+                f"download center overflows at {width}px",
+            )
+            for row in page.locator(".asset-row").all():
+                row_box = row.bounding_box()
+                button_box = row.locator(".asset-download").bounding_box()
+                self.assertIsNotNone(row_box)
+                self.assertIsNotNone(button_box)
+                self.assertGreaterEqual(button_box["x"], row_box["x"] - 1)
+                self.assertLessEqual(
+                    button_box["x"] + button_box["width"],
+                    row_box["x"] + row_box["width"] + 1,
+                    f"download action escapes its asset row at {width}px",
+                )
+                self.assertGreaterEqual(button_box["height"], 36)
+            page.close()
+
+    def test_download_center_shows_recoverable_error_when_release_index_fails(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.route("**/data/gkd-releases.json", lambda route: route.abort())
+        page.goto(f"{self.base}/download.html", wait_until="networkidle")
+        self.assertIn("无法读取本站版本索引", page.locator("#syncInfo").inner_text())
+        error_text = page.locator("#releaseList").inner_text()
+        self.assertIn("请稍后重试", error_text)
+        self.assertIn("页面不会要求你跳转到 Releases 页面寻找 APK", error_text)
+        self.assertEqual(page.locator(".asset-download").count(), 0)
+        page.close()
+
     def test_candidate_summary_is_derived_from_audit_records(self):
         page = self.browser.new_page(viewport={"width": 390, "height": 844})
         page.goto(f"{self.base}/candidates.html", wait_until="networkidle")
