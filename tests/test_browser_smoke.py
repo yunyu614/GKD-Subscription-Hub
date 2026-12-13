@@ -204,7 +204,9 @@ class BrowserSmokeTests(unittest.TestCase):
         page.route("**/data/gkd-releases.json", lambda route: route.abort())
         page.goto(f"{self.base}/download.html", wait_until="networkidle")
         self.assertIn("无法读取本站版本索引", page.locator("#syncInfo").inner_text())
-        self.assertIn("本站版本索引暂不可用", page.locator("#releaseList").inner_text())
+        error_text = page.locator("#releaseList").inner_text()
+        self.assertIn("请稍后重试", error_text)
+        self.assertIn("页面不会要求你跳转到 Releases 页面寻找 APK", error_text)
         self.assertEqual(page.locator(".asset-download").count(), 0)
         page.close()
 
