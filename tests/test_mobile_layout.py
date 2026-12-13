@@ -48,6 +48,32 @@ class ProductRebuildTests(unittest.TestCase):
                 for old in ["hub-v2.css", "mobile-v3.css", "visual-v4.css", "rebuild-v5.css"]:
                     self.assertNotIn(f"./assets/{old}", html)
 
+    def test_page_markup_has_no_inline_style_attributes(self):
+        for name in PAGES:
+            html = (ROOT / name).read_text(encoding="utf-8")
+            with self.subTest(page=name):
+                self.assertNotRegex(html, r"\\sstyle=['\\\"]")
+
+    def test_responsive_page_layouts_are_defined_in_shared_stylesheet(self):
+        css = (ROOT / "assets/workspace-v6.css").read_text(encoding="utf-8")
+        for selector in [".compare-toolbar", ".lineage-toolbar", ".export-file-input", ".export-note", ".download-guide-link"]:
+            with self.subTest(selector=selector):
+                self.assertIn(selector, css)
+        self.assertIn("@media(max-width:720px)", css)
+        self.assertIn(".compare-toolbar,.lineage-toolbar{grid-template-columns:minmax(0,1fr)}", css)
+
+    def test_legacy_cascade_order_is_preserved(self):
+        for name in ["source.html", "history.html", "compare.html", "export.html", "lineage.html"]:
+            html = (ROOT / name).read_text(encoding="utf-8")
+            with self.subTest(page=name):
+                bundle = html.index("./assets/legacy-compat-v10.css")
+                workspace = html.index("./assets/workspace-v6.css")
+                self.assertLess(bundle, workspace)
+                if name == "source.html":
+                    self.assertLess(html.index("./assets/source-page.css"), bundle)
+                if name == "history.html":
+                    self.assertLess(html.index("./assets/history-page.css"), bundle)
+
     def test_local_script_and_stylesheet_references_exist(self):
         for name in PAGES:
             html = (ROOT / name).read_text(encoding="utf-8")
