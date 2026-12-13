@@ -296,3 +296,99 @@ body:has(.workspace-topbar) .lineage-toolbar{grid-template-columns:minmax(220px,
 .star-guide-dismiss:hover{color:#a64b16;text-decoration:underline}
 @media(max-width:720px){.workspace-top-actions{gap:6px}.workspace-top-actions>a:first-child{display:none}.workspace-top-actions .workspace-star-cta{min-height:37px;padding:7px 10px;font-size:11px}.star-guide-card{grid-template-columns:40px minmax(0,1fr);gap:12px;margin:14px 0 18px;padding:16px}.star-guide-icon{width:40px;height:40px;border-radius:12px}.star-guide-copy h2{font-size:14px}.star-guide-copy p{font-size:11px}.star-guide-actions{grid-column:1/-1;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px}.star-guide-button{min-height:40px}}
 @media(max-width:360px){.workspace-brand small{letter-spacing:1px}.workspace-top-actions .workspace-star-cta{gap:5px;padding-inline:8px}}
+
+
+/* v15 — preserve navigation label and lock icon geometry on narrow screens. */
+.workspace-mark,
+.workspace-menu-button,
+.menu-glyph,
+.menu-glyph i,
+.workspace-nav a .nav-icon,
+.workspace-nav a .nav-icon svg,
+.workspace-top-actions svg,
+.workspace-star-cta svg,
+.star-guide-icon,
+.star-guide-icon svg,
+.dashboard-action-icon,
+.dashboard-action-icon svg,
+.download-entry-mark,
+.download-entry-mark svg{
+  flex-shrink:0;
+}
+.workspace-mark{
+  box-sizing:border-box;
+  flex:0 0 36px;
+  min-width:36px;
+  aspect-ratio:1;
+  line-height:1;
+}
+.workspace-menu-button{
+  flex:0 0 auto;
+  white-space:nowrap;
+}
+.menu-glyph{
+  display:flex;
+  flex:0 0 18px;
+  flex-direction:column;
+  justify-content:center;
+  align-items:flex-start;
+  gap:4px;
+  width:18px;
+  height:18px;
+}
+.menu-glyph i{
+  display:block;
+  flex:0 0 2px;
+  width:18px;
+  min-width:18px;
+  height:2px;
+  border-radius:2px;
+}
+.workspace-brand{flex:0 1 auto;min-width:0}
+.workspace-brand>span:last-child{min-width:0}
+.workspace-nav a .nav-icon{flex:0 0 24px}
+.workspace-nav a .nav-icon svg,
+.workspace-top-actions svg,
+.workspace-star-cta svg,
+.star-guide-icon svg,
+.dashboard-action-icon svg,
+.download-entry-mark svg{
+  display:block;
+  flex:0 0 auto;
+  max-width:none;
+  aspect-ratio:1;
+}
+@media(max-width:720px){
+  .workspace-topbar{min-width:0;gap:10px}
+  .workspace-menu-button{
+    flex:0 0 auto;
+    width:auto!important;
+    min-width:112px!important;
+    height:42px!important;
+    padding:0 12px!important;
+    gap:8px!important;
+  }
+  .workspace-menu-button .menu-label{display:inline!important}
+  .workspace-brand{flex:1 1 auto;min-width:0}
+  .workspace-brand>span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .workspace-top-actions{flex:0 0 auto;min-width:0}
+}
+@media(max-width:390px){
+  .workspace-topbar{gap:8px;padding-inline:10px}
+  .workspace-menu-button{
+    width:auto!important;
+    min-width:100px!important;
+    height:40px!important;
+    padding:0 9px!important;
+    gap:7px!important;
+  }
+  .workspace-menu-button .menu-label{display:inline!important;font-size:11px}
+  .menu-glyph,.menu-glyph i{width:17px;min-width:17px}
+  .workspace-brand{gap:7px;font-size:13px}
+  .workspace-brand small{font-size:8px;letter-spacing:.7px}
+  .workspace-mark{width:32px;height:32px;min-width:32px;flex-basis:32px}
+}
+@media(max-width:340px){
+  .workspace-brand small{display:none}
+  .workspace-menu-button{min-width:96px!important;padding-inline:8px!important}
+}
