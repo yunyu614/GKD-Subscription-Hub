@@ -461,8 +461,11 @@ def main():
         if item.get("audit_decision") == "restricted_hold"
         or item.get("review_status") == "pending_author_confirmation"
     ]
-    old_hidden = int(previous_doc.get("audit", {}).get("hidden_by_author_policy", 0) or 0)
-    hidden_by_author_policy = old_hidden + len(hidden_candidates)
+    old_audit = previous_doc.get("audit", {})
+    old_hidden = int(old_audit.get("hidden_by_author_policy", 0) or 0)
+    old_hidden_candidates = int(old_audit.get("hidden_candidate_count", 0) or 0)
+    hidden_base = max(0, old_hidden - old_hidden_candidates)
+    hidden_by_author_policy = hidden_base + len(hidden_candidates)
     # Do not expose repositories with explicit author/publication restrictions or unresolved author permission.
     candidates = [
         item for item in candidates
