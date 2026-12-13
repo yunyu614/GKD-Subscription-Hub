@@ -89,6 +89,22 @@ class ValidationTests(unittest.TestCase):
         self.assertEqual(summary["promoted_count"], 2)
         self.assertEqual(summary["hidden_by_author_policy"], 1)
 
+    def test_noncommercial_source_is_labeled_and_linked_without_mirroring(self):
+        sources = module.read_json(module.ROOT / "data" / "sources.json", [])
+        source = next(item for item in sources if item["id"] == "chiyu33-community")
+        self.assertEqual(source["status"], "listed")
+        self.assertEqual(source["subscription_id"], 888)
+        self.assertEqual(source["special_badges"], ["非商业使用", "维护较慢"])
+        self.assertEqual(source["review"]["author_restriction"], "non_commercial")
+        self.assertEqual(len(source["subscription_urls"]), 1)
+        self.assertIn("raw.githubusercontent.com/chiyu33/GKD-CY", source["subscription_urls"][0]["url"])
+
+    def test_personal_learning_only_source_is_not_promoted(self):
+        sources = module.read_json(module.ROOT / "data" / "sources.json", [])
+        source = next(item for item in sources if item["id"] == "yandongxu")
+        self.assertEqual(source["status"], "needs_review")
+        self.assertFalse(source["subscription_urls"])
+
     def test_real_repository_data(self):
         errors, warnings = module.validate()
         self.assertEqual(errors, [], "\n".join(errors))
