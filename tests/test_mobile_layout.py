@@ -92,7 +92,7 @@ class ProductRebuildTests(unittest.TestCase):
 
     def test_mobile_brand_title_uses_readable_responsive_type(self):
         css = (ROOT / "assets/workspace-v6.css").read_text(encoding="utf-8")
-        self.assertIn("font-size:clamp(14px,3.8vw,16px)", css)
+        self.assertIn("font-size:clamp(14px,3.4vw,15px)", css)
         self.assertIn("font-size:14px", css)
         self.assertIn(".workspace-brand .brand-name", css)
 
