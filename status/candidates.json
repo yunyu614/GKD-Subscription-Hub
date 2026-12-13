@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-13T19:43:00.208715+00:00",
+  "discovered_at": "2026-12-13T19:46:32.280849+00:00",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
@@ -33,15 +33,15 @@
   "included_policy_limited": 0,
   "note": "候选清单不代表已审核或推荐。作者明确限制公开展示/传播、或尚未确认允许公开展示的项目会从公开候选中排除；受限来源不会提供订阅直链。",
   "audit": {
-    "checked_at": "2026-12-14",
+    "checked_at": "2026-12-13",
     "total_reviewed": 62,
     "policy": "优先收录作者明确公开提供的导入入口、可核验订阅 ID 与来源说明。未发现许可证时，仅在作者公开提供导入入口且未声明禁止目录展示的情况下，才考虑以风险提示方式链接作者托管文件；本站不复制或再分发规则文件。缺少公开导入证据、作者传播边界不清或存在明确展示限制时不转正。",
     "promotion_count": 0,
     "status_counts": {
-      "not_subscription": 19,
+      "not_subscription": 18,
+      "needs_review": 10,
       "template_fork": 24,
       "pending_entry_authorization": 1,
-      "needs_review": 9,
       "policy_limited": 2,
       "pending_authorization": 1,
       "no_remote_entry": 2,
@@ -55,10 +55,10 @@
       "候选仓库描述与 GitHub 元数据",
       "既有人工来源链 / 许可审查记录"
     ],
-    "note": "公开候选仅保留作者允许公开展示的仓库线索。个人自用且明确不对外分发的项目已从公开候选页移除；非订阅工具单独排除；多来源聚合及许可边界不清的项目仅保留待补证据状态，不展示导入直链。",
-    "total_examined": 147,
+    "note": "本轮扩大 GitHub 主题与 README 检索，人工新增多来源整合订阅及一个入口说明不足的项目作为待补证据线索。所有候选均不展示订阅直链、不自动转正；作者明确禁止公开展示或传播的项目继续排除。",
+    "total_examined": 169,
     "promoted_count": 6,
-    "hidden_by_author_policy": 79
+    "hidden_by_author_policy": 101
   },
   "candidates": [
     {
@@ -158,14 +158,14 @@
         "topic:gkd",
         "GKD 订阅 in:readme pushed:>=2026-01-01"
       ],
-      "review_status": "not_subscription",
+      "review_status": "needs_review",
       "relevance": "tool_or_template",
-      "relevance_note": "README 定位为 GPL-3.0 Android 专注与应用拦截工具，不是 GKD 远程订阅。",
-      "review_note": "已人工复核 README：项目是 Android 专注工具，虽与 GKD 生态有集成文档，但不是可独立导入的 GKD 订阅源。",
+      "relevance_note": "更像 GKD 工具、模板或辅助项目，不应直接当作可导入订阅。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 这是 GPL-3.0 Android 专注与应用拦截工具，不是 GKD 远程订阅源。",
       "audit_checked_at": "2026-12-13",
-      "audit_decision": "exclude",
-      "audit_label": "不符合独立订阅源收录条件",
-      "audit_reason": "README 明确说明这是 Android 专注与应用拦截工具，不是独立 GKD 远程订阅源。",
+      "audit_decision": "hold_evidence",
+      "audit_label": "证据不足",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
       "promotion_eligible": false
     },
     {
@@ -348,7 +348,7 @@
       "review_status": "needs_review",
       "relevance": "likely_subscription",
       "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确整合 Lin-arm/GKD_subscription 与 Lin-arm/gkd-Rules，并声明禁止在国内平台传播原始规则文件；未提供上游授权覆盖整合分发的独立证据。只保留仓库审核线索，不展示订阅直链。",
       "audit_checked_at": "2026-12-13",
       "audit_decision": "hold_evidence",
       "audit_label": "证据不足",
@@ -1148,7 +1148,7 @@
       "review_status": "needs_review",
       "relevance": "likely_subscription",
       "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 声明下载、合并十份第三方订阅，生成时间为 2026-10-23；多上游许可和再分发授权未逐项核实，且维护状态需复核。只保留仓库审核线索，不展示订阅直链。",
       "audit_checked_at": "2026-12-13",
       "audit_decision": "hold_evidence",
       "audit_label": "证据不足",
