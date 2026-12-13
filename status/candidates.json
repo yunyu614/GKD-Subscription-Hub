@@ -24,7 +24,7 @@
     "GKD 订阅 in:readme pushed:>=2026-01-01"
   ],
   "search_errors": [],
-  "total_candidates": 61,
+  "total_candidates": 65,
   "unique_repositories_found": 235,
   "excluded_known": 23,
   "excluded_archived": 1,
@@ -33,13 +33,13 @@
   "included_policy_limited": 0,
   "note": "候选清单不代表已审核或推荐。作者明确限制公开展示/传播、或尚未确认允许公开展示的项目会从公开候选中排除；受限来源不会提供订阅直链。",
   "audit": {
-    "checked_at": "2026-12-13",
-    "total_reviewed": 61,
+    "checked_at": "2026-12-14",
+    "total_reviewed": 65,
     "policy": "优先收录作者明确公开提供的导入入口、可核验订阅 ID 与来源说明。未发现许可证时，仅在作者公开提供导入入口且未声明禁止目录展示的情况下，才考虑以风险提示方式链接作者托管文件；本站不复制或再分发规则文件。缺少公开导入证据、作者传播边界不清或存在明确展示限制时不转正。",
     "promotion_count": 0,
     "status_counts": {
       "not_subscription": 18,
-      "needs_review": 10,
+      "needs_review": 14,
       "template_fork": 24,
       "pending_entry_authorization": 1,
       "policy_limited": 1,
@@ -55,7 +55,7 @@
       "候选仓库描述与 GitHub 元数据",
       "既有人工来源链 / 许可审查记录"
     ],
-    "note": "本轮扩大检索并复核候选。公开候选页仅保留未触发作者展示/传播限制、且仍需补充证据的项目；作者明确禁止公开展示或传播、或尚未确认允许展示的候选全部从公开数据中移除。另有高风险金融/订单/授权和自动抢票类项目仅作为内部审查结论，不提供公开导入入口。",
+    "note": "本轮继续扩大 GitHub 主题与 README 检索。新增候选均保留在待核验页，不提供导入直链；作者明确禁止公开展示或传播的项目继续排除。只有核实作者公开入口、规则来源与许可边界后才转入正式目录。",
     "total_examined": 120,
     "promoted_count": 6,
     "hidden_by_author_policy": 53
@@ -1772,6 +1772,118 @@
       "audit_decision": "exclude",
       "audit_label": "不符合独立订阅源收录条件",
       "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。",
+      "promotion_eligible": false
+    },
+    {
+      "full_name": "kidder2000/kidder_gkd_subscription",
+      "repository": "https://github.com/kidder2000/kidder_gkd_subscription",
+      "description": "GKD 规则订阅候选，正在核对作者公开说明与来源边界。",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": null,
+      "updated_at": null,
+      "language": null,
+      "topics": [
+        "gkd",
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "discovery_sources": [
+        "topic:gkd-subscription",
+        "manual_review_seed"
+      ],
+      "review_status": "needs_review",
+      "relevance": "subscription_candidate",
+      "relevance_note": "发现 GKD 订阅相关仓库；有公开订阅线索，但尚不足以进入正式目录。",
+      "review_note": "仅找到作者 README 中的一条 GitHub Raw 导入地址；未提供订阅 ID、用途说明、规则覆盖、许可证或作者来源说明。待补齐证据前不提供导入直链。",
+      "audit_checked_at": "2026-12-14",
+      "audit_decision": "hold_evidence",
+      "audit_label": "待补充来源与授权证据",
+      "audit_reason": "仅找到作者 README 中的一条 GitHub Raw 导入地址；未提供订阅 ID、用途说明、规则覆盖、许可证或作者来源说明。待补齐证据前不提供导入直链。",
+      "promotion_eligible": false
+    },
+    {
+      "full_name": "Fancy20221126/gkd-merged-rules",
+      "repository": "https://github.com/Fancy20221126/gkd-merged-rules",
+      "description": "GKD 规则订阅候选，正在核对作者公开说明与来源边界。",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": null,
+      "updated_at": null,
+      "language": null,
+      "topics": [
+        "gkd",
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "discovery_sources": [
+        "topic:gkd-subscription",
+        "manual_review_seed"
+      ],
+      "review_status": "needs_review",
+      "relevance": "subscription_candidate",
+      "relevance_note": "发现 GKD 订阅相关仓库；有公开订阅线索，但尚不足以进入正式目录。",
+      "review_note": "README 提供合并订阅导入地址和规模统计，但说明合并来源的许可证状态不一，尚未核实各上游规则的公开再分发授权。本站不镜像、不提供导入直链，待来源链核验。",
+      "audit_checked_at": "2026-12-14",
+      "audit_decision": "hold_evidence",
+      "audit_label": "待补充来源与授权证据",
+      "audit_reason": "README 提供合并订阅导入地址和规模统计，但说明合并来源的许可证状态不一，尚未核实各上游规则的公开再分发授权。本站不镜像、不提供导入直链，待来源链核验。",
+      "promotion_eligible": false
+    },
+    {
+      "full_name": "jiangshang0725/gkd-reviewed-rules",
+      "repository": "https://github.com/jiangshang0725/gkd-reviewed-rules",
+      "description": "GKD 规则订阅候选，正在核对作者公开说明与来源边界。",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": null,
+      "updated_at": null,
+      "language": null,
+      "topics": [
+        "gkd",
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "discovery_sources": [
+        "topic:gkd-subscription",
+        "manual_review_seed"
+      ],
+      "review_status": "needs_review",
+      "relevance": "subscription_candidate",
+      "relevance_note": "发现 GKD 订阅相关仓库；有公开订阅线索，但尚不足以进入正式目录。",
+      "review_note": "README 声明订阅派生自 AIsouler/GKD_subscription，且明确不授予超出上游条款的许可；尚无原作者对该衍生版本公开再分发的独立授权证据。仅保留审核线索，不提供导入直链。",
+      "audit_checked_at": "2026-12-14",
+      "audit_decision": "hold_evidence",
+      "audit_label": "待补充来源与授权证据",
+      "audit_reason": "README 声明订阅派生自 AIsouler/GKD_subscription，且明确不授予超出上游条款的许可；尚无原作者对该衍生版本公开再分发的独立授权证据。仅保留审核线索，不提供导入直链。",
+      "promotion_eligible": false
+    },
+    {
+      "full_name": "LenorEric/GK-Lemon-D",
+      "repository": "https://github.com/LenorEric/GK-Lemon-D",
+      "description": "GKD 规则订阅候选，正在核对作者公开说明与来源边界。",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": null,
+      "updated_at": null,
+      "language": null,
+      "topics": [
+        "gkd",
+        "gkd-subscription"
+      ],
+      "default_branch": "main",
+      "discovery_sources": [
+        "topic:gkd-subscription",
+        "manual_review_seed"
+      ],
+      "review_status": "needs_review",
+      "relevance": "subscription_candidate",
+      "relevance_note": "发现 GKD 订阅相关仓库；有公开订阅线索，但尚不足以进入正式目录。",
+      "review_note": "README 目前只有项目名称和一条 Raw 订阅地址；缺少订阅 ID、覆盖说明、许可证、维护说明及作者传播边界。暂不提供导入直链。",
+      "audit_checked_at": "2026-12-14",
+      "audit_decision": "hold_evidence",
+      "audit_label": "待补充来源与授权证据",
+      "audit_reason": "README 目前只有项目名称和一条 Raw 订阅地址；缺少订阅 ID、覆盖说明、许可证、维护说明及作者传播边界。暂不提供导入直链。",
       "promotion_eligible": false
     }
   ]
