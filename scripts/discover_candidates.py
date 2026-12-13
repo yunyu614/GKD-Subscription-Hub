@@ -112,7 +112,8 @@ MANUAL_REPOSITORY_SEEDS = {
     "acg-q/gkd-rules", "fengxuewu-gif/gkd-rules",
     "adproqwq/MikuMagicWand", "cuppur/bypass-ads", "ys8952/gkd-subscription",
     "VolcanoSAhrimp/gkd-rule", "CKylinMC/gkd-rule-extras",
-    "LenorEric/GK-Lemon-D",
+    "LenorEric/GK-Lemon-D", "timyang2005/gkd-merged-subscription",
+    "nullptr-leo/gkd-rules",
 }
 MANUAL_RELEVANCE = {
     "clear3939/gkd_subscription_for_quzhi_campus_wechat_mini_program": "unclear",
@@ -218,6 +219,9 @@ MANUAL_REVIEW_NOTES = {
     "song-xuan-xuan/gkd-sub": "GitHub 元数据标记为 gkd-kit/subscription-template 的模板派生仓库；README 仍是官方模板使用说明，要求用户自行创建订阅并修改 ID，没有作者维护的规则说明或实际订阅源。归类为模板，不作为订阅候选。",
     "adproqwq/mikumagicwand": "这是用于 GKD 网页审查工具的用户脚本，提供开发辅助功能，并非 GKD 远程订阅源。",
     "cuppur/bypass-ads": "这是基于 GKD 的 Android 广告跳过应用。README 明确公开 APK 不含完整第三方规则包，完整规则需用户自行准备；不是独立远程订阅源。",
+    "dear-ded/gkd-subscription": "README 声明每日整合多个上游订阅，其中部分上游具有传播限制；逐项授权和整合再分发许可未核实。只保留仓库审核线索，不提供订阅直链。",
+    "timyang2005/gkd-merged-subscription": "README 声明合并多个上游订阅，但未提供逐项来源授权或整合许可；最近推送时间较早。只保留仓库审核线索，不提供订阅直链。",
+    "nullptr-leo/gkd-rules": "README 仅给出订阅文件入口，缺少用途、来源链、订阅 ID 和许可证说明；只保留仓库审核线索，不提供订阅直链。",
 }
 
 
