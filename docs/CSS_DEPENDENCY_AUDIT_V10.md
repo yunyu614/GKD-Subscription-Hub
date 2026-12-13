@@ -42,3 +42,5 @@ The page-specific stylesheets on source and history remain before the compatibil
 - The legacy bundle itself contains repeated selectors (for example `.hub-stat`, `.hub-stats`, `.hub-panel`, and `.hub-card`) because later generations override earlier ones. Removing them without computed-style and screenshot coverage would risk regressions.
 - Removed the remaining HTML `style=` attributes from all 12 pages. The compare and lineage toolbars now collapse to one column at the 720px breakpoint; export input visibility, export note spacing and download-guide spacing are represented by named CSS classes.
 - Added tests for zero inline style attributes, mobile single-column behavior, stylesheet ordering and exact compatibility bundle reconstruction.
+
+- Added a Playwright regression test that checks computed grid column counts for compare and lineage toolbars at 390px and 1440px, rather than relying only on static CSS assertions.
