@@ -15,6 +15,17 @@ HIDDEN_PUBLICATION_EXCLUSIONS = {
 REPO_RE = re.compile(r"^https://github\.com/[^/]+/[^/]+/?$", re.I)
 
 
+def is_public_https_url(value):
+    """Accept only absolute HTTPS links without embedded credentials."""
+    if not isinstance(value, str) or not value.strip():
+        return False
+    try:
+        parsed = urlparse(value.strip())
+        return parsed.scheme.lower() == "https" and bool(parsed.hostname) and not parsed.username and not parsed.password
+    except ValueError:
+        return False
+
+
 def read_json(path, default=None):
     if not path.exists():
         return default
@@ -51,6 +62,20 @@ def validate():
         repos.add(repo)
         if source.get("status") not in VALID_SOURCE_STATUS:
             errors.append(f"{prefix}: invalid status {source.get('status')}")
+        for field in ("license_url", "author_statement_url"):
+            value = source.get(field)
+            if value and not is_public_https_url(value):
+                errors.append(f"{prefix}.{field}: URL must be an absolute HTTPS URL without credentials")
+        chain = source.get("source_chain_review")
+        if isinstance(chain, dict):
+            for chain_index, item in enumerate(chain.get("sources", [])):
+                if not isinstance(item, dict):
+                    errors.append(f"{prefix}.source_chain_review.sources[{chain_index}]: record must be an object")
+                    continue
+                for field in ("repository", "evidence_url"):
+                    value = item.get(field)
+                    if value and not is_public_https_url(value):
+                        errors.append(f"{prefix}.source_chain_review.sources[{chain_index}].{field}: URL must be an absolute HTTPS URL without credentials")
         urls = source.get("subscription_urls")
         if not isinstance(urls, list):
             errors.append(f"{prefix}: subscription_urls must be an array")
@@ -63,9 +88,8 @@ def validate():
             if not isinstance(route, dict):
                 errors.append(f"{prefix}.subscription_urls[{route_index}]: route must be an object")
                 continue
-            parsed = urlparse(str(route.get("url", "")))
-            if parsed.scheme != "https" or not parsed.netloc:
-                errors.append(f"{prefix}.subscription_urls[{route_index}]: URL must be HTTPS")
+            if not is_public_https_url(route.get("url")):
+                errors.append(f"{prefix}.subscription_urls[{route_index}]: URL must be an absolute HTTPS URL without credentials")
             if not route.get("label"):
                 errors.append(f"{prefix}.subscription_urls[{route_index}]: missing label")
 
@@ -121,10 +145,14 @@ def validate():
     if not isinstance(events, list):
         errors.append("status/history.json events must be an array")
     else:
-        for event in events:
+        for event_index, event in enumerate(events):
             if not isinstance(event, dict) or not event.get("type") or not event.get("at"):
                 errors.append("history event missing type or timestamp")
                 break
+            for field in ("repository", "url"):
+                value = event.get(field)
+                if value and not is_public_https_url(value):
+                    errors.append(f"history event[{event_index}].{field}: URL must be an absolute HTTPS URL without credentials")
 
     return errors, warnings
 
