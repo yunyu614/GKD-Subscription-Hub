@@ -1075,5 +1075,137 @@
     },
     "verification_status": "verified",
     "verification_note": "已核对作者 README 提供的公开导入入口，并读取线上订阅文件确认 ID 54883026、version 7；仅确认入口与元数据，不代表规则安全、有效或兼容。"
+  },
+  {
+    "id": "winter-icecoke",
+    "name": "Winter-Icecoke GKD 个人订阅",
+    "repository": "https://github.com/winter-icecoke/gkd-subscription",
+    "category": "个人订阅",
+    "kind": "personal",
+    "status": "listed",
+    "subscription_id": 123321256,
+    "subscription_urls": [
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/winter-icecoke/gkd-subscription/main/dist/gkd.json5"
+      },
+      {
+        "label": "Fastly jsDelivr",
+        "url": "https://fastly.jsdelivr.net/gh/winter-icecoke/gkd-subscription@main/dist/gkd.json5"
+      }
+    ],
+    "notes": "作者 README 明确提供 Raw / jsDelivr 导入地址，并在 src/subscription.ts 文档中公示订阅 ID 123321256。项目为个人自用规则，默认含全局开屏兜底；根目录未找到明确许可证。本站仅链接作者自行托管的订阅，不复制或镜像规则文件；导入前请检查全局规则默认开关。",
+    "verified_from": "上游 README 与订阅元数据源码说明",
+    "verified_at": "2026-12-13",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [
+        "broad_default_scope"
+      ],
+      "risk_flags": [
+        "个人自用订阅",
+        "默认包含全局开屏兜底规则",
+        "未找到明确许可证"
+      ],
+      "evidence_note": "README 明确给出作者自托管的 Raw / jsDelivr 订阅地址；README 指向 src/subscription.ts 并公示 ID 123321256。项目说明默认含全局开屏兜底。未找到 LICENSE 文件；本站只链接作者公开入口，不复制或再分发规则文件。"
+    },
+    "author_statement_url": "https://github.com/winter-icecoke/gkd-subscription#readme",
+    "source_chain_review": {
+      "checked_at": "2026-12-13",
+      "status": "no_external_rule_merge_disclosed",
+      "summary": "README 将项目描述为基于官方 subscription-template 的个人规则仓库，并将 AIsouler 作为规则写法参考，明确提示不要整段照搬；未披露整份合并第三方订阅。该结论仅依据公开 README，不代表逐条规则溯源。",
+      "sources": []
+    },
+    "verification_status": "verified",
+    "verification_note": "已核对作者 README 的公开导入地址及订阅元数据源码中公示的 ID 123321256；仅确认入口出处，不代表规则安全、有效或兼容。"
+  },
+  {
+    "id": "wjz983-personal",
+    "name": "wjz983 个人 GKD 订阅",
+    "repository": "https://github.com/wjz983/gkd-subscription",
+    "category": "个人订阅",
+    "kind": "personal",
+    "status": "listed",
+    "subscription_urls": [
+      {
+        "label": "Gitee 主源",
+        "url": "https://gitee.com/wj983/gkd-subscription/raw/master/gkd.json5"
+      },
+      {
+        "label": "GitHub Raw 备份",
+        "url": "https://raw.githubusercontent.com/wjz983/gkd-subscription/main/gkd.json5"
+      }
+    ],
+    "notes": "作者 README 明确说明这是本人维护的 GKD 订阅，Gitee 为主源、GitHub 为备份；最近推送时间为 2026-10-16。README 未公示订阅 ID，仓库未找到明确许可证。Gitee Raw 会跳转到短期签名地址，导入时请使用 README 中的原始 Gitee 地址，不要复制跳转后的临时 URL。本站仅链接作者公开入口，不复制规则文件。",
+    "verified_from": "上游 README 与 GitHub 仓库元数据",
+    "verified_at": "2026-12-13",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [],
+      "risk_flags": [
+        "个人维护订阅",
+        "README 未公示订阅 ID",
+        "最近推送时间为 2026-10-16",
+        "未找到明确许可证",
+        "Gitee Raw 会跳转到短期签名地址"
+      ],
+      "evidence_note": "作者 README 明确给出 Gitee 主源和 GitHub Raw 备份地址，并说明版本更新方式；未找到 LICENSE 文件，也未在 README 公示订阅 ID。本站只链接作者公开入口，不复制或再分发规则文件。"
+    },
+    "author_statement_url": "https://github.com/wjz983/gkd-subscription#readme",
+    "source_chain_review": {
+      "checked_at": "2026-12-13",
+      "status": "limited_public_metadata",
+      "summary": "作者 README 将仓库定位为本人维护的 GKD 订阅，未披露合并第三方完整订阅；未找到 LICENSE 文件或公开订阅 ID，因此仅保留作者自行发布的导入入口，不推定允许转载或再分发。",
+      "sources": []
+    },
+    "verification_status": "verified",
+    "verification_note": "已核对作者 README 提供的 Gitee 主源与 GitHub 备份入口；未核验订阅 ID 或规则内容，仅确认入口出处。"
+  },
+  {
+    "id": "yuukias-jd-meituan",
+    "name": "YuukiAS 京东 / 美团专项规则",
+    "repository": "https://github.com/YuukiAS/GKD_Rules",
+    "category": "专项订阅",
+    "kind": "personal",
+    "status": "listed",
+    "subscription_urls": [
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/YuukiAS/GKD_Rules/main/subscription/jd.json"
+      }
+    ],
+    "notes": "作者 README 提供 JD / 美团专项订阅入口，并标注版本 17。最近推送时间为 2026-08-08，属于低优先级专项规则；README 未公示订阅 ID，仓库未找到明确许可证。本站仅链接作者公开的原始订阅，不复制或镜像规则文件。",
+    "verified_from": "上游 README 与 GitHub 仓库元数据",
+    "verified_at": "2026-12-13",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [],
+      "risk_flags": [
+        "仅针对京东 / 美团的专项订阅",
+        "README 标注版本 17",
+        "最近推送时间为 2026-08-08",
+        "README 未公示订阅 ID",
+        "未找到明确许可证"
+      ],
+      "evidence_note": "作者 README 明确提供 subscription/jd.json 的 GitHub Raw 导入地址，并标注当前版本 17；未找到 LICENSE 文件，也未公示订阅 ID。该条目只作为专项规则入口，不是通用订阅。本站仅链接作者公开入口，不复制或再分发规则文件。"
+    },
+    "author_statement_url": "https://github.com/YuukiAS/GKD_Rules#readme",
+    "source_chain_review": {
+      "checked_at": "2026-12-13",
+      "status": "limited_public_metadata",
+      "summary": "README 仅说明个人维护的京东 / 美团专项订阅，没有公开完整来源链或许可证；本站只链接作者公开订阅地址，不推定规则完全独立或允许再分发。",
+      "sources": []
+    },
+    "verification_status": "verified",
+    "verification_note": "已核对作者 README 提供的公开订阅地址和版本标记；未核验订阅 ID 或规则内容，仅确认入口出处。"
   }
 ]
