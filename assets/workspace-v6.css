@@ -274,3 +274,25 @@ body:has(.workspace-topbar) .lineage-toolbar{grid-template-columns:minmax(220px,
 @media(max-width:720px){
   body:has(.workspace-topbar) .compare-toolbar,body:has(.workspace-topbar) .lineage-toolbar{grid-template-columns:minmax(0,1fr)!important}
 }
+
+
+/* GitHub Star invitation — persistent, quiet and dismissible. */
+.workspace-top-actions .workspace-star-cta{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:38px;padding:8px 13px;border:1px solid #a64b16;border-radius:10px;background:linear-gradient(135deg,#a64b16,#bd672f);color:#fff;box-shadow:0 4px 12px rgba(166,75,22,.16);font-weight:750;white-space:nowrap}
+.workspace-top-actions .workspace-star-cta:hover{background:linear-gradient(135deg,#913e10,#a95724);color:#fff;transform:translateY(-1px)}
+.workspace-star-cta svg,.star-guide-icon svg{width:17px;height:17px;display:block;fill:currentColor;stroke:none}
+.star-cta-arrow{font-size:13px;opacity:.85}
+.star-guide-card{position:relative;display:grid;grid-template-columns:48px minmax(0,1fr) auto;align-items:center;gap:16px;margin:18px 0 22px;padding:20px 22px;border:1px solid #efd9c7;border-radius:16px;background:radial-gradient(circle at 0 0,rgba(245,205,174,.24),transparent 42%),linear-gradient(110deg,#fffaf6,#fff);box-shadow:0 7px 22px rgba(105,66,39,.045)}
+.star-guide-icon{width:46px;height:46px;display:grid;place-items:center;border-radius:14px;background:#f7e4d4;color:#a64b16}
+.star-guide-icon svg{width:24px;height:24px}
+.star-guide-copy{min-width:0}
+.star-guide-eyebrow{display:block;margin-bottom:3px;color:#a15a2b;font-size:9px;font-weight:800;letter-spacing:1.45px}
+.star-guide-copy h2{margin:0;color:#2b3036;font-size:16px;line-height:1.45;font-weight:780}
+.star-guide-copy p{margin:4px 0 2px;color:#59616b;font-size:12px;line-height:1.65}
+.star-guide-copy small{color:#9299a1;font-size:10px;line-height:1.5}
+.star-guide-actions{display:grid;justify-items:stretch;gap:7px;min-width:142px}
+.star-guide-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:39px;padding:9px 13px;border:1px solid #a64b16;border-radius:10px;background:#a64b16;color:#fff;font-size:12px;font-weight:750;text-decoration:none;white-space:nowrap}
+.star-guide-button:hover{background:#913e10;color:#fff}
+.star-guide-dismiss{border:0;background:transparent;color:#858d96;font:inherit;font-size:11px;cursor:pointer}
+.star-guide-dismiss:hover{color:#a64b16;text-decoration:underline}
+@media(max-width:720px){.workspace-top-actions{gap:6px}.workspace-top-actions>a:first-child{display:none}.workspace-top-actions .workspace-star-cta{min-height:37px;padding:7px 10px;font-size:11px}.star-guide-card{grid-template-columns:40px minmax(0,1fr);gap:12px;margin:14px 0 18px;padding:16px}.star-guide-icon{width:40px;height:40px;border-radius:12px}.star-guide-copy h2{font-size:14px}.star-guide-copy p{font-size:11px}.star-guide-actions{grid-column:1/-1;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px}.star-guide-button{min-height:40px}}
+@media(max-width:360px){.workspace-brand small{letter-spacing:1px}.workspace-top-actions .workspace-star-cta{gap:5px;padding-inline:8px}}

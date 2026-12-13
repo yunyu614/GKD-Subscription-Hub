@@ -313,5 +313,32 @@ class BrowserSmokeTests(unittest.TestCase):
             self.assertEqual(failures, [], f"{path} has broken first-party runtime resources")
             page.close()
 
+    def test_github_star_entry_is_visible_on_every_page(self):
+        expected = "https://github.com/yunyu614/GKD-Subscription-Hub"
+        for path in PAGES:
+            page = self.browser.new_page(viewport={"width": 390, "height": 844})
+            page.goto(f"{self.base}/{path}", wait_until="networkidle")
+            cta = page.locator(".workspace-star-cta")
+            self.assertTrue(cta.is_visible(), path)
+            self.assertEqual(cta.get_attribute("href"), expected, path)
+            self.assertIn("Star", cta.inner_text(), path)
+            page.close()
+
+    def test_homepage_star_card_can_be_dismissed_persistently(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto(f"{self.base}/index.html", wait_until="networkidle")
+        card = page.locator(".star-guide-card")
+        self.assertTrue(card.is_visible())
+        self.assertEqual(
+            card.locator("[data-star-cta]").get_attribute("href"),
+            "https://github.com/yunyu614/GKD-Subscription-Hub",
+        )
+        card.locator(".star-guide-dismiss").click()
+        self.assertFalse(card.count())
+        page.reload(wait_until="networkidle")
+        self.assertFalse(page.locator(".star-guide-card").count())
+        page.close()
+
+
 if __name__ == "__main__":
     unittest.main()

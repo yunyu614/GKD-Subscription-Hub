@@ -29,7 +29,7 @@
  const brand='<a class="workspace-brand" href="./"><span class="workspace-mark">G</span><span>GKD 订阅中心<small>COMMUNITY WORKSPACE</small></span></a>';
  const aside=document.createElement('aside');aside.className='workspace-sidebar';aside.id='workspace-sidebar';aside.setAttribute('aria-label','主导航');aside.setAttribute('aria-hidden','true');
  aside.innerHTML='<div class="workspace-sidebar-brand">'+brand+'</div><nav class="workspace-nav">'+groups.map(g=>'<section class="workspace-nav-group"><div class="workspace-nav-label">'+g.label+'</div>'+g.items.map(([href,label,icon,key])=>'<a href="'+href+'" '+(key===active?'aria-current="page"':'')+'><span class="nav-icon">'+iconSvg(key)+'</span><span>'+label+'</span></a>').join('')+'</section>').join('')+'</nav><div class="workspace-sidebar-foot">独立社区索引 · 与 GKD 官方无隶属关系<br>数据以公开仓库与作者声明为准</div>';
- const top=document.createElement('header');top.className='workspace-topbar';top.innerHTML='<button class="workspace-menu-button" type="button" aria-label="打开站点导航菜单" aria-expanded="false" aria-controls="workspace-sidebar"><span class="menu-glyph" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-label">导航菜单</span></button>'+brand+'<div class="workspace-top-actions"><a href="./">工作台</a><a class="workspace-github" href="'+repo+'" target="_blank" rel="noopener">GitHub 项目 ↗</a></div>';
+ const top=document.createElement('header');top.className='workspace-topbar';top.innerHTML='<button class="workspace-menu-button" type="button" aria-label="打开站点导航菜单" aria-expanded="false" aria-controls="workspace-sidebar"><span class="menu-glyph" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-label">导航菜单</span></button>'+brand+'<div class="workspace-top-actions"><a href="./">工作台</a><a class="workspace-github workspace-star-cta" data-star-cta href="'+repo+'" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 打开项目并点 Star"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L3 9.4l6.3-.9z"/></svg><span>给项目 Star</span><span class="star-cta-arrow" aria-hidden="true">↗</span></a></div>';
  const overlay=document.createElement('div');overlay.className='workspace-overlay';overlay.setAttribute('aria-hidden','true');
  document.body.insertBefore(aside,document.body.firstChild);document.body.insertBefore(top,document.body.firstChild);document.body.appendChild(overlay);
  const button=top.querySelector('button');
@@ -50,4 +50,22 @@
  });
  aside.addEventListener('click',e=>{if(e.target.closest('a')&&innerWidth<=720){close();button.focus()}});
  window.addEventListener('resize',()=>{if(innerWidth>720){close();aside.setAttribute('aria-hidden','false');aside.inert=false}else if(!document.body.classList.contains('workspace-menu-open')){aside.setAttribute('aria-hidden','true');aside.inert=true}});
+
+ // Homepage feature card: visible until the visitor dismisses it.
+ if(path==='index.html'){
+  let dismissed=false;
+  try{dismissed=localStorage.getItem('gkd-hub-star-guide-dismissed-v1')==='1'}catch(_){}
+  const stats=document.querySelector('.dashboard-stats');
+  if(stats&&!dismissed){
+   const card=document.createElement('section');
+   card.className='star-guide-card';
+   card.setAttribute('aria-labelledby','star-guide-title');
+   card.innerHTML='<div class="star-guide-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L3 9.4l6.3-.9z"/></svg></div><div class="star-guide-copy"><span class="star-guide-eyebrow">SUPPORT THE PROJECT</span><h2 id="star-guide-title">觉得这个订阅索引有帮助？</h2><p>点亮一颗 GitHub Star，支持项目持续维护，也方便以后从 GitHub 找回来。</p><small>Star 操作会在 GitHub 页面完成，不会自动替你操作。</small></div><div class="star-guide-actions"><a class="star-guide-button" data-star-cta href="'+repo+'" target="_blank" rel="noopener noreferrer">去 GitHub 点 Star <span aria-hidden="true">↗</span></a><button class="star-guide-dismiss" type="button" aria-label="关闭 Star 引导">稍后再说</button></div>';
+   stats.insertAdjacentElement('afterend',card);
+   card.querySelector('.star-guide-dismiss').addEventListener('click',()=>{
+    card.remove();
+    try{localStorage.setItem('gkd-hub-star-guide-dismissed-v1','1')}catch(_){}
+   });
+  }
+ }
 })();
