@@ -33,3 +33,20 @@ if(privateAdd){
 
 Promise.all([fetch('./status/candidates.json').then(r=>r.json()),fetch('./status/status.json').then(r=>r.json())]).then(([c,s])=>{$('candidateCount').textContent=(c.candidates||[]).length;$('failedCount').textContent=(s.results||[]).filter(x=>(x.checks||[]).some(y=>y.type==='subscription'&&!y.ok)).length}).catch(()=>{$('candidateCount').textContent='—';$('failedCount').textContent='—'});
 fetch('./data/gkd-releases.json').then(r=>r.json()).then(d=>{$('releaseTag').textContent=d.latest_stable_tag||'—'}).catch(()=>{$('releaseTag').textContent='—'});
+
+
+// App-level rule index: each row links to the author's original subscription.
+const ruleEsc=esc;
+let ruleItems=[];
+function renderRuleItems(){
+ const host=$('ruleRows');if(!host)return;
+ const q=$('ruleSearch').value.trim().toLowerCase(),cat=$('ruleCategory').value;
+ const rows=ruleItems.filter(x=>(!q||[x.app,x.package,x.rule,x.source_name].join(' ').toLowerCase().includes(q))&&(!cat||x.category===cat));
+ $('ruleResultCount').textContent='显示 '+rows.length+' / '+ruleItems.length+' 条规则';
+ host.innerHTML=rows.length?rows.map(x=>'<article class="source-item"><div class="source-top"><div><h3>'+ruleEsc(x.app)+'</h3><div class="subline">'+ruleEsc(x.package||'未单独登记包名')+'</div></div><div class="source-tags"><span class="tag">'+ruleEsc(x.category)+'</span>'+(x.risk_flags?.length?'<span class="tag warn">需留意</span>':'')+'</div></div><p>'+ruleEsc(x.rule)+'</p><div class="subline">来源：'+ruleEsc(x.source_name)+'</div>'+(x.risk_flags?.length?'<p class="subline">'+ruleEsc(x.risk_flags.join('；'))+'</p>':'')+'<div class="source-actions"><button class="btn primary" type="button" data-rule-copy="'+ruleEsc(x.source_url)+'">复制原始订阅</button><a class="btn" href="'+(x.source_id?'./source.html?id='+encodeURIComponent(x.source_id):'#ruleCatalog')+'">来源详情</a></div></article>').join(''):'<div class="empty">没有找到匹配的规则条目。</div>';
+}
+if($('ruleRows')){
+ $('ruleSearch').addEventListener('input',renderRuleItems);$('ruleCategory').addEventListener('change',renderRuleItems);
+ $('ruleRows').addEventListener('click',async e=>{const b=e.target.closest('[data-rule-copy]');if(!b)return;const old=b.textContent;b.textContent=await GKDCopy.writeText(b.dataset.ruleCopy)?'已复制作者订阅':'复制失败';setTimeout(()=>b.textContent=old,1600)});
+ fetch('./data/rules.json').then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(d=>{ruleItems=d.rules||[];$('ruleCategory').innerHTML='<option value="">全部规则类型</option>'+[...new Set(ruleItems.map(x=>x.category).filter(Boolean))].sort().map(x=>'<option value="'+ruleEsc(x)+'">'+ruleEsc(x)+'</option>').join('');renderRuleItems()}).catch(()=>$('ruleRows').innerHTML='<div class="empty">规则索引加载失败，请稍后重试。</div>');
+}
