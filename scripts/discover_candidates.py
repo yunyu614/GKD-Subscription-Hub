@@ -293,9 +293,11 @@ def apply_audit_metadata(candidates, previous_doc):
     return candidates
 
 
-def build_audit_summary(candidates, previous_doc, hidden_by_author_policy):
+def build_audit_summary(candidates, previous_doc, hidden_by_author_policy=None):
     """Rebuild machine-checked counters while retaining cumulative manual notes."""
     old = previous_doc.get("audit", {}) if isinstance(previous_doc, dict) else {}
+    if hidden_by_author_policy is None:
+        hidden_by_author_policy = int(old.get("hidden_by_author_policy", 0) or 0)
     status_counts = {}
     for candidate in candidates:
         status = candidate.get("review_status", "needs_review")
