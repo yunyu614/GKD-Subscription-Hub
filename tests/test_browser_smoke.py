@@ -74,9 +74,9 @@ class BrowserSmokeTests(unittest.TestCase):
         for width in (320, 340, 360, 390, 430):
             page = self.browser.new_page(viewport={"width": width, "height": 844})
             page.goto(f"{self.base}/index.html", wait_until="networkidle")
-            title = page.locator(".brand-name")
+            title = page.locator(".workspace-topbar .brand-name")
             self.assertTrue(title.is_visible(), f"brand title hidden at {width}px")
-            size = page.locator(".brand-name").evaluate("el => parseFloat(getComputedStyle(el).fontSize)")
+            size = page.locator(".workspace-topbar .brand-name").evaluate("el => parseFloat(getComputedStyle(el).fontSize)")
             self.assertGreaterEqual(size, 14, f"brand title too small at {width}px: {size}px")
             self.assertLessEqual(size, 16, f"brand title too large at {width}px: {size}px")
             page.close()
