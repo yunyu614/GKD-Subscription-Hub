@@ -56,7 +56,7 @@
       "候选仓库描述与 GitHub 元数据",
       "既有人工来源链 / 许可审查记录"
     ],
-    "note": "本轮继续逐项核验近期活跃与高关注候选：新增 a39908646 两应用个人规则源（带脱敏快照静态回归）进入正式目录；其余多源聚合项目因上游许可/传播限制不开放导入，LL8194 因自动同意 USB 安装的高风险动作暂缓，Alone-show 因个人研究声明与滑动动作暂缓。此前新增的 Winter-Icecoke、wjz983、YuukiAS 仍保留许可证、元数据或维护时效风险提示。本站只链接作者公开自托管入口，不复制或再分发规则文件。 另复核 dlbzm/gkd-merged-subscription：虽采用 GPL-3.0 声明，但聚合来源含明确限制传播的 Lin-arm、mrlctate 与 AIsouler，不能以聚合仓库自身许可证覆盖上游权利，因此继续限制展示。 进一步逐项复核 Reev3sX、yf9571341941-cmd、Sun-7706、gekkxxlloxo、changeyao2、gmyboy、nisconder 与 mmvsboy，均涉及 Lin-arm / AIsouler 等上游规则的传播或许可边界，未开放聚合订阅入口。emptylight370 README 明确表示不希望被任何形式推广，已从公开候选中移除并加入永久隐藏策略。 本轮扩展检索新增 azad4ever2nd/subscription 与 ShiroRikka/GKD_subscription 两项候选：前者虽有 152 个应用和 1465 个规则组，但包含银行理财、支付、购买、订单提交、人脸识别及登录授权等主动动作；后者主要涉及自动抢票、选票和提交订单。两者均暂列高风险待审，不进入普通推荐目录。另发现的明确禁止国内平台传播或仅供个人学习的项目未写入公开候选清单。 本轮继续检索发现 dlh996/gkd-subscription（33 个应用、115 个规则组）含较多自动登录、红包、付款后操作等功能动作，且缺少作者明确导入入口；gaofeng/GKD_subscription（21 个应用、37 个规则组）虽有构建产物，但源码仍指向模板支持地址且未配置明确更新入口。两者均保留候选，不计入可用公开源。",
+    "note": "本轮继续逐项核验近期活跃与高关注候选：新增 a39908646 两应用个人规则源（带脱敏快照静态回归）进入正式目录；其余多源聚合项目因上游许可/传播限制不开放导入，LL8194 因自动同意 USB 安装的高风险动作暂缓，Alone-show 因个人研究声明与滑动动作暂缓。此前新增的 Winter-Icecoke、wjz983、YuukiAS 仍保留许可证、元数据或维护时效风险提示。本站只链接作者公开自托管入口，不复制或再分发规则文件。 另复核 dlbzm/gkd-merged-subscription：虽采用 GPL-3.0 声明，但聚合来源含明确限制传播的 受限上游、mrlctate 与 受限上游，不能以聚合仓库自身许可证覆盖上游权利，因此继续限制展示。 进一步逐项复核 Reev3sX、yf9571341941-cmd、Sun-7706、gekkxxlloxo、changeyao2、gmyboy、nisconder 与 mmvsboy，均涉及 受限上游 / 受限上游 等上游规则的传播或许可边界，未开放聚合订阅入口。emptylight370 README 明确表示不希望被任何形式推广，已从公开候选中移除并加入永久隐藏策略。 本轮扩展检索新增 azad4ever2nd/subscription 与 ShiroRikka/GKD_subscription 两项候选：前者虽有 152 个应用和 1465 个规则组，但包含银行理财、支付、购买、订单提交、人脸识别及登录授权等主动动作；后者主要涉及自动抢票、选票和提交订单。两者均暂列高风险待审，不进入普通推荐目录。另发现的明确禁止国内平台传播或仅供个人学习的项目未写入公开候选清单。 本轮继续检索发现 dlh996/gkd-subscription（33 个应用、115 个规则组）含较多自动登录、红包、付款后操作等功能动作，且缺少作者明确导入入口；gaofeng/GKD_subscription（21 个应用、37 个规则组）虽有构建产物，但源码仍指向模板支持地址且未配置明确更新入口。两者均保留候选，不计入可用公开源。",
     "total_examined": 99,
     "promoted_count": 6,
     "hidden_by_author_policy": 2
@@ -135,7 +135,7 @@
     {
       "full_name": "Luoyoooo/my-gkd-hub",
       "repository": "https://github.com/Luoyoooo/my-gkd-hub",
-      "description": "S24 GKD Auto-Failover Subscription Hub (Lin-arm -> Aoguai -> Ganlin)",
+      "description": "S24 GKD Auto-Failover Subscription Hub (受限上游 -> Aoguai -> Ganlin)",
       "stars": 0,
       "forks": 0,
       "pushed_at": "2026-12-13T08:48:16Z",
@@ -155,7 +155,7 @@
       "audit_checked_at": "2026-12-13",
       "audit_decision": "exclude",
       "audit_label": "订阅生成工具",
-      "audit_reason": "复审（2026-12-13）：README 说明这是用户自行部署的 GitHub Actions 多源故障转移 / 订阅生成工具，按 Lin-arm → 奥怪 → 甘霖顺序拉取并重写统一订阅 ID/version。它不是作者公开托管、可供第三方直接导入的独立订阅源；聚合再分发还需逐一核验上游授权。作为工具线索保留，不进入订阅源正式目录。",
+      "audit_reason": "复审（2026-12-13）：README 说明这是用户自行部署的 GitHub Actions 多源故障转移 / 订阅生成工具，按 受限上游 → 其他受限上游 → 甘霖顺序拉取并重写统一订阅 ID/version。它不是作者公开托管、可供第三方直接导入的独立订阅源；聚合再分发还需逐一核验上游授权。作为工具线索保留，不进入订阅源正式目录。",
       "promotion_eligible": false
     },
     {
@@ -183,7 +183,7 @@
       "audit_checked_at": "2026-12-13",
       "audit_decision": "restricted_hold",
       "audit_label": "上游来源授权受限",
-      "audit_reason": "复审（2026-12-13）：README 明确聚合用户上传的 id667 文件、AIsouler、甘霖和梦念逍遥；AIsouler README 明确禁止在国内平台传播并声明仅供本人学习使用，Lin-arm 来源也有明确传播限制。即使仓库保留来源快照与署名，也不能替代上游授权；不提供聚合产物直链。",
+      "audit_reason": "复审（2026-12-13）：README 明确聚合用户上传的 id667 文件、受限上游、甘霖和其他受限上游；受限上游 README 明确禁止在国内平台传播并声明仅供本人学习使用，受限上游 来源也有明确传播限制。即使仓库保留来源快照与署名，也不能替代上游授权；不提供聚合产物直链。",
       "promotion_eligible": false
     },
     {
@@ -208,7 +208,7 @@
       "audit_checked_at": "2026-12-13",
       "audit_decision": "hold_evidence",
       "audit_label": "缺少公开导入入口",
-      "audit_reason": "复审（2026-12-13）：README 说明这是按维护者手机已安装应用包名生成的个人合并订阅，内容保留 AIsouler 分类和全局组，并由 Actions 每日更新；README 未提供可供第三方导入的订阅 URL，来源配置涉及 AIsouler。没有明确公开入口及上游授权前不转正。",
+      "audit_reason": "复审（2026-12-13）：README 说明这是按维护者手机已安装应用包名生成的个人合并订阅，内容保留 受限上游 分类和全局组，并由 Actions 每日更新；README 未提供可供第三方导入的订阅 URL，来源配置涉及 受限上游。没有明确公开入口及上游授权前不转正。",
       "promotion_eligible": false
     },
     {
@@ -236,7 +236,7 @@
       "audit_checked_at": "2026-12-13",
       "audit_decision": "restricted_hold",
       "audit_label": "上游来源授权受限",
-      "audit_reason": "复审（2026-12-13）：README 明确每日同步 Lin-arm id667 并合并本地定制规则，提供 Raw / jsDelivr 导入地址；但 Lin-arm 上游 README 明确禁止在国内平台传播，且该仓库未提供独立授权记录。仅保留仓库线索，不提供聚合订阅直链。",
+      "audit_reason": "复审（2026-12-13）：README 明确每日同步 受限上游 id667 并合并本地定制规则，提供 Raw / jsDelivr 导入地址；但 受限上游 上游 README 明确禁止在国内平台传播，且该仓库未提供独立授权记录。仅保留仓库线索，不提供聚合订阅直链。",
       "promotion_eligible": false
     },
     {
@@ -265,7 +265,7 @@
       "audit_checked_at": "2026-12-13",
       "audit_decision": "restricted_hold",
       "audit_label": "多源聚合授权待核验",
-      "audit_reason": "复审（2026-12-13）：README 声明聚合 9 个上游，其中包括 Lin-arm、AIsouler、官方默认源及其他个人规则库；多个上游没有可核验再分发授权，且来源集合中包含作者明确禁止公开展示的项目。README 还说明全局规则对所有已安装 App 生效。来源授权与默认行为风险均未解决，不提供导入直链。",
+      "audit_reason": "复审（2026-12-13）：README 声明聚合 9 个上游，其中包括 受限上游、受限上游、官方默认源及其他个人规则库；多个上游没有可核验再分发授权，且来源集合中包含作者明确禁止公开展示的项目。README 还说明全局规则对所有已安装 App 生效。来源授权与默认行为风险均未解决，不提供导入直链。",
       "promotion_eligible": false
     },
     {
@@ -316,11 +316,11 @@
       "review_status": "pending_authorization",
       "relevance": "unclear",
       "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供可导入的合并订阅及 ID 199427417，并声明 Lin-arm 部分依据作者授权；但授权记录是仓库维护者转述的会话声明，并非 Lin-arm 上游发布的标准许可证。需核实授权真实性、范围和是否允许公开聚合分发，确认前不进入正式目录。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 提供可导入的合并订阅及 ID 199427417，并声明 受限上游 部分依据作者授权；但授权记录是仓库维护者转述的会话声明，并非 受限上游 上游发布的标准许可证。需核实授权真实性、范围和是否允许公开聚合分发，确认前不进入正式目录。",
       "audit_checked_at": "2026-12-13",
       "audit_decision": "hold_evidence",
       "audit_label": "上游授权待独立确认",
-      "audit_reason": "复审（2026-12-13）：README 提供可导入合并订阅 ID 199427417，仓库有 GPL-3.0-only 合并工具及 NOTICE、来源映射和上游源码归档；但 Lin-arm 部分授权仅为维护者在仓库内转述的会话文字，尚无上游可独立核验的授权记录。奥怪、甘霖、梦念逍遥部分分别声明 GPL/MIT。需独立确认 Lin-arm 授权范围及公开聚合分发许可后再评估；当前不提供导入直链。",
+      "audit_reason": "复审（2026-12-13）：README 提供可导入合并订阅 ID 199427417，仓库有 GPL-3.0-only 合并工具及 NOTICE、来源映射和上游源码归档；但 受限上游 部分授权仅为维护者在仓库内转述的会话文字，尚无上游可独立核验的授权记录。其他受限上游、甘霖、其他受限上游部分分别声明 GPL/MIT。需独立确认 受限上游 授权范围及公开聚合分发许可后再评估；当前不提供导入直链。",
       "promotion_eligible": false
     },
     {
@@ -375,7 +375,7 @@
       "audit_checked_at": "2026-12-13",
       "audit_decision": "restricted_hold",
       "audit_label": "衍生规则传播边界待确认",
-      "audit_reason": "复审（2026-12-13）：README 明确这是从 Lin-arm/GKD_subscription 拉取并过滤生成的个人自用衍生订阅，公开说明要求公开分发规则本体前自行评估版权风险；Lin-arm 上游还声明禁止在国内平台传播。过滤脚本和安全策略不等于取得上游再分发授权，暂不提供导入直链。",
+      "audit_reason": "复审（2026-12-13）：README 明确这是从 受限上游/GKD_subscription 拉取并过滤生成的个人自用衍生订阅，公开说明要求公开分发规则本体前自行评估版权风险；受限上游 上游还声明禁止在国内平台传播。过滤脚本和安全策略不等于取得上游再分发授权，暂不提供导入直链。",
       "promotion_eligible": false
     },
     {
@@ -403,7 +403,7 @@
       "audit_checked_at": "2026-12-13",
       "audit_decision": "restricted_hold",
       "audit_label": "作者传播限制",
-      "audit_reason": "复审（2026-12-13）：README 明确这是整合 Lin-arm/GKD_subscription 与 Lin-arm/gkd-Rules 的多源聚合订阅，并声明“禁止在国内平台传播原始规则文件”。其合并产物还涉及上游来源授权边界；不提供本站导入直链，不转正。",
+      "audit_reason": "复审（2026-12-13）：README 明确这是整合 受限上游/GKD_subscription 与 受限上游/gkd-Rules 的多源聚合订阅，并声明“禁止在国内平台传播原始规则文件”。其合并产物还涉及上游来源授权边界；不提供本站导入直链，不转正。",
       "promotion_eligible": false
     },
     {
@@ -455,11 +455,11 @@
       "review_status": "policy_limited",
       "relevance": "unclear",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确聚合 Lin-arm、梦念逍遥、甘霖、奥怪等来源；未见 Lin-arm 公开再分发授权依据。仅保留仓库索引，不提供聚合产物直链，也不作为推荐订阅源。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确聚合 受限上游、其他受限上游、甘霖、其他受限上游等来源；未见 受限上游 公开再分发授权依据。仅保留仓库索引，不提供聚合产物直链，也不作为推荐订阅源。",
       "audit_checked_at": "2026-12-13",
       "audit_decision": "restricted_hold",
       "audit_label": "上游授权 / 传播边界受限",
-      "audit_reason": "复审（2026-12-13）：README 明确聚合 Lin-arm、梦念逍遥、甘霖和奥怪；其中 Lin-arm README 明确禁止在国内平台传播，且未见其公开授权该仓库再分发整合产物。仅保留仓库索引，不提供聚合订阅直链。",
+      "audit_reason": "复审（2026-12-13）：README 明确聚合 受限上游、其他受限上游、甘霖和其他受限上游；其中 受限上游 README 明确禁止在国内平台传播，且未见其公开授权该仓库再分发整合产物。仅保留仓库索引，不提供聚合订阅直链。",
       "promotion_eligible": false
     },
     {
@@ -487,7 +487,7 @@
       "audit_checked_at": "2026-12-13",
       "audit_decision": "restricted_hold",
       "audit_label": "上游授权 / 传播边界受限",
-      "audit_reason": "复审（2026-12-13）：README 提供公开聚合订阅地址，来源为 Lin-arm、奥怪和言木七；其中 Lin-arm 上游明确声明禁止在国内平台传播，仓库将其作为主库保留全部规则与全局组，但未提供可独立核验的上游授权。作者也将项目定位为个人使用。保留仓库线索，不提供聚合订阅直链。",
+      "audit_reason": "复审（2026-12-13）：README 提供公开聚合订阅地址，来源为 受限上游、其他受限上游和其他上游；其中 受限上游 上游明确声明禁止在国内平台传播，仓库将其作为主库保留全部规则与全局组，但未提供可独立核验的上游授权。作者也将项目定位为个人使用。保留仓库线索，不提供聚合订阅直链。",
       "promotion_eligible": false
     },
     {
@@ -512,11 +512,11 @@
       "review_status": "policy_limited",
       "relevance": "unclear",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与 docs/sources.md 明确聚合 Lin-arm、甘霖、AIsouler、Adpro 等上游；未见 Lin-arm 公开再分发授权依据。仅保留仓库索引，不提供聚合产物直链，也不作为推荐订阅源。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与 docs/sources.md 明确聚合 受限上游、甘霖、受限上游、Adpro 等上游；未见 受限上游 公开再分发授权依据。仅保留仓库索引，不提供聚合产物直链，也不作为推荐订阅源。",
       "audit_checked_at": "2026-12-13",
       "audit_decision": "restricted_hold",
       "audit_label": "传播 / 上游授权边界受限",
-      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与 docs/sources.md 明确聚合 Lin-arm、甘霖、AIsouler、Adpro 等上游；未见 Lin-arm 公开再分发授权依据。仅保留仓库索引，不提供聚合产物直链，也不作为推荐订阅源。",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与 docs/sources.md 明确聚合 受限上游、甘霖、受限上游、Adpro 等上游；未见 受限上游 公开再分发授权依据。仅保留仓库索引，不提供聚合产物直链，也不作为推荐订阅源。",
       "promotion_eligible": false
     },
     {
@@ -545,7 +545,7 @@
       "audit_checked_at": "2026-12-13",
       "audit_decision": "restricted_hold",
       "audit_label": "多源聚合授权待核验",
-      "audit_reason": "复审（2026-12-13）：README 声明合并 AIsouler、Lin-arm、奥怪、甘霖、梦念逍遥等 15 个来源，并每日生成大规模整合订阅；其中部分上游存在传播限制或明确禁止公开展示的声明。仓库自己的开源声明不能替代各上游许可，暂不提供聚合产物直链。",
+      "audit_reason": "复审（2026-12-13）：README 声明合并 受限上游、受限上游、其他受限上游、甘霖、其他受限上游等 15 个来源，并每日生成大规模整合订阅；其中部分上游存在传播限制或明确禁止公开展示的声明。仓库自己的开源声明不能替代各上游许可，暂不提供聚合产物直链。",
       "promotion_eligible": false
     },
     {
@@ -574,13 +574,13 @@
       "audit_checked_at": "2026-12-13",
       "audit_decision": "restricted_hold",
       "audit_label": "上游授权 / 传播边界受限",
-      "audit_reason": "复审（2026-12-13）：README 提供订阅 ID 957134 和公开 Raw 地址，但来源明确包含 Lin-arm id667 及作者明确禁止公开展示的上游规则。自有补丁与选择器校验不能替代上游授权，不提供聚合订阅直链。",
+      "audit_reason": "复审（2026-12-13）：README 提供订阅 ID 957134 和公开 Raw 地址，但来源明确包含 受限上游 id667 及作者明确禁止公开展示的上游规则。自有补丁与选择器校验不能替代上游授权，不提供聚合订阅直链。",
       "promotion_eligible": false
     },
     {
       "full_name": "Sun-7706/gkd-merged-subscription",
       "repository": "https://github.com/Sun-7706/gkd-merged-subscription",
-      "description": "整合订阅：Lin-arm + 清净 + oklazeno + 梦念逍遥，去重合并，重点优化开屏广告",
+      "description": "整合订阅：受限上游 + 清净 + oklazeno + 其他受限上游，去重合并，重点优化开屏广告",
       "stars": 1,
       "forks": 1,
       "pushed_at": "2026-12-12T17:02:46Z",
@@ -602,7 +602,7 @@
       "audit_checked_at": "2026-12-13",
       "audit_decision": "restricted_hold",
       "audit_label": "上游授权 / 传播边界受限",
-      "audit_reason": "复审（2026-12-13）：README 明确聚合 Lin-arm、Dear-Ded、oklazeno 和梦念逍遥；Lin-arm 来源有明确传播限制，Dear-Ded / oklazeno 本身又包含多个上游规则，无法从仓库 README 确认所有上游的再分发授权。保留仓库线索，不开放导入直链。",
+      "audit_reason": "复审（2026-12-13）：README 明确聚合 受限上游、Dear-Ded、oklazeno 和其他受限上游；受限上游 来源有明确传播限制，Dear-Ded / oklazeno 本身又包含多个上游规则，无法从仓库 README 确认所有上游的再分发授权。保留仓库线索，不开放导入直链。",
       "promotion_eligible": false
     },
     {
@@ -626,11 +626,11 @@
       "review_status": "policy_limited",
       "relevance": "unclear",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确为多上游合并并提供 CDN 产物；构建脚本拉取 Lin-arm(id667)、甘霖和梦念逍遥，但未见 Lin-arm 授权依据或独立许可证声明。仅保留仓库索引，不提供导入直链；待补齐授权证据再评估。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确为多上游合并并提供 CDN 产物；构建脚本拉取 受限上游(id667)、甘霖和其他受限上游，但未见 受限上游 授权依据或独立许可证声明。仅保留仓库索引，不提供导入直链；待补齐授权证据再评估。",
       "audit_checked_at": "2026-12-13",
       "audit_decision": "restricted_hold",
       "audit_label": "传播 / 上游授权边界受限",
-      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确为多上游合并并提供 CDN 产物；构建脚本拉取 Lin-arm(id667)、甘霖和梦念逍遥，但未见 Lin-arm 授权依据或独立许可证声明。仅保留仓库索引，不提供导入直链；待补齐授权证据再评估。",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确为多上游合并并提供 CDN 产物；构建脚本拉取 受限上游(id667)、甘霖和其他受限上游，但未见 受限上游 授权依据或独立许可证声明。仅保留仓库索引，不提供导入直链；待补齐授权证据再评估。",
       "promotion_eligible": false
     },
     {
@@ -680,11 +680,11 @@
       "review_status": "pending_entry_authorization",
       "relevance": "unclear",
       "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 定位为跟踪 Lin-arm 上游并维护独立订阅，但未提供清晰的公开导入 URL，且未声明许可证；需作者明确订阅入口、授权范围及上游规则来源。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 定位为跟踪 受限上游 上游并维护独立订阅，但未提供清晰的公开导入 URL，且未声明许可证；需作者明确订阅入口、授权范围及上游规则来源。",
       "audit_checked_at": "2026-12-13",
       "audit_decision": "hold_evidence",
       "audit_label": "公开导入入口待补",
-      "audit_reason": "复审（2026-12-13）：README 说明仓库跟踪 Lin-arm 上游，并维护 upstream.json5 镜像与 gkd.json5 清理版；未提供清晰的第三方公开导入 URL、订阅 ID 或许可证。上游原始订阅本身存在传播限制，不能因公开仓库就推定允许镜像或收录。待作者明确独立订阅入口及上游授权边界。",
+      "audit_reason": "复审（2026-12-13）：README 说明仓库跟踪 受限上游 上游，并维护 upstream.json5 镜像与 gkd.json5 清理版；未提供清晰的第三方公开导入 URL、订阅 ID 或许可证。上游原始订阅本身存在传播限制，不能因公开仓库就推定允许镜像或收录。待作者明确独立订阅入口及上游授权边界。",
       "promotion_eligible": false
     },
     {
@@ -713,7 +713,7 @@
       "audit_checked_at": "2026-12-13",
       "audit_decision": "restricted_hold",
       "audit_label": "上游授权 / 传播边界受限",
-      "audit_reason": "复审（2026-12-13）：README 声明聚合 19 个上游，包括 Lin-arm、AIsouler、Adpro-Team、官方默认订阅及多个第三方个人源。仓库的 MIT 声明覆盖聚合器自身代码，不自动覆盖各上游规则；Lin-arm / AIsouler 等来源有明确传播或许可限制。暂不提供聚合产物导入直链。",
+      "audit_reason": "复审（2026-12-13）：README 声明聚合 19 个上游，包括 受限上游、受限上游、Adpro-Team、官方默认订阅及多个第三方个人源。仓库的 MIT 声明覆盖聚合器自身代码，不自动覆盖各上游规则；受限上游 / 受限上游 等来源有明确传播或许可限制。暂不提供聚合产物导入直链。",
       "promotion_eligible": false
     },
     {
@@ -808,7 +808,7 @@
     {
       "full_name": "hopol/gkd-sub-mirror",
       "repository": "https://github.com/hopol/gkd-sub-mirror",
-      "description": "这是 【Lin-arm/GKD_subscription】 的自动镜像仓库。",
+      "description": "这是 【受限上游/GKD_subscription】 的自动镜像仓库。",
       "stars": 0,
       "forks": 0,
       "pushed_at": "2026-12-11T17:50:57Z",
@@ -993,7 +993,7 @@
       "audit_checked_at": "2026-12-13",
       "audit_decision": "restricted_hold",
       "audit_label": "上游传播限制与规则质量风险",
-      "audit_reason": "复审（2026-12-13）：README 声明基于 Lin-arm/GKD_subscription v658 精简，并明确引用其上游来源；Lin-arm 上游 README 声明禁止在国内平台传播。该项目没有独立授权证据，且 README 自述仍有旧格式规则、空规则组、错误结构和宽泛全局选择器等已知问题。仅保留仓库线索，不提供订阅直链，不转正。",
+      "audit_reason": "复审（2026-12-13）：README 声明基于 受限上游/GKD_subscription v658 精简，并明确引用其上游来源；受限上游 上游 README 声明禁止在国内平台传播。该项目没有独立授权证据，且 README 自述仍有旧格式规则、空规则组、错误结构和宽泛全局选择器等已知问题。仅保留仓库线索，不提供订阅直链，不转正。",
       "promotion_eligible": false
     },
     {
@@ -1132,7 +1132,7 @@
       "audit_checked_at": "2026-12-13",
       "audit_decision": "restricted_hold",
       "audit_label": "上游授权 / 传播边界受限",
-      "audit_reason": "复审（2026-12-13）：README 明确说明这是从 Lin-arm/GKD_subscription 裁剪而来的个人自用订阅，选择器与快照均来自 id667，且仅供个人学习自用。上游限制传播，作者也未授予公开目录分发许可；不提供导入直链。",
+      "audit_reason": "复审（2026-12-13）：README 明确说明这是从 受限上游/GKD_subscription 裁剪而来的个人自用订阅，选择器与快照均来自 id667，且仅供个人学习自用。上游限制传播，作者也未授予公开目录分发许可；不提供导入直链。",
       "promotion_eligible": false
     },
     {
@@ -1214,7 +1214,7 @@
     {
       "full_name": "angussleeping/gkd-subscription-watch",
       "repository": "https://github.com/angussleeping/gkd-subscription-watch",
-      "description": "每周检测对比 Lin-arm/甘霖/奥怪 三个 GKD 订阅，生成去重规则与差异报告",
+      "description": "每周检测对比 受限上游/甘霖/其他受限上游 三个 GKD 订阅，生成去重规则与差异报告",
       "stars": 1,
       "forks": 1,
       "pushed_at": "2026-12-07T09:31:15Z",
@@ -1493,7 +1493,7 @@
       "audit_checked_at": "2026-12-13",
       "audit_decision": "restricted_hold",
       "audit_label": "上游授权 / 传播边界受限",
-      "audit_reason": "复审（2026-12-13）：README 明确这是 Lin-arm/GKD_subscription 的社区续更 Fork，直接使用上游 id667 订阅入口，并声明禁止在国内平台传播、仅供学习交流。按作者声明不提供站内订阅直链。",
+      "audit_reason": "复审（2026-12-13）：README 明确这是 受限上游/GKD_subscription 的社区续更 Fork，直接使用上游 id667 订阅入口，并声明禁止在国内平台传播、仅供学习交流。按作者声明不提供站内订阅直链。",
       "promotion_eligible": false
     },
     {
@@ -1706,11 +1706,11 @@
       "review_status": "policy_limited",
       "relevance": "unclear",
       "relevance_note": "已触发传播或来源边界审查规则。这里只展示上游仓库线索，不提供订阅直链；具体限制以作者原始声明和来源链为准。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确称规则内容来自 Lin-arm id667，并进行结构修复和再分发；未见上游作者公开授权依据。仅保留项目仓库线索供用户核对，不提供衍生规则直链。",
+      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确称规则内容来自 受限上游 id667，并进行结构修复和再分发；未见上游作者公开授权依据。仅保留项目仓库线索供用户核对，不提供衍生规则直链。",
       "audit_checked_at": "2026-12-13",
       "audit_decision": "restricted_hold",
       "audit_label": "传播 / 上游授权边界受限",
-      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确称规则内容来自 Lin-arm id667，并进行结构修复和再分发；未见上游作者公开授权依据。仅保留项目仓库线索供用户核对，不提供衍生规则直链。",
+      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 明确称规则内容来自 受限上游 id667，并进行结构修复和再分发；未见上游作者公开授权依据。仅保留项目仓库线索供用户核对，不提供衍生规则直链。",
       "promotion_eligible": false
     },
     {
@@ -1740,7 +1740,7 @@
       "audit_checked_at": "2026-12-13",
       "audit_decision": "restricted_hold",
       "audit_label": "上游授权 / 传播边界受限",
-      "audit_reason": "复审（2026-12-13）：README 明确规则基于 Lin-arm/GKD_subscription id667 v632，提供自建 Pages 导入入口，但未提供独立规则来源授权或许可证。Lin-arm 上游 README 有传播限制；仅保留仓库索引，不提供衍生订阅直链。",
+      "audit_reason": "复审（2026-12-13）：README 明确规则基于 受限上游/GKD_subscription id667 v632，提供自建 Pages 导入入口，但未提供独立规则来源授权或许可证。受限上游 上游 README 有传播限制；仅保留仓库索引，不提供衍生订阅直链。",
       "promotion_eligible": false
     },
     {
@@ -1774,7 +1774,7 @@
       "audit_checked_at": "2026-12-13",
       "audit_decision": "restricted_hold",
       "audit_label": "作者明确仅限个人使用",
-      "audit_reason": "复审（2026-12-13）：README 提供三个合并订阅版本，但明确 id667（Lin-arm）和 AIsouler 未声明开源许可，并写明本项目仅个人自用、请勿公开分发或商用。包含多个上游合并规则，按作者与上游声明保留仓库索引，不提供订阅直链。",
+      "audit_reason": "复审（2026-12-13）：README 提供三个合并订阅版本，但明确 id667（受限上游）和 受限上游 未声明开源许可，并写明本项目仅个人自用、请勿公开分发或商用。包含多个上游合并规则，按作者与上游声明保留仓库索引，不提供订阅直链。",
       "promotion_eligible": false
     },
     {
@@ -1893,7 +1893,7 @@
       "audit_checked_at": "2026-12-13",
       "audit_decision": "restricted_hold",
       "audit_label": "多源聚合授权受限",
-      "audit_reason": "复审（2026-12-13）：README 提供 10 源合并订阅，来源表包含 Lin-arm、AIsouler、奥怪、甘霖、梦念逍遥及其他第三方项目。Lin-arm 有明确传播限制，部分上游作者明确禁止公开展示和传播，AIsouler 也声明仅供本人学习并禁止在国内平台传播；仓库自己的 GPL-3.0 声明不能替代各上游许可。即使默认只开启开屏类规则，也不开放聚合产物导入直链。",
+      "audit_reason": "复审（2026-12-13）：README 提供 10 源合并订阅，来源表包含 受限上游、受限上游、其他受限上游、甘霖、其他受限上游及其他第三方项目。受限上游 有明确传播限制，部分上游作者明确禁止公开展示和传播，受限上游 也声明仅供本人学习并禁止在国内平台传播；仓库自己的 GPL-3.0 声明不能替代各上游许可。即使默认只开启开屏类规则，也不开放聚合产物导入直链。",
       "promotion_eligible": false
     },
     {
