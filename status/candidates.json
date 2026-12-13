@@ -39,11 +39,10 @@
     "promotion_count": 0,
     "status_counts": {
       "template_fork": 26,
-      "not_subscription": 21,
+      "not_subscription": 22,
       "policy_limited": 28,
       "pending_entry_authorization": 2,
       "pending_authorization": 1,
-      "needs_review": 1,
       "no_remote_entry": 2,
       "pending_author_confirmation": 3,
       "id_conflict": 1,
@@ -797,14 +796,14 @@
       "discovery_sources": [
         "GKD rules in:readme"
       ],
-      "review_status": "needs_review",
+      "review_status": "not_subscription",
       "relevance": "unclear",
       "relevance_note": "仅凭仓库元数据无法确认是否为 GKD 可导入订阅；可能是误标 Topic 或无关项目。",
       "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
       "audit_checked_at": "2026-12-13",
-      "audit_decision": "hold_evidence",
-      "audit_label": "证据不足",
-      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
+      "audit_decision": "exclude",
+      "audit_label": "无关项目",
+      "audit_reason": "复审（2026-12-13）：GitHub 仓库描述将其定位为低功耗 ARM Linux 掌机上的 libretro 前端，README 与项目主题均非 Android GKD 订阅。属于搜索关键词误命中，排除。",
       "promotion_eligible": false
     },
     {
