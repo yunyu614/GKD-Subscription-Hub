@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T11:10:13.235619+00:00",
+  "checked_at": "2026-12-13T17:13:26.177488+00:00",
   "note": "GitHub repository metadata tracks archive state and maintenance timestamps. Subscription endpoint monitoring uses HEAD response headers only (ETag, Last-Modified, Content-Length); it does not download, parse, or store subscription content. Header changes indicate possible upstream changes, not rule counts or safety. HTTP availability checks do not test rule correctness or compatibility. failure_streak counts consecutive failed checks.",
   "results": [
     {
@@ -15,7 +15,7 @@
         "stars": 952,
         "forks": 24,
         "open_issues": 13,
-        "checked_at": "2026-12-13T11:10:13.558237+00:00"
+        "checked_at": "2026-12-13T17:13:26.620541+00:00"
       },
       "checks": [
         {
@@ -28,8 +28,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "GitHub Raw",
@@ -45,15 +45,15 @@
             "etag": "\"b799cf8887fc5e61e114baa0df35676a3ef57bb0d2d1fe6ff19fbd849b07d282\"",
             "last_modified": null,
             "content_length": "609706",
-            "checked_at": "2026-12-13T11:10:14.612867+00:00",
+            "checked_at": "2026-12-13T17:13:27.413578+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "jsDelivr",
@@ -69,15 +69,15 @@
             "etag": "W/\"94daa-3c7369ebebd02873\"",
             "last_modified": null,
             "content_length": "609706",
-            "checked_at": "2026-12-13T11:10:15.676470+00:00",
+            "checked_at": "2026-12-13T17:13:27.947361+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         }
       ],
       "all_checks_ok": true
@@ -95,7 +95,7 @@
         "stars": 506,
         "forks": 9,
         "open_issues": 0,
-        "checked_at": "2026-12-13T11:10:16.431528+00:00"
+        "checked_at": "2026-12-13T17:13:28.580846+00:00"
       },
       "checks": [
         {
@@ -108,8 +108,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "npmmirror",
@@ -125,15 +125,15 @@
             "etag": null,
             "last_modified": null,
             "content_length": "597939",
-            "checked_at": "2026-12-13T11:10:18.085355+00:00",
+            "checked_at": "2026-12-13T17:13:29.865102+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "jsDelivr",
@@ -149,15 +149,15 @@
             "etag": "W/\"91fb3-b574e23e431e856b\"",
             "last_modified": null,
             "content_length": "597939",
-            "checked_at": "2026-12-13T11:10:18.538039+00:00",
+            "checked_at": "2026-12-13T17:13:30.761891+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         }
       ],
       "all_checks_ok": true
@@ -169,13 +169,13 @@
         "ok": true,
         "archived": false,
         "pushed_at": "2026-06-28T05:46:58Z",
-        "updated_at": "2026-12-13T09:36:32Z",
+        "updated_at": "2026-12-13T17:02:01Z",
         "created_at": "2024-02-02T10:43:20Z",
         "default_branch": "main",
-        "stars": 5501,
+        "stars": 5502,
         "forks": 113,
         "open_issues": 2,
-        "checked_at": "2026-12-13T11:10:19.287929+00:00"
+        "checked_at": "2026-12-13T17:13:31.397553+00:00"
       },
       "checks": [
         {
@@ -188,8 +188,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         }
       ],
       "all_checks_ok": true
@@ -201,13 +201,13 @@
         "ok": true,
         "archived": true,
         "pushed_at": "2025-02-10T10:20:16Z",
-        "updated_at": "2026-12-13T02:55:34Z",
+        "updated_at": "2026-12-13T17:01:20Z",
         "created_at": "2024-01-28T09:33:12Z",
         "default_branch": "main",
-        "stars": 1856,
+        "stars": 1855,
         "forks": 60,
         "open_issues": 0,
-        "checked_at": "2026-12-13T11:10:21.680300+00:00"
+        "checked_at": "2026-12-13T17:13:32.545224+00:00"
       },
       "checks": [],
       "all_checks_ok": null
@@ -225,7 +225,7 @@
         "stars": 17,
         "forks": 0,
         "open_issues": 1,
-        "checked_at": "2026-12-13T11:10:22.310345+00:00"
+        "checked_at": "2026-12-13T17:13:33.105007+00:00"
       },
       "checks": [],
       "all_checks_ok": null
@@ -243,7 +243,7 @@
         "stars": 23,
         "forks": 0,
         "open_issues": 0,
-        "checked_at": "2026-12-13T11:10:23.416274+00:00"
+        "checked_at": "2026-12-13T17:13:33.666868+00:00"
       },
       "checks": [
         {
@@ -256,8 +256,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "GitHub Raw",
@@ -273,15 +273,15 @@
             "etag": "\"461ca375c427047d3bdb545ad43e3a9c001751f1ae9d780eb96a4d4d151cc30a\"",
             "last_modified": null,
             "content_length": "9997",
-            "checked_at": "2026-12-13T11:10:24.311876+00:00",
+            "checked_at": "2026-12-13T17:13:34.523078+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         }
       ],
       "all_checks_ok": true
@@ -293,13 +293,13 @@
         "ok": true,
         "archived": false,
         "pushed_at": "2026-06-01T02:45:56Z",
-        "updated_at": "2026-12-12T03:28:28Z",
+        "updated_at": "2026-12-13T13:10:51Z",
         "created_at": "2023-10-06T04:02:34Z",
         "default_branch": "main",
-        "stars": 41,
+        "stars": 42,
         "forks": 1,
         "open_issues": 0,
-        "checked_at": "2026-12-13T11:10:25.021491+00:00"
+        "checked_at": "2026-12-13T17:13:35.157682+00:00"
       },
       "checks": [
         {
@@ -312,8 +312,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "Fastly jsDelivr",
@@ -329,15 +329,15 @@
             "etag": "W/\"511e-87ca616e569f8aa8\"",
             "last_modified": null,
             "content_length": "20766",
-            "checked_at": "2026-12-13T11:10:26.235926+00:00",
+            "checked_at": "2026-12-13T17:13:35.916532+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "GitHub",
@@ -353,15 +353,15 @@
             "etag": "\"a9b7f8ea6248ae3866d309dc589bd2e48f95ce55802211f30f396e1c1ae9eb5d\"",
             "last_modified": null,
             "content_length": "20766",
-            "checked_at": "2026-12-13T11:10:27.008228+00:00",
+            "checked_at": "2026-12-13T17:13:36.481429+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         }
       ],
       "all_checks_ok": true
@@ -379,7 +379,7 @@
         "stars": 5,
         "forks": 0,
         "open_issues": 0,
-        "checked_at": "2026-12-13T11:10:27.752540+00:00"
+        "checked_at": "2026-12-13T17:13:37.169403+00:00"
       },
       "checks": [
         {
@@ -392,8 +392,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         }
       ],
       "all_checks_ok": true
@@ -411,7 +411,7 @@
         "stars": 25,
         "forks": 0,
         "open_issues": 1,
-        "checked_at": "2026-12-13T11:10:31.815132+00:00"
+        "checked_at": "2026-12-13T17:13:38.278104+00:00"
       },
       "checks": [
         {
@@ -424,8 +424,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "GitHub Raw",
@@ -441,15 +441,15 @@
             "etag": "\"d76e7efaee7893ed76b7cc5bb44199bc2f0d1010d9c93740b174365945ecf0a3\"",
             "last_modified": null,
             "content_length": "864419",
-            "checked_at": "2026-12-13T11:10:32.806776+00:00",
+            "checked_at": "2026-12-13T17:13:39.138277+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "Fastly jsDelivr",
@@ -465,15 +465,15 @@
             "etag": "W/\"d30a3-2ebe0ebf408c7383\"",
             "last_modified": null,
             "content_length": "864419",
-            "checked_at": "2026-12-13T11:10:33.820294+00:00",
+            "checked_at": "2026-12-13T17:13:39.693570+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         }
       ],
       "all_checks_ok": true
@@ -491,7 +491,7 @@
         "stars": 1,
         "forks": 0,
         "open_issues": 0,
-        "checked_at": "2026-12-13T11:10:34.479128+00:00"
+        "checked_at": "2026-12-13T17:13:40.312432+00:00"
       },
       "checks": [
         {
@@ -504,8 +504,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "GitHub Raw",
@@ -521,15 +521,15 @@
             "etag": "\"e2c20d4c59b70e8638df2c83e90c3b2da0a971d66af7f2b661691739c1684580\"",
             "last_modified": null,
             "content_length": "8005",
-            "checked_at": "2026-12-13T11:10:35.405275+00:00",
+            "checked_at": "2026-12-13T17:13:41.634783+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         }
       ],
       "all_checks_ok": true
@@ -547,7 +547,7 @@
         "stars": 46,
         "forks": 3,
         "open_issues": 1,
-        "checked_at": "2026-12-13T11:10:36.063047+00:00"
+        "checked_at": "2026-12-13T17:13:42.263918+00:00"
       },
       "checks": [
         {
@@ -560,8 +560,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         }
       ],
       "all_checks_ok": true
@@ -579,7 +579,7 @@
         "stars": 0,
         "forks": 0,
         "open_issues": 0,
-        "checked_at": "2026-12-13T11:10:38.452184+00:00"
+        "checked_at": "2026-12-13T17:13:43.205228+00:00"
       },
       "checks": [
         {
@@ -592,8 +592,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "jsDelivr",
@@ -609,15 +609,15 @@
             "etag": "W/\"7083-015a5f3fd8b932d4\"",
             "last_modified": null,
             "content_length": "28803",
-            "checked_at": "2026-12-13T11:10:39.390917+00:00",
+            "checked_at": "2026-12-13T17:13:44.206114+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "GitHub Raw",
@@ -633,15 +633,15 @@
             "etag": "\"c0effcc08ebe07161229dffa405741008db6737e2dc34503fe8c816231c73329\"",
             "last_modified": null,
             "content_length": "28803",
-            "checked_at": "2026-12-13T11:10:39.894621+00:00",
+            "checked_at": "2026-12-13T17:13:44.603121+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         }
       ],
       "all_checks_ok": true
@@ -659,7 +659,7 @@
         "stars": 0,
         "forks": 0,
         "open_issues": 0,
-        "checked_at": "2026-12-13T11:10:40.554894+00:00"
+        "checked_at": "2026-12-13T17:13:45.261539+00:00"
       },
       "checks": [
         {
@@ -672,8 +672,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "GitHub Raw",
@@ -689,15 +689,15 @@
             "etag": "\"a6bad39ef596db8e528dc496a9fd709de58531fc5f693411b0bc07797cc26e28\"",
             "last_modified": null,
             "content_length": "23759",
-            "checked_at": "2026-12-13T11:10:41.546315+00:00",
+            "checked_at": "2026-12-13T17:13:46.156388+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "Fastly jsDelivr",
@@ -713,15 +713,15 @@
             "etag": "W/\"5ccf-ed910fc46f6de7be\"",
             "last_modified": null,
             "content_length": "23759",
-            "checked_at": "2026-12-13T11:10:42.165387+00:00",
+            "checked_at": "2026-12-13T17:13:46.674482+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         }
       ],
       "all_checks_ok": true
@@ -739,7 +739,7 @@
         "stars": 12,
         "forks": 0,
         "open_issues": 2,
-        "checked_at": "2026-12-13T11:10:42.846551+00:00"
+        "checked_at": "2026-12-13T17:13:47.319615+00:00"
       },
       "checks": [
         {
@@ -752,8 +752,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "GitHub Raw",
@@ -769,15 +769,15 @@
             "etag": "\"902fd3661dc0724679220982c5b99d66ad977bf01cc2aec2fb104266e0adfd79\"",
             "last_modified": null,
             "content_length": "8536",
-            "checked_at": "2026-12-13T11:10:43.775241+00:00",
+            "checked_at": "2026-12-13T17:13:48.150600+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "jsDelivr",
@@ -793,15 +793,15 @@
             "etag": "W/\"2158-ca9cb98a046a40a4\"",
             "last_modified": null,
             "content_length": "8536",
-            "checked_at": "2026-12-13T11:10:44.176433+00:00",
+            "checked_at": "2026-12-13T17:13:49.070922+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         }
       ],
       "all_checks_ok": true
@@ -819,7 +819,7 @@
         "stars": 1,
         "forks": 0,
         "open_issues": 0,
-        "checked_at": "2026-12-13T11:10:44.857260+00:00"
+        "checked_at": "2026-12-13T17:13:49.695577+00:00"
       },
       "checks": [
         {
@@ -832,8 +832,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "GitHub Raw",
@@ -849,15 +849,15 @@
             "etag": "\"6cc6ab41ec3cde8e4da1350ee4f95ab155ff543ae63233ee9e0c0deec6187282\"",
             "last_modified": null,
             "content_length": "1848",
-            "checked_at": "2026-12-13T11:10:45.813992+00:00",
+            "checked_at": "2026-12-13T17:13:50.592194+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         }
       ],
       "all_checks_ok": true
@@ -868,14 +868,14 @@
       "repo_metadata": {
         "ok": true,
         "archived": false,
-        "pushed_at": "2026-12-12T02:15:31Z",
+        "pushed_at": "2026-12-13T14:55:23Z",
         "updated_at": "2026-11-12T00:10:52Z",
         "created_at": "2026-11-08T04:20:10Z",
         "default_branch": "main",
         "stars": 0,
         "forks": 0,
         "open_issues": 0,
-        "checked_at": "2026-12-13T11:10:46.503932+00:00"
+        "checked_at": "2026-12-13T17:13:51.227547+00:00"
       },
       "checks": [
         {
@@ -888,8 +888,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "GitHub Raw",
@@ -905,15 +905,15 @@
             "etag": "\"e08ba8cd7d80ce4c1e0c19eb5d729db2ae00092bbd7a8de7876fc5d182788adf\"",
             "last_modified": null,
             "content_length": "12457",
-            "checked_at": "2026-12-13T11:10:47.610512+00:00",
+            "checked_at": "2026-12-13T17:13:52.224511+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "Xget 备用",
@@ -930,15 +930,15 @@
             "last_modified": null,
             "content_length": "17",
             "error": "HTTP Error 429: Too Many Requests",
-            "checked_at": "2026-12-13T11:10:48.478472+00:00",
+            "checked_at": "2026-12-13T17:13:53.115485+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         }
       ],
       "all_checks_ok": true
@@ -956,7 +956,7 @@
         "stars": 0,
         "forks": 0,
         "open_issues": 0,
-        "checked_at": "2026-12-13T11:10:49.173602+00:00"
+        "checked_at": "2026-12-13T17:13:53.696732+00:00"
       },
       "checks": [
         {
@@ -969,8 +969,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         }
       ],
       "all_checks_ok": true
@@ -988,7 +988,7 @@
         "stars": 0,
         "forks": 0,
         "open_issues": 0,
-        "checked_at": "2026-12-13T11:10:51.592559+00:00"
+        "checked_at": "2026-12-13T17:13:55.011462+00:00"
       },
       "checks": [
         {
@@ -1001,8 +1001,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "GitHub Raw",
@@ -1018,15 +1018,15 @@
             "etag": "\"6cf968a1fbaaba5212f56f31fcfcf61300735eb96b01ee6d4460bd9a6fe93b95\"",
             "last_modified": null,
             "content_length": "43980",
-            "checked_at": "2026-12-13T11:10:52.588197+00:00",
+            "checked_at": "2026-12-13T17:13:55.837931+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         }
       ],
       "all_checks_ok": true
@@ -1044,7 +1044,7 @@
         "stars": 0,
         "forks": 0,
         "open_issues": 0,
-        "checked_at": "2026-12-13T11:10:53.374600+00:00"
+        "checked_at": "2026-12-13T17:13:56.480778+00:00"
       },
       "checks": [
         {
@@ -1057,8 +1057,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "GitHub Raw",
@@ -1074,15 +1074,15 @@
             "etag": "\"99883366c5256e74e984322ebc0c1ca758411ed080565e4e9e07926a09f1f5fe\"",
             "last_modified": null,
             "content_length": "3732",
-            "checked_at": "2026-12-13T11:10:54.289262+00:00",
+            "checked_at": "2026-12-13T17:13:57.459317+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         }
       ],
       "all_checks_ok": true
@@ -1100,7 +1100,7 @@
         "stars": 0,
         "forks": 0,
         "open_issues": 0,
-        "checked_at": "2026-12-13T11:10:55.056947+00:00"
+        "checked_at": "2026-12-13T17:13:58.164909+00:00"
       },
       "checks": [
         {
@@ -1113,8 +1113,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "GitHub Raw",
@@ -1130,15 +1130,15 @@
             "etag": "\"a9d54d0549778135ffbe6a6e6f8e3510d9b5f2905b501a9750f39bf42265d92a\"",
             "last_modified": null,
             "content_length": "1802",
-            "checked_at": "2026-12-13T11:10:56.213479+00:00",
+            "checked_at": "2026-12-13T17:13:59.097480+00:00",
             "available": true,
-            "changed": null,
-            "change_state": "baseline"
+            "changed": false,
+            "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "Fastly jsDelivr",
@@ -1154,15 +1154,15 @@
             "etag": "W/\"70a-c17a703826bae094\"",
             "last_modified": null,
             "content_length": "1802",
-            "checked_at": "2026-12-13T11:10:57.007139+00:00",
+            "checked_at": "2026-12-13T17:13:59.614598+00:00",
             "available": true,
-            "changed": null,
-            "change_state": "baseline"
+            "changed": false,
+            "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         }
       ],
       "all_checks_ok": true
@@ -1180,7 +1180,7 @@
         "stars": 0,
         "forks": 0,
         "open_issues": 0,
-        "checked_at": "2026-12-13T11:10:57.688292+00:00"
+        "checked_at": "2026-12-13T17:14:00.270063+00:00"
       },
       "checks": [
         {
@@ -1193,8 +1193,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "Gitee 主源",
@@ -1202,7 +1202,7 @@
           "url": "https://gitee.com/wj983/gkd-subscription/raw/master/gkd.json5",
           "ok": true,
           "http_status": 200,
-          "final_url": "https://raw.giteeusercontent.com/wj983/gkd-subscription/raw/master/gkd.json5?signature=0d34o1Vbgvp_p4VCyNIEcw-Ytba1MICbwTqC6RV7KNDjD12F5yrj3DuGlwVt0ZZoo-R7Q_h1g8FP_0f1_mAtD1bxiOrHj-koZEJjBEerhhJr_6A7x6CeHiszDMzT2n88phIzEpWJrJh855ylBlrOv_HL5Xixm3spwMqu5qYsFZML4go_0KUAyQZnknYn7LrUrS1XMJY6-DRjx7CpXRitr6rcwWLW_q0KUD3K_h9ut6MEj37OBVXF6ufK5FOicmUppnDw4kjtcXQF875Ddg9_kcDi1nbUXr_dpA%3D%3D",
+          "final_url": "https://raw.giteeusercontent.com/wj983/gkd-subscription/raw/master/gkd.json5?signature=Bsm5RHL06mXjjRtd07d_nbJAnGXAOwawbcCLLVTu_uI0piCi77J8F7RVanEQs0SZFAiZnV4mg6HIzBX19SNlL9yUpaFvfStyn0s2-ckANZPN62aSLLSm7AY8oQlMncl5mXn94_XJxbZ9HhSmCbpzqVrOXpJrkp_jFT1Pqea2mPp_DlGHwYViGQHcqWf-A9skgYmlKlchZnCrfOIQ4aGoh91cx5HIf7NQrJFZb5JKC_zEeGrlbhgV8SDEvkQyRSMitFc3ADVytykEradylWe0OsqOkBlzcDpYuQ%3D%3D",
           "content_type": "text/plain; charset=utf-8",
           "endpoint_metadata": {
             "ok": true,
@@ -1210,15 +1210,15 @@
             "etag": "W/\"70f231f81b71032e7b7b85abf321ebd91815bfaf\"",
             "last_modified": null,
             "content_length": "6351",
-            "checked_at": "2026-12-13T11:11:08.543037+00:00",
+            "checked_at": "2026-12-13T17:14:16.931846+00:00",
             "available": true,
-            "changed": null,
-            "change_state": "baseline"
+            "changed": false,
+            "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "GitHub Raw 备份",
@@ -1234,15 +1234,15 @@
             "etag": "\"22cb54af831eb515285ab3295ba119e67624d1ecf6f3fe180cafe0507c42c928\"",
             "last_modified": null,
             "content_length": "1594",
-            "checked_at": "2026-12-13T11:11:09.010129+00:00",
+            "checked_at": "2026-12-13T17:14:17.332811+00:00",
             "available": true,
-            "changed": null,
-            "change_state": "baseline"
+            "changed": false,
+            "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         }
       ],
       "all_checks_ok": true
@@ -1260,7 +1260,7 @@
         "stars": 0,
         "forks": 0,
         "open_issues": 0,
-        "checked_at": "2026-12-13T11:11:09.709870+00:00"
+        "checked_at": "2026-12-13T17:14:18.005091+00:00"
       },
       "checks": [
         {
@@ -1273,8 +1273,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "GitHub Raw",
@@ -1290,15 +1290,15 @@
             "etag": "\"d8fccaf3869801343d99b7dce06d64308bb93f636bc028fb7942658c32870d10\"",
             "last_modified": null,
             "content_length": "75854",
-            "checked_at": "2026-12-13T11:11:10.811855+00:00",
+            "checked_at": "2026-12-13T17:14:18.863692+00:00",
             "available": true,
-            "changed": null,
-            "change_state": "baseline"
+            "changed": false,
+            "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         }
       ],
       "all_checks_ok": true
@@ -1316,7 +1316,7 @@
         "stars": 0,
         "forks": 0,
         "open_issues": 0,
-        "checked_at": "2026-12-13T11:11:11.522578+00:00"
+        "checked_at": "2026-12-13T17:14:19.493100+00:00"
       },
       "checks": [
         {
@@ -1329,8 +1329,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         },
         {
           "label": "GitHub Raw",
@@ -1346,15 +1346,231 @@
             "etag": "\"e745a1f259e133558bfd448939d7e4878e2d65d9cd4c1c320cb2c6bf4737b888\"",
             "last_modified": null,
             "content_length": "2630",
-            "checked_at": "2026-12-13T11:11:12.623338+00:00",
+            "checked_at": "2026-12-13T17:14:20.328474+00:00",
+            "available": true,
+            "changed": false,
+            "change_state": "unchanged"
+          },
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
+        }
+      ],
+      "all_checks_ok": true
+    },
+    {
+      "id": "chiyu33-community",
+      "declared_status": "listed",
+      "repo_metadata": {
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-06-03T07:11:48Z",
+        "updated_at": "2026-10-31T07:59:30Z",
+        "created_at": "2025-12-10T04:06:33Z",
+        "default_branch": "main",
+        "stars": 6,
+        "forks": 0,
+        "open_issues": 0,
+        "checked_at": "2026-12-13T17:14:21.006378+00:00"
+      },
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/chiyu33/GKD-CY",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://github.com/chiyu33/GKD-CY",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
+        },
+        {
+          "label": "GitHub Raw",
+          "type": "subscription",
+          "url": "https://raw.githubusercontent.com/chiyu33/GKD-CY/refs/heads/main/dist/gkd.chiyu.json5",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/chiyu33/GKD-CY/refs/heads/main/dist/gkd.chiyu.json5",
+          "content_type": "text/plain; charset=utf-8",
+          "endpoint_metadata": {
+            "ok": true,
+            "http_status": 200,
+            "etag": "\"7b4179ef567d391f3706ec62c5bd7579989ffde6883eb505915b60cf2267cfa3\"",
+            "last_modified": null,
+            "content_length": "562330",
+            "checked_at": "2026-12-13T17:14:21.957949+00:00",
             "available": true,
             "changed": null,
             "change_state": "baseline"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-13T11:10:13.235619+00:00",
-          "checked_at": "2026-12-13T11:10:13.235619+00:00"
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
+        }
+      ],
+      "all_checks_ok": true
+    },
+    {
+      "id": "becauseiloveyo-personal",
+      "declared_status": "listed",
+      "repo_metadata": {
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-09-28T12:10:47Z",
+        "updated_at": "2026-10-17T13:39:24Z",
+        "created_at": "2026-06-13T05:29:25Z",
+        "default_branch": "main",
+        "stars": 1,
+        "forks": 0,
+        "open_issues": 0,
+        "checked_at": "2026-12-13T17:14:22.689865+00:00"
+      },
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/Becauseiloveyo/subscription",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://github.com/Becauseiloveyo/subscription",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
+        },
+        {
+          "label": "GitHub Raw",
+          "type": "subscription",
+          "url": "https://raw.githubusercontent.com/Becauseiloveyo/subscription/main/dist/gkd.json5",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/Becauseiloveyo/subscription/main/dist/gkd.json5",
+          "content_type": "text/plain; charset=utf-8",
+          "endpoint_metadata": {
+            "ok": true,
+            "http_status": 200,
+            "etag": "\"e8d45dea04cbccec332b2b72c7f3e58105aca8d8399956a0eb911f32b4b280b6\"",
+            "last_modified": null,
+            "content_length": "178455",
+            "checked_at": "2026-12-13T17:14:23.682724+00:00",
+            "available": true,
+            "changed": null,
+            "change_state": "baseline"
+          },
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
+        },
+        {
+          "label": "jsDelivr",
+          "type": "subscription",
+          "url": "https://fastly.jsdelivr.net/gh/Becauseiloveyo/subscription@main/dist/gkd.json5",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://fastly.jsdelivr.net/gh/Becauseiloveyo/subscription@main/dist/gkd.json5",
+          "content_type": "application/json5",
+          "endpoint_metadata": {
+            "ok": true,
+            "http_status": 200,
+            "etag": "W/\"2b917-a5195ce599ae887d\"",
+            "last_modified": null,
+            "content_length": "178455",
+            "checked_at": "2026-12-13T17:14:24.437156+00:00",
+            "available": true,
+            "changed": null,
+            "change_state": "baseline"
+          },
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
+        }
+      ],
+      "all_checks_ok": true
+    },
+    {
+      "id": "shockbladenull-niche",
+      "declared_status": "listed",
+      "repo_metadata": {
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-07-21T02:24:00Z",
+        "updated_at": "2026-07-21T02:24:06Z",
+        "created_at": "2026-07-19T16:54:20Z",
+        "default_branch": "main",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "checked_at": "2026-12-13T17:14:25.057001+00:00"
+      },
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/shockbladenull/gkd-subscription",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://github.com/shockbladenull/gkd-subscription",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
+        },
+        {
+          "label": "GitHub Raw",
+          "type": "subscription",
+          "url": "https://raw.githubusercontent.com/shockbladenull/gkd-subscription/main/gkd.json5",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/shockbladenull/gkd-subscription/main/gkd.json5",
+          "content_type": "text/plain; charset=utf-8",
+          "endpoint_metadata": {
+            "ok": true,
+            "http_status": 200,
+            "etag": "\"5a30ab784867692b0a903a9b865782278e59e5e2e05ba7cf6dee4a0fb74d2b40\"",
+            "last_modified": null,
+            "content_length": "3802",
+            "checked_at": "2026-12-13T17:14:26.001497+00:00",
+            "available": true,
+            "changed": null,
+            "change_state": "baseline"
+          },
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
+        },
+        {
+          "label": "jsDelivr",
+          "type": "subscription",
+          "url": "https://fastly.jsdelivr.net/gh/shockbladenull/gkd-subscription@main/gkd.json5",
+          "ok": true,
+          "http_status": 200,
+          "final_url": "https://fastly.jsdelivr.net/gh/shockbladenull/gkd-subscription@main/gkd.json5",
+          "content_type": "application/json5",
+          "endpoint_metadata": {
+            "ok": true,
+            "http_status": 200,
+            "etag": "W/\"eda-d46e574926905a70\"",
+            "last_modified": null,
+            "content_length": "3802",
+            "checked_at": "2026-12-13T17:14:28.093853+00:00",
+            "available": true,
+            "changed": null,
+            "change_state": "baseline"
+          },
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-13T17:13:26.177488+00:00",
+          "checked_at": "2026-12-13T17:13:26.177488+00:00"
         }
       ],
       "all_checks_ok": true
