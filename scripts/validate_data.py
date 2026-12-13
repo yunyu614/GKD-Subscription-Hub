@@ -145,10 +145,14 @@ def validate():
     if not isinstance(events, list):
         errors.append("status/history.json events must be an array")
     else:
-        for event in events:
+        for event_index, event in enumerate(events):
             if not isinstance(event, dict) or not event.get("type") or not event.get("at"):
                 errors.append("history event missing type or timestamp")
                 break
+            for field in ("repository", "url"):
+                value = event.get(field)
+                if value and not is_public_https_url(value):
+                    errors.append(f"history event[{event_index}].{field}: URL must be an absolute HTTPS URL without credentials")
 
     return errors, warnings
 
