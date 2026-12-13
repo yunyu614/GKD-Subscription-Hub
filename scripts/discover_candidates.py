@@ -221,6 +221,32 @@ MANUAL_REVIEW_NOTES = {
 }
 
 
+PUBLIC_UPSTREAM_REDACTIONS = (
+    (r"(?i)lin-arm", "受限上游"),
+    (r"(?i)aisouler", "其他受限上游"),
+    (r"(?i)mengnianxiaoyao|梦念逍遥", "其他受限上游"),
+    (r"(?i)aoguai|奥怪", "其他受限上游"),
+    (r"(?i)mrlctate|mrlc", "其他受限上游"),
+    (r"(?i)ganlinte|甘霖", "其他上游"),
+    (r"言木七", "其他上游"),
+)
+
+
+def sanitize_public_candidate(candidate):
+    """Remove restricted upstream names from public descriptive fields."""
+    text_fields = (
+        "description", "relevance_note", "review_note", "audit_reason",
+        "audit_label", "notes", "summary",
+    )
+    for field in text_fields:
+        value = candidate.get(field)
+        if isinstance(value, str):
+            for pattern, replacement in PUBLIC_UPSTREAM_REDACTIONS:
+                value = re.sub(pattern, replacement, value)
+            candidate[field] = value
+    return candidate
+
+
 def search(query, headers):
     params = urlencode({"q": query, "sort": "updated", "order": "desc", "per_page": 100})
     request = Request(f"{API}?{params}", headers=headers)
@@ -474,6 +500,7 @@ def main():
     ]
     audit = build_audit_summary(candidates, previous_doc, hidden_by_author_policy)
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+    candidates = [sanitize_public_candidate(item) for item in candidates]
     OUTPUT.write_text(json.dumps({
         "discovered_at": datetime.now(timezone.utc).isoformat(),
         "source": API,
