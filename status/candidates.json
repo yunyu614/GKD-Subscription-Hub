@@ -34,7 +34,7 @@
   "note": "候选清单不代表已审核或推荐；发现来源仅说明仓库命中了哪些搜索条件。作者明确禁止公开展示的项目不会进入候选列表；来源限制或授权边界不清的项目不会提供订阅直链或自动转正。",
   "audit": {
     "checked_at": "2026-12-13",
-    "total_reviewed": 89,
+    "total_reviewed": 91,
     "policy": "优先收录作者明确公开提供的导入入口、可核验订阅 ID 与来源说明。未发现许可证时，仅在作者公开提供导入入口且未声明禁止目录展示的情况下，才考虑以风险提示方式链接作者托管文件；本站不复制或再分发规则文件。缺少公开导入证据、作者传播边界不清或存在明确展示限制时不转正。",
     "promotion_count": 0,
     "status_counts": {
@@ -48,7 +48,7 @@
       "id_conflict": 1,
       "archived_gkd_backup": 1,
       "pending_license_id": 2,
-      "needs_review": 2
+      "needs_review": 4
     },
     "detailed_readme_reviews": 76,
     "reviewed_sources": [
@@ -56,8 +56,8 @@
       "候选仓库描述与 GitHub 元数据",
       "既有人工来源链 / 许可审查记录"
     ],
-    "note": "本轮继续逐项核验近期活跃与高关注候选：新增 a39908646 两应用个人规则源（带脱敏快照静态回归）进入正式目录；其余多源聚合项目因上游许可/传播限制不开放导入，LL8194 因自动同意 USB 安装的高风险动作暂缓，Alone-show 因个人研究声明与滑动动作暂缓。此前新增的 Winter-Icecoke、wjz983、YuukiAS 仍保留许可证、元数据或维护时效风险提示。本站只链接作者公开自托管入口，不复制或再分发规则文件。 另复核 dlbzm/gkd-merged-subscription：虽采用 GPL-3.0 声明，但聚合来源含明确限制传播的 Lin-arm、mrlctate 与 AIsouler，不能以聚合仓库自身许可证覆盖上游权利，因此继续限制展示。 进一步逐项复核 Reev3sX、yf9571341941-cmd、Sun-7706、gekkxxlloxo、changeyao2、gmyboy、nisconder 与 mmvsboy，均涉及 Lin-arm / AIsouler 等上游规则的传播或许可边界，未开放聚合订阅入口。emptylight370 README 明确表示不希望被任何形式推广，已从公开候选中移除并加入永久隐藏策略。 本轮扩展检索新增 azad4ever2nd/subscription 与 ShiroRikka/GKD_subscription 两项候选：前者虽有 152 个应用和 1465 个规则组，但包含银行理财、支付、购买、订单提交、人脸识别及登录授权等主动动作；后者主要涉及自动抢票、选票和提交订单。两者均暂列高风险待审，不进入普通推荐目录。另发现的明确禁止国内平台传播或仅供个人学习的项目未写入公开候选清单。",
-    "total_examined": 97,
+    "note": "本轮继续逐项核验近期活跃与高关注候选：新增 a39908646 两应用个人规则源（带脱敏快照静态回归）进入正式目录；其余多源聚合项目因上游许可/传播限制不开放导入，LL8194 因自动同意 USB 安装的高风险动作暂缓，Alone-show 因个人研究声明与滑动动作暂缓。此前新增的 Winter-Icecoke、wjz983、YuukiAS 仍保留许可证、元数据或维护时效风险提示。本站只链接作者公开自托管入口，不复制或再分发规则文件。 另复核 dlbzm/gkd-merged-subscription：虽采用 GPL-3.0 声明，但聚合来源含明确限制传播的 Lin-arm、mrlctate 与 AIsouler，不能以聚合仓库自身许可证覆盖上游权利，因此继续限制展示。 进一步逐项复核 Reev3sX、yf9571341941-cmd、Sun-7706、gekkxxlloxo、changeyao2、gmyboy、nisconder 与 mmvsboy，均涉及 Lin-arm / AIsouler 等上游规则的传播或许可边界，未开放聚合订阅入口。emptylight370 README 明确表示不希望被任何形式推广，已从公开候选中移除并加入永久隐藏策略。 本轮扩展检索新增 azad4ever2nd/subscription 与 ShiroRikka/GKD_subscription 两项候选：前者虽有 152 个应用和 1465 个规则组，但包含银行理财、支付、购买、订单提交、人脸识别及登录授权等主动动作；后者主要涉及自动抢票、选票和提交订单。两者均暂列高风险待审，不进入普通推荐目录。另发现的明确禁止国内平台传播或仅供个人学习的项目未写入公开候选清单。 本轮继续检索发现 dlh996/gkd-subscription（33 个应用、115 个规则组）含较多自动登录、红包、付款后操作等功能动作，且缺少作者明确导入入口；gaofeng/GKD_subscription（21 个应用、37 个规则组）虽有构建产物，但源码仍指向模板支持地址且未配置明确更新入口。两者均保留候选，不计入可用公开源。",
+    "total_examined": 99,
     "promoted_count": 6,
     "hidden_by_author_policy": 2
   },
@@ -2538,6 +2538,52 @@
       "audit_decision": "hold_evidence",
       "audit_label": "高风险抢票动作",
       "audit_reason": "主要规则包含自动抢票、选择日期/票种、提交订单及重试等动作，存在自动交易与误操作风险；README 缺少对应风险说明和充分实测证据，暂不提供导入入口。",
+      "promotion_eligible": false
+    },
+    {
+      "full_name": "dlh996/gkd-subscription",
+      "repository": "https://github.com/dlh996/gkd-subscription",
+      "description": "dlh 的 GKD 订阅",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-02-28T03:16:59Z",
+      "updated_at": "2026-02-28T03:17:03Z",
+      "language": "TypeScript",
+      "default_branch": "main",
+      "discovery_sources": [
+        "github-code-search"
+      ],
+      "review_status": "needs_review",
+      "relevance": "high",
+      "relevance_note": "存在 33 个应用、115 个应用规则组，但功能类规则占比高，含账号、红包、支付等主动操作。",
+      "review_note": "已核对 dist/README 与 src/subscription.ts：id=611，33 个应用、115 个应用规则组，其中 30 个功能类规则；包括 QQ 自动领红包/登录授权、京东账号自动登录、美团付款后自动点击完成、微信快捷登录等。仓库未提供明确的订阅导入地址，且存在较高账户/资金误操作风险，暂不进入正式目录。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "hold_evidence",
+      "audit_label": "高风险功能动作",
+      "audit_reason": "功能类规则占比较高，涉及自动登录、红包领取、付款后操作和其他账户交互；没有作者明确提供的导入入口，需先完成逐组风险审计与入口确认。",
+      "promotion_eligible": false
+    },
+    {
+      "full_name": "gaofeng/GKD_subscription",
+      "repository": "https://github.com/gaofeng/GKD_subscription",
+      "description": "gaofeng GKD Subscription",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-02T13:43:35Z",
+      "updated_at": "2026-12-02T13:43:35Z",
+      "language": "TypeScript",
+      "default_branch": "main",
+      "discovery_sources": [
+        "github-code-search"
+      ],
+      "review_status": "needs_review",
+      "relevance": "medium",
+      "relevance_note": "近期有构建产物，覆盖 21 个应用、37 个应用规则组，但项目元数据仍保留模板默认配置。",
+      "review_note": "已核对 dist/README 与 src/subscription.ts：构建文件 ID=85415、version=15，统计 21 个应用、37 个应用规则组、无全局规则；但源码 supportUri 仍指向官方模板，未配置明确 updateUrl，README 仍是通用模板说明，未找到作者明确提供的导入地址。先保留候选，等待作者补齐正式入口与支持信息。",
+      "audit_checked_at": "2026-12-13",
+      "audit_decision": "pending_entry_authorization",
+      "audit_label": "导入入口待确认",
+      "audit_reason": "虽有构建文件和唯一 ID，但缺少作者明确发布的订阅导入地址，且支持地址仍指向模板仓库；确认入口及维护意图后再考虑转正。",
       "promotion_eligible": false
     }
   ]
