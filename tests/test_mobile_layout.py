@@ -88,3 +88,19 @@ class ProductRebuildTests(unittest.TestCase):
                     path = (ROOT / name).parent / ref
                     with self.subTest(page=name, asset=ref):
                         self.assertTrue(path.resolve().is_file(), f"missing local asset: {ref}")
+
+
+    def test_star_guide_is_available_sitewide_and_home_card_is_dismissible(self):
+        js = (ROOT / "assets/workspace-v6.js").read_text(encoding="utf-8")
+        css = (ROOT / "assets/workspace-v6.css").read_text(encoding="utf-8")
+        self.assertIn("data-star-cta", js)
+        self.assertIn("gkd-hub-star-guide-dismissed-v1", js)
+        self.assertIn("star-guide-card", js)
+        self.assertIn(".workspace-star-cta", css)
+        self.assertIn("@media(max-width:720px)", css)
+        for name in PAGES:
+            html = (ROOT / name).read_text(encoding="utf-8")
+            with self.subTest(page=name):
+                self.assertIn('./assets/workspace-v6.js', html)
+        home = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn('class="dashboard-stats"', home)
