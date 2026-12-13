@@ -28,7 +28,8 @@ class ProductRebuildTests(unittest.TestCase):
                 ]
                 self.assertEqual(inline_scripts, [], "page contains inline JavaScript")
                 self.assertNotRegex(html, r"<style\b")
-                page_script = f'<script src="./assets/{name.removesuffix(".html")}-page.js"></script>'
+                asset = "download.js" if name == "download.html" else name.removesuffix(".html") + "-page.js"
+                page_script = '<script src="./assets/' + asset + '"></script>'
                 self.assertEqual(html.count(page_script), 1)
 
     def test_local_script_and_stylesheet_references_exist(self):
