@@ -313,10 +313,6 @@ class BrowserSmokeTests(unittest.TestCase):
             self.assertEqual(failures, [], f"{path} has broken first-party runtime resources")
             page.close()
 
-if __name__ == "__main__":
-    unittest.main()
-
-
     def test_github_star_entry_is_visible_on_every_page(self):
         expected = "https://github.com/yunyu614/GKD-Subscription-Hub"
         for path in PAGES:
@@ -342,3 +338,7 @@ if __name__ == "__main__":
         page.reload(wait_until="networkidle")
         self.assertFalse(page.locator(".star-guide-card").count())
         page.close()
+
+
+if __name__ == "__main__":
+    unittest.main()
