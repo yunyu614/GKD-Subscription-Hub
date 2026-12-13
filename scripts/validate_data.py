@@ -7,7 +7,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
-VALID_SOURCE_STATUS = {"listed", "needs_review", "archived", "restricted", "broken"}
+VALID_SOURCE_STATUS = {"listed", "needs_review", "archived", "broken"}
 HIDDEN_PUBLICATION_EXCLUSIONS = {
     "shichunlai/gkd-rules", "aoguai/subscription",
     "cjy0812/ling033_gkd_rules", "yanmuq/muqi_gkd",
