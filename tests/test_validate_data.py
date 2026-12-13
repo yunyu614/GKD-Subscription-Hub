@@ -116,6 +116,11 @@ class ValidationTests(unittest.TestCase):
         self.assertEqual(source["status"], "needs_review")
         self.assertFalse(source["subscription_urls"])
 
+    def test_public_candidate_index_hides_restricted_and_unconfirmed_entries(self):
+        candidates = module.read_json(module.ROOT / "status" / "candidates.json", {}).get("candidates", [])
+        self.assertFalse(any(item.get("audit_decision") == "restricted_hold" for item in candidates))
+        self.assertFalse(any(item.get("review_status") == "pending_author_confirmation" for item in candidates))
+
     def test_public_index_contains_no_restricted_status_entries(self):
         sources = module.read_json(module.ROOT / "data" / "sources.json", [])
         self.assertFalse(any(source.get("status") == "restricted" for source in sources))
