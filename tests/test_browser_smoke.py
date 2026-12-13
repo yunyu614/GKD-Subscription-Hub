@@ -51,6 +51,25 @@ class BrowserSmokeTests(unittest.TestCase):
             self.assertEqual(errors, [])
             page.close()
 
+    def test_all_pages_have_no_uncaught_runtime_or_console_errors(self):
+        for path in PAGES:
+            page = self.browser.new_page(viewport={"width": 390, "height": 844})
+            runtime_errors = []
+            console_errors = []
+            page.on("pageerror", lambda error: runtime_errors.append(str(error)))
+            page.on(
+                "console",
+                lambda message: console_errors.append(message.text)
+                if message.type == "error" else None,
+            )
+            response = page.goto(f"{self.base}/{path}", wait_until="networkidle")
+            self.assertIsNotNone(response, path)
+            self.assertEqual(response.status, 200, path)
+            page.wait_for_timeout(200)
+            self.assertEqual(runtime_errors, [], f"{path} uncaught runtime errors")
+            self.assertEqual(console_errors, [], f"{path} console errors")
+            page.close()
+
     def test_mobile_drawer_opens_and_closes(self):
         page = self.browser.new_page(viewport={"width": 390, "height": 844})
         page.goto(f"{self.base}/index.html", wait_until="networkidle")
