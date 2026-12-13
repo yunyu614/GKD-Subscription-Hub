@@ -59,9 +59,11 @@ class WorkspaceV6Tests(unittest.TestCase):
     def test_favorites_page_is_part_of_navigation_and_local_data_flow(self):
         html = (ROOT / "favorites.html").read_text(encoding="utf-8")
         nav = (ROOT / "assets/workspace-v6.js").read_text(encoding="utf-8")
-        export = (ROOT / "assets/export-page.js").read_text(encoding="utf-8")\n        page_script = (ROOT / "assets/favorites-page.js").read_text(encoding="utf-8")
+        export = (ROOT / "assets/export-page.js").read_text(encoding="utf-8")
+        page_script = (ROOT / "assets/favorites-page.js").read_text(encoding="utf-8")
         store = (ROOT / "assets/favorites-store.js").read_text(encoding="utf-8")
-        self.assertIn('favorites-page.js', html)\n        self.assertIn('GKDFavorites.read()', page_script)
+        self.assertIn('favorites-page.js', html)
+        self.assertIn('GKDFavorites.read()', page_script)
         self.assertIn('gkd-hub-favorites', store)
         self.assertIn('favorites.html', nav)
         self.assertIn('GKDFavorites.mergeKnown', export)
