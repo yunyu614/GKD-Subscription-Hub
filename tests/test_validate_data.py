@@ -89,6 +89,42 @@ class ValidationTests(unittest.TestCase):
         self.assertEqual(summary["promoted_count"], 2)
         self.assertEqual(summary["hidden_by_author_policy"], 1)
 
+    def test_noncommercial_source_is_labeled_and_linked_without_mirroring(self):
+        sources = module.read_json(module.ROOT / "data" / "sources.json", [])
+        source = next(item for item in sources if item["id"] == "chiyu33-community")
+        self.assertEqual(source["status"], "listed")
+        self.assertEqual(source["subscription_id"], 888)
+        self.assertEqual(source["special_badges"], ["非商业使用", "维护较慢"])
+        self.assertEqual(source["review"]["author_restriction"], "non_commercial")
+        self.assertEqual(len(source["subscription_urls"]), 1)
+        self.assertIn("raw.githubusercontent.com/chiyu33/GKD-CY", source["subscription_urls"][0]["url"])
+
+    def test_new_personal_sources_have_clear_safety_badges(self):
+        sources = module.read_json(module.ROOT / "data" / "sources.json", [])
+        because = next(item for item in sources if item["id"] == "becauseiloveyo-personal")
+        shock = next(item for item in sources if item["id"] == "shockbladenull-niche")
+        self.assertEqual(because["special_badges"], ["默认仅开屏", "高风险动作默认关闭"])
+        self.assertEqual(because["subscription_id"], 2026061301)
+        self.assertEqual(shock["special_badges"], ["小众专项", "含自动签到"])
+        self.assertEqual(shock["subscription_id"], 1864279031)
+        self.assertEqual(because["status"], "listed")
+        self.assertEqual(shock["status"], "listed")
+
+    def test_personal_learning_only_source_is_not_promoted(self):
+        sources = module.read_json(module.ROOT / "data" / "sources.json", [])
+        source = next(item for item in sources if item["id"] == "yandongxu")
+        self.assertEqual(source["status"], "needs_review")
+        self.assertFalse(source["subscription_urls"])
+
+    def test_private_subscription_links_are_browser_local_only(self):
+        root = module.ROOT
+        page = (root / "index.html").read_text(encoding="utf-8")
+        script = (root / "assets" / "index-page.js").read_text(encoding="utf-8")
+        self.assertIn("本机私藏链接", page)
+        self.assertIn("PRIVATE_LINKS_KEY", script)
+        self.assertIn("localStorage.setItem(PRIVATE_LINKS_KEY", script)
+        self.assertIn("不会上传到公开目录", script)
+
     def test_real_repository_data(self):
         errors, warnings = module.validate()
         self.assertEqual(errors, [], "\n".join(errors))
