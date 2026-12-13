@@ -56,7 +56,7 @@
   },
   {
     "id": "mengnianxiaoyao",
-    "name": "其他受限上游 GKD 订阅",
+    "name": "梦念逍遥 GKD 订阅",
     "repository": "https://github.com/MengNianxiaoyao/gkd-subscription",
     "category": "个人精简订阅",
     "kind": "personal",
@@ -155,32 +155,6 @@
         }
       ]
     }
-  },
-  {
-    "id": "受限上游",
-    "name": "受限上游 GKD 订阅",
-    "repository": "https://github.com/受限上游/GKD_subscription",
-    "category": "综合订阅",
-    "kind": "upstream",
-    "status": "archived",
-    "subscription_urls": [],
-    "notes": "GitHub 仓库已归档（2026-02-13）；README 声明禁止在国内平台传播。保留历史索引，不提供订阅直链。",
-    "verified_from": "GitHub 仓库归档状态与上游 README",
-    "verified_at": "2026-12-07",
-    "review": {
-      "license_status": "restricted",
-      "license_label": "传播受限",
-      "author_restriction": "restricted",
-      "source_transparency": "author_statement",
-      "behavior_flags": [],
-      "risk_flags": [
-        "作者明确限制传播",
-        "仓库已归档",
-        "不提供导入直链"
-      ],
-      "evidence_note": "上游 README 声明禁止在国内平台传播，GitHub 仓库已归档。"
-    },
-    "author_statement_url": "https://github.com/受限上游/GKD_subscription#readme"
   },
   {
     "id": "adpro-team",
@@ -340,48 +314,6 @@
       ],
       "evidence_note": "当前未能核验 README 中的订阅地址，因此不提供导入直链。"
     }
-  },
-  {
-    "id": "受限上游-rules",
-    "name": "受限上游 个人 GKD Rules",
-    "repository": "https://github.com/受限上游/gkd-Rules",
-    "category": "个人订阅",
-    "kind": "personal",
-    "status": "listed",
-    "subscription_urls": [
-      {
-        "label": "Cloudflare Pages",
-        "url": "https://gkd-rules-777.pages.dev/gkd.json5"
-      },
-      {
-        "label": "GitHub Raw",
-        "url": "https://raw.githubusercontent.com/受限上游/gkd-Rules/main/dist/gkd.json5"
-      },
-      {
-        "label": "Fastly jsDelivr",
-        "url": "https://fastly.jsdelivr.net/gh/受限上游/gkd-Rules@main/dist/gkd.json5"
-      }
-    ],
-    "notes": "作者 README 明确给出以上入口；个人自用取向，规则默认启用范围较广，导入后建议逐项检查开关。该仓库与 受限上游/GKD_subscription 是不同项目。",
-    "verified_from": "上游 README",
-    "verified_at": "2026-12-07",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证信息待核验",
-      "author_restriction": "not_stated",
-      "source_transparency": "readme_links",
-      "behavior_flags": [
-        "broad_default_scope"
-      ],
-      "risk_flags": [
-        "默认启用范围较广",
-        "建议逐项检查规则开关"
-      ],
-      "evidence_note": "现有核验记录提示规则默认启用范围较广；与 受限上游/GKD_subscription 是不同项目。"
-    },
-    "author_statement_url": "https://github.com/受限上游/gkd-Rules#readme",
-    "verification_status": "verified",
-    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。"
   },
   {
     "id": "volcano",
