@@ -34,12 +34,12 @@
   "note": "候选清单不代表已审核或推荐。作者明确限制公开展示/传播、或尚未确认允许公开展示的项目会从公开候选中排除；受限来源不会提供订阅直链。",
   "audit": {
     "checked_at": "2026-12-14",
-    "total_reviewed": 64,
+    "total_reviewed": 66,
     "policy": "优先收录作者明确公开提供的导入入口、可核验订阅 ID 与来源说明。未发现许可证时，仅在作者公开提供导入入口且未声明禁止目录展示的情况下，才考虑以风险提示方式链接作者托管文件；本站不复制或再分发规则文件。缺少公开导入证据、作者传播边界不清或存在明确展示限制时不转正。",
     "promotion_count": 0,
     "status_counts": {
       "not_subscription": 18,
-      "needs_review": 13,
+      "needs_review": 15,
       "template_fork": 24,
       "pending_entry_authorization": 1,
       "policy_limited": 1,
@@ -49,14 +49,14 @@
       "archived_gkd_backup": 1,
       "pending_license_id": 2
     },
-    "detailed_readme_reviews": 76,
+    "detailed_readme_reviews": 78,
     "reviewed_sources": [
       "候选仓库 README",
       "候选仓库描述与 GitHub 元数据",
       "既有人工来源链 / 许可审查记录"
     ],
-    "note": "本轮继续扩大 GitHub 主题与 README 检索。新增候选均保留在待核验页，不提供导入直链；作者明确禁止公开展示或传播的项目继续排除。只有核实作者公开入口、规则来源与许可边界后才转入正式目录。",
-    "total_examined": 120,
+    "note": "本轮继续扩展 GitHub 主题与 README 检索，并人工加入两项多来源整合订阅作为待补证据线索。它们的公开入口不等于已获得所有上游授权；候选页不展示订阅直链，不自动转正。作者明确禁止公开展示或传播的项目继续排除。",
+    "total_examined": 122,
     "promoted_count": 6,
     "hidden_by_author_policy": 53
   },
@@ -1857,6 +1857,68 @@
       "audit_label": "待补充来源与授权证据",
       "audit_reason": "README 声明订阅派生自 AIsouler/GKD_subscription，且明确不授予超出上游条款的许可；尚无原作者对该衍生版本公开再分发的独立授权证据。仅保留审核线索，不提供导入直链。",
       "promotion_eligible": false
+    },
+    {
+      "full_name": "Dear-Ded/gkd-subscription",
+      "repository": "https://github.com/Dear-Ded/gkd-subscription",
+      "description": "清净 · GKD 精选订阅——集百家之所长：精选底座 + 每日增量 + 自有精修，每日自动合并维护，还你一个清净屏幕",
+      "stars": 15,
+      "forks": 0,
+      "pushed_at": "2026-12-13T04:35:36Z",
+      "updated_at": "2026-12-13T03:05:27Z",
+      "language": "Python",
+      "topics": [
+        "gkd",
+        "gkd-subscription",
+        "merged-subscription"
+      ],
+      "default_branch": "main",
+      "discovery_sources": [
+        "GitHub repository search: GKD subscription",
+        "人工 README 复核"
+      ],
+      "review_status": "needs_review",
+      "relevance": "integrated_subscription",
+      "relevance_note": "存在公开订阅入口且持续维护，但属于多来源整合订阅，需核对各上游规则的许可与再传播边界。",
+      "review_note": "README 声明每日合并多个上游订阅，并列出 AIsouler、Lin-arm、奥怪、Mrlc、GK-Lemon-D、YaChengMu 等来源；其中部分上游曾明确限制公开传播。尚未取得逐项来源授权及整合再传播许可证据，因此只保留仓库审核线索，不展示订阅直链、不提供导入入口、不进入正式目录。",
+      "audit_checked_at": "2026-12-14",
+      "audit_decision": "hold_evidence",
+      "audit_label": "多来源授权待核验",
+      "audit_reason": "公开 README 提供整合订阅入口且仓库近期有维护活动，但明确采用多来源合并架构；部分被引用上游具有传播限制，未能确认全部上游授权覆盖整合后的公开分发。必须取得逐项来源许可证据后再考虑收录。",
+      "promotion_eligible": false,
+      "subscription_urls": [],
+      "import_url": null
+    },
+    {
+      "full_name": "timyang2005/gkd-merged-subscription",
+      "repository": "https://github.com/timyang2005/gkd-merged-subscription",
+      "description": "GKD订阅规则合并版 - 整合多个优质订阅源",
+      "stars": 13,
+      "forks": 1,
+      "pushed_at": "2026-05-29T16:56:20Z",
+      "updated_at": "2026-11-19T11:05:50Z",
+      "language": "Python",
+      "topics": [
+        "gkd",
+        "gkd-subscription",
+        "merged-subscription"
+      ],
+      "default_branch": "main",
+      "discovery_sources": [
+        "GitHub repository search: GKD subscription",
+        "人工 README 复核"
+      ],
+      "review_status": "needs_review",
+      "relevance": "integrated_subscription",
+      "relevance_note": "README 公开给出整合订阅地址，但来源链、许可和持续维护情况尚不足以支持正式收录。",
+      "review_note": "README 声称合并甘霖、梦念逍遥、Mrlc、AIsouler、奥怪等多个订阅，提供 JSON5/JSON 入口；但未见逐项来源许可、整合授权或明确许可证说明。仓库最近推送时间为 2026-05-29，当前不作为活跃维护来源。仅保留仓库审核线索，不展示订阅直链、不提供导入入口、不进入正式目录。",
+      "audit_checked_at": "2026-12-14",
+      "audit_decision": "hold_evidence",
+      "audit_label": "来源许可与维护待核验",
+      "audit_reason": "公开 README 提供多来源合并订阅入口，但未能核实各上游来源的许可及整合再分发授权；最近推送时间较早，维护活跃度也需重新确认。未取得证据前不展示导入链接、不转入正式目录。",
+      "promotion_eligible": false,
+      "subscription_urls": [],
+      "import_url": null
     }
   ]
 }
