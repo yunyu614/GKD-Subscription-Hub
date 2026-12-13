@@ -56,9 +56,9 @@
       "既有人工来源链 / 许可审查记录"
     ],
     "note": "本轮扩大 GitHub 主题与 README 检索，人工新增多来源整合订阅及一个入口说明不足的项目作为待补证据线索。所有候选均不展示订阅直链、不自动转正；作者明确禁止公开展示或传播的项目继续排除。",
-    "total_examined": 217,
+    "total_examined": 147,
     "promoted_count": 6,
-    "hidden_by_author_policy": 149,
+    "hidden_by_author_policy": 79,
     "hidden_candidate_count": 24
   },
   "candidates": [
