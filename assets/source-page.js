@@ -13,13 +13,16 @@ function render(source,status,history){
 const r=source.review||{},meta=status?.repo_metadata||{},flags=r.risk_flags||[],behavior=r.behavior_flags||[];
 const entryVerified=source.status==="listed"&&(source.subscription_urls||[]).length>0&&source.verification_status==="verified";
 const recommendation=source.recommendation_status==="recommended";
+const caution=source.recommendation_status==="caution";
+const specialBadges=(source.special_badges||[]).map(x=>'<span class="pill">'+esc(x)+'</span>').join("");
 $("name").textContent=source.name;$("description").textContent=source.category+" · "+source.repository;
-let out='<section class="panel"><div class="eyebrow">项目概览</div><div class="meta"><span class="pill '+esc(source.status)+'">'+esc(statusLabels[source.status]||source.status)+'</span>'+(entryVerified?'<span class="pill">订阅入口已核验</span>':source.status==="listed"?'<span class="pill">目录信息已核验</span>':'')+(recommendation?'<span class="pill listed">推荐</span>':'')+'<span class="pill">'+esc(source.category)+'</span><span class="pill">'+esc(source.kind||"未分类")+'</span></div>';
+let out='<section class="panel"><div class="eyebrow">项目概览</div><div class="meta"><span class="pill '+esc(source.status)+'">'+esc(statusLabels[source.status]||source.status)+'</span>'+(entryVerified?'<span class="pill">订阅入口已核验</span>':source.status==="listed"?'<span class="pill">目录信息已核验</span>':'')+(recommendation?'<span class="pill listed">推荐</span>':'')+(caution?'<span class="pill caution">需谨慎</span>':'')+specialBadges+'<span class="pill">'+esc(source.category)+'</span><span class="pill">'+esc(source.kind||"未分类")+'</span></div>';
 out+=row("上游仓库",'<a href="'+esc(source.repository)+'" target="_blank" rel="noopener">'+esc(source.repository)+' ↗</a>');
 if(source.upstream)out+=row("上游来源",esc(source.upstream));
 out+=row("项目类型",esc(kindLabels[source.kind]||source.kind||"未分类"))+(source.subscription_id!==undefined?row("上游订阅 ID",esc(source.subscription_id)):"")+row("目录核验来源",esc(source.verified_from||"未记录"))+row("目录核验日期",esc(source.verified_at||"未记录"))+row("目录说明",esc(source.notes||"暂无说明"));
 if(entryVerified&&source.verification_note)out+=row("入口核验说明",esc(source.verification_note));
 if(recommendation&&source.recommendation_note)out+=row("推荐依据",esc(source.recommendation_note));
+if(caution&&source.recommendation_note)out+=row("收录提醒",esc(source.recommendation_note));
 out+='</section>';
 const chain=source.source_chain_review;
 if(chain){
