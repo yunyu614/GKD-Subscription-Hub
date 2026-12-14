@@ -58,7 +58,7 @@ class ValidationTests(unittest.TestCase):
             if item.get("source_updated_at") is None:
                 self.assertEqual(item.get("source_freshness"), "unknown")
             else:
-                self.assertRegex(item["source_updated_at"], r"^\\d{4}-\\d{2}-\\d{2}$")
+                self.assertRegex(item["source_updated_at"], r"^\d{4}-\d{2}-\d{2}$")
                 self.assertNotEqual(item.get("source_freshness"), "unknown")
         stale = [item for item in rules if item.get("source_freshness") == "stale"]
         unknown = [item for item in rules if item.get("source_freshness") == "unknown"]
