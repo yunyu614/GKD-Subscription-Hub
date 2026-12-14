@@ -31,13 +31,19 @@ if(privateAdd){
  renderPrivateLinks();
 }
 
-Promise.all([fetch('./status/candidates.json').then(r=>r.json()),fetch('./status/status.json').then(r=>r.json())]).then(([c,s])=>{$('candidateCount').textContent=(c.candidates||[]).length;$('failedCount').textContent=(s.results||[]).filter(x=>(x.checks||[]).some(y=>y.type==='subscription'&&!y.ok)).length}).catch(()=>{$('candidateCount').textContent='—';$('failedCount').textContent='—'});
+Promise.all([fetch('./status/candidates.json').then(r=>r.json()),fetch('./status/status.json').then(r=>r.json())]).then(([c,s])=>{$('candidateCount').textContent=(c.candidates||[]).length;$('failedCount').textContent=(s.results||[]).filter(x=>(x.checks||[]).some(y=>y.type==='subscription'&&!y.ok&&y.availability!=='unknown')).length}).catch(()=>{$('candidateCount').textContent='—';$('failedCount').textContent='—'});
 fetch('./data/gkd-releases.json').then(r=>r.json()).then(d=>{$('releaseTag').textContent=d.latest_stable_tag||'—'}).catch(()=>{$('releaseTag').textContent='—'});
 
 
 // App-level rule index: each row links to the author's original subscription.
 const ruleEsc=esc;
 let ruleItems=[];
+function ruleFreshness(x){
+ if(!x.source_updated_at)return '<div class="rule-freshness unknown">来源更新时间未注明，建议导入前查看作者仓库。</div>';
+ const days=Math.floor((Date.now()-new Date(x.source_updated_at+'T00:00:00Z').getTime())/86400000);
+ const old=days>180;
+ return '<div class="rule-freshness '+(old?'stale':'current')+'">来源版本 '+ruleEsc(x.source_version||'未注明')+' · '+ruleEsc(x.source_updated_at)+(old?' · 已超过 180 天，建议先核对上游更新':'')+'</div>';
+}
 function renderRuleItems(){
  const host=$('ruleRows');if(!host)return;
  const q=$('ruleSearch').value.trim().toLowerCase(),cat=$('ruleCategory').value;
