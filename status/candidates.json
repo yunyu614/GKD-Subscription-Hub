@@ -45,9 +45,8 @@
       "policy_limited": 4,
       "pending_authorization": 1,
       "no_remote_entry": 2,
-      "id_conflict": 1,
-      "archived_gkd_backup": 1,
-      "pending_license_id": 2
+      "pending_license_id": 3,
+      "archived_gkd_backup": 1
     },
     "detailed_readme_reviews": 79,
     "reviewed_sources": [
@@ -734,14 +733,14 @@
         "GKD subscription in:readme",
         "GKD rules in:readme"
       ],
-      "review_status": "id_conflict",
+      "review_status": "pending_license_id",
       "relevance": "unclear",
       "relevance_note": "已人工核验 README：请结合下方人工备注确认订阅入口、授权、元数据和维护条件；候选不代表推荐。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 该仓库公开订阅文件 id=0，可能与 GKD 内置默认订阅冲突；待确认前不建议导入。",
-      "audit_checked_at": "2026-12-13",
+      "review_note": "已复核 README、package.json 与仓库元数据：有公开订阅入口和较完整覆盖说明，但未公布订阅 ID；package.json 仍保留上游 @gkd-kit/subscription / lisonge / MIT 元数据，不能直接当作本仓库规则的完整许可证据。",
+      "audit_checked_at": "2026-12-14",
       "audit_decision": "hold_evidence",
-      "audit_label": "入口、许可或来源证据待补",
-      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 该仓库公开订阅文件 id=0，可能与 GKD 内置默认订阅冲突；待确认前不建议导入。",
+      "audit_label": "订阅身份与许可范围待核验",
+      "audit_reason": "复审（2026-12-14）：README 提供 Raw 导入入口，标注 v185、约 610 个应用及 1371 个规则组，并说明默认仅启用开屏广告；但 README 未公布订阅 ID。package.json 使用 @gkd-kit/subscription、author=lisonge、MIT 等上游模板元数据，仓库本身不是 GitHub fork，无法据此确认 MIT 声明覆盖该仓库当前规则内容。需要作者说明订阅身份、项目来源及许可适用范围后再评估；当前不提供导入直链。",
       "promotion_eligible": false
     },
     {
