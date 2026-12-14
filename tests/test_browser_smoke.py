@@ -201,6 +201,15 @@ class BrowserSmokeTests(unittest.TestCase):
         self.assertEqual(button.get_attribute("aria-pressed"), "true")
         page.close()
 
+    def test_source_detail_surfaces_caution_and_special_risk_badges(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto(f"{self.base}/source.html?id=volcano", wait_until="networkidle")
+        self.assertIn("需谨慎", page.locator(".meta").inner_text())
+        self.assertIn("AI 生成", page.locator(".meta").inner_text())
+        self.assertIn("许可证待核验", page.locator(".meta").inner_text())
+        self.assertIn("收录提醒", page.locator("#content").inner_text())
+        page.close()
+
     def test_favorites_store_normalizes_and_handles_storage_errors(self):
         page = self.browser.new_page(viewport={"width": 390, "height": 844})
         page.goto(f"{self.base}/index.html", wait_until="networkidle")
