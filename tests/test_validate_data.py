@@ -49,6 +49,22 @@ class ValidationTests(unittest.TestCase):
         keys = [(item.get("app", "").strip().casefold(), item.get("rule", "").strip().casefold(), item.get("source_id", "").strip().casefold()) for item in rules]
         self.assertEqual(len(keys), len(set(keys)))
 
+    def test_rule_index_exposes_source_freshness_and_full_subscription_semantics(self):
+        rule_doc = module.read_json(module.ROOT / "data" / "rules.json", {})
+        rules = rule_doc.get("rules", [])
+        self.assertTrue(rules)
+        self.assertTrue(all(item.get("source_freshness") in {"current", "stale", "unknown"} for item in rules))
+        for item in rules:
+            if item.get("source_updated_at") is None:
+                self.assertEqual(item.get("source_freshness"), "unknown")
+            else:
+                self.assertRegex(item["source_updated_at"], r"^\\d{4}-\\d{2}-\\d{2}$")
+                self.assertNotEqual(item.get("source_freshness"), "unknown")
+        stale = [item for item in rules if item.get("source_freshness") == "stale"]
+        unknown = [item for item in rules if item.get("source_freshness") == "unknown"]
+        self.assertTrue(stale)
+        self.assertTrue(unknown)
+
     def test_candidate_queue_never_exposes_import_links_or_auto_promotes(self):
         document = module.read_json(module.ROOT / "status" / "candidates.json", {})
         candidates = document.get("candidates", [])
