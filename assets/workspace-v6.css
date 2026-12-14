@@ -469,3 +469,9 @@ body:has(.workspace-topbar) .lineage-toolbar{grid-template-columns:minmax(220px,
 .private-link-actions .btn{min-height:32px;padding:5px 9px;font-size:10px}
 .private-empty{padding:13px;border:1px dashed #e5dcd3;border-radius:8px;color:#9a9fa5;font-size:11px;text-align:center;background:#fff9}
 @media(max-width:600px){.source-tags{justify-content:flex-start;max-width:100%;margin-top:8px}.private-catalog{padding:16px}.private-catalog-head{display:block}.private-only-tag{display:inline-flex;margin-top:9px}.private-link-entry{flex-direction:column}.private-link-entry .btn{width:100%}.private-link-row{align-items:flex-start;flex-direction:column}.private-link-actions{width:100%}.private-link-actions .btn{flex:1}}
+
+/* Rule index: source freshness is explicit metadata, not a safety score. */
+.rule-freshness{margin-top:7px;padding:7px 9px;border-radius:7px;font-size:11px;line-height:1.55}
+.rule-freshness.stale{background:#fff4e8;color:#8a4b18;border:1px solid #f0d7bd}
+.rule-freshness.unknown{background:#f3f5f7;color:#65717d;border:1px solid #e2e6ea}
+.rule-freshness.current{background:#edf7f0;color:#286747;border:1px solid #d4eadb}
