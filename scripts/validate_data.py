@@ -165,6 +165,15 @@ def validate():
     status_counts = audit.get("status_counts", {})
     if not isinstance(status_counts, dict) or sum(int(value) for value in status_counts.values()) != len(candidates):
         errors.append("candidate audit status_counts must sum to candidate count")
+    hidden_total = audit.get("hidden_by_author_policy", 0)
+    hidden_current = audit.get("hidden_candidate_count", 0)
+    promoted_total = audit.get("promoted_count", 0)
+    if not all(isinstance(value, int) and value >= 0 for value in (hidden_total, hidden_current, promoted_total)):
+        errors.append("candidate audit hidden/promoted counters must be non-negative integers")
+    elif hidden_current > hidden_total:
+        errors.append("candidate audit hidden_candidate_count cannot exceed cumulative hidden_by_author_policy")
+    elif int(audit.get("total_examined", 0) or 0) < len(candidates) + promoted_total + hidden_total:
+        errors.append("candidate audit total_examined is smaller than its component counters")
     candidate_names = set()
     for index, candidate in enumerate(candidates):
         if not isinstance(candidate, dict):
