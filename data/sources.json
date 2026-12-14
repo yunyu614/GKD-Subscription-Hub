@@ -332,23 +332,42 @@
         "url": "https://fastly.jsdelivr.net/gh/VolcanoSAhrimp/gkd-rule@main/dist/gkd.json5"
       }
     ],
-    "notes": "上游 README 明确给出 GitHub Raw 与 Fastly jsDelivr 入口；其它维护信息待持续观察。",
+    "notes": "作者 README 明确提供 GitHub Pages、Raw 与 jsDelivr 订阅入口，版本文件确认 id=557、version=79。README 明确声明项目由 AI 生成；仓库未找到 LICENSE，规则行为与授权信息需用户自行核对。仅链接作者发布源，不复制规则正文。",
     "verified_from": "上游 README",
-    "verified_at": "2026-12-07",
+    "verified_at": "2026-12-14",
     "review": {
       "license_status": "unknown",
-      "license_label": "许可证信息待核验",
+      "license_label": "未找到明确许可证",
       "author_restriction": "not_stated",
-      "source_transparency": "readme_links",
-      "behavior_flags": [],
-      "risk_flags": [
-        "持续维护情况需观察"
+      "source_transparency": "author_generated",
+      "behavior_flags": [
+        "作者声明由 AI 生成",
+        "默认仅启用开屏广告类规则（按作者源码配置说明）"
       ],
-      "evidence_note": "作者 README 提供订阅入口；其它维护信息以持续检测为准。"
+      "risk_flags": [
+        "未找到明确许可证",
+        "作者声明由 AI 生成，启用前应逐项检查规则行为",
+        "最近推送时间为 2026-12-10，仍需持续观察维护"
+      ],
+      "evidence_note": "已检查 README、LICENSE 路径、dist/gkd.version.json5、src/subscription.ts 与 GitHub 仓库元数据。README 明确给出多个作者托管入口并声明“这是AI生成的”；版本文件为 id=557、version=79；src/subscription.ts 将非开屏广告规则设为默认关闭。LICENSE 文件不存在。未读取或复制规则正文，verified 仅确认入口可追溯。"
     },
     "author_statement_url": "https://github.com/VolcanoSAhrimp/gkd-rule#readme",
     "verification_status": "verified",
-    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。"
+    "verification_note": "已核对作者 README、版本元数据与 GitHub Raw/Pages 发布说明；verified 仅表示公开入口可追溯，不代表规则安全、准确或逐条实测。",
+    "subscription_id": 557,
+    "subscription_version": 79,
+    "special_badges": [
+      "AI 生成",
+      "许可证待核验"
+    ],
+    "recommendation_status": "caution",
+    "recommendation_note": "作者明确声明由 AI 生成，且未找到许可证。可作为有明确导入入口的实验性来源参考；启用前请逐项检查规则行为，不应仅凭订阅可导入就默认信任。",
+    "source_chain_review": {
+      "checked_at": "2026-12-14",
+      "status": "author_generated_source_not_fully_audited",
+      "summary": "README 声明项目由 AI 生成；src/subscription.ts 显示订阅由仓库本地 apps 配置构建，并未在该文件中声明整份第三方订阅合并。此次未读取规则正文，不能据此推断每条规则均为原创或完成逐项溯源。",
+      "sources": []
+    }
   },
   {
     "id": "ym-wei",
