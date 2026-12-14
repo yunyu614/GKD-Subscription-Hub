@@ -130,6 +130,17 @@ def validate():
             errors.append(f"{prefix}.source_url: URL must be absolute HTTPS")
         elif source and item.get("source_url") not in [x.get("url") for x in source.get("subscription_urls", []) if isinstance(x, dict)]:
             errors.append(f"{prefix}: source_url is not one of the source's declared import URLs")
+        freshness = item.get("source_freshness")
+        updated_at = item.get("source_updated_at")
+        if freshness not in {"current", "stale", "unknown"}:
+            errors.append(f"{prefix}: source_freshness must be current, stale, or unknown")
+        if updated_at is None:
+            if freshness != "unknown":
+                errors.append(f"{prefix}: missing source_updated_at must be marked unknown")
+        elif not isinstance(updated_at, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", updated_at):
+            errors.append(f"{prefix}: source_updated_at must use YYYY-MM-DD")
+        elif freshness == "unknown":
+            errors.append(f"{prefix}: dated source cannot be marked unknown")
 
     status_results = status.get("results", []) if isinstance(status, dict) else []
     status_ids = [x.get("id") for x in status_results if isinstance(x, dict)]
