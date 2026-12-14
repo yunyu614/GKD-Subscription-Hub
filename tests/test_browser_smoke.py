@@ -81,6 +81,24 @@ class BrowserSmokeTests(unittest.TestCase):
             self.assertLessEqual(size, 16, f"brand title too large at {width}px: {size}px")
             page.close()
 
+    def test_desktop_sidebar_is_exposed_to_accessibility_tree(self):
+        page = self.browser.new_page(viewport={"width": 1280, "height": 900})
+        page.goto(f"{self.base}/index.html", wait_until="networkidle")
+        sidebar = page.locator(".workspace-sidebar")
+        self.assertEqual(sidebar.get_attribute("aria-hidden"), "false")
+        self.assertFalse(sidebar.evaluate("el => el.inert"))
+        self.assertTrue(sidebar.locator("a").first.is_visible())
+        page.close()
+
+    def test_rule_index_discloses_source_freshness(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto(f"{self.base}/index.html", wait_until="networkidle")
+        self.assertGreater(page.locator(".rule-freshness.stale").count(), 0)
+        self.assertGreater(page.locator(".rule-freshness.unknown").count(), 0)
+        self.assertIn("已超过 180 天", page.locator(".rule-freshness.stale").first.inner_text())
+        self.assertIn("未注明", page.locator(".rule-freshness.unknown").first.inner_text())
+        page.close()
+
     def test_candidate_queue_reports_promoted_sources(self):
         page = self.browser.new_page(viewport={"width": 390, "height": 844})
         page.goto(f"{self.base}/candidates.html", wait_until="networkidle")
