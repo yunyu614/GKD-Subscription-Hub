@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-14",
   "count": 63,
-  "note": "此索引逐条列出上游 README 公开列明的应用规则。导入链接仍指向规则作者原始托管地址；索引条目不代表逐条真机验证。",
+  "note": "此索引逐条列出上游 README 公开列明的应用规则。导入链接仍指向规则作者原始托管地址；索引条目不代表逐条真机验证。 来源版本日期按作者 README 标记记录；未注明日期的来源标记为未知，超过 180 天的版本标记为较旧。规则索引只指向作者托管的整份订阅。",
   "rules": [
     {
       "id": "ckylin-01",
@@ -13,7 +13,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-02",
@@ -25,7 +28,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-03",
@@ -37,7 +43,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-04",
@@ -49,7 +58,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-05",
@@ -61,7 +73,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-06",
@@ -75,7 +90,10 @@
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
       "risk_flags": [
         "作者标注不稳定，建议单独观察"
-      ]
+      ],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-07",
@@ -87,7 +105,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-08",
@@ -99,7 +120,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-09",
@@ -111,7 +135,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-10",
@@ -123,7 +150,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-11",
@@ -137,7 +167,10 @@
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
       "risk_flags": [
         "作者标注不稳定，建议单独观察"
-      ]
+      ],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-12",
@@ -151,7 +184,10 @@
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
       "risk_flags": [
         "作者标注不稳定，建议单独观察"
-      ]
+      ],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-13",
@@ -163,7 +199,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-14",
@@ -175,7 +214,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-15",
@@ -187,7 +229,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-16",
@@ -199,7 +244,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-17",
@@ -211,7 +259,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-18",
@@ -223,7 +274,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-19",
@@ -235,7 +289,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-20",
@@ -247,7 +304,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-21",
@@ -259,7 +319,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-22",
@@ -271,7 +334,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-24",
@@ -283,7 +349,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-25",
@@ -295,7 +364,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-26",
@@ -307,7 +379,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-27",
@@ -319,7 +394,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-28",
@@ -331,7 +409,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-29",
@@ -343,7 +424,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-30",
@@ -355,7 +439,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-31",
@@ -367,7 +454,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-32",
@@ -379,7 +469,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-33",
@@ -391,7 +484,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-34",
@@ -403,7 +499,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-35",
@@ -415,7 +514,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-36",
@@ -427,7 +529,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "ckylin-37",
@@ -439,7 +544,10 @@
       "source_name": "CKylin GKD 补充规则",
       "source_url": "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json",
       "source_note": "作者 README 列出的补充规则；该订阅定位为广告屏蔽，不包含抢红包等功能。规则表标记 2026-06-01 v26。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": "2026-06-01",
+      "source_version": "v26",
+      "source_freshness": "stale"
     },
     {
       "id": "search-history-01",
@@ -451,7 +559,10 @@
       "source_name": "GKD 搜索历史自动清理规则",
       "source_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     },
     {
       "id": "search-history-02",
@@ -463,7 +574,10 @@
       "source_name": "GKD 搜索历史自动清理规则",
       "source_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     },
     {
       "id": "search-history-03",
@@ -475,7 +589,10 @@
       "source_name": "GKD 搜索历史自动清理规则",
       "source_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     },
     {
       "id": "search-history-04",
@@ -487,7 +604,10 @@
       "source_name": "GKD 搜索历史自动清理规则",
       "source_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     },
     {
       "id": "search-history-05",
@@ -499,7 +619,10 @@
       "source_name": "GKD 搜索历史自动清理规则",
       "source_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     },
     {
       "id": "search-history-06",
@@ -511,7 +634,10 @@
       "source_name": "GKD 搜索历史自动清理规则",
       "source_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     },
     {
       "id": "search-history-07",
@@ -523,7 +649,10 @@
       "source_name": "GKD 搜索历史自动清理规则",
       "source_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     },
     {
       "id": "search-history-08",
@@ -535,7 +664,10 @@
       "source_name": "GKD 搜索历史自动清理规则",
       "source_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     },
     {
       "id": "search-history-09",
@@ -547,7 +679,10 @@
       "source_name": "GKD 搜索历史自动清理规则",
       "source_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     },
     {
       "id": "search-history-10",
@@ -559,7 +694,10 @@
       "source_name": "GKD 搜索历史自动清理规则",
       "source_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     },
     {
       "id": "search-history-11",
@@ -571,7 +709,10 @@
       "source_name": "GKD 搜索历史自动清理规则",
       "source_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     },
     {
       "id": "search-history-12",
@@ -585,7 +726,10 @@
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
       "risk_flags": [
         "实验性坐标点击规则默认关闭，确认界面匹配后再启用"
-      ]
+      ],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     },
     {
       "id": "search-history-13",
@@ -597,7 +741,10 @@
       "source_name": "GKD 搜索历史自动清理规则",
       "source_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     },
     {
       "id": "search-history-14",
@@ -609,7 +756,10 @@
       "source_name": "GKD 搜索历史自动清理规则",
       "source_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     },
     {
       "id": "search-history-15",
@@ -621,7 +771,10 @@
       "source_name": "GKD 搜索历史自动清理规则",
       "source_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     },
     {
       "id": "search-history-16",
@@ -633,7 +786,10 @@
       "source_name": "GKD 搜索历史自动清理规则",
       "source_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     },
     {
       "id": "search-history-17",
@@ -645,7 +801,10 @@
       "source_name": "GKD 搜索历史自动清理规则",
       "source_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     },
     {
       "id": "search-history-18",
@@ -657,7 +816,10 @@
       "source_name": "GKD 搜索历史自动清理规则",
       "source_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     },
     {
       "id": "search-history-19",
@@ -669,7 +831,10 @@
       "source_name": "GKD 搜索历史自动清理规则",
       "source_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     },
     {
       "id": "search-history-20",
@@ -681,7 +846,10 @@
       "source_name": "GKD 搜索历史自动清理规则",
       "source_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     },
     {
       "id": "search-history-21",
@@ -693,7 +861,10 @@
       "source_name": "GKD 搜索历史自动清理规则",
       "source_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     },
     {
       "id": "search-history-22",
@@ -705,7 +876,10 @@
       "source_name": "GKD 搜索历史自动清理规则",
       "source_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     },
     {
       "id": "search-history-23",
@@ -717,7 +891,10 @@
       "source_name": "GKD 搜索历史自动清理规则",
       "source_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     },
     {
       "id": "search-history-24",
@@ -729,7 +906,10 @@
       "source_name": "GKD 搜索历史自动清理规则",
       "source_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     },
     {
       "id": "search-history-25",
@@ -741,7 +921,10 @@
       "source_name": "GKD 搜索历史自动清理规则",
       "source_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     },
     {
       "id": "search-history-26",
@@ -753,7 +936,10 @@
       "source_name": "GKD 搜索历史自动清理规则",
       "source_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     },
     {
       "id": "search-history-27",
@@ -765,7 +951,10 @@
       "source_name": "GKD 搜索历史自动清理规则",
       "source_url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
       "source_note": "作者说明规则只在进入对应搜索页/历史记录页后执行，不会从应用首页自动导航。",
-      "risk_flags": []
+      "risk_flags": [],
+      "source_updated_at": null,
+      "source_version": null,
+      "source_freshness": "unknown"
     }
   ]
 }
