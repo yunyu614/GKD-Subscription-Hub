@@ -71,6 +71,8 @@ class ValidationTests(unittest.TestCase):
         audit = document.get("audit", {})
         self.assertEqual(audit.get("total_reviewed"), len(candidates))
         self.assertEqual(sum(audit.get("status_counts", {}).values()), len(candidates))
+        self.assertGreaterEqual(audit.get("hidden_by_author_policy", 0), audit.get("hidden_candidate_count", 0))
+        self.assertGreaterEqual(audit.get("total_examined", 0), len(candidates) + audit.get("promoted_count", 0) + audit.get("hidden_by_author_policy", 0))
         for candidate in candidates:
             self.assertFalse(candidate.get("subscription_urls"))
             self.assertFalse(candidate.get("import_url"))
