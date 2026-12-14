@@ -132,7 +132,7 @@ class ValidationTests(unittest.TestCase):
         source = next(item for item in sources if item["id"] == "chiyu33-community")
         self.assertEqual(source["status"], "listed")
         self.assertEqual(source["subscription_id"], 888)
-        self.assertEqual(source["special_badges"], ["非商业使用", "维护较慢", "许可证待核验"])
+        self.assertEqual(source["special_badges"], ["非商业使用", "维护较慢", "许可证待核验", "自动化动作"])
         self.assertEqual(source["review"]["author_restriction"], "non_commercial")
         self.assertEqual(len(source["subscription_urls"]), 1)
         self.assertIn("raw.githubusercontent.com/chiyu33/GKD-CY", source["subscription_urls"][0]["url"])
