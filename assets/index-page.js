@@ -39,7 +39,7 @@ fetch('./data/gkd-releases.json').then(r=>r.json()).then(d=>{$('releaseTag').tex
 const ruleEsc=esc;
 let ruleItems=[];
 function ruleFreshness(x){
- if(!x.source_updated_at)return '<div class="rule-freshness unknown">来源更新时间未注明，建议导入前查看作者仓库。</div>';
+ if(!x.source_updated_at)return '<div class="rule-freshness unknown">来源版本日期未注明，建议导入前查看作者仓库。</div>';
  const days=Math.floor((Date.now()-new Date(x.source_updated_at+'T00:00:00Z').getTime())/86400000);
  const old=days>180;
  return '<div class="rule-freshness '+(old?'stale':'current')+'">来源版本 '+ruleEsc(x.source_version||'未注明')+' · '+ruleEsc(x.source_updated_at)+(old?' · 已超过 180 天，建议先核对上游更新':'')+'</div>';
