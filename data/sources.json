@@ -103,7 +103,12 @@
       ]
     },
     "verification_status": "verified",
-    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。"
+    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。",
+    "recommendation_status": "caution",
+    "recommendation_note": "作者公开入口可追溯，但未找到明确许可证；本站仅链接作者托管入口，不复制或再分发规则正文。使用前请自行核对作者声明与许可边界。",
+    "special_badges": [
+      "许可证待核验"
+    ]
   },
   {
     "id": "adpro-ths-list",
@@ -255,7 +260,12 @@
       ]
     },
     "verification_status": "verified",
-    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。"
+    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。",
+    "recommendation_status": "caution",
+    "recommendation_note": "作者公开入口可追溯，但未找到明确许可证；本站仅链接作者托管入口，不复制或再分发规则正文。使用前请自行核对作者声明与许可边界。",
+    "special_badges": [
+      "许可证待核验"
+    ]
   },
   {
     "id": "ckylin-extras",
@@ -290,7 +300,12 @@
     },
     "author_statement_url": "https://github.com/CKylinMC/gkd-rule-extras#readme",
     "verification_status": "verified",
-    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。"
+    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。",
+    "recommendation_status": "caution",
+    "recommendation_note": "作者公开入口可追溯，但未找到明确许可证；本站仅链接作者托管入口，不复制或再分发规则正文。使用前请自行核对作者声明与许可边界。",
+    "special_badges": [
+      "许可证待核验"
+    ]
   },
   {
     "id": "yandongxu",
@@ -398,7 +413,12 @@
     },
     "author_statement_url": "https://github.com/Ym-wei/GKD#readme",
     "verification_status": "verified",
-    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。"
+    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。",
+    "recommendation_status": "caution",
+    "recommendation_note": "作者公开入口可追溯，但未找到明确许可证；本站仅链接作者托管入口，不复制或再分发规则正文。使用前请自行核对作者声明与许可边界。",
+    "special_badges": [
+      "许可证待核验"
+    ]
   },
   {
     "id": "oklazeno",
@@ -546,7 +566,13 @@
     },
     "author_statement_url": "https://github.com/37-7/GKD-FuckSearchHistory#readme",
     "verification_status": "verified",
-    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。"
+    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。",
+    "recommendation_status": "caution",
+    "recommendation_note": "作者公开入口可追溯，但未找到明确许可证；本站仅链接作者托管入口，不复制或再分发规则正文。使用前请自行核对作者声明与许可边界。",
+    "special_badges": [
+      "许可证待核验",
+      "坐标规则需谨慎"
+    ]
   },
   {
     "id": "marsgao-coupon",
@@ -606,7 +632,11 @@
       ]
     },
     "verification_status": "verified",
-    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。"
+    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。",
+    "special_badges": [
+      "非商业使用",
+      "自动化动作"
+    ]
   },
   {
     "id": "daze0515-qq-reader",
@@ -796,7 +826,12 @@
       "sources": []
     },
     "verification_status": "verified",
-    "verification_note": "已核对作者 README 的公开导入入口，并读取线上订阅元数据确认 ID 826401、version 1；仅确认入口与元数据，不代表规则安全、有效或兼容。"
+    "verification_note": "已核对作者 README 的公开导入入口，并读取线上订阅元数据确认 ID 826401、version 1；仅确认入口与元数据，不代表规则安全、有效或兼容。",
+    "recommendation_status": "caution",
+    "recommendation_note": "作者公开入口可追溯，但未找到明确许可证；本站仅链接作者托管入口，不复制或再分发规则正文。使用前请自行核对作者声明与许可边界。",
+    "special_badges": [
+      "许可证待核验"
+    ]
   },
   {
     "id": "trrrrw-personal",
@@ -836,7 +871,12 @@
       "sources": []
     },
     "verification_status": "verified",
-    "verification_note": "已核对作者 README 提供的公开导入入口，并读取线上订阅文件确认 ID 54883026、version 7；仅确认入口与元数据，不代表规则安全、有效或兼容。"
+    "verification_note": "已核对作者 README 提供的公开导入入口，并读取线上订阅文件确认 ID 54883026、version 7；仅确认入口与元数据，不代表规则安全、有效或兼容。",
+    "recommendation_status": "caution",
+    "recommendation_note": "作者公开入口可追溯，但未找到明确许可证；本站仅链接作者托管入口，不复制或再分发规则正文。使用前请自行核对作者声明与许可边界。",
+    "special_badges": [
+      "许可证待核验"
+    ]
   },
   {
     "id": "winter-icecoke",
@@ -882,7 +922,12 @@
       "sources": []
     },
     "verification_status": "verified",
-    "verification_note": "已核对作者 README 的公开导入地址及订阅元数据源码中公示的 ID 123321256；仅确认入口出处，不代表规则安全、有效或兼容。"
+    "verification_note": "已核对作者 README 的公开导入地址及订阅元数据源码中公示的 ID 123321256；仅确认入口出处，不代表规则安全、有效或兼容。",
+    "recommendation_status": "caution",
+    "recommendation_note": "作者公开入口可追溯，但未找到明确许可证；本站仅链接作者托管入口，不复制或再分发规则正文。使用前请自行核对作者声明与许可边界。",
+    "special_badges": [
+      "许可证待核验"
+    ]
   },
   {
     "id": "wjz983-personal",
@@ -927,7 +972,12 @@
       "sources": []
     },
     "verification_status": "verified",
-    "verification_note": "已核对作者 README 提供的 Gitee 主源与 GitHub 备份入口；未核验订阅 ID 或规则内容，仅确认入口出处。"
+    "verification_note": "已核对作者 README 提供的 Gitee 主源与 GitHub 备份入口；未核验订阅 ID 或规则内容，仅确认入口出处。",
+    "recommendation_status": "caution",
+    "recommendation_note": "作者公开入口可追溯，但未找到明确许可证；本站仅链接作者托管入口，不复制或再分发规则正文。使用前请自行核对作者声明与许可边界。",
+    "special_badges": [
+      "许可证待核验"
+    ]
   },
   {
     "id": "yuukias-jd-meituan",
@@ -968,7 +1018,12 @@
       "sources": []
     },
     "verification_status": "verified",
-    "verification_note": "已核对作者 README 提供的公开订阅地址和版本标记；未核验订阅 ID 或规则内容，仅确认入口出处。"
+    "verification_note": "已核对作者 README 提供的公开订阅地址和版本标记；未核验订阅 ID 或规则内容，仅确认入口出处。",
+    "recommendation_status": "caution",
+    "recommendation_note": "作者公开入口可追溯，但未找到明确许可证；本站仅链接作者托管入口，不复制或再分发规则正文。使用前请自行核对作者声明与许可边界。",
+    "special_badges": [
+      "许可证待核验"
+    ]
   },
   {
     "id": "a39908646-personal",
@@ -1008,7 +1063,12 @@
       "sources": []
     },
     "verification_status": "verified",
-    "verification_note": "已核对作者 README 提供的公开 Raw 订阅地址；未核验订阅 ID 或规则内容，仅确认入口出处。"
+    "verification_note": "已核对作者 README 提供的公开 Raw 订阅地址；未核验订阅 ID 或规则内容，仅确认入口出处。",
+    "recommendation_status": "caution",
+    "recommendation_note": "作者公开入口可追溯，但未找到明确许可证；本站仅链接作者托管入口，不复制或再分发规则正文。使用前请自行核对作者声明与许可边界。",
+    "special_badges": [
+      "许可证待核验"
+    ]
   },
   {
     "id": "chiyu33-community",
@@ -1066,7 +1126,9 @@
     "verification_note": "已核对作者 README 的导入地址，并读取订阅文件头部与上游统计；verified 仅表示入口可追溯，不代表逐条规则经过真机验证。",
     "special_badges": [
       "非商业使用",
-      "维护较慢"
+      "维护较慢",
+      "许可证待核验",
+      "自动化动作"
     ],
     "recommendation_status": "caution",
     "recommendation_note": "适合作为覆盖面较广的补充来源参考，但受非商业使用限制且维护频率偏低；全局规则默认关闭，功能类规则请按需检查。"
@@ -1125,7 +1187,8 @@
     "verification_note": "已读取作者 README、构建统计与订阅文件头部，并确认 Raw 与 jsDelivr 两个作者提供的入口；verified 仅代表入口可追溯，不代表每条规则均经过本机实测。",
     "special_badges": [
       "默认仅开屏",
-      "高风险动作默认关闭"
+      "高风险动作默认关闭",
+      "许可证待核验"
     ],
     "recommendation_status": "caution",
     "recommendation_note": "综合覆盖和默认安全策略较好；其他分类仍需用户主动开启，启用前应检查规则组。"
@@ -1177,7 +1240,8 @@
     "verification_note": "已核对作者 README、订阅文件和版本文件；verified 仅表示入口可追溯，不能代替用户设备上的规则实测。",
     "special_badges": [
       "小众专项",
-      "含自动签到"
+      "含自动签到",
+      "许可证待核验"
     ],
     "recommendation_status": "caution",
     "recommendation_note": "只适合需要对应应用规则的用户；自动签到/奖励操作请谨慎启用。"
@@ -1219,7 +1283,12 @@
     },
     "author_statement_url": "https://github.com/zhang-fuxing/gkd-rule#readme",
     "verification_status": "verified",
-    "verification_note": "已核对作者 README 的订阅入口及公开覆盖说明；verified 仅表示入口可追溯，不代表逐条规则经过真机验证。"
+    "verification_note": "已核对作者 README 的订阅入口及公开覆盖说明；verified 仅表示入口可追溯，不代表逐条规则经过真机验证。",
+    "recommendation_status": "caution",
+    "recommendation_note": "作者公开入口可追溯，但未找到明确许可证；本站仅链接作者托管入口，不复制或再分发规则正文。使用前请自行核对作者声明与许可边界。",
+    "special_badges": [
+      "许可证待核验"
+    ]
   },
   {
     "id": "nisconder",
@@ -1270,6 +1339,11 @@
       ]
     },
     "verification_status": "verified",
-    "verification_note": "已核对作者 README 中的订阅入口；verified 仅表示入口出处可追溯，不代表规则安全或兼容性保证。"
+    "verification_note": "已核对作者 README 中的订阅入口；verified 仅表示入口出处可追溯，不代表规则安全或兼容性保证。",
+    "recommendation_status": "caution",
+    "recommendation_note": "作者公开入口可追溯，但未找到明确许可证；本站仅链接作者托管入口，不复制或再分发规则正文。使用前请自行核对作者声明与许可边界。",
+    "special_badges": [
+      "许可证待核验"
+    ]
   }
 ]
