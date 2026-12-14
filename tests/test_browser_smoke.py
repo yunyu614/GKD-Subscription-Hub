@@ -319,6 +319,8 @@ class BrowserSmokeTests(unittest.TestCase):
         self.assertEqual(page.locator("#total").inner_text(), str(expected["total"]))
         self.assertEqual(page.locator("#eligibleCount").inner_text(), str(expected["eligible"]))
         self.assertEqual(page.locator("#excludeCount").inner_text(), str(expected["excluded"]))
+        self.assertEqual(page.locator("#restrictedCount").inner_text(), str(json.loads((ROOT / "status/candidates.json").read_text(encoding="utf-8"))["audit"]["hidden_candidate_count"]))
+        self.assertEqual(page.locator("#restrictedTotal").inner_text(), str(json.loads((ROOT / "status/candidates.json").read_text(encoding="utf-8"))["audit"]["hidden_by_author_policy"]))
         page.locator("#decision").select_option("restricted_hold")
         self.assertIn("显示", page.locator("#count").inner_text())
         page.close()
