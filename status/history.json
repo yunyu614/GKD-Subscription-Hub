@@ -1,8 +1,39 @@
 {
-  "generated_at": "2026-12-14T17:40:40.731437+00:00",
-  "retained_events": 7,
+  "generated_at": "2026-12-15T21:50:38.820722+00:00",
+  "retained_events": 9,
   "note": "仅记录仓库维护元数据、订阅 URL 的 HTTP 状态和 HEAD 响应头变化；不保存订阅规则文件内容。",
   "events": [
+    {
+      "at": "2026-12-15T21:50:38.820722+00:00",
+      "type": "repository_push",
+      "source_id": "hancard-sports-campus",
+      "source_name": "Hancard 运动世界校园补充规则",
+      "repository": "https://github.com/Hancard/SportsCampus-GKD-Rules",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-14T01:44:53Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-15T00:58:10Z"
+      }
+    },
+    {
+      "at": "2026-12-15T21:50:38.820722+00:00",
+      "type": "endpoint_availability",
+      "source_id": "hancard-sports-campus",
+      "source_name": "Hancard 运动世界校园补充规则",
+      "repository": "https://github.com/Hancard/SportsCampus-GKD-Rules",
+      "url": "https://xget.xi-xu.me/gh/Hancard/SportsCampus-GKD-Rules/raw/main/subscription.json5",
+      "summary": "订阅线路 HTTP 可用状态发生变化",
+      "old": {
+        "ok": true,
+        "http_status": 200
+      },
+      "new": {
+        "ok": false,
+        "http_status": 429
+      }
+    },
     {
       "at": "2026-12-14T17:40:40.731437+00:00",
       "type": "repository_push",
