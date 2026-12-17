@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-14T20:03:36.570018+00:00",
+  "discovered_at": "2026-12-17T03:20:00+00:00",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
@@ -24,8 +24,8 @@
     "GKD 订阅 in:readme pushed:>=2026-01-01"
   ],
   "search_errors": [],
-  "total_candidates": 61,
-  "unique_repositories_found": 240,
+  "total_candidates": 62,
+  "unique_repositories_found": 241,
   "excluded_known": 23,
   "excluded_archived": 1,
   "excluded_low_signal": 117,
@@ -34,7 +34,7 @@
   "note": "候选清单不代表已审核或推荐。作者明确限制公开展示/传播、或尚未确认允许公开展示的项目会从公开候选中排除；受限来源不会提供订阅直链。",
   "audit": {
     "checked_at": "2026-12-14",
-    "total_reviewed": 61,
+    "total_reviewed": 62,
     "policy": "优先收录作者明确公开提供的导入入口、可核验订阅 ID 与来源说明。未发现许可证时，仅在作者公开提供导入入口且未声明禁止目录展示的情况下，才考虑以风险提示方式链接作者托管文件；本站不复制或再分发规则文件。缺少公开导入证据、作者传播边界不清或存在明确展示限制时不转正。",
     "promotion_count": 0,
     "status_counts": {
@@ -55,8 +55,8 @@
       "候选仓库描述与 GitHub 元数据",
       "既有人工来源链 / 许可审查记录"
     ],
-    "note": "本轮扩大 GitHub 主题与 README 检索，人工新增多来源整合订阅及一个入口说明不足的项目作为待补证据线索。所有候选均不展示订阅直链、不自动转正；作者明确禁止公开展示或传播的项目继续排除。",
-    "total_examined": 147,
+    "note": "本轮扩大 GitHub 主题与 README 检索，人工新增多来源整合订阅及一个入口说明不足的项目作为待补证据线索。所有候选均不展示订阅直链、不自动转正；作者明确禁止公开展示或传播的项目继续排除。 2026-12-17 追加复核：新增 moumouye/GKD_subscription；其作者公开入口和订阅 ID 可追溯，但无明确许可证，暂不转正。",
+    "total_examined": 148,
     "promoted_count": 6,
     "hidden_by_author_policy": 79,
     "hidden_candidate_count": 24
@@ -1775,6 +1775,31 @@
       "audit_decision": "exclude",
       "audit_label": "不符合独立订阅源收录条件",
       "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。 README 与官方 subscription-template 模板说明一致，未提供作者自己的订阅入口。",
+      "promotion_eligible": false
+    },
+    {
+      "full_name": "moumouye/GKD_subscription",
+      "repository": "https://github.com/moumouye/GKD_subscription",
+      "description": "YM 的 GKD 个人自定义规则订阅，README 提供 Raw、jsDelivr 导入入口。",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-16T01:21:54Z",
+      "updated_at": "2026-11-11T12:43:31Z",
+      "language": "TypeScript",
+      "topics": [],
+      "default_branch": "main",
+      "discovery_sources": [
+        "GKD subscription pushed:>2026-12-14",
+        "gkd-subscription pushed:>2026-12-14"
+      ],
+      "review_status": "needs_review",
+      "relevance": "likely_subscription",
+      "relevance_note": "README 提供明确的作者自托管订阅入口，且仓库有可构建的订阅源码；仍需完成正式目录要求的线路检查与来源/许可复核。",
+      "review_note": "人工初审（2026-12-17）：README 提供 Raw 与 jsDelivr 订阅地址；src/subscription.ts 公示订阅 ID 1001，dist/gkd.version.json5 显示 version 19；最近一次提交为 2026-12-16。仓库未发现 LICENSE，README 未披露外部规则合并来源。暂作为待复核候选，不在正式目录公开导入入口。",
+      "audit_checked_at": "2026-12-17",
+      "audit_decision": "hold_evidence",
+      "audit_label": "入口已披露，许可与线路待核验",
+      "audit_reason": "作者 README 明确提供可导入订阅入口，源码公示 ID 1001，版本文件为 19，且仓库近期有自动构建提交。但 GitHub 仓库未声明许可证；尚未完成订阅线路 HEAD 检查和规则来源链复核。不得仅凭 README 公开链接推定规则再分发授权。完成核验前不进入正式目录、不公开导入直链。",
       "promotion_eligible": false
     }
   ]
