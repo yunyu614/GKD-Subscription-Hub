@@ -24,7 +24,7 @@
     "GKD 订阅 in:readme pushed:>=2026-01-01"
   ],
   "search_errors": [],
-  "total_candidates": 65,
+  "total_candidates": 62,
   "unique_repositories_found": 241,
   "excluded_known": 23,
   "excluded_archived": 1,
@@ -34,13 +34,13 @@
   "note": "候选清单不代表已审核或推荐。作者明确限制公开展示/传播、或尚未确认允许公开展示的项目会从公开候选中排除；受限来源不会提供订阅直链。",
   "audit": {
     "checked_at": "2026-12-14",
-    "total_reviewed": 65,
+    "total_reviewed": 62,
     "policy": "优先收录作者明确公开提供的导入入口、可核验订阅 ID 与来源说明。未发现许可证时，仅在作者公开提供导入入口且未声明禁止目录展示的情况下，才考虑以风险提示方式链接作者托管文件；本站不复制或再分发规则文件。缺少公开导入证据、作者传播边界不清或存在明确展示限制时不转正。",
     "promotion_count": 0,
     "status_counts": {
       "not_subscription": 18,
       "template_fork": 23,
-      "needs_review": 8,
+      "needs_review": 9,
       "pending_entry_authorization": 1,
       "policy_limited": 4,
       "pending_authorization": 1,
@@ -55,7 +55,7 @@
       "候选仓库描述与 GitHub 元数据",
       "既有人工来源链 / 许可审查记录"
     ],
-    "note": "本轮扩大 GitHub 主题与 README 检索，人工新增多来源整合订阅及一个入口说明不足的项目作为待补证据线索。所有候选均不展示订阅直链、不自动转正；作者明确禁止公开展示或传播的项目继续排除。 2026-12-17 追加复核：新增 moumouye/GKD_subscription；其作者公开入口和订阅 ID 可追溯，但无明确许可证，暂不转正。 2026-12-17 补充复核：aoguai/subscription 因作者明确反推广条款不收录；Lin-arm/GKD_subscription 与 AliusCode/GKD-subscription 因作者声明限制传播/用途且无本站展示许可，不公开列入正式目录。",
+    "note": "本轮扩大 GitHub 主题与 README 检索，人工新增多来源整合订阅及一个入口说明不足的项目作为待补证据线索。所有候选均不展示订阅直链、不自动转正；作者明确禁止公开展示或传播的项目继续排除。 2026-12-17 追加复核：新增 moumouye/GKD_subscription；其作者公开入口和订阅 ID 可追溯，但无明确许可证，暂不转正。 2026-12-17 补充复核：aoguai/subscription 因作者明确反推广条款不收录；Lin-arm/GKD_subscription 与 AliusCode/GKD-subscription 因作者声明限制传播/用途且无本站展示许可，不公开列入正式目录。 2026-12-17 复核结论：aoguai/subscription 的 LEGAL.md 明确禁止任何平台推广/公开推荐；Lin-arm/GKD_subscription 与 AliusCode/GKD-subscription 声明限制传播或仅供本人学习。三者尊重作者意愿，不进入公开候选清单与正式目录；仅保留在内部审查结论中，不发布导入链接。",
     "total_examined": 151,
     "promoted_count": 6,
     "hidden_by_author_policy": 79,
@@ -1800,48 +1800,6 @@
       "audit_decision": "hold_evidence",
       "audit_label": "入口已披露，许可与线路待核验",
       "audit_reason": "作者 README 明确提供可导入订阅入口，源码公示 ID 1001，版本文件为 19，且仓库近期有自动构建提交。但 GitHub 仓库未声明许可证；尚未完成订阅线路 HEAD 检查和规则来源链复核。不得仅凭 README 公开链接推定规则再分发授权。完成核验前不进入正式目录、不公开导入直链。",
-      "promotion_eligible": false
-    },
-    {
-      "full_name": "aoguai/subscription",
-      "repository": "https://github.com/aoguai/subscription",
-      "description": "奥怪的 GKD 第三方订阅；README 提供 custom 分支订阅入口，GPL-3.0。",
-      "pushed_at": "2026-12-17",
-      "review_status": "policy_limited",
-      "relevance": "likely_subscription",
-      "relevance_note": "作者公开提供 GKD 订阅入口，订阅 ID 86、版本 89，技术入口可读取。",
-      "audit_checked_at": "2026-12-17",
-      "audit_decision": "exclude_policy",
-      "audit_label": "作者明确禁止推广",
-      "audit_reason": "README 提供订阅入口，LICENSE 为 GPL-3.0；但 LEGAL.md 第 1.1 节明确禁止在任何平台或媒体推广、宣传或公开推荐本软件，覆盖公共目录/网站展示。虽然 LEGAL.md 第 1.4 节说明该条款不构成 GPL 的补充授权条件，并承认许可证范围内的复制、修改与再分发权利，本项目仍尊重作者明确表达的反推广意愿，不将其列入本站正式目录。",
-      "promotion_eligible": false
-    },
-    {
-      "full_name": "Lin-arm/GKD_subscription",
-      "repository": "https://github.com/Lin-arm/GKD_subscription",
-      "description": "AIsouler 原订阅的社区续更分支，README 提供 Cloudflare、GitHub、jsDelivr 等入口。",
-      "pushed_at": "2026-12-17",
-      "review_status": "policy_limited",
-      "relevance": "likely_subscription",
-      "relevance_note": "README 说明由社区续更，提供独立订阅入口及每日自动更新策略。",
-      "audit_checked_at": "2026-12-17",
-      "audit_decision": "exclude_policy",
-      "audit_label": "作者限制公开传播",
-      "audit_reason": "README 明确声明“禁止在国内平台传播”，并说明仅供学习交流；项目来源链为 AIsouler 个人订阅的社区续更分支。由于本目录是公开网站，无法确保其传播限制得到满足，且未取得可覆盖本站公开展示的明确许可，因此不加入正式目录，也不公开展示导入直链。",
-      "promotion_eligible": false
-    },
-    {
-      "full_name": "AliusCode/GKD-subscription",
-      "repository": "https://github.com/AliusCode/GKD-subscription",
-      "description": "继承 AIsouler 订阅并筛选保留规则的个人维护项目。",
-      "pushed_at": "unknown",
-      "review_status": "policy_limited",
-      "relevance": "likely_subscription",
-      "relevance_note": "README 提供 Cloudflare 与 GitHub 订阅入口，版本标注 v16。",
-      "audit_checked_at": "2026-12-17",
-      "audit_decision": "exclude_policy",
-      "audit_label": "作者限制传播与用途",
-      "audit_reason": "README 明确声明“禁止在国内平台传播”及“本仓库仅供本人学习使用”。该公开目录无法确认符合作者所述传播与用途限制，且项目继承 AIsouler 订阅规则，未取得覆盖公开目录展示的明确许可，因此不加入正式目录、不展示导入直链。",
       "promotion_eligible": false
     }
   ]
