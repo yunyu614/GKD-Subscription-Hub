@@ -30,7 +30,11 @@ def load_sources():
         ids.add(item["id"])
         if item["status"] not in VALID_STATUS:
             raise ValueError(f"{item['id']}: invalid status {item['status']}")
-        if not item["repository"].startswith("https://github.com/"):
+        if item["status"] == "restricted" and not item["repository"]:
+            badges = item.get("special_badges") or []
+            if "作者禁止传播" not in badges or "仅档案记录" not in badges:
+                raise ValueError(f"{item['id']}: restricted archive must carry special badges")
+        elif not item["repository"].startswith("https://github.com/"):
             raise ValueError(f"{item['id']}: repository must be a GitHub HTTPS URL")
         if item["status"] == "restricted" and item["subscription_urls"]:
             raise ValueError(f"{item['id']}: restricted sources must not publish subscription URLs")
@@ -120,7 +124,7 @@ def main():
     old_by_id = {x.get("id"): x for x in old_data.get("results", [])} if "old_data" in locals() else {}
     for source in sources:
         old_source = old_by_id.get(source["id"], {})
-        repo_metadata = check_repository_metadata(source["repository"], old_source.get("repo_metadata"))
+        repo_metadata = check_repository_metadata(source["repository"], old_source.get("repo_metadata")) if source["repository"] else {"ok": False, "error": "restricted archive without repository link"}
         time.sleep(0.15)
         urls = []
         if source["status"] not in {"restricted", "archived"}:

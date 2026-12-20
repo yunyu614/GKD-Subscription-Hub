@@ -58,11 +58,21 @@ def validate():
             errors.append(f"{prefix}: duplicate id {sid}")
         ids.add(sid)
         repo = str(source.get("repository", "")).rstrip("/").lower()
-        if not REPO_RE.match(str(source.get("repository", ""))):
+        if source.get("status") == "restricted" and not repo:
+            # Author-prohibited archive entries carry no repository link.
+            pass
+        elif not REPO_RE.match(str(source.get("repository", ""))):
             errors.append(f"{prefix}: repository must be a canonical GitHub HTTPS URL")
-        if repo in repos:
-            errors.append(f"{prefix}: duplicate repository {repo}")
-        repos.add(repo)
+        if repo:
+            if repo in repos:
+                errors.append(f"{prefix}: duplicate repository {repo}")
+            repos.add(repo)
+        if source.get("status") == "restricted":
+            badges = source.get("special_badges") or []
+            if "作者禁止传播" not in badges or "仅档案记录" not in badges:
+                errors.append(f"{prefix}: restricted archive must carry 作者禁止传播/仅档案记录 badges")
+            if source.get("author_statement_url") or source.get("license_url"):
+                errors.append(f"{prefix}: restricted archive must not publish direct links")
         if source.get("status") not in VALID_SOURCE_STATUS:
             errors.append(f"{prefix}: invalid status {source.get('status')}")
         for field in ("license_url", "author_statement_url"):

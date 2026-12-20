@@ -385,7 +385,8 @@ def build_audit_summary(candidates, previous_doc, hidden_by_author_policy=None, 
 def main():
     known = {"https://github.com/yunyu614/gkd-subscription-hub"}
     for item in json.loads(SOURCES.read_text(encoding="utf-8")):
-        known.add(item["repository"].rstrip("/").lower())
+        if item.get("repository"):
+            known.add(item["repository"].rstrip("/").lower())
 
     headers = {
         "Accept": "application/vnd.github+json",

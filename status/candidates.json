@@ -24,7 +24,7 @@
     "GKD 订阅 in:readme pushed:>=2026-01-01"
   ],
   "search_errors": [],
-  "total_candidates": 77,
+  "total_candidates": 75,
   "unique_repositories_found": 244,
   "excluded_known": 22,
   "excluded_archived": 1,
@@ -34,12 +34,12 @@
   "note": "候选清单不代表已审核或推荐。作者明确限制公开展示/传播、或尚未确认允许公开展示的项目会从公开候选中排除；受限来源不会提供订阅直链。",
   "audit": {
     "checked_at": "2026-12-20",
-    "total_reviewed": 77,
+    "total_reviewed": 75,
     "policy": "优先收录作者明确公开提供的导入入口、可核验订阅 ID 与来源说明。未发现许可证时，仅在作者公开提供导入入口且未声明禁止目录展示的情况下，才考虑以风险提示方式链接作者托管文件；本站不复制或再分发规则文件。缺少公开导入证据、作者传播边界不清或存在明确展示限制时不转正。",
     "promotion_count": 0,
     "status_counts": {
       "not_subscription": 17,
-      "needs_review": 31,
+      "needs_review": 29,
       "template_fork": 19,
       "pending_entry_authorization": 1,
       "policy_limited": 4,
@@ -54,9 +54,9 @@
       "候选仓库描述与 GitHub 元数据",
       "既有人工来源链 / 许可审查记录"
     ],
-    "note": "本轮扩大 GitHub 主题与 README 检索，人工新增多来源整合订阅及一个入口说明不足的项目作为待补证据线索。所有候选均不展示订阅直链、不自动转正；作者明确禁止公开展示或传播的项目继续排除。 2026-12-17 追加复核：新增 moumouye/GKD_subscription；其作者公开入口和订阅 ID 可追溯，但无明确许可证，暂不转正。 2026-12-17 补充复核：其他受限上游/subscription 因作者明确反推广条款不收录；受限上游/GKD_subscription 与 AliusCode/GKD-subscription 因作者声明限制传播/用途且无本站展示许可，不公开列入正式目录。 2026-12-17 复核结论：其他受限上游/subscription 的 LEGAL.md 明确禁止任何平台推广/公开推荐；受限上游/GKD_subscription 与 AliusCode/GKD-subscription 声明限制传播或仅供本人学习。三者尊重作者意愿，不进入公开候选清单与正式目录；仅保留在内部审查结论中，不发布导入链接。 2026-12-17 进一步复核 Dear-Ded/gkd-subscription：README 明确列出多来源每日合并链，包含作者传播/用途受限上游；仓库未找到 LICENSE/LICENSE.md，未能证明全部上游授权覆盖聚合分发，维持 policy_limited。另审查 其他受限上游/gkd-其他受限上游，其 README 明确禁止转发、发布、传播及展示，尊重作者声明，不加入公开候选或正式目录；Antiwall/gkd-subs 声明仅供本人学习，亦不收录。jiuqianyuan/GKD_subscription 经核对仍为官方模板内容；其他抽查项目未提供可确认的独立订阅证据。 2026-12-17 扩大近期活跃仓库检索并人工抽查：prowercc/-GKD 明确从已归档 其他受限上游 v406 完整导入规则，而 其他受限上游 原作者 README 明确禁止在国内平台传播、仅供本人学习；下游自动构建与维护不构成上游授权，故不收录。gmyboy/GKDmy、Hazerplus/GKD_subscription、michael0668/GKD-Subscription 均以明确限制传播的 受限上游 规则为主体，不收录；pai1233/gkd-subscription 聚合包含 其他受限上游 与 其他受限上游 等受限上游，不收录；EnochDing/gkd-subscription 明确仅供个人使用且请勿公开分发；emptylight370/gkd-subscription 明确不希望被推广，尊重作者意愿排除。a727081046/gkd-personal-subscription 是从既有 gkd-subscription 上游按个人应用清单筛选的衍生构建，非独立规则源；ShiShaojie1003/GKD_Subscription README 标题及链接表明其基于 其他上游/GKD-subscription 的同一订阅文件，视为重复入口。UnaAtadura-Eris/GKDsubscription-UnaAtadura 与 rensss/GKD_subscription 仍是官方模板说明。ys8952/gkd-subscription 提供红果短剧单应用上滑规则，版本文件 id=20261104/version=4，README 标注订阅名为“私有”，暂不作为公开目录推荐项；待作者明确公开展示意愿再考虑。上述项目均未转入正式目录，避免把衍生源、私用源或受限来源当成独立公共订阅。",
+    "note": "本轮扩大 GitHub 主题与 README 检索，人工新增多来源整合订阅及一个入口说明不足的项目作为待补证据线索。所有候选均不展示订阅直链、不自动转正；作者明确禁止公开展示或传播的项目继续排除。 2026-12-17 追加复核：新增 moumouye/GKD_subscription；其作者公开入口和订阅 ID 可追溯，但无明确许可证，暂不转正。 2026-12-17 补充复核：其他受限上游/subscription 因作者明确反推广条款不收录；受限上游/GKD_subscription 与 AliusCode/GKD-subscription 因作者声明限制传播/用途且无本站展示许可，不公开列入正式目录。 2026-12-17 复核结论：其他受限上游/subscription 的 LEGAL.md 明确禁止任何平台推广/公开推荐；受限上游/GKD_subscription 与 AliusCode/GKD-subscription 声明限制传播或仅供本人学习。三者尊重作者意愿，不进入公开候选清单与正式目录；仅保留在内部审查结论中，不发布导入链接。 2026-12-17 进一步复核 Dear-Ded/gkd-subscription：README 明确列出多来源每日合并链，包含作者传播/用途受限上游；仓库未找到 LICENSE/LICENSE.md，未能证明全部上游授权覆盖聚合分发，维持 policy_limited。另审查 其他受限上游/gkd-其他受限上游，其 README 明确禁止转发、发布、传播及展示，尊重作者声明，不加入公开候选或正式目录；Antiwall/gkd-subs 声明仅供本人学习，亦不收录。jiuqianyuan/GKD_subscription 经核对仍为官方模板内容；其他抽查项目未提供可确认的独立订阅证据。 2026-12-17 扩大近期活跃仓库检索并人工抽查：prowercc/-GKD 明确从已归档 其他受限上游 v406 完整导入规则，而 其他受限上游 原作者 README 明确禁止在国内平台传播、仅供本人学习；下游自动构建与维护不构成上游授权，故不收录。gmyboy/GKDmy、Hazerplus/GKD_subscription、michael0668/GKD-Subscription 均以明确限制传播的 受限上游 规则为主体，不收录；pai1233/gkd-subscription 聚合包含 其他受限上游 与 其他受限上游 等受限上游，不收录；EnochDing/gkd-subscription 明确仅供个人使用且请勿公开分发；emptylight370/gkd-subscription 明确不希望被推广，尊重作者意愿排除。a727081046/gkd-personal-subscription 是从既有 gkd-subscription 上游按个人应用清单筛选的衍生构建，非独立规则源；ShiShaojie1003/GKD_Subscription README 标题及链接表明其基于 其他上游/GKD-subscription 的同一订阅文件，视为重复入口。UnaAtadura-Eris/GKDsubscription-UnaAtadura 与 rensss/GKD_subscription 仍是官方模板说明。ys8952/gkd-subscription 提供红果短剧单应用上滑规则，版本文件 id=20261104/version=4，README 标注订阅名为“私有”，暂不作为公开目录推荐项；待作者明确公开展示意愿再考虑。上述项目均未转入正式目录，避免把衍生源、私用源或受限来源当成独立公共订阅。 2026-12-21：moumouye/GKD_subscription 与 DanSheng-bot/gkd-subscription 经补核转入正式目录，候选队列移除；禁止传播的高质量源按新政策在正式目录作 restricted 特殊标注档案（无入口/无直链），候选页仍不展示受限条目。",
     "total_examined": 163,
-    "promoted_count": 6,
+    "promoted_count": 8,
     "hidden_by_author_policy": 79,
     "hidden_candidate_count": 24
   },
@@ -285,33 +285,6 @@
       "audit_checked_at": "2026-12-13",
       "audit_decision": "exclude",
       "audit_label": "不符合独立订阅源收录条件",
-      "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
-      "promotion_eligible": false
-    },
-    {
-      "full_name": "DanSheng-bot/gkd-subscription",
-      "repository": "https://github.com/DanSheng-bot/gkd-subscription",
-      "description": "my gkd subscription",
-      "stars": 1,
-      "forks": 0,
-      "pushed_at": "2026-12-20T04:11:22Z",
-      "updated_at": "2026-10-28T11:22:44Z",
-      "language": "TypeScript",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD 订阅 in:readme",
-        "GKD 规则 in:readme",
-        "GKD 订阅 in:readme pushed:>=2026-01-01"
-      ],
-      "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
-      "audit_checked_at": "2026-12-20",
-      "audit_decision": "hold_evidence",
-      "audit_label": "证据不足",
       "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
       "promotion_eligible": false
     },
@@ -1134,31 +1107,6 @@
       "audit_decision": "hold_evidence",
       "audit_label": "证据不足",
       "audit_reason": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
-      "promotion_eligible": false
-    },
-    {
-      "full_name": "moumouye/GKD_subscription",
-      "repository": "https://github.com/moumouye/GKD_subscription",
-      "description": "",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-16T01:21:54Z",
-      "updated_at": "2026-11-11T12:43:31Z",
-      "language": "TypeScript",
-      "topics": [],
-      "default_branch": "main",
-      "discovery_sources": [
-        "GKD subscription in:readme",
-        "GKD rules in:readme"
-      ],
-      "review_status": "needs_review",
-      "relevance": "likely_subscription",
-      "relevance_note": "仓库名称、描述或主题涉及 GKD 与订阅/规则；仍需人工核验 README、真实导入入口和授权。",
-      "review_note": "自动发现候选；需人工核对 README、实际订阅入口、许可证、作者传播限制及上游来源。",
-      "audit_checked_at": "2026-12-17",
-      "audit_decision": "hold_evidence",
-      "audit_label": "入口已披露，许可与线路待核验",
-      "audit_reason": "作者 README 明确提供可导入订阅入口，源码公示 ID 1001，版本文件为 19，且仓库近期有自动构建提交。但 GitHub 仓库未声明许可证；尚未完成订阅线路 HEAD 检查和规则来源链复核。不得仅凭 README 公开链接推定规则再分发授权。完成核验前不进入正式目录、不公开导入直链。",
       "promotion_eligible": false
     },
     {
