@@ -6,6 +6,7 @@ files, edits data/sources.json, or publishes subscription URLs.
 """
 import json
 import os
+import re
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -233,6 +234,38 @@ MANUAL_REVIEW_NOTES = {
 }
 
 
+PUBLIC_UPSTREAM_REDACTIONS = (
+    (r"(?i)lin-arm", "受限上游"),
+    (r"(?i)aisouler", "其他受限上游"),
+    (r"(?i)mengnianxiaoyao|梦念逍遥", "其他受限上游"),
+    (r"(?i)aoguai|奥怪", "其他受限上游"),
+    (r"(?i)mrlctate|mrlc", "其他受限上游"),
+    (r"(?i)ganlinte|甘霖", "其他上游"),
+    (r"言木七", "其他上游"),
+)
+
+
+def sanitize_public_text(value):
+    """Remove restricted upstream names from a public descriptive text."""
+    if not isinstance(value, str):
+        return value
+    for pattern, replacement in PUBLIC_UPSTREAM_REDACTIONS:
+        value = re.sub(pattern, replacement, value)
+    return value
+
+
+def sanitize_public_candidate(candidate):
+    """Remove restricted upstream names from public descriptive fields."""
+    text_fields = (
+        "description", "relevance_note", "review_note", "audit_reason",
+        "audit_label", "notes", "summary",
+    )
+    for field in text_fields:
+        if field in candidate:
+            candidate[field] = sanitize_public_text(candidate[field])
+    return candidate
+
+
 def search(query, headers):
     params = urlencode({"q": query, "sort": "updated", "order": "desc", "per_page": 100})
     request = Request(f"{API}?{params}", headers=headers)
@@ -330,15 +363,17 @@ def build_audit_summary(candidates, previous_doc, hidden_by_author_policy=None, 
     return {
         "checked_at": datetime.now(timezone.utc).date().isoformat(),
         "total_reviewed": len(candidates),
-        "policy": old.get(
+        "policy": sanitize_public_text(old.get(
             "policy",
             "新发现候选默认进入待审；正式收录必须有作者公开导入入口和可核验来源信息。",
-        ),
+        )),
         "promotion_count": sum(1 for item in candidates if item.get("promotion_eligible") is True),
         "status_counts": status_counts,
         "detailed_readme_reviews": old.get("detailed_readme_reviews", 0),
         "reviewed_sources": old.get("reviewed_sources", ["候选仓库 README", "GitHub 仓库元数据"]),
-        "note": old.get("note", "自动发现不会自动转正；新增项目需要人工复核。"),
+        "note": sanitize_public_text(
+            old.get("note", "自动发现不会自动转正；新增项目需要人工复核。")
+        ),
         "total_examined": max(int(old.get("total_examined", 0) or 0), len(candidates) + int(old.get("promoted_count", 0) or 0) + hidden_by_author_policy),
         "promoted_count": int(old.get("promoted_count", 0) or 0),
         "hidden_by_author_policy": hidden_by_author_policy,
@@ -498,6 +533,7 @@ def main():
         if item.get("audit_decision") != "restricted_hold"
         and item.get("review_status") != "pending_author_confirmation"
     ]
+    candidates = [sanitize_public_candidate(item) for item in candidates]
     audit = build_audit_summary(candidates, previous_doc, hidden_by_author_policy, len(hidden_candidates))
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps({
