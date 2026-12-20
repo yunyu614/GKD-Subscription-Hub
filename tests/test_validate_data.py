@@ -176,9 +176,17 @@ class ValidationTests(unittest.TestCase):
         self.assertNotIn("甘霖", sample["description"])
         self.assertNotIn("奥怪", sample["review_note"])
 
-    def test_public_index_contains_no_restricted_status_entries(self):
+    def test_restricted_archives_are_labelled_without_import_links(self):
         sources = module.read_json(module.ROOT / "data" / "sources.json", [])
-        self.assertFalse(any(source.get("status") == "restricted" for source in sources))
+        restricted = [source for source in sources if source.get("status") == "restricted"]
+        self.assertTrue(restricted)
+        for source in restricted:
+            self.assertFalse(source.get("subscription_urls"))
+            self.assertFalse(source.get("repository"))
+            self.assertIn("作者禁止传播", source.get("special_badges") or [])
+            self.assertIn("仅档案记录", source.get("special_badges") or [])
+        usable = [s for s in sources if s.get("status") == "listed" and s.get("verification_status") == "verified" and s.get("subscription_urls")]
+        self.assertFalse(any(s.get("status") == "restricted" for s in usable))
         listed = [source for source in sources if source.get("status") == "listed"]
         self.assertTrue(all(source.get("verification_status") == "verified" for source in listed))
         self.assertTrue(all(source.get("subscription_urls") for source in listed))

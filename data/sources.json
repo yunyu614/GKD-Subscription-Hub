@@ -1345,5 +1345,207 @@
     "special_badges": [
       "许可证待核验"
     ]
+  },
+  {
+    "id": "moumouye",
+    "name": "YM 的 GKD 订阅（moumouye）",
+    "repository": "https://github.com/moumouye/GKD_subscription",
+    "category": "个人订阅",
+    "kind": "personal",
+    "status": "listed",
+    "subscription_id": 1001,
+    "subscription_urls": [
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/moumouye/GKD_subscription/main/dist/gkd.json5"
+      },
+      {
+        "label": "jsDelivr CDN",
+        "url": "https://cdn.jsdelivr.net/gh/moumouye/GKD_subscription@main/dist/gkd.json5"
+      },
+      {
+        "label": "GitMirror",
+        "url": "https://raw.gitmirror.com/moumouye/GKD_subscription/main/dist/gkd.json5"
+      }
+    ],
+    "notes": "作者 README 明确提供 Raw / jsDelivr / GitMirror 三线路导入地址，订阅元数据公示 ID 1001，定位为个人自定义规则订阅；未发现禁止传播措辞，根目录未找到明确许可证。本站仅链接作者自行托管的订阅，不复制或镜像规则文件。",
+    "verified_from": "上游 README 与订阅元数据源码说明",
+    "verified_at": "2026-12-21",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [
+        "个人自定义规则"
+      ],
+      "risk_flags": [
+        "个人自用订阅",
+        "未找到明确许可证"
+      ],
+      "evidence_note": "README 明确给出三条作者自托管订阅地址与使用方法；src/subscription.ts 公示 ID 1001。未找到 LICENSE 文件；本站只链接作者公开入口，不复制或再分发规则文件。"
+    },
+    "author_statement_url": "https://github.com/moumouye/GKD_subscription#readme",
+    "source_chain_review": {
+      "checked_at": "2026-12-21",
+      "status": "no_external_rule_merge_disclosed",
+      "summary": "README 将项目描述为作者个人维护的 GKD 规则订阅，未披露整份合并第三方订阅。该结论仅依据公开 README，不代表逐条规则溯源。",
+      "sources": []
+    },
+    "verification_status": "verified",
+    "verification_note": "已核对作者 README 的公开导入地址及订阅元数据源码中公示的 ID 1001；仅确认入口出处，不代表规则安全、有效或兼容。",
+    "recommendation_status": "caution",
+    "recommendation_note": "作者公开入口可追溯，但未找到明确许可证；本站仅链接作者托管入口，不复制或再分发规则正文。使用前请自行核对作者声明与许可边界。",
+    "special_badges": [
+      "许可证待核验"
+    ]
+  },
+  {
+    "id": "dansheng-bot",
+    "name": "DanSheng 的 GKD 订阅",
+    "repository": "https://github.com/DanSheng-bot/gkd-subscription",
+    "category": "个人订阅",
+    "kind": "personal",
+    "status": "listed",
+    "subscription_id": 320682666,
+    "subscription_urls": [
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/DanSheng-bot/gkd-subscription/main/dist/gkd.json5"
+      },
+      {
+        "label": "Fastly jsDelivr",
+        "url": "https://fastly.jsdelivr.net/gh/DanSheng-bot/gkd-subscription@main/dist/gkd.json5"
+      }
+    ],
+    "notes": "作者 README 明确提供 Raw / Fastly jsDelivr 导入地址，订阅元数据公示 ID 320682666，src/apps 覆盖 562 个应用规则文件，dist 订阅产物存在；项目自述为自用规则，未发现禁止传播措辞，根目录未找到明确许可证。本站仅链接作者自行托管的订阅，不复制或镜像规则文件；覆盖面广，导入前请检查全局规则默认开关。",
+    "verified_from": "上游 README 与订阅元数据源码说明",
+    "verified_at": "2026-12-21",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [
+        "broad_default_scope"
+      ],
+      "risk_flags": [
+        "个人自用订阅",
+        "覆盖应用较多",
+        "未找到明确许可证"
+      ],
+      "evidence_note": "README 给出作者自托管的 Raw 地址与 Fastly jsDelivr 加速地址；src/subscription.ts 公示 ID 320682666（非模板默认值），src/apps 共 562 个应用规则文件，dist/gkd.json5 产物存在。未找到 LICENSE 文件；本站只链接作者公开入口，不复制或再分发规则文件。"
+    },
+    "author_statement_url": "https://github.com/DanSheng-bot/gkd-subscription#readme",
+    "source_chain_review": {
+      "checked_at": "2026-12-21",
+      "status": "no_external_rule_merge_disclosed",
+      "summary": "README 将项目描述为作者个人维护的 GKD 规则订阅，未披露整份合并第三方订阅。该结论仅依据公开 README，不代表逐条规则溯源。",
+      "sources": []
+    },
+    "verification_status": "verified",
+    "verification_note": "已核对作者 README 的公开导入地址及订阅元数据源码中公示的 ID 320682666；仅确认入口出处，不代表规则安全、有效或兼容。",
+    "recommendation_status": "caution",
+    "recommendation_note": "作者公开入口可追溯，但未找到明确许可证；本站仅链接作者托管入口，不复制或再分发规则正文。使用前请自行核对作者声明与许可边界。",
+    "special_badges": [
+      "许可证待核验"
+    ]
+  },
+  {
+    "id": "lin-arm-archive",
+    "name": "Lin-arm GKD 订阅",
+    "repository": "",
+    "category": "综合订阅",
+    "kind": "independent",
+    "status": "restricted",
+    "subscription_urls": [],
+    "notes": "社区续更的综合 GKD 订阅，社区认可度高（2026-12-20 核对约 8367 Star）且持续更新。作者 README 声明「禁止在国内平台传播」「本仓库仅供学习交流使用」。本站按作者声明仅作档案记录并特殊标注，不提供订阅入口、复制功能或仓库直链，不计入可用公开入口数。",
+    "verified_from": "上游 README 作者声明（2026-12-21 核对）",
+    "verified_at": "2026-12-21",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "restricted",
+      "source_transparency": "author_statement",
+      "behavior_flags": [],
+      "risk_flags": [
+        "作者禁止在国内平台传播",
+        "仅供学习交流"
+      ],
+      "evidence_note": "2026-12-21 核对上游 README 声明：禁止在国内平台传播、仅供学习交流使用。本站不摘录、不展示其订阅链接，不镜像规则正文。"
+    },
+    "verification_status": "not_applicable",
+    "verification_note": "作者禁止传播档案：本站不提供订阅入口、复制功能或仓库直链，不计入可用公开入口数。",
+    "recommendation_status": "caution",
+    "recommendation_note": "作者明确限制传播。本条目仅作档案记录与特殊标注，请遵循作者声明，勿转载或再分发其规则与订阅链接。",
+    "special_badges": [
+      "作者禁止传播",
+      "仅档案记录"
+    ]
+  },
+  {
+    "id": "mrlctate-archive",
+    "name": "mrlctate GKD 订阅",
+    "repository": "",
+    "category": "综合订阅",
+    "kind": "independent",
+    "status": "restricted",
+    "subscription_urls": [],
+    "notes": "覆盖面广的 GKD 订阅（作者 README 标注已适配 693 个应用、1505 个应用规则组），社区认可度较高（2026-12-20 核对约 156 Star）。作者 README 声明订阅链接「不得以任何形式的转发、发布、传播、以及展示」，且仅供本人学习使用。本站仅作档案记录并特殊标注，不提供订阅入口、复制功能或仓库直链，不计入可用公开入口数。",
+    "verified_from": "上游 README 作者声明（2026-12-21 核对）",
+    "verified_at": "2026-12-21",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "restricted",
+      "source_transparency": "author_statement",
+      "behavior_flags": [],
+      "risk_flags": [
+        "作者禁止转发/发布/传播/展示",
+        "仅供本人学习使用"
+      ],
+      "evidence_note": "2026-12-21 核对上游 README 声明：仅供本人学习使用，订阅链接不得以任何形式转发、发布、传播及展示。本站不摘录、不展示其订阅链接，不镜像规则正文。"
+    },
+    "verification_status": "not_applicable",
+    "verification_note": "作者禁止传播档案：本站不提供订阅入口、复制功能或仓库直链，不计入可用公开入口数。",
+    "recommendation_status": "caution",
+    "recommendation_note": "作者明确限制传播。本条目仅作档案记录与特殊标注，请遵循作者声明，勿转载或再分发其规则与订阅链接。",
+    "special_badges": [
+      "作者禁止传播",
+      "仅档案记录"
+    ]
+  },
+  {
+    "id": "yanmuq-archive",
+    "name": "言木七附加订阅（muqi_gkd）",
+    "repository": "",
+    "category": "附加订阅",
+    "kind": "independent",
+    "status": "restricted",
+    "subscription_urls": [],
+    "notes": "无全局规则的附加订阅，可与其它订阅叠加，源码覆盖 35 个应用、118 个规则组，强调低误触。作者 README 声明「本仓库仅供本人学习使用，禁止在国内平台传播」。本站按作者声明仅作档案记录并特殊标注，不提供订阅入口、复制功能或仓库直链，不计入可用公开入口数。",
+    "verified_from": "上游 README 作者声明（2026-12-21 核对）",
+    "verified_at": "2026-12-21",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "restricted",
+      "source_transparency": "author_statement",
+      "behavior_flags": [],
+      "risk_flags": [
+        "作者禁止在国内平台传播",
+        "仅供本人学习使用",
+        "更新较少"
+      ],
+      "evidence_note": "2026-12-21 核对上游 README 声明：仅供本人学习使用、禁止在国内平台传播。本站不摘录、不展示其订阅链接，不镜像规则正文。"
+    },
+    "verification_status": "not_applicable",
+    "verification_note": "作者禁止传播档案：本站不提供订阅入口、复制功能或仓库直链，不计入可用公开入口数。",
+    "recommendation_status": "caution",
+    "recommendation_note": "作者明确限制传播。本条目仅作档案记录与特殊标注，请遵循作者声明，勿转载或再分发其规则与订阅链接。",
+    "special_badges": [
+      "作者禁止传播",
+      "仅档案记录"
+    ]
   }
 ]
