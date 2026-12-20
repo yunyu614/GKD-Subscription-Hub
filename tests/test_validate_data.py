@@ -159,6 +159,23 @@ class ValidationTests(unittest.TestCase):
         self.assertFalse(any(item.get("audit_decision") == "restricted_hold" for item in candidates))
         self.assertFalse(any(item.get("review_status") == "pending_author_confirmation" for item in candidates))
 
+    def test_public_candidate_descriptions_do_not_expose_restricted_upstream_names(self):
+        doc = module.read_json(module.ROOT / "status" / "candidates.json", {})
+        candidates = doc.get("candidates", [])
+        public_text = " ".join(
+            [str(item.get(field, "")) for item in candidates
+             for field in ("description", "relevance_note", "review_note", "audit_reason", "audit_label")]
+            + [str(doc.get("audit", {}).get(field, "")) for field in ("note", "policy")]
+        ).lower()
+        for term in ("lin-arm", "aisouler", "mengnianxiaoyao", "aoguai", "mrlctate", "ganlinte", "梦念逍遥", "奥怪", "甘霖", "言木七"):
+            self.assertNotIn(term, public_text)
+        sample = discovery_module.sanitize_public_candidate(
+            {"description": "整合 Lin-arm 与甘霖规则", "review_note": "提及奥怪"}
+        )
+        self.assertNotIn("lin-arm", sample["description"].lower())
+        self.assertNotIn("甘霖", sample["description"])
+        self.assertNotIn("奥怪", sample["review_note"])
+
     def test_public_index_contains_no_restricted_status_entries(self):
         sources = module.read_json(module.ROOT / "data" / "sources.json", [])
         self.assertFalse(any(source.get("status") == "restricted" for source in sources))
