@@ -118,9 +118,9 @@
     "kind": "directory",
     "status": "needs_review",
     "subscription_urls": [],
-    "notes": "第三方订阅导航目录，不是单一可导入订阅；其维护状态说明可作为交叉参考。",
+    "notes": "第三方订阅导航目录，不是单一可导入订阅；其维护状态说明可作为交叉参考。 2026-12-21 复核：仓库最近推送为 2026-06-28，目录维护明显放缓，继续仅作交叉参考、不作为可用订阅。",
     "verified_from": "上游 README",
-    "verified_at": "2026-12-07",
+    "verified_at": "2026-12-21",
     "review": {
       "license_status": "declared",
       "license_label": "CC BY-NC-SA 4.0（目录内容）",
@@ -315,19 +315,21 @@
     "kind": "personal",
     "status": "needs_review",
     "subscription_urls": [],
-    "notes": "曾发现该仓库线索，但本轮未能核验其 README 中的订阅地址；暂不发布直链。",
-    "verified_from": "GitHub topic listing",
-    "verified_at": "2026-12-07",
+    "notes": "2026-12-21 复核：README 确有作者订阅链接、源码覆盖 24 个应用、订阅 ID 126958963，但作者声明「本仓库仅供本人学习使用」，且仓库最近推送为 2026-07-22、维护已明显放缓。不符合禁止传播高质量档案的活跃度门槛，也不提供导入直链，保留待核验；若作者恢复维护并明确公开意愿再评估。",
+    "verified_from": "上游 README 与订阅元数据源码（2026-12-21 复核）",
+    "verified_at": "2026-12-21",
     "review": {
       "license_status": "unknown",
       "license_label": "许可证信息待核验",
-      "author_restriction": "unknown",
+      "author_restriction": "personal_learning_only",
       "source_transparency": "needs_review",
       "behavior_flags": [],
       "risk_flags": [
-        "订阅地址尚未核验"
+        "作者声明仅供本人学习使用",
+        "最近推送为 2026-07-22，维护放缓",
+        "暂不提供导入直链"
       ],
-      "evidence_note": "当前未能核验 README 中的订阅地址，因此不提供导入直链。"
+      "evidence_note": "2026-12-21 复核 README：作者声明本仓库仅供本人学习使用；src/subscription.ts 公示 ID 126958963，源码 24 个应用文件；最近提交 2026-07-22。尊重作者声明不提供直链，活跃度不足以作禁止传播档案收纳。"
     }
   },
   {
@@ -428,9 +430,9 @@
     "kind": "integrated",
     "status": "needs_review",
     "subscription_urls": [],
-    "notes": "README 提供公开订阅地址，但明确整合了多个上游来源，其中包含未声明许可证的规则及标注禁止在中国境内平台传播的 受限上游 来源；作者声明仅供个人学习交流。授权范围及再传播许可未充分厘清，因此暂不提供导入直链。",
+    "notes": "README 提供公开订阅地址，但明确整合了多个上游来源，其中包含未声明许可证的规则及标注禁止在中国境内平台传播的 受限上游 来源；作者声明仅供个人学习交流。授权范围及再传播许可未充分厘清，因此暂不提供导入直链。 2026-12-21 复核：仓库仍只有 2026-09-22 首次发布提交，整合授权问题未变，继续待核验、不提供直链。",
     "verified_from": "上游 README（来源与开源协议章节）",
-    "verified_at": "2026-12-07",
+    "verified_at": "2026-12-21",
     "review": {
       "license_status": "unclear",
       "license_label": "混合来源许可，整体授权范围不明确",
@@ -763,9 +765,9 @@
     "status": "needs_review",
     "subscription_urls": [],
     "subscription_id": 860412,
-    "notes": "作者公开 README 提供订阅 ID 860412 与导入地址，但仓库未找到明确许可证，因此本站仅保留上游仓库入口，不提供订阅复制。当前 4 组全局规则均默认启用，包含自动拒绝通知及蓝牙、剪切板、通讯录、悬浮窗、定位等权限申请；可能影响应用功能，导入前务必阅读作者说明并谨慎评估。",
+    "notes": "作者公开 README 提供订阅 ID 860412 与导入地址，但仓库未找到明确许可证，因此本站仅保留上游仓库入口，不提供订阅复制。当前 4 组全局规则均默认启用，包含自动拒绝通知及蓝牙、剪切板、通讯录、悬浮窗、定位等权限申请；可能影响应用功能，导入前务必阅读作者说明并谨慎评估。 2026-12-21 复核：仓库最近推送为 2026-11-05，README 入口与 ID 860412 未变；因全局规则默认自动拒绝通知与多类权限申请、可能影响应用功能，且无明确许可证，继续保留待核验、不提供站内复制。",
     "verified_from": "上游 README 与 gkd.json5",
-    "verified_at": "2026-12-10",
+    "verified_at": "2026-12-21",
     "review": {
       "license_status": "not_found",
       "license_label": "未找到明确许可证",
@@ -1546,6 +1548,111 @@
     "special_badges": [
       "作者禁止传播",
       "仅档案记录"
+    ]
+  },
+  {
+    "id": "marbob303-personal",
+    "name": "marbob303 个人 GKD 订阅",
+    "repository": "https://github.com/marbob303/gkd-subscription",
+    "category": "个人订阅",
+    "kind": "personal",
+    "status": "listed",
+    "subscription_id": 749643080,
+    "subscription_urls": [
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/marbob303/gkd-subscription/main/dist/gkd.json5"
+      },
+      {
+        "label": "jsDelivr",
+        "url": "https://fastly.jsdelivr.net/gh/marbob303/gkd-subscription@main/dist/gkd.json5"
+      }
+    ],
+    "notes": "单人维护的个人订阅，只收作者实际遇到的弹窗规则，源码覆盖 4 个应用，每条规则要求带快照链接。作者 README 明确给出 Raw 与 jsDelivr 两条添加地址，订阅元数据公示 ID 749643080；未发现禁止传播措辞，根目录未找到明确许可证。本站仅链接作者托管入口，不复制规则文件。",
+    "verified_from": "上游 README 与订阅元数据源码",
+    "verified_at": "2026-12-21",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [
+        "个人自定义规则",
+        "规则带快照链接"
+      ],
+      "risk_flags": [
+        "个人自用订阅，覆盖应用较少",
+        "未找到明确许可证"
+      ],
+      "evidence_note": "README 明确给出两条作者自托管订阅地址与添加方法，并说明每条规则必带 snapshotUrls、订阅 ID 定下后不更改；src/subscription.ts 公示 ID 749643080。未找到 LICENSE 文件。"
+    },
+    "author_statement_url": "https://github.com/marbob303/gkd-subscription#readme",
+    "source_chain_review": {
+      "checked_at": "2026-12-21",
+      "status": "no_external_rule_merge_disclosed",
+      "summary": "README 将项目描述为作者个人维护、基于官方模板构建的订阅，未披露整份合并第三方订阅。",
+      "sources": []
+    },
+    "verification_status": "verified",
+    "verification_note": "已核对作者 README 公开导入地址及订阅元数据 ID；仅确认入口出处，不代表规则安全、有效或兼容。",
+    "recommendation_status": "caution",
+    "recommendation_note": "作者公开入口可追溯，但未找到明确许可证；本站仅链接作者托管入口，不复制或再分发规则正文。",
+    "special_badges": [
+      "许可证待核验"
+    ]
+  },
+  {
+    "id": "mxdexrazero-hyperos",
+    "name": "MXDexRazero 小米安全服务自动化",
+    "repository": "https://github.com/MXDexRazero/gkd_subscription",
+    "category": "专项功能订阅",
+    "kind": "personal",
+    "status": "listed",
+    "subscription_id": 158627994,
+    "subscription_urls": [
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/MXDexRazero/gkd_subscription/main/dist/gkd.json5"
+      },
+      {
+        "label": "jsDelivr",
+        "url": "https://cdn.jsdelivr.net/gh/MXDexRazero/gkd_subscription@main/dist/gkd.json5"
+      }
+    ],
+    "notes": "面向小米澎湃 HyperOS 的专项自动化订阅：进入设置应用列表后自动点击安全服务的「卸载更新」并确认，另含抖音极速版短剧广告上滑规则。作者 README 明确给出 Raw 与 jsDelivr 入口及订阅 ID 158627994，并说明卸载更新规则组默认关闭、需手动开启。未发现禁止传播措辞，根目录未找到明确许可证。属于有副作用的自动化操作，不是广告拦截订阅，启用前务必阅读作者教程。",
+    "verified_from": "上游 README 与订阅元数据源码",
+    "verified_at": "2026-12-21",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [
+        "automated_uninstall_updates",
+        "default_disabled_side_effect"
+      ],
+      "risk_flags": [
+        "自动点击卸载系统应用更新，有副作用",
+        "规则组默认关闭，需手动开启",
+        "仅适用于小米 HyperOS 对应界面",
+        "未找到明确许可证"
+      ],
+      "evidence_note": "README 明确给出两条作者自托管订阅地址、订阅 ID 158627994 与完整使用教程，并强调卸载更新规则组默认关闭、确认界面一致后再手动开启；src/subscription.ts 公示同一 ID。未找到 LICENSE 文件。"
+    },
+    "author_statement_url": "https://github.com/MXDexRazero/gkd_subscription#readme",
+    "source_chain_review": {
+      "checked_at": "2026-12-21",
+      "status": "no_external_rule_merge_disclosed",
+      "summary": "README 将项目描述为作者基于官方模板构建的专项自动化订阅，未披露整份合并第三方订阅。",
+      "sources": []
+    },
+    "verification_status": "verified",
+    "verification_note": "已核对作者 README 公开导入地址及订阅元数据 ID；仅确认入口出处，不代表规则安全、有效或兼容。",
+    "recommendation_status": "caution",
+    "recommendation_note": "有副作用的自动化操作且未找到明确许可证；仅适合确有对应需求并已阅读作者教程的用户，规则组默认关闭请勿盲目开启。",
+    "special_badges": [
+      "自动化动作",
+      "许可证待核验"
     ]
   }
 ]
