@@ -1364,15 +1364,11 @@
       {
         "label": "jsDelivr CDN",
         "url": "https://cdn.jsdelivr.net/gh/moumouye/GKD_subscription@main/dist/gkd.json5"
-      },
-      {
-        "label": "GitMirror",
-        "url": "https://raw.gitmirror.com/moumouye/GKD_subscription/main/dist/gkd.json5"
       }
     ],
-    "notes": "作者 README 明确提供 Raw / jsDelivr / GitMirror 三线路导入地址，订阅元数据公示 ID 1001，定位为个人自定义规则订阅；未发现禁止传播措辞，根目录未找到明确许可证。本站仅链接作者自行托管的订阅，不复制或镜像规则文件。",
+    "notes": "作者 README 仍列出 Raw / jsDelivr / GitMirror 三线路导入地址；2026-12-22 复核发现 GitMirror 域名（raw.gitmirror.com）已无法解析，本站移除该失效线路，仅保留可用的 Raw 与 jsDelivr 两条入口。订阅元数据公示 ID 1001，定位为个人自定义规则订阅；未发现禁止传播措辞，根目录未找到明确许可证。本站仅链接作者自行托管的订阅，不复制或镜像规则文件。",
     "verified_from": "上游 README 与订阅元数据源码说明",
-    "verified_at": "2026-12-21",
+    "verified_at": "2026-12-22",
     "review": {
       "license_status": "not_found",
       "license_label": "未找到明确许可证",
@@ -1385,7 +1381,7 @@
         "个人自用订阅",
         "未找到明确许可证"
       ],
-      "evidence_note": "README 明确给出三条作者自托管订阅地址与使用方法；src/subscription.ts 公示 ID 1001。未找到 LICENSE 文件；本站只链接作者公开入口，不复制或再分发规则文件。"
+      "evidence_note": "README 明确给出三条作者自托管订阅地址与使用方法；2026-12-22 复核 GitMirror 域名已无法解析，已从本站线路中移除，其余两条线路 HTTP 200。src/subscription.ts 公示 ID 1001。未找到 LICENSE 文件；本站只链接作者公开入口，不复制或再分发规则文件。"
     },
     "author_statement_url": "https://github.com/moumouye/GKD_subscription#readme",
     "source_chain_review": {
