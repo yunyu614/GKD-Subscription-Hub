@@ -1654,5 +1654,87 @@
       "自动化动作",
       "许可证待核验"
     ]
+  },
+  {
+    "id": "ksdm-personal",
+    "name": "KSDM 个人订阅",
+    "repository": "https://github.com/K-S-D-M/gkd-subscription-public",
+    "category": "个人订阅",
+    "kind": "personal",
+    "status": "listed",
+    "subscription_id": 233001,
+    "subscription_urls": [
+      {
+        "label": "GitHub Pages",
+        "url": "https://k-s-d-m.github.io/gkd-subscription-public/gkd.json5"
+      }
+    ],
+    "notes": "作者公开发布仓库（规则源码在私有仓库、此仓库对外发布 json5 并启用 GitHub Pages），订阅文件公示 ID 233001、version 42，覆盖约 14 个应用、36 个规则组，含标记/点击两类规则与外部脚本时序流程（如微信发图、时钟倒计时）。未发现禁止传播措辞，根目录未找到明确许可证。本站仅链接作者托管入口，不复制规则文件。",
+    "verified_from": "上游公开发布仓库 README 与订阅文件元数据",
+    "verified_at": "2026-12-22",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "not_stated",
+      "source_transparency": "public_release_repo",
+      "behavior_flags": [
+        "个人自定义规则",
+        "含自动化时序流程"
+      ],
+      "risk_flags": [
+        "个人自用订阅，覆盖应用较少",
+        "含外部脚本监听流程，启用前请阅读作者说明",
+        "未找到明确许可证"
+      ],
+      "evidence_note": "公开发布仓库 README 说明 gkd.json5 由私有仓库 Action 自动同步并启用 GitHub Pages；订阅文件公示 ID 233001 与 updateUrl 指向作者 Pages 入口。未找到 LICENSE 文件。"
+    },
+    "author_statement_url": "https://github.com/K-S-D-M/gkd-subscription-public#readme",
+    "source_chain_review": {
+      "checked_at": "2026-12-22",
+      "status": "no_external_rule_merge_disclosed",
+      "summary": "作者将此仓库描述为个人订阅的公开发布仓库，未披露整份合并第三方订阅。",
+      "sources": []
+    },
+    "verification_status": "verified",
+    "verification_note": "已核对作者公开发布入口及订阅 ID；仅确认入口出处，不代表规则安全、有效或兼容。",
+    "recommendation_status": "caution",
+    "recommendation_note": "作者公开入口可追溯，但未找到明确许可证且含自动化流程；本站仅链接作者托管入口，不复制或再分发规则正文。",
+    "special_badges": [
+      "自动化动作",
+      "许可证待核验"
+    ]
+  },
+  {
+    "id": "yachengmu-archive",
+    "name": "YaChengMu GKD 订阅（社区续更版）",
+    "repository": "",
+    "category": "综合订阅",
+    "kind": "independent",
+    "status": "restricted",
+    "subscription_urls": [],
+    "notes": "原仓库停更后由社区续更的综合订阅，作者 README 标注已适配 70 个应用、499 个应用规则组，2026-12-17 仍有更新。作者声明「禁止在国内平台传播」「本仓库仅供学习交流使用」。本站按作者声明仅作档案记录并特殊标注，不提供订阅入口、复制功能或仓库直链，不计入可用公开入口数。",
+    "verified_from": "上游 README 作者声明（2026-12-22 核对）",
+    "verified_at": "2026-12-22",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "restricted",
+      "source_transparency": "author_statement",
+      "behavior_flags": [],
+      "risk_flags": [
+        "作者禁止在国内平台传播",
+        "仅供学习交流",
+        "社区续更 Fork 版"
+      ],
+      "evidence_note": "2026-12-22 核对上游 README 声明：禁止在国内平台传播、仅供学习交流使用。本站不摘录、不展示其订阅链接，不镜像规则正文。"
+    },
+    "verification_status": "not_applicable",
+    "verification_note": "作者禁止传播档案：本站不提供订阅入口、复制功能或仓库直链，不计入可用公开入口数。",
+    "recommendation_status": "caution",
+    "recommendation_note": "作者明确限制传播。本条目仅作档案记录与特殊标注，请遵循作者声明，勿转载或再分发其规则与订阅链接。",
+    "special_badges": [
+      "作者禁止传播",
+      "仅档案记录"
+    ]
   }
 ]
