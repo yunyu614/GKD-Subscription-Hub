@@ -1,10 +1,53 @@
-document.getElementById('menuToggle')?.addEventListener('click',()=>{const n=document.getElementById('mainnav'),b=document.getElementById('menuToggle');const o=n.classList.toggle('open');b.setAttribute('aria-expanded',String(o));});
-
-;
-
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let sources=[],states=[];
-function calc(x){const r=states.find(v=>v.id===x.id)||{},repo=r.repo_metadata||{},subs=(r.checks||[]).filter(c=>c.type==='subscription'),fails=subs.filter(c=>!c.ok&&c.availability!=='unknown').length,unknowns=subs.filter(c=>!c.ok&&c.availability==='unknown').length,lineState=subs.length?(fails?'failed':unknowns?'unknown':'healthy'):'unknown';const days=repo.pushed_at?Math.floor((Date.now()-new Date(repo.pushed_at))/86400000):null;return{r,repo,subs,fails,unknowns,lineState,state:lineState,days};}
-function render(){let q=$('q').value.toLowerCase().trim(),f=$('filter').value;let arr=sources.map(x=>({x,...calc(x)})).filter(o=>(!q||[o.x.name,o.x.repository,o.x.notes].join(' ').toLowerCase().includes(q))&&(!f||(f==='archived'&&o.repo.archived)||(f==='stale'&&o.days>=180)||(['healthy','failed','unknown'].includes(f)&&o.lineState===f)));let s=$('sort').value;arr.sort((a,b)=>s==='failed'?b.fails-a.fails:s==='checked'?String(b.r.checked_at||'').localeCompare(a.r.checked_at||''):s==='pushed'?String(b.repo.pushed_at||'').localeCompare(a.repo.pushed_at||''):a.x.name.localeCompare(b.x.name,'zh-CN'));$('count').textContent=arr.length+' / '+sources.length+' 个项目';$('rows').innerHTML=arr.length?arr.map(o=>{let lab={healthy:'线路正常',failed:'线路故障',unknown:'未检测 / 无订阅线路'}[o.lineState],cl={healthy:'ok',failed:'bad',unknown:'warn'}[o.lineState];let last=o.repo.pushed_at?new Date(o.repo.pushed_at).toLocaleDateString('zh-CN'):'未知';return '<article class="listing-row"><div><div class="listing-title">'+esc(o.x.name)+' <span class="tag '+cl+'">'+lab+'</span></div><div class="listing-meta">'+esc(o.x.repository.replace('https://github.com/',''))+' · '+esc(o.x.category)+'</div><div class="listing-note">'+o.subs.length+' 条订阅线路，'+o.fails+' 条异常，'+o.unknowns+' 条未知 · 最近推送 '+last+(o.repo.archived?' · 上游仓库已归档':'')+(o.days>=180?' · 超过 180 天未推送':'')+'</div><details class="expand"><summary>展开线路明细</summary><p>'+(o.subs.length?o.subs.map(c=>esc(c.label)+'：'+(c.ok?'正常':c.availability==='unknown'?'未知':'异常')+'（HTTP '+esc(c.http_status||'未知')+'）').join('<br>'):'此项目未登记可检测的订阅直链')+'<br>最近检测：'+esc(o.r.checked_at||'未知')+'</p></details></div><div class="secondary"><span class="status-label"><i class="dot '+cl+'"></i>'+lab+'</span></div><div class="listing-actions"><a class="textlink" href="./source.html?id='+encodeURIComponent(o.x.id)+'">项目详情 →</a></div></article>'}).join(''):'<div class="empty">没有匹配的项目。</div>'}
-['q','filter','sort'].forEach(id=>$(id).addEventListener(id==='q'?'input':'change',render));
-Promise.all([fetch('./data/sources.json').then(r=>r.json()),fetch('./status/status.json').then(r=>r.json())]).then(([a,b])=>{sources=a;states=b.results||[];$('total').textContent=a.length;$('healthy').textContent=a.filter(x=>calc(x).state==='healthy').length;$('failed').textContent=a.filter(x=>calc(x).state==='failed').length;$('archived').textContent=a.filter(x=>calc(x).repo.archived).length;$('checked').textContent='数据更新时间：'+(b.checked_at?new Date(b.checked_at).toLocaleString('zh-CN'):'未知');render()}).catch(()=>$('rows').innerHTML='<div class="empty">状态数据加载失败，请稍后重试。</div>');
+const enc=encodeURIComponent;
+let sources=[],states=[],filter='';
+const FILTERS=[['','全部'],['healthy','线路正常'],['failed','线路异常'],['unknown','未检测 / 无订阅线路'],['archived','上游归档'],['stale','180 天未推送']];
+function calc(x){
+  const r=states.find(v=>v.id===x.id)||{},repo=r.repo_metadata||{},subs=(r.checks||[]).filter(c=>c.type==='subscription');
+  const fails=subs.filter(c=>!c.ok&&c.availability!=='unknown').length;
+  const unknowns=subs.filter(c=>!c.ok&&c.availability==='unknown').length;
+  const lineState=subs.length?(fails?'failed':unknowns?'unknown':'healthy'):'unknown';
+  const days=repo.pushed_at?Math.floor((Date.now()-new Date(repo.pushed_at))/86400000):null;
+  return {r,repo,subs,fails,unknowns,lineState,state:lineState,days};
+}
+const matches={
+  '':()=>true,
+  healthy:o=>o.lineState==='healthy',
+  failed:o=>o.lineState==='failed',
+  unknown:o=>o.lineState==='unknown',
+  archived:o=>Boolean(o.repo.archived),
+  stale:o=>o.days!==null&&o.days>=180
+};
+function rel(days){if(days===null)return '未知';if(days<=0)return '今天';if(days<30)return days+' 天前';if(days<345)return Math.round(days/30)+' 个月前';return (Math.round(days/36.5)/10)+' 年前'}
+function chip(label,count,active,attrs){return '<button type="button" class="chip" aria-pressed="'+String(active)+'"'+attrs+'>'+esc(label)+'<span class="n">'+count+'</span></button>'}
+function render(){
+  const q=$('q').value.toLowerCase().trim(),s=$('sort').value;
+  const rows=sources.map(x=>({x,...calc(x)}));
+  const match=matches[filter]||matches[''];
+  const shown=rows.filter(o=>(!q||[o.x.name,o.x.repository,o.x.notes].join(' ').toLowerCase().includes(q))&&match(o));
+  $('filterChips').innerHTML=FILTERS.map(([key,label])=>chip(label,rows.filter(matches[key]).length,filter===key,' data-line="'+key+'"')).join('');
+  if(s==='failed')shown.sort((a,b)=>b.fails-a.fails||a.x.name.localeCompare(b.x.name,'zh-CN'));
+  else if(s==='checked')shown.sort((a,b)=>String(b.r.checked_at||'').localeCompare(a.r.checked_at||''));
+  else if(s==='pushed')shown.sort((a,b)=>String(b.repo.pushed_at||'').localeCompare(a.repo.pushed_at||''));
+  else shown.sort((a,b)=>a.x.name.localeCompare(b.x.name,'zh-CN'));
+  $('count').textContent=shown.length+' / '+sources.length+' 个项目';
+  $('rows').innerHTML=shown.length?shown.map(o=>{
+    const archived=Boolean(o.repo.archived);
+    const label=o.lineState==='healthy'?'线路正常':o.lineState==='failed'?'线路故障':'未检测 / 无订阅线路';
+    const tone=o.lineState==='healthy'?'ok':o.lineState==='failed'?'bad':'muted';
+    const push=archived?'<span class="stale">上游仓库已归档</span>':o.days===null?'推送时间未知':o.days>=180?'<span class="stale">超过 180 天未推送</span>':esc(rel(o.days))+'推送';
+    return '<a class="listing-row" href="./source.html?id='+enc(o.x.id)+'"><div class="row-main"><b>'+esc(o.x.name)+'</b><span class="listing-meta">'+esc((o.x.repository||'不提供仓库链接').replace('https://github.com/',''))+' · '+esc(o.x.category_group||o.x.category)+'</span><span class="listing-note">'+o.subs.length+' 条订阅线路，'+o.fails+' 条异常，'+o.unknowns+' 条未知 · '+push+'</span></div><span class="tag '+tone+'">'+label+'</span></a>';
+  }).join(''):'<div class="empty">没有匹配的项目。</div>';
+}
+$('filterChips').addEventListener('click',e=>{const b=e.target.closest('[data-line]');if(!b)return;filter=b.dataset.line;render()});
+['q','sort'].forEach(id=>$(id).addEventListener(id==='q'?'input':'change',render));
+Promise.all([fetch('./data/sources.json').then(r=>r.json()),fetch('./status/status.json').then(r=>r.json())]).then(([a,b])=>{
+  sources=a;states=b.results||[];
+  const rows=a.map(x=>calc(x));
+  $('total').textContent=a.length;
+  $('healthy').textContent=rows.filter(x=>x.state==='healthy').length;
+  $('failed').textContent=rows.filter(x=>x.state==='failed').length;
+  $('archived').textContent=rows.filter(x=>x.repo.archived).length;
+  $('checked').textContent='数据更新时间：'+(b.checked_at?new Date(b.checked_at).toLocaleString('zh-CN'):'未知');
+  render();
+}).catch(()=>$('rows').innerHTML='<div class="empty">状态数据加载失败，请稍后重试。</div>');

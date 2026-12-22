@@ -9,7 +9,9 @@
     "category",
     "kind",
     "status",
-    "subscription_urls"
+    "subscription_urls",
+    "summary",
+    "category_group"
   ],
   "properties": {
     "id": {
@@ -42,6 +44,24 @@
         "restricted",
         "broken"
       ]
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 60,
+      "description": "One short sentence shown on the catalog card."
+    },
+    "category_group": {
+      "enum": [
+        "综合订阅",
+        "个人订阅",
+        "专项订阅",
+        "补充规则",
+        "整合订阅",
+        "目录与历史",
+        "其他"
+      ],
+      "description": "Filter group the free-form category belongs to."
     },
     "subscription_urls": {
       "type": "array",
