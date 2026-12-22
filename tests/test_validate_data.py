@@ -1,5 +1,6 @@
 import importlib.util
 import unittest
+from collections import Counter
 from pathlib import Path
 
 SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "validate_data.py"
@@ -199,6 +200,56 @@ class ValidationTests(unittest.TestCase):
         self.assertIn("PRIVATE_LINKS_KEY", script)
         self.assertIn("localStorage.setItem(PRIVATE_LINKS_KEY", script)
         self.assertIn("不会上传到公开目录", script)
+
+    def test_readme_catalog_statistics_match_data_files(self):
+        root = module.ROOT
+        sources = module.read_json(root / "data" / "sources.json", [])
+        candidates = module.read_json(root / "status" / "candidates.json", {}).get("candidates", [])
+        rules = module.read_json(root / "data" / "rules.json", {}).get("rules", [])
+        readme = (root / "README.md").read_text(encoding="utf-8")
+        counts = Counter(item["status"] for item in sources)
+        listed = [item for item in sources if item["status"] == "listed"]
+        pending_license = [
+            item for item in listed
+            if (item.get("review") or {}).get("license_status") in {"not_found", "unknown"}
+        ]
+        noncommercial = [
+            item for item in listed
+            if (item.get("review") or {}).get("author_restriction") == "non_commercial"
+            or "非商业" in str((item.get("review") or {}).get("license_label", ""))
+            or any("非商业" in str(flag) for flag in (item.get("review") or {}).get("risk_flags", []))
+        ]
+        self.assertIn(f"当前 {len(listed)} 条可复制公开入口中，{len(pending_license)} 条尚未找到明确许可证", readme)
+        self.assertIn(f"另有 {len(noncommercial)} 条带有非商业使用限制", readme)
+        self.assertIn(
+            f"正式目录共 **{len(sources)} 条来源档案**：其中 **{len(listed)} 条**为入口已核验且可复制的公开订阅，"
+            f"另有 {counts['needs_review']} 条待核验、{counts['archived']} 条归档、{counts['restricted']} 条作者禁止传播档案",
+            readme,
+        )
+        self.assertIn(f"候选审核队列包含 **{len(candidates)} 条**记录", readme)
+        self.assertIn(f"收录 **{len(rules)} 条去重后的应用级线索**", readme)
+        self.assertIn(f"逐应用的专项规则索引（当前 {len(rules)} 条）", readme)
+
+    def test_status_snapshot_matches_declared_source_routes(self):
+        sources = module.read_json(module.ROOT / "data" / "sources.json", [])
+        status_results = module.read_json(module.ROOT / "status" / "status.json", {}).get("results", [])
+        by_id = {item.get("id"): item for item in status_results}
+        self.assertEqual(set(by_id), {item["id"] for item in sources})
+        for source in sources:
+            result = by_id[source["id"]]
+            self.assertEqual(result.get("declared_status"), source["status"], source["id"])
+            expected = set()
+            if source["status"] not in {"restricted", "archived"}:
+                expected.add(source["repository"])
+                expected.update(route["url"] for route in source.get("subscription_urls", []))
+            actual = {item.get("url") for item in result.get("checks", [])}
+            self.assertEqual(actual, expected, source["id"])
+
+    def test_dead_gitmirror_host_is_not_published(self):
+        sources = module.read_json(module.ROOT / "data" / "sources.json", [])
+        routes = [route["url"] for source in sources for route in source.get("subscription_urls", [])]
+        # raw.gitmirror.com resolves to NXDOMAIN as of 2026-12-22.
+        self.assertFalse([url for url in routes if "raw.gitmirror.com" in url])
 
     def test_real_repository_data(self):
         errors, warnings = module.validate()
