@@ -1,13 +1,14 @@
 (function(){
  const repo='https://github.com/yunyu614/GKD-Subscription-Hub';
  const path=(location.pathname.split('/').pop()||'index.html').toLowerCase();
- const groups=[
-  {label:'工作台',items:[['index.html#catalog','订阅目录','▦','home'],['source.html','订阅详情','◫','source']]},
-  {label:'数据管理',items:[['candidates.html','候选审核','⌕','candidates'],['lineage.html','来源档案','⌘','lineage'],['compare.html','订阅对比','⇄','compare'],['favorites.html','我的收藏','♡','favorites']]},
-  {label:'运行维护',items:[['status.html','运行状态','◉','status'],['history.html','维护历史','↻','history'],['feed.xml','RSS 维护动态','≋','feed']]},
-  {label:'GKD 工具',items:[['download.html','应用下载','↓','download'],['guide.html','使用文档','▤','guide'],['ecosystem.html','工具生态','◇','ecosystem']]},
-  {label:'项目与设置',items:[['https://github.com/yunyu614/GKD-Subscription-Hub#收录与审核原则','收录规则','✓','rules'],[repo,'GitHub 项目仓库','↗','github']]}
- ];
+  // tone names map to the green / amber / coral icon tiles in site-v11.css.
+  const groups=[
+   {label:'工作台',tone:'green',items:[['index.html#catalog','订阅目录','▦','home'],['source.html','订阅详情','◫','source']]},
+   {label:'数据管理',tone:'amber',items:[['candidates.html','候选审核','⌕','candidates'],['lineage.html','来源档案','⌘','lineage'],['compare.html','订阅对比','⇄','compare'],['favorites.html','我的收藏','♡','favorites']]},
+   {label:'运行维护',tone:'green',items:[['status.html','运行状态','◉','status'],['history.html','维护历史','↻','history'],['feed.xml','RSS 维护动态','≋','feed']]},
+   {label:'GKD 工具',tone:'coral',items:[['download.html','应用下载','↓','download'],['guide.html','使用文档','▤','guide'],['ecosystem.html','工具生态','◇','ecosystem']]},
+   {label:'项目与设置',tone:'',items:[['https://github.com/yunyu614/GKD-Subscription-Hub#收录与审核原则','收录规则','✓','rules'],[repo,'GitHub 项目仓库','↗','github']]}
+  ];
  const active=path==='index.html'?'home':(path==='feed.xml'?'feed':path.replace('.html',''));
  const iconPaths={
   home:'<path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
@@ -26,10 +27,14 @@
   github:'<path d="M9 19c-4.5 1.5-4.5-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.7c3-.3 6.1-1.5 6.1-6.7a5.2 5.2 0 0 0-1.4-3.6 4.8 4.8 0 0 0-.1-3.6S17.5 1.2 15 3a13.2 13.2 0 0 0-6 0C6.5 1.2 4.3 2.5 4.3 2.5a4.8 4.8 0 0 0-.1 3.6A5.2 5.2 0 0 0 2.8 9.7c0 5.2 3.1 6.4 6.1 6.7A3.4 3.4 0 0 0 8 19v3"/>'
  };
  const iconSvg=key=>'<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">'+(iconPaths[key]||iconPaths.source)+'</svg>';
- const brand='<a class="workspace-brand" href="./"><span class="workspace-mark">G</span><span><span class="brand-name">GKD 订阅中心</span><small class="brand-subtitle">COMMUNITY WORKSPACE</small></span></a>';
+  // Frameless letter G: a dark ring with a coral crossbar.
+  const mark='<span class="workspace-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="4.2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="7.5" stroke="currentColor" stroke-dasharray="37.9 9.2" stroke-dashoffset="42.5"/><path d="M12.6 12h5.6" stroke="#cf5a34"/></svg></span>';
+  const brand='<a class="workspace-brand" href="./">'+mark+'<span><span class="brand-name">GKD 订阅中心</span><small class="brand-subtitle">社区订阅索引</small></span></a>';
+  // Outline star (Phosphor Icons, MIT) so the Star buttons stay quiet.
+  const star='<svg viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M243,96a20.33,20.33,0,0,0-17.74-14l-56.59-4.57L146.83,24.62a20.36,20.36,0,0,0-37.66,0L87.35,77.44,30.76,82A20.45,20.45,0,0,0,19.1,117.88l43.18,37.24-13.2,55.7A20.37,20.37,0,0,0,79.57,233L128,203.19,176.43,233a20.39,20.39,0,0,0,30.49-22.15l-13.2-55.7,43.18-37.24A20.43,20.43,0,0,0,243,96ZM172.53,141.7a12,12,0,0,0-3.84,11.86L181.58,208l-47.29-29.08a12,12,0,0,0-12.58,0L74.42,208l12.89-54.4a12,12,0,0,0-3.84-11.86L41.2,105.24l55.4-4.47a12,12,0,0,0,10.13-7.38L128,41.89l21.27,51.5a12,12,0,0,0,10.13,7.38l55.4,4.47Z"/></svg>';
  const aside=document.createElement('aside');aside.className='workspace-sidebar';aside.id='workspace-sidebar';aside.setAttribute('aria-label','主导航');
- aside.innerHTML='<div class="workspace-sidebar-brand">'+brand+'</div><nav class="workspace-nav">'+groups.map(g=>'<section class="workspace-nav-group"><div class="workspace-nav-label">'+g.label+'</div>'+g.items.map(([href,label,icon,key])=>'<a href="'+href+'" '+(key===active?'aria-current="page"':'')+'><span class="nav-icon">'+iconSvg(key)+'</span><span>'+label+'</span></a>').join('')+'</section>').join('')+'</nav><div class="workspace-sidebar-foot">独立社区索引 · 与 GKD 官方无隶属关系<br>数据以公开仓库与作者声明为准</div>';
- const top=document.createElement('header');top.className='workspace-topbar';top.innerHTML='<button class="workspace-menu-button" type="button" aria-label="打开站点导航菜单" aria-expanded="false" aria-controls="workspace-sidebar"><span class="menu-glyph" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-label">导航菜单</span></button>'+brand+'<div class="workspace-top-actions"><a href="./">工作台</a><a class="workspace-github workspace-star-cta" data-star-cta href="'+repo+'" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 打开项目并点 Star"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L3 9.4l6.3-.9z"/></svg><span class="workspace-star-full">给项目 Star</span><span class="workspace-star-short">Star</span><span class="star-cta-arrow" aria-hidden="true">↗</span></a></div>';
+  aside.innerHTML='<div class="workspace-sidebar-brand">'+brand+'</div><nav class="workspace-nav">'+groups.map(g=>'<section class="workspace-nav-group" data-tone="'+g.tone+'"><div class="workspace-nav-label">'+g.label+'</div>'+g.items.map(([href,label,icon,key])=>'<a href="'+href+'" '+(key===active?'aria-current="page"':'')+'><span class="nav-icon">'+iconSvg(key)+'</span><span>'+label+'</span></a>').join('')+'</section>').join('')+'</nav><div class="workspace-sidebar-foot">独立社区索引 · 与 GKD 官方无隶属关系<br>数据以公开仓库与作者声明为准</div>';
+ const top=document.createElement('header');top.className='workspace-topbar';top.innerHTML='<button class="workspace-menu-button" type="button" aria-label="打开站点导航菜单" aria-expanded="false" aria-controls="workspace-sidebar"><span class="menu-glyph" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-label">导航菜单</span></button>'+brand+'<div class="workspace-top-actions"><a href="./">工作台</a><a class="workspace-github workspace-star-cta" data-star-cta href="'+repo+'" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 打开项目并点 Star">'+star+'<span class="workspace-star-full">给项目 Star</span><span class="workspace-star-short">Star</span><span class="star-cta-arrow" aria-hidden="true">↗</span></a></div>';
  const overlay=document.createElement('div');overlay.className='workspace-overlay';overlay.setAttribute('aria-hidden','true');
  document.body.insertBefore(aside,document.body.firstChild);document.body.insertBefore(top,document.body.firstChild);document.body.appendChild(overlay);
  const button=top.querySelector('button');
@@ -60,7 +65,7 @@
    const card=document.createElement('section');
    card.className='star-guide-card';
    card.setAttribute('aria-labelledby','star-guide-title');
-   card.innerHTML='<div class="star-guide-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L3 9.4l6.3-.9z"/></svg></div><div class="star-guide-copy"><span class="star-guide-eyebrow">SUPPORT THE PROJECT</span><h2 id="star-guide-title">觉得这个订阅索引有帮助？</h2><p>点亮一颗 GitHub Star，支持项目持续维护，也方便以后从 GitHub 找回来。</p><small>Star 操作会在 GitHub 页面完成，不会自动替你操作。</small></div><div class="star-guide-actions"><a class="star-guide-button" data-star-cta href="'+repo+'" target="_blank" rel="noopener noreferrer">去 GitHub 点 Star <span aria-hidden="true">↗</span></a><button class="star-guide-dismiss" type="button" aria-label="关闭 Star 引导">稍后再说</button></div>';
+    card.innerHTML='<div class="star-guide-icon" aria-hidden="true">'+star+'</div><div class="star-guide-copy"><span class="star-guide-eyebrow">支持项目</span><h2 id="star-guide-title">觉得这个订阅索引有帮助？</h2><p>点亮一颗 GitHub Star，支持项目持续维护，也方便以后从 GitHub 找回来。</p><small>Star 操作会在 GitHub 页面完成，不会自动替你操作。</small></div><div class="star-guide-actions"><a class="star-guide-button" data-star-cta href="'+repo+'" target="_blank" rel="noopener noreferrer">去 GitHub 点 Star <span aria-hidden="true">↗</span></a><button class="star-guide-dismiss" type="button" aria-label="关闭 Star 引导">稍后再说</button></div>';
    stats.insertAdjacentElement('afterend',card);
    card.querySelector('.star-guide-dismiss').addEventListener('click',()=>{
     card.remove();

@@ -1,14 +1,14 @@
 
-.audit-summary{margin:14px 0 18px;padding:15px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface,#fff);box-shadow:var(--shadow,0 8px 28px rgba(20,35,60,.05));min-width:0}
+.audit-summary{margin:14px 0 18px;padding:15px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface,#fff);box-shadow:var(--shadow,0 8px 28px rgba(38,42,47,0.05));min-width:0}
 .audit-title{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
-.audit-count{font-size:12px;font-weight:750;color:var(--brand,#315fbd)}
+.audit-count{font-size:12px;font-weight:750;color:var(--brand,#636568)}
 .audit-summary p{margin:8px 0;color:var(--muted);font-size:12px}
 .audit-breakdown{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}
-.audit-breakdown span{display:inline-flex;gap:4px;padding:5px 8px;border-radius:8px;background:var(--surface-2,#f4f6fa);font-size:11px}
+.audit-breakdown span{display:inline-flex;gap:4px;padding:5px 8px;border-radius:8px;background:var(--surface-2,#f4f5f7);font-size:11px}
 .audit-summary details{margin-top:8px;border-top:1px solid var(--line);padding-top:9px;font-size:12px}
 .audit-summary summary{font-weight:750;cursor:pointer}
 .audit-summary li{margin:5px 0}
-.audit-tag{background:#eef3ff!important;color:#315fbd!important}
+.audit-tag{background:#f4f5f7!important;color:#636568!important}
 
 /* GKD Subscription Hub · mobile-first responsive layer v3
    No page-level horizontal scrolling. Desktop layout remains unchanged. */
@@ -71,10 +71,10 @@ a,code,pre,.repo,.value,.url code{overflow-wrap:anywhere;word-break:break-word}
  .compare-field{padding:8px 0;border-top:1px solid var(--line)}
  .compare-field strong{display:block;font-size:11px;color:var(--muted);margin-bottom:3px}
  .compare-field span{display:block;font-size:13px;overflow-wrap:anywhere;word-break:break-word}
- .hub-mobile-nav,.mobile-dock{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;z-index:100;left:9px;right:9px;bottom:calc(7px + env(safe-area-inset-bottom));width:auto;max-width:none;margin:0;padding:6px 5px;border:1px solid var(--line,#dce2eb);border-radius:16px;background:rgba(255,255,255,.96);box-shadow:0 8px 28px rgba(22,35,55,.16);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);gap:2px}
- .hub-mobile-nav a,.mobile-dock a,.mobile-dock button{display:flex!important;min-width:0;min-height:44px;align-items:center;justify-content:center;flex-direction:column;gap:2px;padding:3px 1px;border:0;background:transparent;color:#596579;text-decoration:none;font:inherit;font-size:10px;line-height:1.2;white-space:nowrap;overflow:hidden}
+ .hub-mobile-nav,.mobile-dock{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;z-index:100;left:9px;right:9px;bottom:calc(7px + env(safe-area-inset-bottom));width:auto;max-width:none;margin:0;padding:6px 5px;border:1px solid var(--line,#e1e3e6);border-radius:16px;background:rgba(255,255,255,.96);box-shadow:0 8px 28px rgba(38,42,47,0.16);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);gap:2px}
+ .hub-mobile-nav a,.mobile-dock a,.mobile-dock button{display:flex!important;min-width:0;min-height:44px;align-items:center;justify-content:center;flex-direction:column;gap:2px;padding:3px 1px;border:0;background:transparent;color:#646669;text-decoration:none;font:inherit;font-size:10px;line-height:1.2;white-space:nowrap;overflow:hidden}
  .hub-mobile-nav a span,.mobile-dock a span,.mobile-dock button span{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis}
- .mobile-dock .active,.hub-mobile-nav a[aria-current=page]{color:var(--brand,#315fbd);font-weight:800}
+ .mobile-dock .active,.hub-mobile-nav a[aria-current=page]{color:var(--brand,#636568);font-weight:800}
  body{padding-bottom:calc(var(--mobile-nav-height) + 24px + env(safe-area-inset-bottom))!important}
  .hub-footer,.footnote{padding-bottom:10px}
 }
