@@ -2,8 +2,10 @@
   {
     "id": "ganlinte",
     "name": "甘霖 GKD 订阅",
+    "summary": "综合订阅，默认只启用开屏广告类规则，其余规则需手动开启。",
     "repository": "https://github.com/ganlinte/GKD-subscription",
     "category": "综合订阅",
+    "category_group": "综合订阅",
     "kind": "independent",
     "status": "listed",
     "subscription_urls": [
@@ -57,8 +59,10 @@
   {
     "id": "mengnianxiaoyao",
     "name": "梦念逍遥 GKD 订阅",
+    "summary": "作者自用的精简规则，默认只启用开屏广告类规则。",
     "repository": "https://github.com/MengNianxiaoyao/gkd-subscription",
     "category": "个人精简订阅",
+    "category_group": "个人订阅",
     "kind": "personal",
     "status": "listed",
     "subscription_urls": [
@@ -113,8 +117,10 @@
   {
     "id": "adpro-ths-list",
     "name": "Adpro-Team 第三方订阅汇总",
+    "summary": "第三方订阅导航目录，不是可导入的订阅，仅作交叉参考。",
     "repository": "https://github.com/Adpro-Team/GKD_THS_List",
     "category": "订阅目录",
+    "category_group": "目录与历史",
     "kind": "directory",
     "status": "needs_review",
     "subscription_urls": [],
@@ -164,8 +170,10 @@
   {
     "id": "adpro-team",
     "name": "Adpro-Team GKD 订阅",
+    "summary": "已被第三方汇总页标注为停止维护，不再作为推荐来源。",
     "repository": "https://github.com/Adpro-Team/GKD_subscription",
     "category": "历史订阅",
+    "category_group": "目录与历史",
     "kind": "independent",
     "status": "archived",
     "subscription_urls": [],
@@ -189,8 +197,10 @@
   {
     "id": "lisrain",
     "name": "lisrain GKD 订阅",
+    "summary": "仓库已归档，不再提供导入，仅保留仓库页供查阅。",
     "repository": "https://github.com/lisrain/GKD_subscription",
     "category": "个人订阅",
+    "category_group": "个人订阅",
     "kind": "personal",
     "status": "archived",
     "subscription_urls": [],
@@ -215,8 +225,10 @@
   {
     "id": "lemon-d",
     "name": "GK-Lemon-D",
+    "summary": "id667 系列规则的补充，部分策略更新更快、更激进。",
     "repository": "https://github.com/LenorEric/GK-Lemon-D",
     "category": "个人订阅",
+    "category_group": "个人订阅",
     "kind": "personal",
     "status": "listed",
     "subscription_urls": [
@@ -270,8 +282,10 @@
   {
     "id": "ckylin-extras",
     "name": "CKylin GKD 补充规则",
+    "summary": "补充规则，用来搭配综合订阅，不能替代综合订阅。",
     "repository": "https://github.com/CKylinMC/gkd-rule-extras",
     "category": "补充规则",
+    "category_group": "补充规则",
     "kind": "personal",
     "status": "listed",
     "subscription_urls": [
@@ -310,8 +324,10 @@
   {
     "id": "yandongxu",
     "name": "yandongxu GKD rules",
+    "summary": "作者声明仅供本人学习使用，暂不提供导入入口。",
     "repository": "https://github.com/yandongxu0821/gkd_subscription_rules",
     "category": "补充规则",
+    "category_group": "补充规则",
     "kind": "personal",
     "status": "needs_review",
     "subscription_urls": [],
@@ -335,8 +351,10 @@
   {
     "id": "volcano",
     "name": "VolcanoSAhrimp GKD 订阅",
+    "summary": "作者声明由 AI 生成的个人订阅，规则行为需自行核对。",
     "repository": "https://github.com/VolcanoSAhrimp/gkd-rule",
     "category": "个人订阅",
+    "category_group": "个人订阅",
     "kind": "personal",
     "status": "listed",
     "subscription_urls": [
@@ -389,8 +407,10 @@
   {
     "id": "ym-wei",
     "name": "Ym-wei GKD 个人规则",
+    "summary": "个人规则，当前适配 11 个应用、21 个规则组。",
     "repository": "https://github.com/Ym-wei/GKD",
     "category": "个人订阅",
+    "category_group": "个人订阅",
     "kind": "personal",
     "status": "listed",
     "subscription_urls": [
@@ -425,8 +445,10 @@
   {
     "id": "oklazeno",
     "name": "oklazeno 懒人 GKD 整合订阅",
+    "summary": "多来源整合订阅，整合授权尚未厘清，暂不提供导入入口。",
     "repository": "https://github.com/oklazeno/gkd-subscription",
     "category": "整合订阅",
+    "category_group": "整合订阅",
     "kind": "integrated",
     "status": "needs_review",
     "subscription_urls": [],
@@ -496,8 +518,10 @@
   {
     "id": "skip-ad",
     "name": "Skip-Ad 官方 GKD 兼容订阅",
+    "summary": "Skip-Ad 官方的开屏广告专项订阅，介绍称覆盖 113 款应用。",
     "repository": "https://github.com/xiaobaiba999/skip-ad-subscription",
     "category": "专项订阅",
+    "category_group": "专项订阅",
     "kind": "independent",
     "status": "listed",
     "subscription_urls": [
@@ -534,8 +558,10 @@
   {
     "id": "search-history-cleaner",
     "name": "GKD 搜索历史自动清理规则",
+    "summary": "自动清理 27 款应用的搜索历史，属于功能自动化而非广告拦截。",
     "repository": "https://github.com/37-7/GKD-FuckSearchHistory",
     "category": "专项功能订阅",
+    "category_group": "专项订阅",
     "kind": "independent",
     "status": "listed",
     "subscription_urls": [
@@ -579,8 +605,10 @@
   {
     "id": "marsgao-coupon",
     "name": "MarsGao 拼多多领券签到",
+    "summary": "拼多多领券、签到和弹窗处理规则，多项点击默认开启。",
     "repository": "https://github.com/MarsGao/GkAndroidLabGKDCoupon",
     "category": "专项功能订阅",
+    "category_group": "专项订阅",
     "kind": "independent",
     "status": "listed",
     "subscription_urls": [
@@ -643,8 +671,10 @@
   {
     "id": "daze0515-qq-reader",
     "name": "daze0515 QQ阅读自定义规则",
+    "summary": "只针对 QQ阅读，含开屏跳过、激励广告兜底和更新提示处理。",
     "repository": "https://github.com/daze0515/my-gkd-rules",
     "category": "专项订阅",
+    "category_group": "专项订阅",
     "kind": "independent",
     "status": "listed",
     "subscription_urls": [
@@ -699,8 +729,10 @@
   {
     "id": "hancard-sports-campus",
     "name": "Hancard 运动世界校园补充规则",
+    "summary": "运动世界校园的补充广告规则，不能与本地粘贴的规则同时启用。",
     "repository": "https://github.com/Hancard/SportsCampus-GKD-Rules",
     "category": "专项订阅",
+    "category_group": "专项订阅",
     "kind": "independent",
     "status": "listed",
     "subscription_urls": [
@@ -759,8 +791,10 @@
   {
     "id": "ghosttsm",
     "name": "ghosttsm 自建 GKD 规则",
+    "summary": "4 组全局规则默认启用，会自动拒绝通知和多类权限申请。",
     "repository": "https://github.com/ghosttsm/gkd-rules",
     "category": "个人订阅",
+    "category_group": "个人订阅",
     "kind": "personal",
     "status": "needs_review",
     "subscription_urls": [],
@@ -791,8 +825,10 @@
   {
     "id": "hastur-hyperos",
     "name": "Hastur0451 小米 / HyperOS GKD 订阅",
+    "summary": "面向小米、Redmi 和 HyperOS 的个人规则，默认开启全局开屏等规则。",
     "repository": "https://github.com/Hastur0451/GKDSelf",
     "category": "专项订阅",
+    "category_group": "专项订阅",
     "kind": "personal",
     "status": "listed",
     "subscription_id": 826401,
@@ -838,8 +874,10 @@
   {
     "id": "trrrrw-personal",
     "name": "Trrrrw 个人 GKD 补充订阅",
+    "summary": "12 个应用的专项规则，没有全局规则，适合作为低优先级补充。",
     "repository": "https://github.com/Trrrrw/GKD_subscription",
     "category": "个人订阅",
+    "category_group": "个人订阅",
     "kind": "personal",
     "status": "listed",
     "subscription_id": 54883026,
@@ -883,8 +921,10 @@
   {
     "id": "winter-icecoke",
     "name": "Winter-Icecoke GKD 个人订阅",
+    "summary": "个人自用规则，默认带有全局开屏兜底。",
     "repository": "https://github.com/winter-icecoke/gkd-subscription",
     "category": "个人订阅",
+    "category_group": "个人订阅",
     "kind": "personal",
     "status": "listed",
     "subscription_id": 123321256,
@@ -934,8 +974,10 @@
   {
     "id": "wjz983-personal",
     "name": "wjz983 个人 GKD 订阅",
+    "summary": "个人维护的订阅，以 Gitee 为主源、GitHub 为备份。",
     "repository": "https://github.com/wjz983/gkd-subscription",
     "category": "个人订阅",
+    "category_group": "个人订阅",
     "kind": "personal",
     "status": "listed",
     "subscription_urls": [
@@ -984,8 +1026,10 @@
   {
     "id": "yuukias-jd-meituan",
     "name": "YuukiAS 京东 / 美团专项规则",
+    "summary": "京东和美团两个应用的专项规则。",
     "repository": "https://github.com/YuukiAS/GKD_Rules",
     "category": "专项订阅",
+    "category_group": "专项订阅",
     "kind": "personal",
     "status": "listed",
     "subscription_urls": [
@@ -1030,8 +1074,10 @@
   {
     "id": "a39908646-personal",
     "name": "a39908646 京东 / 猫猫影视个人规则",
+    "summary": "京东与猫猫影视两个应用的个人规则，附带回归测试。",
     "repository": "https://github.com/a39908646/gkd-subscription",
     "category": "专项订阅",
+    "category_group": "专项订阅",
     "kind": "personal",
     "status": "listed",
     "subscription_urls": [
@@ -1075,8 +1121,10 @@
   {
     "id": "chiyu33-community",
     "name": "池与 GKD 社区订阅",
+    "summary": "覆盖 607 个应用的综合订阅，仅限非商业使用，全局规则默认关闭。",
     "repository": "https://github.com/chiyu33/GKD-CY",
     "category": "综合补充订阅",
+    "category_group": "综合订阅",
     "kind": "personal",
     "status": "listed",
     "subscription_urls": [
@@ -1138,8 +1186,10 @@
   {
     "id": "becauseiloveyo-personal",
     "name": "Becauseiloveyo 精选订阅",
+    "summary": "覆盖 66 个应用的综合订阅，默认只开开屏广告，高风险动作默认关闭。",
     "repository": "https://github.com/Becauseiloveyo/subscription",
     "category": "综合精选订阅",
+    "category_group": "综合订阅",
     "kind": "personal",
     "status": "listed",
     "subscription_urls": [
@@ -1198,8 +1248,10 @@
   {
     "id": "shockbladenull-niche",
     "name": "shockbladenull 小米专项订阅",
+    "summary": "小米、淘宝、哔哩哔哩 3 个应用的小型专项规则，含自动签到。",
     "repository": "https://github.com/shockbladenull/gkd-subscription",
     "category": "小众专项订阅",
+    "category_group": "专项订阅",
     "kind": "personal",
     "status": "listed",
     "subscription_urls": [
@@ -1251,8 +1303,10 @@
   {
     "id": "zhang-fuxing-ad-skip",
     "name": "张复兴 GKD 广告跳过订阅",
+    "summary": "覆盖 638 个应用的综合订阅，开屏和全屏广告规则默认开启。",
     "repository": "https://github.com/zhang-fuxing/gkd-rule",
     "category": "综合广告订阅",
+    "category_group": "综合订阅",
     "kind": "independent",
     "status": "listed",
     "subscription_urls": [
@@ -1295,8 +1349,10 @@
   {
     "id": "nisconder",
     "name": "Nisconder GKD 订阅",
+    "summary": "处理开屏广告和广告弹窗，基于 id667 v632 规则。",
     "repository": "https://github.com/nisconder/Nisconder-GKD-Subscription",
     "category": "个人订阅",
+    "category_group": "个人订阅",
     "kind": "personal",
     "status": "listed",
     "subscription_urls": [
@@ -1351,8 +1407,10 @@
   {
     "id": "moumouye",
     "name": "YM 的 GKD 订阅（moumouye）",
+    "summary": "作者的个人自定义规则订阅。",
     "repository": "https://github.com/moumouye/GKD_subscription",
     "category": "个人订阅",
+    "category_group": "个人订阅",
     "kind": "personal",
     "status": "listed",
     "subscription_id": 1001,
@@ -1401,8 +1459,10 @@
   {
     "id": "dansheng-bot",
     "name": "DanSheng 的 GKD 订阅",
+    "summary": "作者自用规则，覆盖 560 多个应用，导入前请检查全局规则开关。",
     "repository": "https://github.com/DanSheng-bot/gkd-subscription",
     "category": "个人订阅",
+    "category_group": "个人订阅",
     "kind": "personal",
     "status": "listed",
     "subscription_id": 320682666,
@@ -1452,8 +1512,10 @@
   {
     "id": "lin-arm-archive",
     "name": "Lin-arm GKD 订阅",
+    "summary": "社区续更的综合订阅，作者禁止在国内平台传播，仅作档案记录。",
     "repository": "",
     "category": "综合订阅",
+    "category_group": "综合订阅",
     "kind": "independent",
     "status": "restricted",
     "subscription_urls": [],
@@ -1484,8 +1546,10 @@
   {
     "id": "mrlctate-archive",
     "name": "mrlctate GKD 订阅",
+    "summary": "覆盖 693 个应用的综合订阅，作者禁止转发和展示，仅作档案记录。",
     "repository": "",
     "category": "综合订阅",
+    "category_group": "综合订阅",
     "kind": "independent",
     "status": "restricted",
     "subscription_urls": [],
@@ -1516,8 +1580,10 @@
   {
     "id": "yanmuq-archive",
     "name": "言木七附加订阅（muqi_gkd）",
+    "summary": "无全局规则的附加订阅，作者禁止在国内平台传播，仅作档案记录。",
     "repository": "",
     "category": "附加订阅",
+    "category_group": "补充规则",
     "kind": "independent",
     "status": "restricted",
     "subscription_urls": [],
@@ -1549,8 +1615,10 @@
   {
     "id": "marbob303-personal",
     "name": "marbob303 个人 GKD 订阅",
+    "summary": "只收录作者实际遇到的弹窗规则，覆盖 4 个应用，每条规则带快照链接。",
     "repository": "https://github.com/marbob303/gkd-subscription",
     "category": "个人订阅",
+    "category_group": "个人订阅",
     "kind": "personal",
     "status": "listed",
     "subscription_id": 749643080,
@@ -1600,8 +1668,10 @@
   {
     "id": "mxdexrazero-hyperos",
     "name": "MXDexRazero 小米安全服务自动化",
+    "summary": "小米 HyperOS 专项自动化，可自动卸载系统应用更新，该规则默认关闭。",
     "repository": "https://github.com/MXDexRazero/gkd_subscription",
     "category": "专项功能订阅",
+    "category_group": "专项订阅",
     "kind": "personal",
     "status": "listed",
     "subscription_id": 158627994,
@@ -1654,8 +1724,10 @@
   {
     "id": "ksdm-personal",
     "name": "KSDM 个人订阅",
+    "summary": "覆盖约 14 个应用的个人订阅，含微信发图等自动化流程。",
     "repository": "https://github.com/K-S-D-M/gkd-subscription-public",
     "category": "个人订阅",
+    "category_group": "个人订阅",
     "kind": "personal",
     "status": "listed",
     "subscription_id": 233001,
@@ -1703,8 +1775,10 @@
   {
     "id": "yachengmu-archive",
     "name": "YaChengMu GKD 订阅（社区续更版）",
+    "summary": "社区续更的综合订阅，作者禁止在国内平台传播，仅作档案记录。",
     "repository": "",
     "category": "综合订阅",
+    "category_group": "综合订阅",
     "kind": "independent",
     "status": "restricted",
     "subscription_urls": [],

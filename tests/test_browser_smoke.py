@@ -328,7 +328,7 @@ class BrowserSmokeTests(unittest.TestCase):
     def test_status_filter_separates_archived_repositories_from_line_failures(self):
         page = self.browser.new_page(viewport={"width": 390, "height": 844})
         page.goto(f"{self.base}/status.html", wait_until="networkidle")
-        page.locator("#filter").select_option("archived")
+        page.locator('#filterChips [data-line="archived"]').click()
         rows = page.locator("#rows .listing-row")
         self.assertGreater(rows.count(), 0)
         for row in rows.all():
@@ -436,10 +436,18 @@ class BrowserSmokeTests(unittest.TestCase):
     def test_directory_copy_button_obeys_verified_entry_gate(self):
         page = self.browser.new_page(viewport={"width": 390, "height": 844})
         page.goto(f"{self.base}/index.html", wait_until="networkidle")
+        declared = page.evaluate(
+            "fetch('./data/sources.json').then(r => r.json()).then(items => "
+            "Object.fromEntries(items.map(item => [item.id, (item.subscription_urls || []).map(route => route.url)])))"
+        )
         rows = page.locator(".dashboard-catalog .source-item")
+        self.assertGreater(rows.count(), 0)
         for row in rows.all():
             eligible = row.get_attribute("data-copy-eligible") == "true"
-            self.assertEqual(row.locator("[data-copy]").count(), 1 if eligible else 0)
+            urls = declared[row.get_attribute("data-id")]
+            copied = row.locator("[data-copy]").evaluate_all("els => els.map(el => el.getAttribute('data-copy'))")
+            # Every copy button points at a declared route, and only verified listed entries get any.
+            self.assertEqual(copied, urls if eligible else [], row.get_attribute("data-id"))
         page.close()
 
     def test_homepage_download_is_a_clear_entry_to_dedicated_center(self):

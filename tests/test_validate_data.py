@@ -50,6 +50,13 @@ class ValidationTests(unittest.TestCase):
         keys = [(item.get("app", "").strip().casefold(), item.get("rule", "").strip().casefold(), item.get("source_id", "").strip().casefold()) for item in rules]
         self.assertEqual(len(keys), len(set(keys)))
 
+    def test_every_source_has_a_short_summary_and_a_filter_group(self):
+        sources = module.read_json(module.ROOT / "data" / "sources.json", [])
+        self.assertTrue(sources)
+        for source in sources:
+            self.assertRegex(source["summary"].strip(), r"^.{1,60}$", source["id"])
+            self.assertIn(source["category_group"], module.CATEGORY_GROUPS, source["id"])
+
     def test_rule_index_exposes_source_freshness_and_full_subscription_semantics(self):
         rule_doc = module.read_json(module.ROOT / "data" / "rules.json", {})
         rules = rule_doc.get("rules", [])

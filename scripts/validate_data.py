@@ -16,6 +16,8 @@ HIDDEN_PUBLICATION_EXCLUSIONS = {
     "youshu2008/gkd-subscription", "wait1258/gkd-rules",
 }
 REPO_RE = re.compile(r"^https://github\.com/[^/]+/[^/]+/?$", re.I)
+# Catalog cards filter on a small set of groups instead of free-form category names.
+CATEGORY_GROUPS = {"综合订阅", "个人订阅", "专项订阅", "补充规则", "整合订阅", "目录与历史", "其他"}
 
 
 def is_public_https_url(value):
@@ -53,6 +55,11 @@ def validate():
         for field in ("id", "name", "repository", "category", "kind", "status", "subscription_urls"):
             if field not in source:
                 errors.append(f"{prefix}: missing {field}")
+        summary = source.get("summary")
+        if not isinstance(summary, str) or not 1 <= len(summary.strip()) <= 60:
+            errors.append(f"{prefix}: summary must be a string of 1-60 characters")
+        if source.get("category_group") not in CATEGORY_GROUPS:
+            errors.append(f"{prefix}: category_group must be one of {sorted(CATEGORY_GROUPS)}")
         sid = source.get("id")
         if sid in ids:
             errors.append(f"{prefix}: duplicate id {sid}")

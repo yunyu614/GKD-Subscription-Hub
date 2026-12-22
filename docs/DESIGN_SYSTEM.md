@@ -6,15 +6,17 @@ The interface uses a restrained editorial-workspace visual language: warm accent
 
 ## Core tokens
 
-The current shared workspace stylesheet defines the live tokens. These are the intended semantic roles:
+The site has no theme colour. `assets/site-v11.css` loads last on every page and defines the live tokens; the older accent colours in the legacy stylesheets were reduced to neutral grays. These are the intended semantic roles:
 
-- Canvas: cool neutral gray, used behind page content.
+- Canvas: white, behind page content.
 - Surface: white, used for cards, navigation and input surfaces.
-- Surface muted: pale gray, used for secondary grouping.
-- Brand: burnt orange, reserved for primary actions, active navigation and focus.
-- Brand soft: pale orange, used for selected and highlighted states.
+- Surface muted: light gray (`#f4f5f7`), used for secondary grouping and selected states.
+- Ink: dark gray (`#262a2f`) for text; Brand is a neutral dark gray (`#3f464d`) reserved for primary buttons, selected filters and focus.
+- Meaningful colour only: green, amber and rose for line status, notices and source labels; green, amber and coral tiles for the sidebar navigation groups; a yellow outline star for the GitHub Star buttons.
 - Line: low-contrast neutral border.
 - Shadow: subtle elevation, not a substitute for spacing or hierarchy.
+
+The brand mark is a frameless letter G: a dark ring with a coral crossbar.
 
 Use existing --w-* variables before adding page-specific colors. New components should inherit the workspace tokens rather than define a second palette.
 
