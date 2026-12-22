@@ -1,8 +1,25 @@
 {
-  "generated_at": "2026-12-22T11:48:26.777540+00:00",
-  "retained_events": 14,
+  "generated_at": "2026-12-22T16:56:53.385563+00:00",
+  "retained_events": 15,
   "note": "仅记录仓库维护元数据、订阅 URL 的 HTTP 状态和 HEAD 响应头变化；不保存订阅规则文件内容。",
   "events": [
+    {
+      "at": "2026-12-22T16:56:53.385563+00:00",
+      "type": "endpoint_availability",
+      "source_id": "wjz983-personal",
+      "source_name": "wjz983 个人 GKD 订阅",
+      "repository": "https://github.com/wjz983/gkd-subscription",
+      "url": "https://gitee.com/wj983/gkd-subscription/raw/master/gkd.json5",
+      "summary": "订阅线路 HTTP 可用状态发生变化",
+      "old": {
+        "ok": false,
+        "http_status": null
+      },
+      "new": {
+        "ok": true,
+        "http_status": 200
+      }
+    },
     {
       "at": "2026-12-22T11:48:26.777540+00:00",
       "type": "endpoint_availability",
