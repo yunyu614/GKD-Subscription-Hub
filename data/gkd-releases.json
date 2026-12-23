@@ -2,7 +2,7 @@
   "schema": "gkd-release-index.v1",
   "source": "https://api.github.com/repos/gkd-kit/gkd/releases",
   "repository": "https://github.com/gkd-kit/gkd",
-  "synced_at": "2026-12-23T06:15:24.832861+00:00",
+  "synced_at": "2026-12-23T14:01:28.030999+00:00",
   "latest_stable_tag": "v1.13.2",
   "releases": [
     {
