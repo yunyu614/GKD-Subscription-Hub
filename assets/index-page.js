@@ -71,7 +71,7 @@ const countBy=(items,keyOf)=>items.reduce((counts,x)=>{const k=keyOf(x);counts[k
 function chip(label,count,active,attrs){return '<button type="button" class="chip" aria-pressed="'+String(active)+'"'+attrs+'>'+esc(label)+'<span class="n">'+count+'</span></button>'}
 function renderChips(){
   const statusCounts=countBy(all,x=>x.status),groupCounts=countBy(all,x=>x.category_group);
-  $('stateChips').innerHTML=STATUS_FILTERS.map(([key,label])=>chip(label,key?statusCounts[key]||0:all.length,ui.state===key,' data-state="'+key+'"')).join('');
+  $('stateChips').innerHTML=STATUS_FILTERS.map(([key,label])=>chip(label,key?statusCounts[key]||0:all.length,ui.state===key,' data-state="'+esc(key)+'"')).join('');
   $('categoryChips').innerHTML=[['','全部']].concat(GROUP_ORDER.filter(g=>groupCounts[g]).map(g=>[g,g])).map(([key,label])=>chip(label,key?groupCounts[key]:all.length,ui.group===key,' data-group="'+esc(key)+'"')).join('');
 }
 function filtered(){
