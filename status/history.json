@@ -1,8 +1,450 @@
 {
-  "generated_at": "2026-12-24T08:58:50.841137+00:00",
-  "retained_events": 15,
+  "generated_at": "2026-12-25T09:10:58.297918+00:00",
+  "retained_events": 40,
   "note": "仅记录仓库维护元数据、订阅 URL 的 HTTP 状态和 HEAD 响应头变化；不保存订阅规则文件内容。",
   "events": [
+    {
+      "at": "2026-12-25T09:10:58.297918+00:00",
+      "type": "endpoint_availability",
+      "source_id": "lemon-d",
+      "source_name": "GK-Lemon-D",
+      "repository": "https://github.com/LenorEric/GK-Lemon-D",
+      "url": "https://raw.githubusercontent.com/LenorEric/GK-Lemon-D/refs/heads/main/dist/GK-LEMON-D.json5",
+      "summary": "订阅线路 HTTP 可用状态发生变化",
+      "old": {
+        "ok": true,
+        "http_status": 200
+      },
+      "new": {
+        "ok": false,
+        "http_status": 503
+      }
+    },
+    {
+      "at": "2026-12-25T09:10:58.297918+00:00",
+      "type": "endpoint_headers",
+      "source_id": "volcano",
+      "source_name": "VolcanoSAhrimp GKD 订阅",
+      "repository": "https://github.com/VolcanoSAhrimp/gkd-rule",
+      "url": "https://raw.githubusercontent.com/VolcanoSAhrimp/gkd-rule/main/dist/gkd.json5",
+      "summary": "订阅线路响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"d76e7efaee7893ed76b7cc5bb44199bc2f0d1010d9c93740b174365945ecf0a3\"",
+        "last_modified": null,
+        "content_length": "864419"
+      },
+      "new": {
+        "etag": null,
+        "last_modified": null,
+        "content_length": "470"
+      }
+    },
+    {
+      "at": "2026-12-25T09:10:58.297918+00:00",
+      "type": "endpoint_headers",
+      "source_id": "skip-ad",
+      "source_name": "Skip-Ad 官方 GKD 兼容订阅",
+      "repository": "https://github.com/xiaobaiba999/skip-ad-subscription",
+      "url": "https://raw.githubusercontent.com/xiaobaiba999/skip-ad-subscription/main/dist/gkd.json5",
+      "summary": "订阅线路响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"c0effcc08ebe07161229dffa405741008db6737e2dc34503fe8c816231c73329\"",
+        "last_modified": null,
+        "content_length": "28803"
+      },
+      "new": {
+        "etag": null,
+        "last_modified": null,
+        "content_length": "469"
+      }
+    },
+    {
+      "at": "2026-12-25T09:10:58.297918+00:00",
+      "type": "endpoint_availability",
+      "source_id": "skip-ad",
+      "source_name": "Skip-Ad 官方 GKD 兼容订阅",
+      "repository": "https://github.com/xiaobaiba999/skip-ad-subscription",
+      "url": "https://raw.githubusercontent.com/xiaobaiba999/skip-ad-subscription/main/dist/gkd.json5",
+      "summary": "订阅线路 HTTP 可用状态发生变化",
+      "old": {
+        "ok": true,
+        "http_status": 200
+      },
+      "new": {
+        "ok": false,
+        "http_status": 503
+      }
+    },
+    {
+      "at": "2026-12-25T09:10:58.297918+00:00",
+      "type": "endpoint_headers",
+      "source_id": "search-history-cleaner",
+      "source_name": "GKD 搜索历史自动清理规则",
+      "repository": "https://github.com/37-7/GKD-FuckSearchHistory",
+      "url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
+      "summary": "订阅线路响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"a6bad39ef596db8e528dc496a9fd709de58531fc5f693411b0bc07797cc26e28\"",
+        "last_modified": null,
+        "content_length": "23759"
+      },
+      "new": {
+        "etag": null,
+        "last_modified": null,
+        "content_length": "467"
+      }
+    },
+    {
+      "at": "2026-12-25T09:10:58.297918+00:00",
+      "type": "endpoint_availability",
+      "source_id": "search-history-cleaner",
+      "source_name": "GKD 搜索历史自动清理规则",
+      "repository": "https://github.com/37-7/GKD-FuckSearchHistory",
+      "url": "https://raw.githubusercontent.com/37-7/GKD-FuckSearchHistory/main/gkd.json5",
+      "summary": "订阅线路 HTTP 可用状态发生变化",
+      "old": {
+        "ok": true,
+        "http_status": 200
+      },
+      "new": {
+        "ok": false,
+        "http_status": 503
+      }
+    },
+    {
+      "at": "2026-12-25T09:10:58.297918+00:00",
+      "type": "endpoint_headers",
+      "source_id": "marsgao-coupon",
+      "source_name": "MarsGao 拼多多领券签到",
+      "repository": "https://github.com/MarsGao/GkAndroidLabGKDCoupon",
+      "url": "https://raw.githubusercontent.com/MarsGao/GkAndroidLabGKDCoupon/main/dist/gkd.json5",
+      "summary": "订阅线路响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"902fd3661dc0724679220982c5b99d66ad977bf01cc2aec2fb104266e0adfd79\"",
+        "last_modified": null,
+        "content_length": "8536"
+      },
+      "new": {
+        "etag": null,
+        "last_modified": null,
+        "content_length": "470"
+      }
+    },
+    {
+      "at": "2026-12-25T09:10:58.297918+00:00",
+      "type": "endpoint_headers",
+      "source_id": "daze0515-qq-reader",
+      "source_name": "daze0515 QQ阅读自定义规则",
+      "repository": "https://github.com/daze0515/my-gkd-rules",
+      "url": "https://raw.githubusercontent.com/daze0515/my-gkd-rules/main/subscription.json",
+      "summary": "订阅线路响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"6cc6ab41ec3cde8e4da1350ee4f95ab155ff543ae63233ee9e0c0deec6187282\"",
+        "last_modified": null,
+        "content_length": "1848"
+      },
+      "new": {
+        "etag": null,
+        "last_modified": null,
+        "content_length": "470"
+      }
+    },
+    {
+      "at": "2026-12-25T09:10:58.297918+00:00",
+      "type": "endpoint_availability",
+      "source_id": "daze0515-qq-reader",
+      "source_name": "daze0515 QQ阅读自定义规则",
+      "repository": "https://github.com/daze0515/my-gkd-rules",
+      "url": "https://raw.githubusercontent.com/daze0515/my-gkd-rules/main/subscription.json",
+      "summary": "订阅线路 HTTP 可用状态发生变化",
+      "old": {
+        "ok": true,
+        "http_status": 200
+      },
+      "new": {
+        "ok": false,
+        "http_status": 503
+      }
+    },
+    {
+      "at": "2026-12-25T09:10:58.297918+00:00",
+      "type": "endpoint_headers",
+      "source_id": "hastur-hyperos",
+      "source_name": "Hastur0451 小米 / HyperOS GKD 订阅",
+      "repository": "https://github.com/Hastur0451/GKDSelf",
+      "url": "https://raw.githubusercontent.com/Hastur0451/GKDSelf/main/dist/gkd.json5",
+      "summary": "订阅线路响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"6cf968a1fbaaba5212f56f31fcfcf61300735eb96b01ee6d4460bd9a6fe93b95\"",
+        "last_modified": null,
+        "content_length": "43980"
+      },
+      "new": {
+        "etag": null,
+        "last_modified": null,
+        "content_length": "470"
+      }
+    },
+    {
+      "at": "2026-12-25T09:10:58.297918+00:00",
+      "type": "endpoint_availability",
+      "source_id": "hastur-hyperos",
+      "source_name": "Hastur0451 小米 / HyperOS GKD 订阅",
+      "repository": "https://github.com/Hastur0451/GKDSelf",
+      "url": "https://raw.githubusercontent.com/Hastur0451/GKDSelf/main/dist/gkd.json5",
+      "summary": "订阅线路 HTTP 可用状态发生变化",
+      "old": {
+        "ok": true,
+        "http_status": 200
+      },
+      "new": {
+        "ok": false,
+        "http_status": 503
+      }
+    },
+    {
+      "at": "2026-12-25T09:10:58.297918+00:00",
+      "type": "endpoint_availability",
+      "source_id": "trrrrw-personal",
+      "source_name": "Trrrrw 个人 GKD 补充订阅",
+      "repository": "https://github.com/Trrrrw/GKD_subscription",
+      "url": "https://raw.githubusercontent.com/Trrrrw/GKD_subscription/main/dist/gkd.json5",
+      "summary": "订阅线路 HTTP 可用状态发生变化",
+      "old": {
+        "ok": true,
+        "http_status": 200
+      },
+      "new": {
+        "ok": false,
+        "http_status": 503
+      }
+    },
+    {
+      "at": "2026-12-25T09:10:58.297918+00:00",
+      "type": "endpoint_headers",
+      "source_id": "winter-icecoke",
+      "source_name": "Winter-Icecoke GKD 个人订阅",
+      "repository": "https://github.com/winter-icecoke/gkd-subscription",
+      "url": "https://raw.githubusercontent.com/winter-icecoke/gkd-subscription/main/dist/gkd.json5",
+      "summary": "订阅线路响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"a9d54d0549778135ffbe6a6e6f8e3510d9b5f2905b501a9750f39bf42265d92a\"",
+        "last_modified": null,
+        "content_length": "1802"
+      },
+      "new": {
+        "etag": null,
+        "last_modified": null,
+        "content_length": "470"
+      }
+    },
+    {
+      "at": "2026-12-25T09:10:58.297918+00:00",
+      "type": "endpoint_availability",
+      "source_id": "wjz983-personal",
+      "source_name": "wjz983 个人 GKD 订阅",
+      "repository": "https://github.com/wjz983/gkd-subscription",
+      "url": "https://raw.githubusercontent.com/wjz983/gkd-subscription/main/gkd.json5",
+      "summary": "订阅线路 HTTP 可用状态发生变化",
+      "old": {
+        "ok": true,
+        "http_status": 200
+      },
+      "new": {
+        "ok": false,
+        "http_status": 503
+      }
+    },
+    {
+      "at": "2026-12-25T09:10:58.297918+00:00",
+      "type": "endpoint_availability",
+      "source_id": "a39908646-personal",
+      "source_name": "a39908646 京东 / 猫猫影视个人规则",
+      "repository": "https://github.com/a39908646/gkd-subscription",
+      "url": "https://raw.githubusercontent.com/a39908646/gkd-subscription/main/gkd.json5",
+      "summary": "订阅线路 HTTP 可用状态发生变化",
+      "old": {
+        "ok": true,
+        "http_status": 200
+      },
+      "new": {
+        "ok": false,
+        "http_status": 503
+      }
+    },
+    {
+      "at": "2026-12-25T09:10:58.297918+00:00",
+      "type": "endpoint_availability",
+      "source_id": "chiyu33-community",
+      "source_name": "池与 GKD 社区订阅",
+      "repository": "https://github.com/chiyu33/GKD-CY",
+      "url": "https://raw.githubusercontent.com/chiyu33/GKD-CY/refs/heads/main/dist/gkd.chiyu.json5",
+      "summary": "订阅线路 HTTP 可用状态发生变化",
+      "old": {
+        "ok": true,
+        "http_status": 200
+      },
+      "new": {
+        "ok": false,
+        "http_status": 503
+      }
+    },
+    {
+      "at": "2026-12-25T09:10:58.297918+00:00",
+      "type": "endpoint_availability",
+      "source_id": "becauseiloveyo-personal",
+      "source_name": "Becauseiloveyo 精选订阅",
+      "repository": "https://github.com/Becauseiloveyo/subscription",
+      "url": "https://raw.githubusercontent.com/Becauseiloveyo/subscription/main/dist/gkd.json5",
+      "summary": "订阅线路 HTTP 可用状态发生变化",
+      "old": {
+        "ok": true,
+        "http_status": 200
+      },
+      "new": {
+        "ok": false,
+        "http_status": 503
+      }
+    },
+    {
+      "at": "2026-12-25T09:10:58.297918+00:00",
+      "type": "endpoint_availability",
+      "source_id": "shockbladenull-niche",
+      "source_name": "shockbladenull 小米专项订阅",
+      "repository": "https://github.com/shockbladenull/gkd-subscription",
+      "url": "https://raw.githubusercontent.com/shockbladenull/gkd-subscription/main/gkd.json5",
+      "summary": "订阅线路 HTTP 可用状态发生变化",
+      "old": {
+        "ok": true,
+        "http_status": 200
+      },
+      "new": {
+        "ok": false,
+        "http_status": 503
+      }
+    },
+    {
+      "at": "2026-12-25T09:10:58.297918+00:00",
+      "type": "endpoint_headers",
+      "source_id": "zhang-fuxing-ad-skip",
+      "source_name": "张复兴 GKD 广告跳过订阅",
+      "repository": "https://github.com/zhang-fuxing/gkd-rule",
+      "url": "https://raw.githubusercontent.com/zhang-fuxing/gkd-rule/main/dist/gkd.json5",
+      "summary": "订阅线路响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"6cc425b6c8c4114d602d6c202c82d73e0a11e6d7ea8e80fad9352191f5b0cb0e\"",
+        "last_modified": null,
+        "content_length": "542059"
+      },
+      "new": {
+        "etag": null,
+        "last_modified": null,
+        "content_length": "470"
+      }
+    },
+    {
+      "at": "2026-12-25T09:10:58.297918+00:00",
+      "type": "endpoint_availability",
+      "source_id": "zhang-fuxing-ad-skip",
+      "source_name": "张复兴 GKD 广告跳过订阅",
+      "repository": "https://github.com/zhang-fuxing/gkd-rule",
+      "url": "https://raw.githubusercontent.com/zhang-fuxing/gkd-rule/main/dist/gkd.json5",
+      "summary": "订阅线路 HTTP 可用状态发生变化",
+      "old": {
+        "ok": true,
+        "http_status": 200
+      },
+      "new": {
+        "ok": false,
+        "http_status": 503
+      }
+    },
+    {
+      "at": "2026-12-25T09:10:58.297918+00:00",
+      "type": "repository_push",
+      "source_id": "nisconder",
+      "source_name": "Nisconder GKD 订阅",
+      "repository": "https://github.com/nisconder/Nisconder-GKD-Subscription",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-11-13T11:57:07Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-24T15:04:36Z"
+      }
+    },
+    {
+      "at": "2026-12-25T09:10:58.297918+00:00",
+      "type": "endpoint_headers",
+      "source_id": "moumouye",
+      "source_name": "YM 的 GKD 订阅（moumouye）",
+      "repository": "https://github.com/moumouye/GKD_subscription",
+      "url": "https://raw.githubusercontent.com/moumouye/GKD_subscription/main/dist/gkd.json5",
+      "summary": "订阅线路响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"a67110fa702bbbcdbc21c7945983ad9e261acbde177bd27443d2ff47fa78b9bc\"",
+        "last_modified": null,
+        "content_length": "6361"
+      },
+      "new": {
+        "etag": null,
+        "last_modified": null,
+        "content_length": "470"
+      }
+    },
+    {
+      "at": "2026-12-25T09:10:58.297918+00:00",
+      "type": "endpoint_availability",
+      "source_id": "moumouye",
+      "source_name": "YM 的 GKD 订阅（moumouye）",
+      "repository": "https://github.com/moumouye/GKD_subscription",
+      "url": "https://raw.githubusercontent.com/moumouye/GKD_subscription/main/dist/gkd.json5",
+      "summary": "订阅线路 HTTP 可用状态发生变化",
+      "old": {
+        "ok": true,
+        "http_status": 200
+      },
+      "new": {
+        "ok": false,
+        "http_status": 503
+      }
+    },
+    {
+      "at": "2026-12-25T09:10:58.297918+00:00",
+      "type": "endpoint_headers",
+      "source_id": "dansheng-bot",
+      "source_name": "DanSheng 的 GKD 订阅",
+      "repository": "https://github.com/DanSheng-bot/gkd-subscription",
+      "url": "https://raw.githubusercontent.com/DanSheng-bot/gkd-subscription/main/dist/gkd.json5",
+      "summary": "订阅线路响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"b91ccdb90e5ef8c901d5c7259668c4ef5d8d74f2e94290e11202d5ea19dde5d7\"",
+        "last_modified": null,
+        "content_length": "829481"
+      },
+      "new": {
+        "etag": null,
+        "last_modified": null,
+        "content_length": "469"
+      }
+    },
+    {
+      "at": "2026-12-25T09:10:58.297918+00:00",
+      "type": "endpoint_availability",
+      "source_id": "mxdexrazero-hyperos",
+      "source_name": "MXDexRazero 小米安全服务自动化",
+      "repository": "https://github.com/MXDexRazero/gkd_subscription",
+      "url": "https://raw.githubusercontent.com/MXDexRazero/gkd_subscription/main/dist/gkd.json5",
+      "summary": "订阅线路 HTTP 可用状态发生变化",
+      "old": {
+        "ok": true,
+        "http_status": 200
+      },
+      "new": {
+        "ok": false,
+        "http_status": 503
+      }
+    },
     {
       "at": "2026-12-22T16:56:53.385563+00:00",
       "type": "endpoint_availability",
