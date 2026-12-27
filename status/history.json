@@ -1,8 +1,60 @@
 {
-  "generated_at": "2026-12-26T08:46:52.695246+00:00",
-  "retained_events": 66,
+  "generated_at": "2026-12-27T08:58:39.602906+00:00",
+  "retained_events": 69,
   "note": "仅记录仓库维护元数据、订阅 URL 的 HTTP 状态和 HEAD 响应头变化；不保存订阅规则文件内容。",
   "events": [
+    {
+      "at": "2026-12-27T08:58:39.602906+00:00",
+      "type": "repository_push",
+      "source_id": "becauseiloveyo-personal",
+      "source_name": "Becauseiloveyo 精选订阅",
+      "repository": "https://github.com/Becauseiloveyo/subscription",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-09-28T12:10:47Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-26T15:37:45Z"
+      }
+    },
+    {
+      "at": "2026-12-27T08:58:39.602906+00:00",
+      "type": "endpoint_headers",
+      "source_id": "becauseiloveyo-personal",
+      "source_name": "Becauseiloveyo 精选订阅",
+      "repository": "https://github.com/Becauseiloveyo/subscription",
+      "url": "https://raw.githubusercontent.com/Becauseiloveyo/subscription/main/dist/gkd.json5",
+      "summary": "订阅线路响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"e8d45dea04cbccec332b2b72c7f3e58105aca8d8399956a0eb911f32b4b280b6\"",
+        "last_modified": null,
+        "content_length": "178455"
+      },
+      "new": {
+        "etag": "\"04e480be4fa60f67a8d78719759429f272fbe899d85526cf017a006458f2e1d7\"",
+        "last_modified": null,
+        "content_length": "271216"
+      }
+    },
+    {
+      "at": "2026-12-27T08:58:39.602906+00:00",
+      "type": "endpoint_headers",
+      "source_id": "becauseiloveyo-personal",
+      "source_name": "Becauseiloveyo 精选订阅",
+      "repository": "https://github.com/Becauseiloveyo/subscription",
+      "url": "https://fastly.jsdelivr.net/gh/Becauseiloveyo/subscription@main/dist/gkd.json5",
+      "summary": "订阅线路响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "W/\"2b917-a5195ce599ae887d\"",
+        "last_modified": null,
+        "content_length": "178455"
+      },
+      "new": {
+        "etag": "W/\"42370-583127b4a1192588\"",
+        "last_modified": null,
+        "content_length": "271216"
+      }
+    },
     {
       "at": "2026-12-26T08:46:52.695246+00:00",
       "type": "endpoint_availability",
