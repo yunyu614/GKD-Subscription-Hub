@@ -1,8 +1,60 @@
 {
-  "generated_at": "2026-12-27T08:58:39.602906+00:00",
-  "retained_events": 69,
+  "generated_at": "2026-12-28T09:57:25.907845+00:00",
+  "retained_events": 72,
   "note": "仅记录仓库维护元数据、订阅 URL 的 HTTP 状态和 HEAD 响应头变化；不保存订阅规则文件内容。",
   "events": [
+    {
+      "at": "2026-12-28T09:57:25.907845+00:00",
+      "type": "repository_push",
+      "source_id": "dansheng-bot",
+      "source_name": "DanSheng 的 GKD 订阅",
+      "repository": "https://github.com/DanSheng-bot/gkd-subscription",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-20T04:11:22Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-27T23:47:08Z"
+      }
+    },
+    {
+      "at": "2026-12-28T09:57:25.907845+00:00",
+      "type": "endpoint_headers",
+      "source_id": "dansheng-bot",
+      "source_name": "DanSheng 的 GKD 订阅",
+      "repository": "https://github.com/DanSheng-bot/gkd-subscription",
+      "url": "https://raw.githubusercontent.com/DanSheng-bot/gkd-subscription/main/dist/gkd.json5",
+      "summary": "订阅线路响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"b91ccdb90e5ef8c901d5c7259668c4ef5d8d74f2e94290e11202d5ea19dde5d7\"",
+        "last_modified": null,
+        "content_length": "829481"
+      },
+      "new": {
+        "etag": "\"14373b1e3d143510bdeb7022710dfbd14c3609d6b71f9ae0736aac993db9bdff\"",
+        "last_modified": null,
+        "content_length": "807545"
+      }
+    },
+    {
+      "at": "2026-12-28T09:57:25.907845+00:00",
+      "type": "endpoint_headers",
+      "source_id": "dansheng-bot",
+      "source_name": "DanSheng 的 GKD 订阅",
+      "repository": "https://github.com/DanSheng-bot/gkd-subscription",
+      "url": "https://fastly.jsdelivr.net/gh/DanSheng-bot/gkd-subscription@main/dist/gkd.json5",
+      "summary": "订阅线路响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "W/\"ca829-de902c5183c759e9\"",
+        "last_modified": null,
+        "content_length": "829481"
+      },
+      "new": {
+        "etag": "W/\"c5279-b8b42d5e147d12b6\"",
+        "last_modified": null,
+        "content_length": "807545"
+      }
+    },
     {
       "at": "2026-12-27T08:58:39.602906+00:00",
       "type": "repository_push",
