@@ -1,8 +1,36 @@
 {
-  "generated_at": "2026-12-29T09:44:02.313692+00:00",
-  "retained_events": 72,
+  "generated_at": "2026-12-29T14:19:33.216208+00:00",
+  "retained_events": 74,
   "note": "仅记录仓库维护元数据、订阅 URL 的 HTTP 状态和 HEAD 响应头变化；不保存订阅规则文件内容。",
   "events": [
+    {
+      "at": "2026-12-29T14:19:33.216208+00:00",
+      "type": "repository_push",
+      "source_id": "aisouler-gkd",
+      "source_name": "AIsouler GKD 订阅（社区主力）",
+      "repository": "https://github.com/AIsouler/GKD_subscription",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-28T00:00:00Z"
+      },
+      "new": {
+        "pushed_at": "2026-11-10T08:20:37Z"
+      }
+    },
+    {
+      "at": "2026-12-29T14:19:33.216208+00:00",
+      "type": "repository_archive",
+      "source_id": "aisouler-gkd",
+      "source_name": "AIsouler GKD 订阅（社区主力）",
+      "repository": "https://github.com/AIsouler/GKD_subscription",
+      "summary": "GitHub 仓库归档状态发生变化",
+      "old": {
+        "archived": false
+      },
+      "new": {
+        "archived": true
+      }
+    },
     {
       "at": "2026-12-28T09:57:25.907845+00:00",
       "type": "repository_push",
