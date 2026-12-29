@@ -1,51 +1,138 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#ffffff"><meta name="description" content="GKD 社区订阅中心：检索订阅、核对来源说明、监测线路、下载 GKD。">
-<title>订阅目录 · GKD 订阅中心</title>
-<link rel="stylesheet" href="./assets/rebuild-v5.css">
-<link rel="stylesheet" href="./assets/workspace-v6.css">
-<link rel="stylesheet" href="./assets/workspace-dashboard-v6.css">
-<link rel="stylesheet" href="./assets/site-v11.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GKD-Subscription-Hub · GKD 订阅与本体下载工作台</title>
+  <meta name="description" content="精选活跃、防冲突的 GKD 第三方规则订阅与官方本体下载中心，支持 jsDelivr 镜像切换、手机一键唤起 GKD 导入、测速与并排对比。" />
+  <link rel="alternate" type="application/rss+xml" title="GKD-Subscription-Hub 更新订阅" href="feed.xml" />
+  <link rel="stylesheet" href="assets/hub.css" />
 </head>
 <body>
-<main class="wrap catalog-page">
-<section class="dashboard-head"><div><h1>订阅目录</h1><p id="catalogSummary">正在读取目录…</p></div><div class="dashboard-date" id="today"></div></section>
-<form class="dashboard-search" id="quickSearch"><svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg><input id="search" name="q" type="search" placeholder="搜索名称、作者、仓库或用途" autocomplete="off"><button type="submit">搜索</button></form>
-<section class="dashboard-stats" aria-label="资源概览">
- <div class="dashboard-stat"><div class="dashboard-stat-value" id="sourceCount">—</div><div class="dashboard-stat-label">可复制入口</div></div>
- <div class="dashboard-stat"><div class="dashboard-stat-value" id="candidateCount">—</div><div class="dashboard-stat-label">候选待审</div></div>
- <div class="dashboard-stat"><div class="dashboard-stat-value" id="failedCount">—</div><div class="dashboard-stat-label">线路异常</div></div>
- <div class="dashboard-stat"><div class="dashboard-stat-value" id="releaseTag">—</div><div class="dashboard-stat-label">GKD 正式版</div></div>
-</section>
-<a class="download-entry" href="./download.html" data-gkd-release aria-label="打开 GKD 应用下载中心">
- <span class="download-entry-mark" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg></span>
- <span class="download-entry-copy"><strong>GKD 应用下载中心</strong><small><span data-version>正在读取最新正式版…</span> · 正式版、预览版与历史版本</small><small class="download-entry-note" data-release-status>本站提供官方 APK 直链与校验信息</small></span>
- <span class="download-entry-arrow" aria-hidden="true">→</span>
-</a>
-<p class="download-entry-foot">先安装 GKD，再自行选择可信订阅。GKD 默认不内置第三方规则。</p>
-<section class="dashboard-catalog" id="catalog">
- <div class="sectionhead"><h2>订阅目录</h2><p id="resultCount">正在读取目录…</p></div>
- <div class="catalog-filters">
-  <div class="chips" id="stateChips" role="group" aria-label="按状态筛选"></div>
-  <div class="chips" id="categoryChips" role="group" aria-label="按分类筛选"></div>
-  <label class="sort-field">排序<select class="field" id="sort"><option value="default">默认</option><option value="pushed">最近推送</option><option value="name">名称</option></select></label>
- </div>
- <div id="catalogRows" class="source-grid catalog-list"><div class="empty">正在加载目录…</div></div>
- <p class="catalog-footnote">可复制入口只统计已收录、入口已核验且登记了订阅地址的条目；候选、归档、待核验和作者禁止传播的档案不计入，也不提供导入地址。</p>
-</section>
-<section class="dashboard-catalog" id="ruleCatalog">
- <div class="sectionhead"><div><h2>专项规则索引</h2><p>按应用查找作者公开列出的规则线索。复制的是该来源的整份订阅，不是单个应用的独立规则；导入后可能同时覆盖其它应用。</p></div><strong id="ruleResultCount">正在读取规则索引…</strong></div>
- <div class="toolbar"><input class="field" id="ruleSearch" placeholder="搜索应用名称、包名或规则用途"><select class="field" id="ruleCategory"><option value="">全部规则类型</option></select></div>
- <div id="ruleRows" class="rule-list"><div class="empty">正在加载专项规则…</div></div>
- <button class="btn rule-toggle" id="ruleToggle" type="button" aria-expanded="false" aria-controls="ruleRows" hidden>展开全部规则</button>
-</section>
-<section class="private-catalog" aria-labelledby="privateLinksTitle"><div class="private-catalog-head"><div><span class="eyebrow">LOCAL ONLY</span><h2 id="privateLinksTitle">本机私藏链接</h2><p>作者限制公开展示的来源，不放进公开目录。你可以把自己已取得、且有权个人使用的 HTTPS 订阅地址保存在当前浏览器；只显示链接，不上传、不同步。</p></div><span class="tag private-only-tag">仅本机可见</span></div><div class="private-link-entry"><input id="privateLinkInput" type="url" inputmode="url" placeholder="粘贴 HTTPS 订阅链接" autocomplete="off"><button id="privateLinkAdd" type="button" class="btn primary">保存到本机</button></div><p id="privateLinkHint" class="private-link-hint" aria-live="polite">本机列表使用浏览器本地存储；清除浏览器数据会一并清除。</p><div id="privateLinkRows" class="private-link-rows"></div></section>
-</main>
-<footer class="sitefoot wrap"><span>GKD 订阅索引 · 独立社区项目，与 GKD 官方无隶属关系</span><span>数据以公开仓库与作者声明为准 · <a href="./guide.html#review">收录规则</a></span></footer>
-<script src="./assets/favorites-store.js"></script><script src="./assets/clipboard.js"></script>
-<script src="./assets/index-page.js"></script>
-<script src="./assets/gkd-release.js"></script>
-<script src="./assets/workspace-v6.js"></script>
-</body></html>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#discover" onclick="return false;">
+        <span class="brand-mark">GKD</span>
+        <span>GKD-Subscription-Hub</span>
+      </a>
+      <nav class="nav-tabs" aria-label="主导航">
+        <button class="nav-tab active" data-view="discover">发现订阅</button>
+        <button class="nav-tab" data-view="combos">防冲突组合</button>
+        <button class="nav-tab" data-view="download">GKD 下载</button>
+        <button class="nav-tab" data-view="compare">对比<span class="nav-badge hidden" id="badge-compare"></span></button>
+        <button class="nav-tab" data-view="favorites">收藏<span class="nav-badge hidden" id="badge-favs"></span></button>
+        <button class="nav-tab" data-view="status">健康巡检</button>
+        <button class="nav-tab" data-view="guide">上手指南</button>
+      </nav>
+      <div class="topbar-actions">
+        <select id="mirror-select" class="select" aria-label="镜像线路" title="切换订阅镜像线路"></select>
+        <button id="theme-toggle" class="btn btn-sm" type="button">深色</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <h1>GKD 订阅精选与本体下载工作台</h1>
+          <p class="hero-sub">剔除归档失效源，保留高活跃社区主力订阅与机型专项规则；支持一键切换 jsDelivr / GHProxy 加速线路、手机端 <code>gkd://</code> 一键唤起导入与官方 GKD 本体下载。</p>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric-box"><div class="metric-val" id="metric-total">-</div><div class="metric-lbl">活跃收录订阅</div></div>
+          <div class="metric-box"><div class="metric-val" id="metric-gkd">-</div><div class="metric-lbl">GKD 最新正式版</div></div>
+          <div class="metric-box"><div class="metric-val" id="metric-checked">-</div><div class="metric-lbl">最近巡检日期</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-discover" class="view-section">
+      <div class="toolbar">
+        <div class="toolbar-row">
+          <input id="search-input" class="input search-input" type="search" placeholder="搜索订阅名称、作者或适配场景（如 AIsouler、甘霖、HyperOS、京东、开屏）…" />
+          <select id="sort-select" class="select" aria-label="排序方式">
+            <option value="stars">按 GitHub Stars 排序</option>
+            <option value="updated">按最近更新时间排序</option>
+            <option value="name">按名称排序</option>
+          </select>
+        </div>
+        <div id="cat-chips" class="chips"></div>
+        <div style="font-size:12.5px;color:var(--text-muted)" id="result-count">正在加载活跃订阅…</div>
+      </div>
+      <div id="discover-grid" class="grid"></div>
+    </section>
+
+    <section id="view-combos" class="view-section hidden">
+      <div class="panel">
+        <h2>防冲突黄金组合（强烈推荐阅读）</h2>
+        <p style="margin:0;color:var(--text-muted)">GKD 订阅的铁律是：<strong>「只选 1 个主力综合订阅 + 按需 1–2 个专项规则」</strong>。同时启用多个大型综合订阅会导致节点重复触发、误触和额外耗电。</p>
+      </div>
+      <div id="combos-grid" class="grid"></div>
+    </section>
+
+    <section id="view-download" class="view-section hidden">
+      <div class="panel">
+        <h2>GKD 官方本体下载中心</h2>
+        <p style="margin:0;color:var(--text-muted)">每日自动同步 <code>gkd-kit/gkd</code> 官方 GitHub Releases，同时提供原始直链与国内加速镜像。</p>
+      </div>
+      <div id="downloads-list"></div>
+    </section>
+
+    <section id="view-compare" class="view-section hidden">
+      <div id="compare-container"></div>
+    </section>
+
+    <section id="view-favorites" class="view-section hidden">
+      <div class="panel">
+        <div class="card-head" style="margin-bottom:10px">
+          <div>
+            <h2 style="margin:0 0 4px">我的订阅收藏与批量导出</h2>
+            <p style="margin:0;color:var(--text-muted)">换机时可直接复制下方完整清单批量导回 GKD。</p>
+          </div>
+          <div style="display:flex;gap:8px">
+            <button id="btn-copy-favs" class="btn btn-primary btn-sm" type="button">复制清单</button>
+            <button id="btn-clear-favs" class="btn btn-sm" type="button">清空收藏</button>
+          </div>
+        </div>
+        <textarea id="fav-export-box" class="code-box" readonly aria-label="收藏的订阅清单"></textarea>
+      </div>
+      <div id="favorites-grid" class="grid"></div>
+    </section>
+
+    <section id="view-status" class="view-section hidden">
+      <div class="panel">
+        <h2>订阅健康巡检</h2>
+        <p id="status-summary" style="margin:0;color:var(--text-muted)"></p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>名称</th><th>分类</th><th>状态</th><th>Stars</th><th>最近更新</th><th>上游</th></tr></thead>
+          <tbody id="status-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="view-guide" class="view-section hidden">
+      <div class="panel">
+        <h2>GKD 3 分钟新手上手与保活避坑</h2>
+        <p><strong>1. 安装本体与授权：</strong>在「GKD 下载」安装最新正式版，进入「设置 → 无障碍」开启 GKD 服务；若手机支持 Shizuku 或 Root，可在 GKD 高级设置中启用无障碍自启保活。</p>
+        <p><strong>2. 导入订阅：</strong>在本站「发现订阅」或「防冲突组合」点击「唤起 GKD」或「复制订阅」，打开 GKD → 订阅 → 右下角「+」粘贴导入即可。</p>
+        <p><strong>3. 为什么拉取订阅失败：</strong>默认已为你优先切换 <strong>jsDelivr CDN</strong>；如仍失败，点击右上角线路切换为 <strong>GHProxy 加速</strong> 再复制。</p>
+        <p><strong>4. 各家 ROM 防杀后台：</strong>在多任务界面锁定 GKD 卡片，并在系统电池设置中将 GKD 设为「无限制 / 允许后台高耗电」。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <span>GKD-Subscription-Hub · GKD 社区订阅与本体索引（MIT License）</span>
+    <span><a href="https://github.com/yunyu614/GKD-Subscription-Hub" target="_blank" rel="noopener">GitHub 仓库</a> · <a href="feed.xml">RSS 订阅</a></span>
+  </footer>
+
+  <div id="detail-modal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div id="detail-body" class="modal"></div>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/hub.js"></script>
+</body>
+</html>

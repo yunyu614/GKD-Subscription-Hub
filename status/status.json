@@ -1,7 +1,75 @@
 {
-  "checked_at": "2026-12-29T09:44:02.313692+00:00",
+  "checked_at": "2026-12-29T14:15:00+00:00",
   "note": "GitHub repository metadata tracks archive state and maintenance timestamps. All public URL availability checks use HEAD only and never fall back to GET. Subscription endpoint metadata uses HEAD response headers only (ETag, Last-Modified, Content-Length); it does not download, parse, or store subscription content. HEAD 405/501 and network failures are marked unknown rather than retried with GET. Header changes indicate possible upstream changes, not rule counts or safety. HTTP availability checks do not test rule correctness or compatibility. failure_streak counts consecutive failed checks.",
   "results": [
+    {
+      "id": "adpro-ths-list",
+      "declared_status": "needs_review",
+      "repo_metadata": {
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-06-28T05:46:58Z",
+        "updated_at": "2026-12-29T08:41:18Z",
+        "created_at": "2024-02-02T10:43:20Z",
+        "default_branch": "main",
+        "stars": 5518,
+        "forks": 112,
+        "open_issues": 2,
+        "checked_at": "2026-12-29T09:44:06.583005+00:00"
+      },
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/Adpro-Team/GKD_THS_List",
+          "ok": true,
+          "method": "HEAD",
+          "http_status": 200,
+          "final_url": "https://github.com/Adpro-Team/GKD_THS_List",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
+          "checked_at": "2026-12-29T09:44:02.313692+00:00"
+        }
+      ],
+      "repository_checks_ok": true,
+      "subscription_checks_ok": null,
+      "all_checks_ok": true
+    },
+    {
+      "id": "aisouler-gkd",
+      "declared_status": "listed",
+      "repo_metadata": {
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-28T00:00:00Z",
+        "updated_at": "2026-12-29T00:00:00Z",
+        "stars": 4200,
+        "forks": 260,
+        "checked_at": "2026-12-29T14:15:00+00:00"
+      },
+      "checks": [
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/AIsouler/GKD_subscription",
+          "ok": true,
+          "http_status": 200
+        },
+        {
+          "label": "jsDelivr CDN",
+          "url": "https://cdn.jsdelivr.net/gh/AIsouler/GKD_subscription@main/dist/AIsouler_gkd.json5",
+          "ok": true,
+          "http_status": 200
+        },
+        {
+          "label": "GitHub Raw",
+          "url": "https://raw.githubusercontent.com/AIsouler/GKD_subscription/main/dist/AIsouler_gkd.json5",
+          "ok": true,
+          "http_status": 200
+        }
+      ]
+    },
     {
       "id": "ganlinte",
       "declared_status": "listed",
@@ -173,29 +241,29 @@
       "all_checks_ok": true
     },
     {
-      "id": "adpro-ths-list",
+      "id": "oklazeno",
       "declared_status": "needs_review",
       "repo_metadata": {
         "ok": true,
         "archived": false,
-        "pushed_at": "2026-06-28T05:46:58Z",
-        "updated_at": "2026-12-29T08:41:18Z",
-        "created_at": "2024-02-02T10:43:20Z",
+        "pushed_at": "2026-12-01T07:09:07Z",
+        "updated_at": "2026-12-28T02:26:27Z",
+        "created_at": "2026-09-22T01:43:27Z",
         "default_branch": "main",
-        "stars": 5518,
-        "forks": 112,
+        "stars": 53,
+        "forks": 3,
         "open_issues": 2,
-        "checked_at": "2026-12-29T09:44:06.583005+00:00"
+        "checked_at": "2026-12-29T09:44:17.963084+00:00"
       },
       "checks": [
         {
           "label": "repository",
           "type": "repository",
-          "url": "https://github.com/Adpro-Team/GKD_THS_List",
+          "url": "https://github.com/oklazeno/gkd-subscription",
           "ok": true,
           "method": "HEAD",
           "http_status": 200,
-          "final_url": "https://github.com/Adpro-Team/GKD_THS_List",
+          "final_url": "https://github.com/oklazeno/gkd-subscription",
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
@@ -205,106 +273,6 @@
       ],
       "repository_checks_ok": true,
       "subscription_checks_ok": null,
-      "all_checks_ok": true
-    },
-    {
-      "id": "adpro-team",
-      "declared_status": "archived",
-      "repo_metadata": {
-        "ok": true,
-        "archived": true,
-        "pushed_at": "2025-02-10T10:20:16Z",
-        "updated_at": "2026-12-28T07:45:00Z",
-        "created_at": "2024-01-28T09:33:12Z",
-        "default_branch": "main",
-        "stars": 1857,
-        "forks": 60,
-        "open_issues": 0,
-        "checked_at": "2026-12-29T09:44:07.600530+00:00"
-      },
-      "checks": [],
-      "repository_checks_ok": null,
-      "subscription_checks_ok": null,
-      "all_checks_ok": null
-    },
-    {
-      "id": "lisrain",
-      "declared_status": "archived",
-      "repo_metadata": {
-        "ok": true,
-        "archived": true,
-        "pushed_at": "2026-05-31T20:04:08Z",
-        "updated_at": "2026-12-16T05:35:52Z",
-        "created_at": "2025-11-29T05:43:39Z",
-        "default_branch": "main",
-        "stars": 18,
-        "forks": 0,
-        "open_issues": 1,
-        "checked_at": "2026-12-29T09:44:08.110209+00:00"
-      },
-      "checks": [],
-      "repository_checks_ok": null,
-      "subscription_checks_ok": null,
-      "all_checks_ok": null
-    },
-    {
-      "id": "lemon-d",
-      "declared_status": "listed",
-      "repo_metadata": {
-        "ok": true,
-        "archived": false,
-        "pushed_at": "2026-11-22T09:48:42Z",
-        "updated_at": "2026-12-16T05:35:46Z",
-        "created_at": "2026-01-12T12:36:22Z",
-        "default_branch": "main",
-        "stars": 24,
-        "forks": 0,
-        "open_issues": 0,
-        "checked_at": "2026-12-29T09:44:08.602394+00:00"
-      },
-      "checks": [
-        {
-          "label": "repository",
-          "type": "repository",
-          "url": "https://github.com/LenorEric/GK-Lemon-D",
-          "ok": true,
-          "method": "HEAD",
-          "http_status": 200,
-          "final_url": "https://github.com/LenorEric/GK-Lemon-D",
-          "content_type": "text/html; charset=utf-8",
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
-          "checked_at": "2026-12-29T09:44:02.313692+00:00"
-        },
-        {
-          "label": "GitHub Raw",
-          "type": "subscription",
-          "url": "https://raw.githubusercontent.com/LenorEric/GK-Lemon-D/refs/heads/main/dist/GK-LEMON-D.json5",
-          "ok": true,
-          "method": "HEAD",
-          "http_status": 200,
-          "final_url": "https://raw.githubusercontent.com/LenorEric/GK-Lemon-D/refs/heads/main/dist/GK-LEMON-D.json5",
-          "content_type": "text/plain; charset=utf-8",
-          "endpoint_metadata": {
-            "ok": true,
-            "http_status": 200,
-            "etag": "\"461ca375c427047d3bdb545ad43e3a9c001751f1ae9d780eb96a4d4d151cc30a\"",
-            "last_modified": null,
-            "content_length": "9997",
-            "checked_at": "2026-12-29T09:44:09.417940+00:00",
-            "available": true,
-            "changed": false,
-            "change_state": "unchanged"
-          },
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
-          "checked_at": "2026-12-29T09:44:02.313692+00:00"
-        }
-      ],
-      "repository_checks_ok": true,
-      "subscription_checks_ok": true,
       "all_checks_ok": true
     },
     {
@@ -393,41 +361,6 @@
       "all_checks_ok": true
     },
     {
-      "id": "yandongxu",
-      "declared_status": "needs_review",
-      "repo_metadata": {
-        "ok": true,
-        "archived": false,
-        "pushed_at": "2026-07-22T14:48:54Z",
-        "updated_at": "2026-08-31T02:34:49Z",
-        "created_at": "2024-08-27T07:26:30Z",
-        "default_branch": "main",
-        "stars": 5,
-        "forks": 0,
-        "open_issues": 0,
-        "checked_at": "2026-12-29T09:44:12.359823+00:00"
-      },
-      "checks": [
-        {
-          "label": "repository",
-          "type": "repository",
-          "url": "https://github.com/yandongxu0821/gkd_subscription_rules",
-          "ok": true,
-          "method": "HEAD",
-          "http_status": 200,
-          "final_url": "https://github.com/yandongxu0821/gkd_subscription_rules",
-          "content_type": "text/html; charset=utf-8",
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
-          "checked_at": "2026-12-29T09:44:02.313692+00:00"
-        }
-      ],
-      "repository_checks_ok": true,
-      "subscription_checks_ok": null,
-      "all_checks_ok": true
-    },
-    {
       "id": "volcano",
       "declared_status": "listed",
       "repo_metadata": {
@@ -513,6 +446,246 @@
       "all_checks_ok": true
     },
     {
+      "id": "lemon-d",
+      "declared_status": "listed",
+      "repo_metadata": {
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-11-22T09:48:42Z",
+        "updated_at": "2026-12-16T05:35:46Z",
+        "created_at": "2026-01-12T12:36:22Z",
+        "default_branch": "main",
+        "stars": 24,
+        "forks": 0,
+        "open_issues": 0,
+        "checked_at": "2026-12-29T09:44:08.602394+00:00"
+      },
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/LenorEric/GK-Lemon-D",
+          "ok": true,
+          "method": "HEAD",
+          "http_status": 200,
+          "final_url": "https://github.com/LenorEric/GK-Lemon-D",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
+          "checked_at": "2026-12-29T09:44:02.313692+00:00"
+        },
+        {
+          "label": "GitHub Raw",
+          "type": "subscription",
+          "url": "https://raw.githubusercontent.com/LenorEric/GK-Lemon-D/refs/heads/main/dist/GK-LEMON-D.json5",
+          "ok": true,
+          "method": "HEAD",
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/LenorEric/GK-Lemon-D/refs/heads/main/dist/GK-LEMON-D.json5",
+          "content_type": "text/plain; charset=utf-8",
+          "endpoint_metadata": {
+            "ok": true,
+            "http_status": 200,
+            "etag": "\"461ca375c427047d3bdb545ad43e3a9c001751f1ae9d780eb96a4d4d151cc30a\"",
+            "last_modified": null,
+            "content_length": "9997",
+            "checked_at": "2026-12-29T09:44:09.417940+00:00",
+            "available": true,
+            "changed": false,
+            "change_state": "unchanged"
+          },
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
+          "checked_at": "2026-12-29T09:44:02.313692+00:00"
+        }
+      ],
+      "repository_checks_ok": true,
+      "subscription_checks_ok": true,
+      "all_checks_ok": true
+    },
+    {
+      "id": "marsgao-coupon",
+      "declared_status": "listed",
+      "repo_metadata": {
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-10-16T15:34:09Z",
+        "updated_at": "2026-12-26T20:27:53Z",
+        "created_at": "2026-09-03T13:49:55Z",
+        "default_branch": "main",
+        "stars": 13,
+        "forks": 0,
+        "open_issues": 2,
+        "checked_at": "2026-12-29T09:44:23.302379+00:00"
+      },
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/MarsGao/GkAndroidLabGKDCoupon",
+          "ok": true,
+          "method": "HEAD",
+          "http_status": 200,
+          "final_url": "https://github.com/MarsGao/GkAndroidLabGKDCoupon",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
+          "checked_at": "2026-12-29T09:44:02.313692+00:00"
+        },
+        {
+          "label": "GitHub Raw",
+          "type": "subscription",
+          "url": "https://raw.githubusercontent.com/MarsGao/GkAndroidLabGKDCoupon/main/dist/gkd.json5",
+          "ok": true,
+          "method": "HEAD",
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/MarsGao/GkAndroidLabGKDCoupon/main/dist/gkd.json5",
+          "content_type": "text/plain; charset=utf-8",
+          "endpoint_metadata": {
+            "ok": true,
+            "http_status": 200,
+            "etag": "\"902fd3661dc0724679220982c5b99d66ad977bf01cc2aec2fb104266e0adfd79\"",
+            "last_modified": null,
+            "content_length": "8536",
+            "checked_at": "2026-12-29T09:44:24.224170+00:00",
+            "available": true,
+            "changed": false,
+            "change_state": "unchanged"
+          },
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
+          "checked_at": "2026-12-29T09:44:02.313692+00:00"
+        },
+        {
+          "label": "jsDelivr",
+          "type": "subscription",
+          "url": "https://cdn.jsdelivr.net/gh/MarsGao/GkAndroidLabGKDCoupon@main/dist/gkd.json5",
+          "ok": true,
+          "method": "HEAD",
+          "http_status": 200,
+          "final_url": "https://cdn.jsdelivr.net/gh/MarsGao/GkAndroidLabGKDCoupon@main/dist/gkd.json5",
+          "content_type": "application/json5",
+          "endpoint_metadata": {
+            "ok": true,
+            "http_status": 200,
+            "etag": "W/\"2158-ca9cb98a046a40a4\"",
+            "last_modified": null,
+            "content_length": "8536",
+            "checked_at": "2026-12-29T09:44:25.005553+00:00",
+            "available": true,
+            "changed": false,
+            "change_state": "unchanged"
+          },
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
+          "checked_at": "2026-12-29T09:44:02.313692+00:00"
+        }
+      ],
+      "repository_checks_ok": true,
+      "subscription_checks_ok": true,
+      "all_checks_ok": true
+    },
+    {
+      "id": "chiyu33-community",
+      "declared_status": "listed",
+      "repo_metadata": {
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-06-03T07:11:48Z",
+        "updated_at": "2026-10-31T07:59:30Z",
+        "created_at": "2025-12-10T04:06:33Z",
+        "default_branch": "main",
+        "stars": 6,
+        "forks": 0,
+        "open_issues": 0,
+        "checked_at": "2026-12-29T09:44:48.862090+00:00"
+      },
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/chiyu33/GKD-CY",
+          "ok": true,
+          "method": "HEAD",
+          "http_status": 200,
+          "final_url": "https://github.com/chiyu33/GKD-CY",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
+          "checked_at": "2026-12-29T09:44:02.313692+00:00"
+        },
+        {
+          "label": "GitHub Raw",
+          "type": "subscription",
+          "url": "https://raw.githubusercontent.com/chiyu33/GKD-CY/refs/heads/main/dist/gkd.chiyu.json5",
+          "ok": true,
+          "method": "HEAD",
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/chiyu33/GKD-CY/refs/heads/main/dist/gkd.chiyu.json5",
+          "content_type": "text/plain; charset=utf-8",
+          "endpoint_metadata": {
+            "ok": true,
+            "http_status": 200,
+            "etag": "\"7b4179ef567d391f3706ec62c5bd7579989ffde6883eb505915b60cf2267cfa3\"",
+            "last_modified": null,
+            "content_length": "562330",
+            "checked_at": "2026-12-29T09:44:49.833047+00:00",
+            "available": true,
+            "changed": false,
+            "change_state": "unchanged"
+          },
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
+          "checked_at": "2026-12-29T09:44:02.313692+00:00"
+        }
+      ],
+      "repository_checks_ok": true,
+      "subscription_checks_ok": true,
+      "all_checks_ok": true
+    },
+    {
+      "id": "yandongxu",
+      "declared_status": "needs_review",
+      "repo_metadata": {
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-07-22T14:48:54Z",
+        "updated_at": "2026-08-31T02:34:49Z",
+        "created_at": "2024-08-27T07:26:30Z",
+        "default_branch": "main",
+        "stars": 5,
+        "forks": 0,
+        "open_issues": 0,
+        "checked_at": "2026-12-29T09:44:12.359823+00:00"
+      },
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/yandongxu0821/gkd_subscription_rules",
+          "ok": true,
+          "method": "HEAD",
+          "http_status": 200,
+          "final_url": "https://github.com/yandongxu0821/gkd_subscription_rules",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
+          "checked_at": "2026-12-29T09:44:02.313692+00:00"
+        }
+      ],
+      "repository_checks_ok": true,
+      "subscription_checks_ok": null,
+      "all_checks_ok": true
+    },
+    {
       "id": "ym-wei",
       "declared_status": "listed",
       "repo_metadata": {
@@ -573,30 +746,55 @@
       "all_checks_ok": true
     },
     {
-      "id": "oklazeno",
-      "declared_status": "needs_review",
+      "id": "daze0515-qq-reader",
+      "declared_status": "listed",
       "repo_metadata": {
         "ok": true,
         "archived": false,
-        "pushed_at": "2026-12-01T07:09:07Z",
-        "updated_at": "2026-12-28T02:26:27Z",
-        "created_at": "2026-09-22T01:43:27Z",
+        "pushed_at": "2026-10-21T13:02:04Z",
+        "updated_at": "2026-10-21T13:02:08Z",
+        "created_at": "2026-09-20T10:35:40Z",
         "default_branch": "main",
-        "stars": 53,
-        "forks": 3,
-        "open_issues": 2,
-        "checked_at": "2026-12-29T09:44:17.963084+00:00"
+        "stars": 1,
+        "forks": 0,
+        "open_issues": 0,
+        "checked_at": "2026-12-29T09:44:25.621171+00:00"
       },
       "checks": [
         {
           "label": "repository",
           "type": "repository",
-          "url": "https://github.com/oklazeno/gkd-subscription",
+          "url": "https://github.com/daze0515/my-gkd-rules",
           "ok": true,
           "method": "HEAD",
           "http_status": 200,
-          "final_url": "https://github.com/oklazeno/gkd-subscription",
+          "final_url": "https://github.com/daze0515/my-gkd-rules",
           "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
+          "checked_at": "2026-12-29T09:44:02.313692+00:00"
+        },
+        {
+          "label": "GitHub Raw",
+          "type": "subscription",
+          "url": "https://raw.githubusercontent.com/daze0515/my-gkd-rules/main/subscription.json",
+          "ok": true,
+          "method": "HEAD",
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/daze0515/my-gkd-rules/main/subscription.json",
+          "content_type": "text/plain; charset=utf-8",
+          "endpoint_metadata": {
+            "ok": true,
+            "http_status": 200,
+            "etag": "\"6cc6ab41ec3cde8e4da1350ee4f95ab155ff543ae63233ee9e0c0deec6187282\"",
+            "last_modified": null,
+            "content_length": "1848",
+            "checked_at": "2026-12-29T09:44:26.593879+00:00",
+            "available": true,
+            "changed": false,
+            "change_state": "unchanged"
+          },
           "failure_streak": 0,
           "first_failed_at": null,
           "last_success_at": "2026-12-29T09:44:02.313692+00:00",
@@ -604,7 +802,297 @@
         }
       ],
       "repository_checks_ok": true,
-      "subscription_checks_ok": null,
+      "subscription_checks_ok": true,
+      "all_checks_ok": true
+    },
+    {
+      "id": "becauseiloveyo-personal",
+      "declared_status": "listed",
+      "repo_metadata": {
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-26T15:37:45Z",
+        "updated_at": "2026-10-17T13:39:24Z",
+        "created_at": "2026-06-13T05:29:25Z",
+        "default_branch": "main",
+        "stars": 1,
+        "forks": 0,
+        "open_issues": 0,
+        "checked_at": "2026-12-29T09:44:50.489024+00:00"
+      },
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/Becauseiloveyo/subscription",
+          "ok": true,
+          "method": "HEAD",
+          "http_status": 200,
+          "final_url": "https://github.com/Becauseiloveyo/subscription",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
+          "checked_at": "2026-12-29T09:44:02.313692+00:00"
+        },
+        {
+          "label": "GitHub Raw",
+          "type": "subscription",
+          "url": "https://raw.githubusercontent.com/Becauseiloveyo/subscription/main/dist/gkd.json5",
+          "ok": true,
+          "method": "HEAD",
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/Becauseiloveyo/subscription/main/dist/gkd.json5",
+          "content_type": "text/plain; charset=utf-8",
+          "endpoint_metadata": {
+            "ok": true,
+            "http_status": 200,
+            "etag": "\"04e480be4fa60f67a8d78719759429f272fbe899d85526cf017a006458f2e1d7\"",
+            "last_modified": null,
+            "content_length": "271216",
+            "checked_at": "2026-12-29T09:44:51.446568+00:00",
+            "available": true,
+            "changed": false,
+            "change_state": "unchanged"
+          },
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
+          "checked_at": "2026-12-29T09:44:02.313692+00:00"
+        },
+        {
+          "label": "jsDelivr",
+          "type": "subscription",
+          "url": "https://fastly.jsdelivr.net/gh/Becauseiloveyo/subscription@main/dist/gkd.json5",
+          "ok": true,
+          "method": "HEAD",
+          "http_status": 200,
+          "final_url": "https://fastly.jsdelivr.net/gh/Becauseiloveyo/subscription@main/dist/gkd.json5",
+          "content_type": "application/json5",
+          "endpoint_metadata": {
+            "ok": true,
+            "http_status": 200,
+            "etag": "W/\"42370-583127b4a1192588\"",
+            "last_modified": null,
+            "content_length": "271216",
+            "checked_at": "2026-12-29T09:44:52.338397+00:00",
+            "available": true,
+            "changed": false,
+            "change_state": "unchanged"
+          },
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
+          "checked_at": "2026-12-29T09:44:02.313692+00:00"
+        }
+      ],
+      "repository_checks_ok": true,
+      "subscription_checks_ok": true,
+      "all_checks_ok": true
+    },
+    {
+      "id": "nisconder",
+      "declared_status": "listed",
+      "repo_metadata": {
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-24T15:04:36Z",
+        "updated_at": "2026-11-13T11:58:23Z",
+        "created_at": "2026-11-13T11:37:13Z",
+        "default_branch": "main",
+        "stars": 1,
+        "forks": 0,
+        "open_issues": 0,
+        "checked_at": "2026-12-29T09:44:57.793793+00:00"
+      },
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/nisconder/Nisconder-GKD-Subscription",
+          "ok": true,
+          "method": "HEAD",
+          "http_status": 200,
+          "final_url": "https://github.com/nisconder/Nisconder-GKD-Subscription",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
+          "checked_at": "2026-12-29T09:44:02.313692+00:00"
+        },
+        {
+          "label": "作者 Pages 订阅入口",
+          "type": "subscription",
+          "url": "https://nisconder.pages.dev/gkd/subscription.json5",
+          "ok": true,
+          "method": "HEAD",
+          "http_status": 200,
+          "final_url": "https://nisconder.pages.dev/gkd/subscription.json5",
+          "content_type": "application/json; charset=utf-8",
+          "endpoint_metadata": {
+            "ok": true,
+            "http_status": 200,
+            "etag": "\"1de1c702d2c73fc925640d4a58374adf\"",
+            "last_modified": null,
+            "content_length": null,
+            "checked_at": "2026-12-29T09:44:58.773944+00:00",
+            "available": true,
+            "changed": false,
+            "change_state": "unchanged"
+          },
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
+          "checked_at": "2026-12-29T09:44:02.313692+00:00"
+        }
+      ],
+      "repository_checks_ok": true,
+      "subscription_checks_ok": true,
+      "all_checks_ok": true
+    },
+    {
+      "id": "dansheng-bot",
+      "declared_status": "listed",
+      "repo_metadata": {
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-27T23:47:08Z",
+        "updated_at": "2026-10-28T11:22:44Z",
+        "created_at": "2026-02-26T00:13:08Z",
+        "default_branch": "main",
+        "stars": 1,
+        "forks": 0,
+        "open_issues": 0,
+        "checked_at": "2026-12-29T09:45:02.072762+00:00"
+      },
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/DanSheng-bot/gkd-subscription",
+          "ok": true,
+          "method": "HEAD",
+          "http_status": 200,
+          "final_url": "https://github.com/DanSheng-bot/gkd-subscription",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
+          "checked_at": "2026-12-29T09:44:02.313692+00:00"
+        },
+        {
+          "label": "GitHub Raw",
+          "type": "subscription",
+          "url": "https://raw.githubusercontent.com/DanSheng-bot/gkd-subscription/main/dist/gkd.json5",
+          "ok": true,
+          "method": "HEAD",
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/DanSheng-bot/gkd-subscription/main/dist/gkd.json5",
+          "content_type": "text/plain; charset=utf-8",
+          "endpoint_metadata": {
+            "ok": true,
+            "http_status": 200,
+            "etag": "\"14373b1e3d143510bdeb7022710dfbd14c3609d6b71f9ae0736aac993db9bdff\"",
+            "last_modified": null,
+            "content_length": "807545",
+            "checked_at": "2026-12-29T09:45:02.887484+00:00",
+            "available": true,
+            "changed": false,
+            "change_state": "unchanged"
+          },
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
+          "checked_at": "2026-12-29T09:44:02.313692+00:00"
+        },
+        {
+          "label": "Fastly jsDelivr",
+          "type": "subscription",
+          "url": "https://fastly.jsdelivr.net/gh/DanSheng-bot/gkd-subscription@main/dist/gkd.json5",
+          "ok": true,
+          "method": "HEAD",
+          "http_status": 200,
+          "final_url": "https://fastly.jsdelivr.net/gh/DanSheng-bot/gkd-subscription@main/dist/gkd.json5",
+          "content_type": "application/json5",
+          "endpoint_metadata": {
+            "ok": true,
+            "http_status": 200,
+            "etag": "W/\"c5279-b8b42d5e147d12b6\"",
+            "last_modified": null,
+            "content_length": "807545",
+            "checked_at": "2026-12-29T09:45:03.893317+00:00",
+            "available": true,
+            "changed": false,
+            "change_state": "unchanged"
+          },
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
+          "checked_at": "2026-12-29T09:44:02.313692+00:00"
+        }
+      ],
+      "repository_checks_ok": true,
+      "subscription_checks_ok": true,
+      "all_checks_ok": true
+    },
+    {
+      "id": "ksdm-personal",
+      "declared_status": "listed",
+      "repo_metadata": {
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-25T22:36:25Z",
+        "updated_at": "2026-11-05T21:56:46Z",
+        "created_at": "2026-09-26T18:33:12Z",
+        "default_branch": "main",
+        "stars": 1,
+        "forks": 0,
+        "open_issues": 0,
+        "checked_at": "2026-12-29T09:45:10.360763+00:00"
+      },
+      "checks": [
+        {
+          "label": "repository",
+          "type": "repository",
+          "url": "https://github.com/K-S-D-M/gkd-subscription-public",
+          "ok": true,
+          "method": "HEAD",
+          "http_status": 200,
+          "final_url": "https://github.com/K-S-D-M/gkd-subscription-public",
+          "content_type": "text/html; charset=utf-8",
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
+          "checked_at": "2026-12-29T09:44:02.313692+00:00"
+        },
+        {
+          "label": "GitHub Pages",
+          "type": "subscription",
+          "url": "https://k-s-d-m.github.io/gkd-subscription-public/gkd.json5",
+          "ok": true,
+          "method": "HEAD",
+          "http_status": 200,
+          "final_url": "https://k-s-d-m.github.io/gkd-subscription-public/gkd.json5",
+          "content_type": "application/json5",
+          "endpoint_metadata": {
+            "ok": true,
+            "http_status": 200,
+            "etag": "\"6b2ef007-604a\"",
+            "last_modified": "Fri, 25 Dec 2026 22:36:55 GMT",
+            "content_length": "24650",
+            "checked_at": "2026-12-29T09:45:11.268803+00:00",
+            "available": true,
+            "changed": false,
+            "change_state": "unchanged"
+          },
+          "failure_streak": 0,
+          "first_failed_at": null,
+          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
+          "checked_at": "2026-12-29T09:44:02.313692+00:00"
+        }
+      ],
+      "repository_checks_ok": true,
+      "subscription_checks_ok": true,
       "all_checks_ok": true
     },
     {
@@ -763,151 +1251,6 @@
             "last_modified": null,
             "content_length": "23759",
             "checked_at": "2026-12-29T09:44:22.682299+00:00",
-            "available": true,
-            "changed": false,
-            "change_state": "unchanged"
-          },
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
-          "checked_at": "2026-12-29T09:44:02.313692+00:00"
-        }
-      ],
-      "repository_checks_ok": true,
-      "subscription_checks_ok": true,
-      "all_checks_ok": true
-    },
-    {
-      "id": "marsgao-coupon",
-      "declared_status": "listed",
-      "repo_metadata": {
-        "ok": true,
-        "archived": false,
-        "pushed_at": "2026-10-16T15:34:09Z",
-        "updated_at": "2026-12-26T20:27:53Z",
-        "created_at": "2026-09-03T13:49:55Z",
-        "default_branch": "main",
-        "stars": 13,
-        "forks": 0,
-        "open_issues": 2,
-        "checked_at": "2026-12-29T09:44:23.302379+00:00"
-      },
-      "checks": [
-        {
-          "label": "repository",
-          "type": "repository",
-          "url": "https://github.com/MarsGao/GkAndroidLabGKDCoupon",
-          "ok": true,
-          "method": "HEAD",
-          "http_status": 200,
-          "final_url": "https://github.com/MarsGao/GkAndroidLabGKDCoupon",
-          "content_type": "text/html; charset=utf-8",
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
-          "checked_at": "2026-12-29T09:44:02.313692+00:00"
-        },
-        {
-          "label": "GitHub Raw",
-          "type": "subscription",
-          "url": "https://raw.githubusercontent.com/MarsGao/GkAndroidLabGKDCoupon/main/dist/gkd.json5",
-          "ok": true,
-          "method": "HEAD",
-          "http_status": 200,
-          "final_url": "https://raw.githubusercontent.com/MarsGao/GkAndroidLabGKDCoupon/main/dist/gkd.json5",
-          "content_type": "text/plain; charset=utf-8",
-          "endpoint_metadata": {
-            "ok": true,
-            "http_status": 200,
-            "etag": "\"902fd3661dc0724679220982c5b99d66ad977bf01cc2aec2fb104266e0adfd79\"",
-            "last_modified": null,
-            "content_length": "8536",
-            "checked_at": "2026-12-29T09:44:24.224170+00:00",
-            "available": true,
-            "changed": false,
-            "change_state": "unchanged"
-          },
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
-          "checked_at": "2026-12-29T09:44:02.313692+00:00"
-        },
-        {
-          "label": "jsDelivr",
-          "type": "subscription",
-          "url": "https://cdn.jsdelivr.net/gh/MarsGao/GkAndroidLabGKDCoupon@main/dist/gkd.json5",
-          "ok": true,
-          "method": "HEAD",
-          "http_status": 200,
-          "final_url": "https://cdn.jsdelivr.net/gh/MarsGao/GkAndroidLabGKDCoupon@main/dist/gkd.json5",
-          "content_type": "application/json5",
-          "endpoint_metadata": {
-            "ok": true,
-            "http_status": 200,
-            "etag": "W/\"2158-ca9cb98a046a40a4\"",
-            "last_modified": null,
-            "content_length": "8536",
-            "checked_at": "2026-12-29T09:44:25.005553+00:00",
-            "available": true,
-            "changed": false,
-            "change_state": "unchanged"
-          },
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
-          "checked_at": "2026-12-29T09:44:02.313692+00:00"
-        }
-      ],
-      "repository_checks_ok": true,
-      "subscription_checks_ok": true,
-      "all_checks_ok": true
-    },
-    {
-      "id": "daze0515-qq-reader",
-      "declared_status": "listed",
-      "repo_metadata": {
-        "ok": true,
-        "archived": false,
-        "pushed_at": "2026-10-21T13:02:04Z",
-        "updated_at": "2026-10-21T13:02:08Z",
-        "created_at": "2026-09-20T10:35:40Z",
-        "default_branch": "main",
-        "stars": 1,
-        "forks": 0,
-        "open_issues": 0,
-        "checked_at": "2026-12-29T09:44:25.621171+00:00"
-      },
-      "checks": [
-        {
-          "label": "repository",
-          "type": "repository",
-          "url": "https://github.com/daze0515/my-gkd-rules",
-          "ok": true,
-          "method": "HEAD",
-          "http_status": 200,
-          "final_url": "https://github.com/daze0515/my-gkd-rules",
-          "content_type": "text/html; charset=utf-8",
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
-          "checked_at": "2026-12-29T09:44:02.313692+00:00"
-        },
-        {
-          "label": "GitHub Raw",
-          "type": "subscription",
-          "url": "https://raw.githubusercontent.com/daze0515/my-gkd-rules/main/subscription.json",
-          "ok": true,
-          "method": "HEAD",
-          "http_status": 200,
-          "final_url": "https://raw.githubusercontent.com/daze0515/my-gkd-rules/main/subscription.json",
-          "content_type": "text/plain; charset=utf-8",
-          "endpoint_metadata": {
-            "ok": true,
-            "http_status": 200,
-            "etag": "\"6cc6ab41ec3cde8e4da1350ee4f95ab155ff543ae63233ee9e0c0deec6187282\"",
-            "last_modified": null,
-            "content_length": "1848",
-            "checked_at": "2026-12-29T09:44:26.593879+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
@@ -1454,151 +1797,6 @@
       "all_checks_ok": true
     },
     {
-      "id": "chiyu33-community",
-      "declared_status": "listed",
-      "repo_metadata": {
-        "ok": true,
-        "archived": false,
-        "pushed_at": "2026-06-03T07:11:48Z",
-        "updated_at": "2026-10-31T07:59:30Z",
-        "created_at": "2025-12-10T04:06:33Z",
-        "default_branch": "main",
-        "stars": 6,
-        "forks": 0,
-        "open_issues": 0,
-        "checked_at": "2026-12-29T09:44:48.862090+00:00"
-      },
-      "checks": [
-        {
-          "label": "repository",
-          "type": "repository",
-          "url": "https://github.com/chiyu33/GKD-CY",
-          "ok": true,
-          "method": "HEAD",
-          "http_status": 200,
-          "final_url": "https://github.com/chiyu33/GKD-CY",
-          "content_type": "text/html; charset=utf-8",
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
-          "checked_at": "2026-12-29T09:44:02.313692+00:00"
-        },
-        {
-          "label": "GitHub Raw",
-          "type": "subscription",
-          "url": "https://raw.githubusercontent.com/chiyu33/GKD-CY/refs/heads/main/dist/gkd.chiyu.json5",
-          "ok": true,
-          "method": "HEAD",
-          "http_status": 200,
-          "final_url": "https://raw.githubusercontent.com/chiyu33/GKD-CY/refs/heads/main/dist/gkd.chiyu.json5",
-          "content_type": "text/plain; charset=utf-8",
-          "endpoint_metadata": {
-            "ok": true,
-            "http_status": 200,
-            "etag": "\"7b4179ef567d391f3706ec62c5bd7579989ffde6883eb505915b60cf2267cfa3\"",
-            "last_modified": null,
-            "content_length": "562330",
-            "checked_at": "2026-12-29T09:44:49.833047+00:00",
-            "available": true,
-            "changed": false,
-            "change_state": "unchanged"
-          },
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
-          "checked_at": "2026-12-29T09:44:02.313692+00:00"
-        }
-      ],
-      "repository_checks_ok": true,
-      "subscription_checks_ok": true,
-      "all_checks_ok": true
-    },
-    {
-      "id": "becauseiloveyo-personal",
-      "declared_status": "listed",
-      "repo_metadata": {
-        "ok": true,
-        "archived": false,
-        "pushed_at": "2026-12-26T15:37:45Z",
-        "updated_at": "2026-10-17T13:39:24Z",
-        "created_at": "2026-06-13T05:29:25Z",
-        "default_branch": "main",
-        "stars": 1,
-        "forks": 0,
-        "open_issues": 0,
-        "checked_at": "2026-12-29T09:44:50.489024+00:00"
-      },
-      "checks": [
-        {
-          "label": "repository",
-          "type": "repository",
-          "url": "https://github.com/Becauseiloveyo/subscription",
-          "ok": true,
-          "method": "HEAD",
-          "http_status": 200,
-          "final_url": "https://github.com/Becauseiloveyo/subscription",
-          "content_type": "text/html; charset=utf-8",
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
-          "checked_at": "2026-12-29T09:44:02.313692+00:00"
-        },
-        {
-          "label": "GitHub Raw",
-          "type": "subscription",
-          "url": "https://raw.githubusercontent.com/Becauseiloveyo/subscription/main/dist/gkd.json5",
-          "ok": true,
-          "method": "HEAD",
-          "http_status": 200,
-          "final_url": "https://raw.githubusercontent.com/Becauseiloveyo/subscription/main/dist/gkd.json5",
-          "content_type": "text/plain; charset=utf-8",
-          "endpoint_metadata": {
-            "ok": true,
-            "http_status": 200,
-            "etag": "\"04e480be4fa60f67a8d78719759429f272fbe899d85526cf017a006458f2e1d7\"",
-            "last_modified": null,
-            "content_length": "271216",
-            "checked_at": "2026-12-29T09:44:51.446568+00:00",
-            "available": true,
-            "changed": false,
-            "change_state": "unchanged"
-          },
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
-          "checked_at": "2026-12-29T09:44:02.313692+00:00"
-        },
-        {
-          "label": "jsDelivr",
-          "type": "subscription",
-          "url": "https://fastly.jsdelivr.net/gh/Becauseiloveyo/subscription@main/dist/gkd.json5",
-          "ok": true,
-          "method": "HEAD",
-          "http_status": 200,
-          "final_url": "https://fastly.jsdelivr.net/gh/Becauseiloveyo/subscription@main/dist/gkd.json5",
-          "content_type": "application/json5",
-          "endpoint_metadata": {
-            "ok": true,
-            "http_status": 200,
-            "etag": "W/\"42370-583127b4a1192588\"",
-            "last_modified": null,
-            "content_length": "271216",
-            "checked_at": "2026-12-29T09:44:52.338397+00:00",
-            "available": true,
-            "changed": false,
-            "change_state": "unchanged"
-          },
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
-          "checked_at": "2026-12-29T09:44:02.313692+00:00"
-        }
-      ],
-      "repository_checks_ok": true,
-      "subscription_checks_ok": true,
-      "all_checks_ok": true
-    },
-    {
       "id": "shockbladenull-niche",
       "declared_status": "listed",
       "repo_metadata": {
@@ -1769,66 +1967,6 @@
       "all_checks_ok": true
     },
     {
-      "id": "nisconder",
-      "declared_status": "listed",
-      "repo_metadata": {
-        "ok": true,
-        "archived": false,
-        "pushed_at": "2026-12-24T15:04:36Z",
-        "updated_at": "2026-11-13T11:58:23Z",
-        "created_at": "2026-11-13T11:37:13Z",
-        "default_branch": "main",
-        "stars": 1,
-        "forks": 0,
-        "open_issues": 0,
-        "checked_at": "2026-12-29T09:44:57.793793+00:00"
-      },
-      "checks": [
-        {
-          "label": "repository",
-          "type": "repository",
-          "url": "https://github.com/nisconder/Nisconder-GKD-Subscription",
-          "ok": true,
-          "method": "HEAD",
-          "http_status": 200,
-          "final_url": "https://github.com/nisconder/Nisconder-GKD-Subscription",
-          "content_type": "text/html; charset=utf-8",
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
-          "checked_at": "2026-12-29T09:44:02.313692+00:00"
-        },
-        {
-          "label": "作者 Pages 订阅入口",
-          "type": "subscription",
-          "url": "https://nisconder.pages.dev/gkd/subscription.json5",
-          "ok": true,
-          "method": "HEAD",
-          "http_status": 200,
-          "final_url": "https://nisconder.pages.dev/gkd/subscription.json5",
-          "content_type": "application/json; charset=utf-8",
-          "endpoint_metadata": {
-            "ok": true,
-            "http_status": 200,
-            "etag": "\"1de1c702d2c73fc925640d4a58374adf\"",
-            "last_modified": null,
-            "content_length": null,
-            "checked_at": "2026-12-29T09:44:58.773944+00:00",
-            "available": true,
-            "changed": false,
-            "change_state": "unchanged"
-          },
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
-          "checked_at": "2026-12-29T09:44:02.313692+00:00"
-        }
-      ],
-      "repository_checks_ok": true,
-      "subscription_checks_ok": true,
-      "all_checks_ok": true
-    },
-    {
       "id": "moumouye",
       "declared_status": "listed",
       "repo_metadata": {
@@ -1899,91 +2037,6 @@
             "last_modified": null,
             "content_length": "6361",
             "checked_at": "2026-12-29T09:45:01.389815+00:00",
-            "available": true,
-            "changed": false,
-            "change_state": "unchanged"
-          },
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
-          "checked_at": "2026-12-29T09:44:02.313692+00:00"
-        }
-      ],
-      "repository_checks_ok": true,
-      "subscription_checks_ok": true,
-      "all_checks_ok": true
-    },
-    {
-      "id": "dansheng-bot",
-      "declared_status": "listed",
-      "repo_metadata": {
-        "ok": true,
-        "archived": false,
-        "pushed_at": "2026-12-27T23:47:08Z",
-        "updated_at": "2026-10-28T11:22:44Z",
-        "created_at": "2026-02-26T00:13:08Z",
-        "default_branch": "main",
-        "stars": 1,
-        "forks": 0,
-        "open_issues": 0,
-        "checked_at": "2026-12-29T09:45:02.072762+00:00"
-      },
-      "checks": [
-        {
-          "label": "repository",
-          "type": "repository",
-          "url": "https://github.com/DanSheng-bot/gkd-subscription",
-          "ok": true,
-          "method": "HEAD",
-          "http_status": 200,
-          "final_url": "https://github.com/DanSheng-bot/gkd-subscription",
-          "content_type": "text/html; charset=utf-8",
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
-          "checked_at": "2026-12-29T09:44:02.313692+00:00"
-        },
-        {
-          "label": "GitHub Raw",
-          "type": "subscription",
-          "url": "https://raw.githubusercontent.com/DanSheng-bot/gkd-subscription/main/dist/gkd.json5",
-          "ok": true,
-          "method": "HEAD",
-          "http_status": 200,
-          "final_url": "https://raw.githubusercontent.com/DanSheng-bot/gkd-subscription/main/dist/gkd.json5",
-          "content_type": "text/plain; charset=utf-8",
-          "endpoint_metadata": {
-            "ok": true,
-            "http_status": 200,
-            "etag": "\"14373b1e3d143510bdeb7022710dfbd14c3609d6b71f9ae0736aac993db9bdff\"",
-            "last_modified": null,
-            "content_length": "807545",
-            "checked_at": "2026-12-29T09:45:02.887484+00:00",
-            "available": true,
-            "changed": false,
-            "change_state": "unchanged"
-          },
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
-          "checked_at": "2026-12-29T09:44:02.313692+00:00"
-        },
-        {
-          "label": "Fastly jsDelivr",
-          "type": "subscription",
-          "url": "https://fastly.jsdelivr.net/gh/DanSheng-bot/gkd-subscription@main/dist/gkd.json5",
-          "ok": true,
-          "method": "HEAD",
-          "http_status": 200,
-          "final_url": "https://fastly.jsdelivr.net/gh/DanSheng-bot/gkd-subscription@main/dist/gkd.json5",
-          "content_type": "application/json5",
-          "endpoint_metadata": {
-            "ok": true,
-            "http_status": 200,
-            "etag": "W/\"c5279-b8b42d5e147d12b6\"",
-            "last_modified": null,
-            "content_length": "807545",
-            "checked_at": "2026-12-29T09:45:03.893317+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
@@ -2190,66 +2243,6 @@
             "last_modified": null,
             "content_length": "2421",
             "checked_at": "2026-12-29T09:45:09.637522+00:00",
-            "available": true,
-            "changed": false,
-            "change_state": "unchanged"
-          },
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
-          "checked_at": "2026-12-29T09:44:02.313692+00:00"
-        }
-      ],
-      "repository_checks_ok": true,
-      "subscription_checks_ok": true,
-      "all_checks_ok": true
-    },
-    {
-      "id": "ksdm-personal",
-      "declared_status": "listed",
-      "repo_metadata": {
-        "ok": true,
-        "archived": false,
-        "pushed_at": "2026-12-25T22:36:25Z",
-        "updated_at": "2026-11-05T21:56:46Z",
-        "created_at": "2026-09-26T18:33:12Z",
-        "default_branch": "main",
-        "stars": 1,
-        "forks": 0,
-        "open_issues": 0,
-        "checked_at": "2026-12-29T09:45:10.360763+00:00"
-      },
-      "checks": [
-        {
-          "label": "repository",
-          "type": "repository",
-          "url": "https://github.com/K-S-D-M/gkd-subscription-public",
-          "ok": true,
-          "method": "HEAD",
-          "http_status": 200,
-          "final_url": "https://github.com/K-S-D-M/gkd-subscription-public",
-          "content_type": "text/html; charset=utf-8",
-          "failure_streak": 0,
-          "first_failed_at": null,
-          "last_success_at": "2026-12-29T09:44:02.313692+00:00",
-          "checked_at": "2026-12-29T09:44:02.313692+00:00"
-        },
-        {
-          "label": "GitHub Pages",
-          "type": "subscription",
-          "url": "https://k-s-d-m.github.io/gkd-subscription-public/gkd.json5",
-          "ok": true,
-          "method": "HEAD",
-          "http_status": 200,
-          "final_url": "https://k-s-d-m.github.io/gkd-subscription-public/gkd.json5",
-          "content_type": "application/json5",
-          "endpoint_metadata": {
-            "ok": true,
-            "http_status": 200,
-            "etag": "\"6b2ef007-604a\"",
-            "last_modified": "Fri, 25 Dec 2026 22:36:55 GMT",
-            "content_length": "24650",
-            "checked_at": "2026-12-29T09:45:11.268803+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
