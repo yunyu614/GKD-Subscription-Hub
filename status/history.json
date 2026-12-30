@@ -1,8 +1,74 @@
 {
-  "generated_at": "2026-12-29T14:19:33.216208+00:00",
-  "retained_events": 74,
+  "generated_at": "2026-12-30T09:30:58.914042+00:00",
+  "retained_events": 78,
   "note": "仅记录仓库维护元数据、订阅 URL 的 HTTP 状态和 HEAD 响应头变化；不保存订阅规则文件内容。",
   "events": [
+    {
+      "at": "2026-12-30T09:30:58.914042+00:00",
+      "type": "repository_push",
+      "source_id": "hancard-sports-campus",
+      "source_name": "Hancard 运动世界校园补充规则",
+      "repository": "https://github.com/Hancard/SportsCampus-GKD-Rules",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-18T02:00:10Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-30T06:47:44Z"
+      }
+    },
+    {
+      "at": "2026-12-30T09:30:58.914042+00:00",
+      "type": "repository_push",
+      "source_id": "moumouye",
+      "source_name": "YM 的 GKD 订阅（moumouye）",
+      "repository": "https://github.com/moumouye/GKD_subscription",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-16T01:21:54Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-30T08:09:17Z"
+      }
+    },
+    {
+      "at": "2026-12-30T09:30:58.914042+00:00",
+      "type": "endpoint_headers",
+      "source_id": "moumouye",
+      "source_name": "YM 的 GKD 订阅（moumouye）",
+      "repository": "https://github.com/moumouye/GKD_subscription",
+      "url": "https://raw.githubusercontent.com/moumouye/GKD_subscription/main/dist/gkd.json5",
+      "summary": "订阅线路响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"a67110fa702bbbcdbc21c7945983ad9e261acbde177bd27443d2ff47fa78b9bc\"",
+        "last_modified": null,
+        "content_length": "6361"
+      },
+      "new": {
+        "etag": "\"338910f4a6d0f24f0fe24768365a583a93777d1a8bf00eb058914a12cac6fc2e\"",
+        "last_modified": null,
+        "content_length": "6963"
+      }
+    },
+    {
+      "at": "2026-12-30T09:30:58.914042+00:00",
+      "type": "endpoint_headers",
+      "source_id": "moumouye",
+      "source_name": "YM 的 GKD 订阅（moumouye）",
+      "repository": "https://github.com/moumouye/GKD_subscription",
+      "url": "https://cdn.jsdelivr.net/gh/moumouye/GKD_subscription@main/dist/gkd.json5",
+      "summary": "订阅线路响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "W/\"18d9-0e1aa3fbc0499e2c\"",
+        "last_modified": null,
+        "content_length": "6361"
+      },
+      "new": {
+        "etag": "W/\"1b33-b5f3bc711ff428e6\"",
+        "last_modified": null,
+        "content_length": "6963"
+      }
+    },
     {
       "at": "2026-12-29T14:19:33.216208+00:00",
       "type": "repository_push",
