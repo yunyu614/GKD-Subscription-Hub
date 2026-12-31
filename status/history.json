@@ -1,8 +1,22 @@
 {
-  "generated_at": "2026-12-30T09:30:58.914042+00:00",
-  "retained_events": 78,
+  "generated_at": "2026-12-31T09:35:13.613692+00:00",
+  "retained_events": 79,
   "note": "仅记录仓库维护元数据、订阅 URL 的 HTTP 状态和 HEAD 响应头变化；不保存订阅规则文件内容。",
   "events": [
+    {
+      "at": "2026-12-31T09:35:13.613692+00:00",
+      "type": "repository_push",
+      "source_id": "oklazeno",
+      "source_name": "oklazeno 懒人 GKD 整合订阅",
+      "repository": "https://github.com/oklazeno/gkd-subscription",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-01T07:09:07Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T00:47:43Z"
+      }
+    },
     {
       "at": "2026-12-30T09:30:58.914042+00:00",
       "type": "repository_push",
