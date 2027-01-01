@@ -21,12 +21,27 @@ API = "https://api.github.com/search/repositories"
 SEARCH_QUERIES = [
     "topic:gkd-subscription",
     "topic:gkd-rules",
+    "topic:gkd",
     "GKD subscription in:readme",
     "GKD 订阅 in:readme",
     "GKD coupon",
     "GKD 规则 in:readme",
     "GKD rules in:readme",
-    "topic:gkd",
+    "gkd-subscription in:name",
+    "gkd_subscription in:name",
+    "gkd-rules in:name",
+    "GKD 第三方订阅 in:readme",
+    "gkd.json5 in:readme",
+    "gkd://import in:readme",
+    "GKD 广告 跳过 in:readme",
+    "GKD 开屏 in:readme",
+    "GKD 弹窗 in:readme",
+    "GKD 签到 in:readme",
+    "GKD 领券 in:readme",
+    "GKD subscription in:description",
+    "GKD 订阅 in:description",
+    "GKD 规则 in:description",
+    "gkd rules in:description",
     f"GKD 订阅 in:readme pushed:>={datetime.now(timezone.utc).year}-01-01",
 ]
 
@@ -50,6 +65,23 @@ HIDDEN_BY_AUTHOR_POLICY = {
     # These authors explicitly describe their repositories as personal-use only / not for external distribution.
     "youshu2008/gkd-subscription",
     "wait1258/gkd-rules",
+    # 2027-01-02 review: README explicitly prohibits dissemination or limits use to personal learning.
+    "boonlove/gkd_subscription",
+    "bennettchina/gkd-subscription",
+    "jklw4/gkd-subscription",
+    "michael0668/gkd-subscription",
+    "moralts/gkd_subscription",
+    "ligengk/gkd",
+    "yangkeith/gkd_subscription",
+    "lizhaohai369/fork-gkd-mrlc-ts",
+    "ezn24/gkd_subscription_alsouler",
+    "q595002599/aisouler_gkd_subscription",
+    "362115815/gkd_subscription",
+    "ky2421/hongguo-gkd",
+    "redananas/gkd_custom_rules",
+    "xiuwenzhuxu/gkd-miuix",
+    "wong0728/bilibili-pause-ad-gkd",
+    "iz123456/hongguo-manhua-ad-skip",
 }
 
 POLICY_EXCLUSIONS = {
@@ -77,6 +109,36 @@ POLICY_EXCLUSIONS = {
     "oklazeno/gkd-subscription", "adpro-team/gkd_subscription",
     # These public repository entries are visible, but licensing / upstream rights remain unverified.
     "volcanosahrimp/gkd-rule", "ckylinmc/gkd-rule-extras", "lenoreric/gk-lemon-d",
+    # 2027-01-02 review: personal-use-only entries, aggregators, or derivatives of restricted upstreams.
+    "aisouler/gkd-subscription",
+    "4fuu/gkd-subscription",
+    "yesr00/gkd-subscription",
+    "gooooddayy/l1-gkd-subscription",
+    "xm0710/my-gkd-subscription",
+    "xlreev3s/gkd_rules_aggregator",
+    "luyongluying/gkd-rules",
+    "chen-pi-2007/gkd-fanqie-fix",
+    "jiangshang0725/gkd-reviewed-rules",
+    "xsnowfox/gkd-subscription",
+    "jack3344wong/jack_gkd_rules",
+    "houliabc/gkd-focus-rules",
+    "yllgod/gkd-subscription",
+    "pai1233/gkd-subscription",
+    "jessesenior/gkd-subscription",
+    "wyitalia/gkd-sub",
+    "ael-v/gkd-subscription",
+    "wtbd666/gkd_subscription",
+    "shishaojie1003/gkd_subscription",
+    # 2027-01-02 review: private mirror / help repo and merged aggregators of restricted upstreams.
+    "whaha4/gkd_control",
+    "cjy0812/gkd_rules_help",
+    "anan1425/gkd-merged-subscription",
+    "fancy20221126/gkd-merged-rules",
+    "fsy953643268/gkd-merged-subscription",
+    "yun-369/gkd_ths_merged",
+    "zlk1216/gkd-subscription",
+    "kimhonwong/ltt2gkd_rules",
+    "zwjst/gkd-rule-fusion",
 }
 TEMPLATE_FORKS = {
     "breathe0503/gkd_subscription", "wongchao-ig/subscription",
@@ -93,11 +155,31 @@ TEMPLATE_FORKS = {
     "linjoeel/8417", "sinchan3001/gkd", "fifizy/gkd",
     "0123z/gkd-subscription", "ywt1539/gkd-subscription",
     "song-xuan-xuan/gkd-sub",
+    # 2027-01-02 review: README still matches the official subscription-template instructions.
+    "rensss/gkd_subscription", "fengzhongsen/gkd-subscription",
+    "laynelc/gkd-subscription", "soberis/gkd_subscription",
+    "aitoyume/aaa-gkd-", "xuexuguang/gkd",
+    "aumaraalee/gkd-subscription", "bytechaocai/gkd-subscription",
+    "alayamanas/gkd-rules", "liurikyu/gdk",
+    "mary-artifisial/gkd-rule", "praise579/gkd-subscription",
+    "l1566/gkd_subscription", "llq098317-sketch/mygkd-rule",
+    "jiuqianyuan/gkd_subscription",
 }
 LOW_SIGNAL_EXCLUSIONS = {
     "fatherest/joker", "malhotravansh26/erl-hub",
     "ninoh-fox/pixel2-rogue-os", "ninoh-fox/gme",
     "mahsa91/gkd-miccai2021", "chrisliu298/awesome-on-policy-distillation",
+    # 2027-01-02 review: official GKD projects, unrelated projects, stale copies and mirrors.
+    "gkd-kit/gkd", "gkd-kit/subscription", "gkd-kit/inspect", "gkd-kit/docs",
+    "gkd-kit/subscription-template",
+    "tarikbc/zyperos", "alvis-haoh/gkd", "thautwarm/gkd", "thautwarm/gkdhighlight",
+    "thautwarm/gkdtex", "thautwarm/gkdbnf", "lancopku/gkd", "snw2021/gkd",
+    "shawnli/on-policy-distillation", "ericreinsmidt/diatom", "sblg-claw/gkd-app",
+    "lilyco-42/honor-x40-rmo-an00-kernelsu-guide",
+    "wokula99/gkd-kit-subscription", "wokula99/gkd_subscription",
+    "dashuaibi45678/gkd_subscription-adpro", "jamisonleo/gkd-subscription",
+    "xiaowonet/local-subscription", "meverikc/gkd-backup",
+    "matchallcode/vivo-x200-pro-root-notes", "qscj6/honor-gkd-shizuku",
 }
 TOOL_PROJECTS = {
     "topaltman/gkd-subscription", "lhj3432/ggkd", "10268697/gkd-xap",
@@ -108,6 +190,25 @@ TOOL_PROJECTS = {
     "84593320z/gkd-xa", "bingguang1/gkd-tetiao",
     "kunkai2002/splash-clean", "yzxr123/qunideguanggao",
     "ricklisfdsdf/phone-ad-cleanup", "adproqwq/mikumagicwand", "cuppur/bypass-ads", "wskeei/swipegap",
+    # 2027-01-02 review: apps, generators, editors, monitors and aggregation pipelines.
+    "17hwliao/zadix", "icetea916/icetea-gkd", "carlchanging/wuad",
+    "nilvox/gkd-studio", "akivian/autogkd", "lizhuoyan17/autogkd",
+    "birdnofoots/swd", "li395211/autoskip", "lay-zhu-02/cyan-skip",
+    "sebastiannogo565-dev/qingping", "sktyou/dsh-phone-agent",
+    "bitjuice80-bot/skipboy", "hugehardjiang/autocliker", "zoharzhao/tuoyu-clean",
+    "yf9571341941-cmd/gkd-snapshot-manager", "mtongle/gkd-rule-builder",
+    "iforgiveu/gkd-rule-generator", "baigegege/gkd-rule-writer",
+    "hpliu01/gkd-subscription-authoring", "tiane-ira/gkd-editer",
+    "tianfangyetan1/vscode-gkd-toolkit", "hy25888/jdd", "ajun0719/ajungkd-release",
+    "xingyu55555/my-gkd-feed-test", "xingyu55555/gkd-personal-feed",
+    "luoyoooo/my-gkd-hub", "sg-scale/gkd--v1.11.6", "sg-scale/gkd--v1.9.3",
+    "gkd-rm-lab/gkd_control", "gkd-rm-lab/gkd_monitor", "adpro-team/ltt2gkd",
+    "xingyu55555/my-gkd-feed", "fushengzhenjun/ad-filter-manager",
+    "haaharden/toolbox-plugin-gkd", "pdchelloworld/qingtiao",
+    "imohuan/gkd-skill", "scalable-group-key-distribution/gkd_source",
+    "exflonx/gkd-subscription-finder", "janmk1453/gkd-rulegenerator",
+    "teressalodas/gkd-snapshot2rule", "by-qyc/gkd-rule-workshop",
+    "yechoo0321/gkd-auto", "ccxxfun/gkd-xa-hb-old",
 }
 MANUAL_REPOSITORY_SEEDS = {
     "xchhhh22222/qingping-gkd-rules", "trrrrw/gkd_subscription",
@@ -118,6 +219,12 @@ MANUAL_REPOSITORY_SEEDS = {
     "VolcanoSAhrimp/gkd-rule", "CKylinMC/gkd-rule-extras",
     "LenorEric/GK-Lemon-D", "timyang2005/gkd-merged-subscription",
     "nullptr-leo/gkd-rules",
+    "Zeknes/gkd-rules", "ry4nyu/gkd-rule", "tianyuez/gkd-rules",
+    "xjohjrdy/gkd-rule", "wq880824/gkd-hongguo-subscription",
+    "baidu0013/hongguo-short-drama-gkd",
+    "yf9571341941-cmd/Personal-GKD-only-YF",
+    "luyongluying/gkd-rules", "4fuu/gkd-subscription",
+    "xsnowfox/GKD-Subscription",
 }
 MANUAL_RELEVANCE = {
     "clear3939/gkd_subscription_for_quzhi_campus_wechat_mini_program": "unclear",
@@ -140,6 +247,13 @@ MANUAL_RELEVANCE = {
     "175cc/my-gkd-rules": "unclear",
     "zxmjq/gkd-rules": "unclear",
     "song-xuan-xuan/gkd-sub": "tool_or_template",
+    "zeknes/gkd-rules": "likely_subscription",
+    "ry4nyu/gkd-rule": "likely_subscription",
+    "tianyuez/gkd-rules": "likely_subscription",
+    "xjohjrdy/gkd-rule": "likely_subscription",
+    "wq880824/gkd-hongguo-subscription": "likely_subscription",
+    "baidu0013/hongguo-short-drama-gkd": "unclear",
+    "yf9571341941-cmd/personal-gkd-only-yf": "likely_subscription",
 }
 MANUAL_REVIEW_STATUS = {
     "hancard/sportscampus-gkd-rules": "pending_metadata",
@@ -159,7 +273,6 @@ MANUAL_REVIEW_STATUS = {
     "wjz983/gkd-subscription": "pending_license",
     "yuukias/gkd_rules": "pending_license_id",
     "acg-q/gkd-rules": "pending_license_id",
-    "fengxuewu-gif/gkd-rules": "pending_license_id",
     "175cc/my-gkd-rules": "no_remote_entry",
     "zxmjq/gkd-rules": "no_remote_entry",
     "84593320z/gkd-xa": "not_subscription",
@@ -167,6 +280,34 @@ MANUAL_REVIEW_STATUS = {
     "kunkai2002/splash-clean": "not_subscription",
     "yzxr123/qunideguanggao": "not_subscription",
     "ricklisfdsdf/phone-ad-cleanup": "not_subscription",
+    # 2027-01-02 review
+    "wq880824/gkd-hongguo-subscription": "no_remote_entry",
+    "baidu0013/hongguo-short-drama-gkd": "not_subscription",
+    "xjohjrdy/gkd-rule": "id_conflict",
+    "ry4nyu/gkd-rule": "id_conflict",
+    "nervous0910/gkd-subscription": "no_remote_entry",
+    "lancez/gkd-rules-subscription": "no_remote_entry",
+    "qq610368720/gkd-subscription": "no_remote_entry",
+    "yudong22/gkd-rules": "no_remote_entry",
+    "caigao-pixel/gkd-sub": "no_remote_entry",
+    "sayloveyi/gkd-subscription": "no_remote_entry",
+    "daniel1929/gkd-subscription1": "no_remote_entry",
+    "andy-wzy/gkd_dy": "no_remote_entry",
+    "deng350/gkd-rules": "no_remote_entry",
+    "tellyang/gkd_sub": "no_remote_entry",
+    "baggioyfan/gkd-sub": "no_remote_entry",
+    "qweseadog/gkd-sub": "no_remote_entry",
+    "connercai/gkd-rules": "no_remote_entry",
+    "wjie62121-cmyk/gkd-rules": "no_remote_entry",
+    "summering1122/gkd-subscription": "no_remote_entry",
+    "zhouquanemail/gkd-custom": "no_remote_entry",
+    "arsenalxj/gkd-rules": "no_remote_entry",
+    "wei8819566/my-gkd-rules": "no_remote_entry",
+    "lorzl-c01/gkd-rule": "no_remote_entry",
+    "lekaj24/gkd-ysp-global": "no_remote_entry",
+    "mrijc/gkd-universal-adrules": "no_remote_entry",
+    "sun-7706/gkd-openscreen-rules": "no_remote_entry",
+    "jsllb1986/gkd-rules": "no_remote_entry",
 }
 MANUAL_REVIEW_NOTES = {
     "kkyoung2025/kkyoung": "仓库仍使用 GKD 官方模板 README，未找到作者明确给出的订阅导入说明或许可证；虽有自定义构建产物，仍需作者说明后再考虑收录。",
@@ -231,6 +372,18 @@ MANUAL_REVIEW_NOTES = {
     "dear-ded/gkd-subscription": "README 声明每日整合多个上游订阅，其中部分上游具有传播限制；逐项授权和整合再分发许可未核实。只保留仓库审核线索，不提供订阅直链。",
     "timyang2005/gkd-merged-subscription": "README 声明合并多个上游订阅，但未提供逐项来源授权或整合许可；最近推送时间较早。只保留仓库审核线索，不提供订阅直链。",
     "nullptr-leo/gkd-rules": "README 仅给出订阅文件入口，缺少用途、来源链、订阅 ID 和许可证说明；只保留仓库审核线索，不提供订阅直链。",
+    # 2027-01-02 review round
+    "zeknes/gkd-rules": "README 提供公开 Raw 订阅入口与订阅 ID 1832067419，但规则含美团退款申请流程（资金相关主动操作），作者自述尚未真机验证；保留待核验，不提供导入直链。",
+    "ry4nyu/gkd-rule": "README 提供 Raw / jsDelivr 订阅入口，但订阅 ID 仍为模板默认值 233，存在与其他订阅冲突的风险；保留待核验，不提供导入直链。",
+    "xjohjrdy/gkd-rule": "README 仅提供 jsDelivr 地址，订阅 ID 为模板默认值 233、名称为 Subscription，存在 ID 冲突风险；保留待核验，不提供导入直链。",
+    "tianyuez/gkd-rules": "该仓库是 BrainGuard 应用的规则源（App 内置订阅地址，订阅文件 id=2026121101、version=23），README 主要面向 BrainGuard 而非公开 GKD 订阅；暂作为待核验线索，不进入正式目录。",
+    "yf9571341941-cmd/personal-gkd-only-yf": "README 提供公开订阅地址与 ID 957135，但订阅文件以完整规则基线合并，未披露基线来源与许可证；来源链不清晰，保留待核验，不提供导入直链。",
+    "wq880824/gkd-hongguo-subscription": "仓库将 baidu0013/hongguo-short-drama-gkd 的红果短剧规则封装为订阅文件（id=20261220、version=19），但 README 未提供任何导入地址；缺少作者公开入口说明，暂不收录。",
+    "baidu0013/hongguo-short-drama-gkd": "仓库 gkd.json5 为单应用规则片段（顶层为 id/name/groups，没有 apps/version），并非完整 GKD 订阅文件；README 称其为完整订阅与文件结构不符，不能作为远程订阅导入。",
+    "nervous0910/gkd-subscription": "仓库仅有 dist 目录、没有 README，未提供公开导入入口说明；无法确认订阅用途、授权与维护方式，暂不收录。",
+    "4fuu/gkd-subscription": "README 明确为多源合并订阅（含受限传播上游 Lin-arm、aoguai 等），逐项再分发授权未核实；只保留审核线索，不提供导入直链。",
+    "xsnowfox/gkd-subscription": "README 明确合并 Ganlin 与 Meng 等上游并发布自有订阅；上游规则再分发许可未逐项核实，只保留审核线索，不提供导入直链。",
+    "luyongluying/gkd-rules": "README 明确以 oklazeno/gkd-subscription（本站待核验、上游授权不清）为主体合并 Alone-show 抖音规则；继承授权不确定问题，只保留审核线索，不提供导入直链。",
 }
 
 
@@ -448,6 +601,9 @@ def main():
         repo_key = (full_name or "").strip().lower()
         if repo_key in HIDDEN_BY_AUTHOR_POLICY:
             excluded_count += 1
+            continue
+        if repo_key.startswith("sls-org-testing-") or repo_key.endswith("/adpro-team-gkd_ths_list"):
+            low_signal_count += 1
             continue
         url = (repo.get("html_url") or "").rstrip("/")
         if not url:

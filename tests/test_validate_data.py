@@ -104,8 +104,66 @@ class ValidationTests(unittest.TestCase):
         self.assertNotIn("mrlctate/gkd-mrlc", names)
         self.assertNotIn("emptylight370/gkd-subscription", names)
         self.assertNotIn("ys8952/gkd-subscription", names)
+        self.assertNotIn("redananas/gkd_custom_rules", names)
+        self.assertNotIn("boonlove/gkd_subscription", names)
         audit = module.read_json(module.ROOT / "status" / "candidates.json", {}).get("audit", {})
         self.assertGreaterEqual(audit.get("hidden_by_author_policy", 0), 1)
+
+    def test_aisouler_record_is_a_restricted_archive_without_links(self):
+        sources = module.read_json(module.ROOT / "data" / "sources.json", [])
+        by_id = {source["id"]: source for source in sources}
+        self.assertNotIn("aisouler-gkd", by_id)
+        archive = by_id["aisouler-archive"]
+        self.assertEqual(archive["status"], "restricted")
+        self.assertFalse(archive.get("repository"))
+        self.assertFalse(archive.get("subscription_urls"))
+        self.assertFalse(archive.get("author_statement_url"))
+        self.assertFalse(archive.get("license_url"))
+        self.assertIn("作者禁止传播", archive["special_badges"])
+        self.assertIn("仅档案记录", archive["special_badges"])
+        self.assertEqual(archive["review"]["author_restriction"], "restricted")
+        self.assertEqual(archive["verification_status"], "not_applicable")
+
+    def test_expanded_sources_disclose_risk_and_upstream_chain(self):
+        sources = module.read_json(module.ROOT / "data" / "sources.json", [])
+        by_id = {source["id"]: source for source in sources}
+        for source_id in (
+            "qingdian-gkd",
+            "joj-boop-gkd-rules",
+            "huang5307-custom-rules",
+            "nishishuine-speed-x2",
+            "xueheyunnd-gkd-sub",
+            "rranbo-fanqie",
+            "fengxuewu-auto-checkin",
+        ):
+            source = by_id[source_id]
+            self.assertEqual(source["status"], "listed", source_id)
+            self.assertTrue(source["subscription_urls"], source_id)
+            self.assertEqual(source["verification_status"], "verified", source_id)
+            self.assertEqual(source["recommendation_status"], "caution", source_id)
+            self.assertTrue(source["review"]["risk_flags"], source_id)
+            self.assertIn("source_chain_review", source, source_id)
+            self.assertEqual(source["verified_at"], "2027-01-02", source_id)
+        self.assertEqual(by_id["qingdian-gkd"]["review"]["license_status"], "declared")
+        self.assertEqual(by_id["joj-boop-gkd-rules"]["review"]["license_label"], "Apache-2.0")
+        self.assertEqual(
+            by_id["xueheyunnd-gkd-sub"]["source_chain_review"]["status"], "upstream_based_subscription"
+        )
+        self.assertTrue(by_id["nishishuine-speed-x2"]["source_chain_review"]["sources"])
+
+    def test_discovery_exclusion_sets_cover_reviewed_public_repositories(self):
+        self.assertIn("redananas/gkd_custom_rules", discovery_module.HIDDEN_BY_AUTHOR_POLICY)
+        self.assertIn("boonlove/gkd_subscription", discovery_module.HIDDEN_BY_AUTHOR_POLICY)
+        self.assertIn("ll8194/gkd-rules", discovery_module.POLICY_EXCLUSIONS)
+        self.assertIn("4fuu/gkd-subscription", discovery_module.POLICY_EXCLUSIONS)
+        self.assertIn("gkd-kit/gkd", discovery_module.LOW_SIGNAL_EXCLUSIONS)
+        self.assertIn("17hwliao/zadix", discovery_module.TOOL_PROJECTS)
+        self.assertNotIn("fengxuewu-gif/gkd-rules", discovery_module.MANUAL_REVIEW_STATUS)
+
+    def test_discovery_search_queries_were_expanded(self):
+        self.assertGreaterEqual(len(discovery_module.SEARCH_QUERIES), 20)
+        self.assertIn("gkd-subscription in:name", discovery_module.SEARCH_QUERIES)
+        self.assertIn("gkd.json5 in:readme", discovery_module.SEARCH_QUERIES)
 
     def test_discovery_refresh_preserves_manual_audit_and_initializes_new_candidates(self):
         previous = {

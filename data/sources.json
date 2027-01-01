@@ -53,63 +53,39 @@
     }
   },
   {
-    "id": "aisouler-gkd",
-    "name": "AIsouler GKD 订阅（社区主力）",
-    "summary": "目前社区活跃度与覆盖率最高的主力综合 GKD 订阅之一，高频更新，覆盖主流国内 App 开屏、弹窗与更新提示拦截。",
-    "repository": "https://github.com/AIsouler/GKD_subscription",
+    "id": "aisouler-archive",
+    "name": "AIsouler GKD 订阅",
+    "summary": "已停止维护的综合订阅，作者禁止在国内平台传播，仅作档案记录。",
+    "repository": "",
     "category": "综合订阅",
     "category_group": "综合订阅",
     "kind": "independent",
-    "status": "listed",
-    "subscription_urls": [
-      {
-        "label": "jsDelivr CDN",
-        "url": "https://cdn.jsdelivr.net/gh/AIsouler/GKD_subscription@main/dist/AIsouler_gkd.json5"
-      },
-      {
-        "label": "GitHub Raw",
-        "url": "https://raw.githubusercontent.com/AIsouler/GKD_subscription/main/dist/AIsouler_gkd.json5"
-      }
-    ],
-    "notes": [
-      "作为单一主力综合订阅使用即可，无需与其他大型综合订阅叠加。"
-    ],
-    "verified_from": "https://github.com/AIsouler/GKD_subscription",
-    "verified_at": "2026-12-29",
+    "status": "restricted",
+    "subscription_urls": [],
+    "notes": "社区高星综合 GKD 订阅（2027-01-02 核对约 12297 Star）。作者 README 明确声明「本仓库已停止维护（2026.02.12）」「禁止在国内平台传播」「本仓库仅供本人学习使用」，GitHub 仓库已归档。本站按作者声明仅作档案记录并特殊标注，不提供订阅入口、复制功能或仓库直链，不计入可用公开入口数。",
+    "verified_from": "上游 README 作者声明与 GitHub 仓库归档状态（2027-01-02 核对）",
+    "verified_at": "2027-01-02",
     "review": {
-      "license_status": "declared",
-      "license_label": "MIT",
-      "author_restriction": "not_stated",
-      "source_transparency": "readme_links",
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "restricted",
+      "source_transparency": "author_statement",
       "behavior_flags": [],
       "risk_flags": [
-        "默认仅启用部分规则"
+        "作者禁止在国内平台传播",
+        "仅供本人学习使用",
+        "上游仓库已停止维护并归档"
       ],
-      "evidence_note": "已核验上游根目录 LICENSE，内容为 MIT License。该许可证说明适用于其授权范围内的仓库内容；本目录不代替对规则来源及第三方内容的逐项核验。"
+      "evidence_note": "2027-01-02 核对上游 README：首段声明本仓库已停止维护（2026.02.12），声明章节明确禁止在国内平台传播、仅供本人学习使用；GitHub 元数据显示 archived=true、最后推送 2026-11-10。本站不摘录、不展示其订阅链接，不镜像规则正文。"
     },
-    "author_statement_url": "https://github.com/ganlinte/GKD-subscription#readme",
-    "license_url": "https://github.com/ganlinte/GKD-subscription/blob/main/LICENSE",
-    "license_link_label": "MIT（上游 LICENSE 文件）",
-    "source_chain_review": {
-      "checked_at": "2026-12-08",
-      "status": "no_external_rule_merge_disclosed",
-      "summary": "已检查上游 README：公开订阅入口由作者提供；致谢指向 GKD 官方订阅项目及订阅模板，未见其声明将其他第三方完整订阅合并进本项目。此结论仅限已检查的公开说明，不代表对规则文件逐条溯源。",
-      "sources": [
-        {
-          "name": "GKD 官方订阅项目",
-          "repository": "https://github.com/gkd-kit/subscription",
-          "role": "README 致谢/模板生态参考",
-          "license": "该上游项目自身许可",
-          "author_notice": "README 致谢项目",
-          "handling": "未发现将其作为整份规则数据来源的明确声明",
-          "evidence_url": "https://github.com/ganlinte/GKD-subscription#readme"
-        }
-      ]
-    },
-    "verification_status": "verified",
-    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。",
-    "recommendation_status": "recommended",
-    "recommendation_note": "高活跃社区主力综合订阅"
+    "verification_status": "not_applicable",
+    "verification_note": "作者禁止传播档案：本站不提供订阅入口、复制功能或仓库直链，不计入可用公开入口数。",
+    "recommendation_status": "caution",
+    "recommendation_note": "作者明确限制传播且已停止维护。本条目仅作档案记录与特殊标注，请遵循作者声明，勿转载或再分发其规则与订阅链接。",
+    "special_badges": [
+      "作者禁止传播",
+      "仅档案记录"
+    ]
   },
   {
     "id": "ganlinte",
@@ -518,7 +494,9 @@
     "special_badges": [
       "非商业使用",
       "自动化动作"
-    ]
+    ],
+    "recommendation_status": "caution",
+    "recommendation_note": "拼多多领券签到专项自动化，多项点击默认开启；仅适合确有需求并已阅读作者说明的用户。"
   },
   {
     "id": "chiyu33-community",
@@ -706,7 +684,9 @@
     },
     "verification_status": "verified",
     "verification_note": "已核对作者公开说明、订阅索引文件和独立订阅 ID；仅确认入口出处，不代表规则安全、有效或兼容。",
-    "subscription_id": 2026092101
+    "subscription_id": 2026092101,
+    "recommendation_status": "caution",
+    "recommendation_note": "仅针对 QQ阅读，激励广告兜底会打开广告详情页；导入前请确认是否接受该行为。"
   },
   {
     "id": "becauseiloveyo-personal",
@@ -970,7 +950,9 @@
     "license_url": "https://github.com/xiaobaiba999/skip-ad-subscription#license",
     "license_link_label": "README 中的 MIT 声明",
     "verification_status": "verified",
-    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。"
+    "verification_note": "已核对作者公开说明中的订阅入口；该标记仅确认入口出处，不代表规则安全、有效或兼容。",
+    "recommendation_status": "caution",
+    "recommendation_note": "Skip-Ad 官方专项开屏订阅，启用前请确认与现有订阅是否重复。"
   },
   {
     "id": "search-history-cleaner",
@@ -1079,7 +1061,9 @@
     },
     "verification_status": "verified",
     "verification_note": "已核对作者公开说明、订阅文件、独立订阅 ID 和许可证；仅确认入口出处，不代表规则安全、有效或兼容。",
-    "subscription_id": 248879535
+    "subscription_id": 248879535,
+    "recommendation_status": "caution",
+    "recommendation_note": "仅适配运动世界校园 7.3.93，且不能与本地粘贴规则同时启用。"
   },
   {
     "id": "ghosttsm",
@@ -1809,6 +1793,474 @@
     "special_badges": [
       "作者禁止传播",
       "仅档案记录"
+    ]
+  },
+  {
+    "id": "qingdian-gkd",
+    "name": "轻点 · GKD 广告规则",
+    "summary": "GPL-3.0 整合订阅，默认只开启开屏与微信直接关闭项。",
+    "repository": "https://github.com/emraku1/qingdian-gkd",
+    "category": "综合订阅",
+    "category_group": "综合订阅",
+    "kind": "independent",
+    "status": "listed",
+    "subscription_id": 621946838,
+    "subscription_version": 18,
+    "apps_count": 1922,
+    "subscription_urls": [
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/emraku1/qingdian-gkd/main/gkd.json"
+      }
+    ],
+    "notes": "作者 README 明确给出固定 Raw 订阅入口，订阅元数据为 ID 621946838、version 18。README 声明以轻点 v4、AIsouler v406 与奥怪 v89 为基础按应用选择规则，默认保留更新提示、只开启开屏与微信直接关闭项；朋友圈、公众号反馈等敏感组默认关闭，开启反馈组会向微信提交偏好。仓库提供 GPL-3.0 许可证，但上游作者保留各自权利。本站仅链接作者托管入口，不复制规则正文。",
+    "verified_from": "上游 README、LICENSE.txt 与线上订阅元数据（2027-01-02 核对）",
+    "verified_at": "2027-01-02",
+    "review": {
+      "license_status": "declared",
+      "license_label": "GPL-3.0",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [
+        "默认仅启用部分规则",
+        "含微信功能类规则",
+        "部分规则依赖位置点击"
+      ],
+      "risk_flags": [
+        "整合多个上游订阅，上游规则权利归原作者",
+        "开启反馈组会向微信提交广告偏好",
+        "部分规则依赖坐标/位置点击，界面变化可能误触"
+      ],
+      "evidence_note": "README 提供固定 Raw 地址；gkd.json 头部确认 id=621946838、name=轻点·只关广告、version=18；仓库 LICENSE.txt 为 GPL-3.0。README 明确说明来源与修改范围（轻点 v4、AIsouler v406、aoguai v89），并提示部分组默认关闭。本站未读取或复制规则正文。"
+    },
+    "author_statement_url": "https://github.com/emraku1/qingdian-gkd#readme",
+    "license_url": "https://github.com/emraku1/qingdian-gkd/blob/main/LICENSE.txt",
+    "license_link_label": "GPL-3.0（上游 LICENSE.txt）",
+    "source_chain_review": {
+      "checked_at": "2027-01-02",
+      "status": "derived_from_multiple_upstreams",
+      "summary": "README 明确声明以轻点 v4、AIsouler v406 与奥怪 v89 为基础按应用选择、修改规则，并说明上游作者保留各自权利。本目录仅链接该仓库自身托管入口，不复制规则正文；上游传播限制与授权范围由用户自行核对。",
+      "sources": [
+        {
+          "name": "AIsouler/GKD_subscription",
+          "repository": "https://github.com/AIsouler/GKD_subscription",
+          "role": "README 声明的规则基础来源",
+          "license": "未找到明确许可证",
+          "author_notice": "作者声明禁止在国内平台传播、仅供本人学习使用，仓库已停止维护",
+          "handling": "本站仅链接下游作者托管入口，不链接或镜像该受限上游",
+          "evidence_url": "https://github.com/emraku1/qingdian-gkd#readme"
+        },
+        {
+          "name": "aoguai/subscription",
+          "repository": "https://github.com/aoguai/subscription",
+          "role": "README 声明的规则基础来源",
+          "license": "见上游仓库说明",
+          "author_notice": "上游 LEGAL.md 另有限制说明",
+          "handling": "仅记录来源关系，不链接其订阅直链",
+          "evidence_url": "https://github.com/emraku1/qingdian-gkd#readme"
+        }
+      ]
+    },
+    "verification_status": "verified",
+    "verification_note": "已核对作者 README 的公开入口、许可证文件与线上订阅元数据；仅确认入口与元数据，不代表规则安全、有效或兼容。",
+    "recommendation_status": "caution",
+    "recommendation_note": "作者公开入口与许可证可追溯，但整合自多个上游订阅且包含功能类规则；请按 README 逐组检查后再启用。",
+    "special_badges": [
+      "整合上游规则",
+      "功能类自动化"
+    ]
+  },
+  {
+    "id": "joj-boop-gkd-rules",
+    "name": "GKD 国内广告规则订阅（joj-boop）",
+    "summary": "Apache-2.0 个人维护的国内广告规则订阅，覆盖 25 个应用。",
+    "repository": "https://github.com/joj-boop/gkd-rules",
+    "category": "个人订阅",
+    "category_group": "个人订阅",
+    "kind": "personal",
+    "status": "listed",
+    "subscription_id": 2026122301,
+    "subscription_version": 12,
+    "apps_count": 25,
+    "subscription_urls": [
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/joj-boop/gkd-rules/refs/heads/main/gkd.json5"
+      },
+      {
+        "label": "Fastly jsDelivr",
+        "url": "https://fastly.jsdelivr.net/gh/joj-boop/gkd-rules@main/gkd.json5"
+      },
+      {
+        "label": "jsDelivr CDN",
+        "url": "https://cdn.jsdelivr.net/gh/joj-boop/gkd-rules@main/gkd.json5"
+      }
+    ],
+    "notes": "作者 README 提供 GitHub Raw 与 jsDelivr 三条导入地址；订阅文件头部确认 ID 2026122301、version 12，覆盖 25 个应用并含 1 个通用开屏全局组，V12 注释显示已取消应用版本限制。仓库提供 Apache-2.0 LICENSE，README 未披露整份合并第三方订阅。本站仅链接作者托管入口，不复制规则正文。",
+    "verified_from": "上游 README、LICENSE 与线上订阅元数据（2027-01-02 核对）",
+    "verified_at": "2027-01-02",
+    "review": {
+      "license_status": "declared",
+      "license_label": "Apache-2.0",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [
+        "含通用开屏全局组",
+        "已取消应用版本限制"
+      ],
+      "risk_flags": [
+        "已取消应用版本限制，旧版 App 可能误触",
+        "含通用开屏全局组，与其他订阅可能重复"
+      ],
+      "evidence_note": "README 仅列出三条导入地址；gkd.json5 头部确认 id=2026122301、version=12，V12 注释说明取消全部应用版本限制；仓库 LICENSE 为 Apache-2.0。README 未披露整份合并第三方订阅，此结论不代表逐条规则溯源。"
+    },
+    "author_statement_url": "https://github.com/joj-boop/gkd-rules#readme",
+    "license_url": "https://github.com/joj-boop/gkd-rules/blob/main/LICENSE",
+    "license_link_label": "Apache-2.0（上游 LICENSE 文件）",
+    "source_chain_review": {
+      "checked_at": "2027-01-02",
+      "status": "no_external_rule_merge_disclosed",
+      "summary": "README 仅列出导入地址，未声明合并其他第三方完整订阅；订阅文件注释显示为作者逐版维护。该结论仅基于公开说明，不代表逐条规则溯源。",
+      "sources": []
+    },
+    "verification_status": "verified",
+    "verification_note": "已核对作者 README 的公开导入地址、许可证与订阅元数据；仅确认入口与元数据，不代表规则安全、有效或兼容。",
+    "recommendation_status": "caution",
+    "recommendation_note": "许可证与入口可追溯，但订阅已取消应用版本限制且含通用开屏全局组；启用前请按需检查规则组并避免与其他综合订阅叠加。",
+    "special_badges": [
+      "无版本限制"
+    ]
+  },
+  {
+    "id": "huang5307-custom-rules",
+    "name": "huang5307 自定义 GKD 规则",
+    "summary": "仅含 1 条微信 HTTP 捷径自动允许规则的小型个人订阅。",
+    "repository": "https://github.com/huang5307/GKD_CustomRules",
+    "category": "专项功能订阅",
+    "category_group": "专项订阅",
+    "kind": "personal",
+    "status": "listed",
+    "subscription_id": 20261227,
+    "subscription_version": 4,
+    "apps_count": 1,
+    "subscription_urls": [
+      {
+        "label": "Fastly jsDelivr",
+        "url": "https://fastly.jsdelivr.net/gh/huang5307/GKD_CustomRules@main/gkd.json5"
+      },
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/huang5307/GKD_CustomRules/main/gkd.json5"
+      }
+    ],
+    "notes": "作者 README 提供 Fastly jsDelivr 与 GitHub Raw 两条导入地址；订阅元数据为 ID 20261227、version 4，仅含微信 1 个应用的 1 条规则：分享文章到 HTTP 捷径时自动点击「允许」。仓库未找到 LICENSE。本站仅链接作者托管入口，不复制规则正文。",
+    "verified_from": "上游 README 与线上订阅元数据（2027-01-02 核对）",
+    "verified_at": "2027-01-02",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [
+        "自动点击允许按钮"
+      ],
+      "risk_flags": [
+        "自动点击允许弹窗，属于权限类自动化",
+        "仅 1 条规则，覆盖范围很小",
+        "未找到明确许可证"
+      ],
+      "evidence_note": "README 给出两条作者自托管地址；gkd.json5 头部确认 id=20261227、name=自訂 GKD 規則、version=4，apps 仅含微信 1 个应用、1 条「HTTP 捷徑」允许规则。根目录未找到 LICENSE 文件。"
+    },
+    "author_statement_url": "https://github.com/huang5307/GKD_CustomRules#readme",
+    "source_chain_review": {
+      "checked_at": "2027-01-02",
+      "status": "no_external_rule_merge_disclosed",
+      "summary": "README 与订阅文件仅描述作者自定义的微信 HTTP 捷径规则，未披露合并第三方订阅。",
+      "sources": []
+    },
+    "verification_status": "verified",
+    "verification_note": "已核对作者 README 的公开导入地址与订阅元数据；仅确认入口与元数据，不代表规则安全、有效或兼容。",
+    "recommendation_status": "caution",
+    "recommendation_note": "属于权限类自动点击且未找到许可证；只建议确实需要该功能的用户按需启用。",
+    "special_badges": [
+      "自动化动作",
+      "许可证待核验"
+    ]
+  },
+  {
+    "id": "nishishuine-speed-x2",
+    "name": "两倍速自建 GKD 订阅（nishishuine）",
+    "summary": "哔哩哔哩与小红书自动 2.0 倍速专项规则，仅 2 条规则。",
+    "repository": "https://github.com/nishishuine/gkd-speed-x2",
+    "category": "专项功能订阅",
+    "category_group": "专项订阅",
+    "kind": "personal",
+    "status": "listed",
+    "subscription_id": 6671,
+    "subscription_version": 8,
+    "apps_count": 2,
+    "subscription_urls": [
+      {
+        "label": "Fastly jsDelivr",
+        "url": "https://fastly.jsdelivr.net/gh/nishishuine/gkd-speed-x2@main/dist/gkd.json5"
+      },
+      {
+        "label": "jsDelivr 固定版本 v2",
+        "url": "https://fastly.jsdelivr.net/gh/nishishuine/gkd-speed-x2@v2/dist/gkd.json5"
+      },
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/nishishuine/gkd-speed-x2/main/dist/gkd.json5"
+      }
+    ],
+    "notes": "作者 README 提供 jsDelivr 与 GitHub Raw 导入地址，订阅元数据为 ID 6671、version 8；仅含哔哩哔哩与小红书两条 2.0 倍速功能规则，全部默认开启。README 声明规则来源为 Lin-arm v669 的对应应用规则，并改用 clickCenter / longClickCenter 坐标点击。仓库未找到 LICENSE。本站仅链接作者托管入口，不复制规则正文。",
+    "verified_from": "上游 README 与线上订阅元数据（2027-01-02 核对）",
+    "verified_at": "2027-01-02",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [
+        "功能类自动倍速",
+        "使用坐标点击"
+      ],
+      "risk_flags": [
+        "依赖节点 id 与坐标点击，App 更新后可能误触",
+        "规则来源为传播受限的 Lin-arm 上游",
+        "未找到明确许可证"
+      ],
+      "evidence_note": "README 给出 jsDelivr 主线路、固定版本线路与 Raw 备用地址；dist/gkd.json5 头部确认 id=6671、name=两倍速自建订阅、version=8，仅含 2 个应用。README 明确说明规则取自 Lin-arm v669 并改为坐标点击。根目录未找到 LICENSE。"
+    },
+    "author_statement_url": "https://github.com/nishishuine/gkd-speed-x2#readme",
+    "source_chain_review": {
+      "checked_at": "2027-01-02",
+      "status": "upstream_based_subscription",
+      "summary": "README 明确说明规则来自 Lin-arm/GKD_subscription v669 的对应应用规则并做了动作改写；本目录仅链接作者自行托管的订阅入口，不复制或镜像规则文件。",
+      "sources": [
+        {
+          "name": "Lin-arm/GKD_subscription",
+          "repository": "https://github.com/Lin-arm/GKD_subscription",
+          "role": "README 声明的规则来源",
+          "license": "未找到明确许可证",
+          "author_notice": "作者声明禁止在国内平台传播、仅供学习交流",
+          "handling": "仅链接下游作者托管入口，不链接或镜像受限上游",
+          "evidence_url": "https://github.com/nishishuine/gkd-speed-x2#readme"
+        }
+      ]
+    },
+    "verification_status": "verified",
+    "verification_note": "已核对作者 README 的公开导入地址与订阅元数据；仅确认入口与元数据，不代表规则安全、有效或兼容。",
+    "recommendation_status": "caution",
+    "recommendation_note": "功能类坐标规则且上游传播受限、未找到许可证；仅适合确有需求并能自行核对规则的用户。",
+    "special_badges": [
+      "功能类自动化",
+      "坐标规则需谨慎",
+      "许可证待核验"
+    ]
+  },
+  {
+    "id": "xueheyunnd-gkd-sub",
+    "name": "山泉的 GKD 订阅（xueheyunnd）",
+    "summary": "个人订阅，含群报数小程序规则并合并 id667 规则。",
+    "repository": "https://github.com/xueheyunnd/gkd-sub",
+    "category": "个人订阅",
+    "category_group": "个人订阅",
+    "kind": "personal",
+    "status": "listed",
+    "subscription_id": 8899,
+    "subscription_version": 9,
+    "apps_count": 1654,
+    "subscription_urls": [
+      {
+        "label": "jsDelivr",
+        "url": "https://cdn.jsdelivr.net/gh/xueheyunnd/gkd-sub@main/gkd.json"
+      },
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/xueheyunnd/gkd-sub/main/gkd.json"
+      }
+    ],
+    "notes": "作者 README 提供 jsDelivr 与 GitHub Raw 两条导入地址；订阅元数据为 ID 8899、name=山泉的GKD订阅、version 9。README 说明这是个人订阅，主要维护「群报数」微信小程序规则，并合并了 id667（Lin-arm）规则，因此覆盖面很大。仓库未找到 LICENSE。本站仅链接作者托管入口，不复制规则正文。",
+    "verified_from": "上游 README 与线上订阅元数据（2027-01-02 核对）",
+    "verified_at": "2027-01-02",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [
+        "个人自定义规则",
+        "合并 id667 上游规则",
+        "含小程序规则"
+      ],
+      "risk_flags": [
+        "合并传播受限的 Lin-arm 上游规则",
+        "覆盖应用很多，可能与其他订阅重复",
+        "含自检临时规则组",
+        "未找到明确许可证"
+      ],
+      "evidence_note": "README 给出 jsDelivr 与 Raw 两条地址，并说明合并 id667 规则；gkd.json 头部确认 id=8899、name=山泉的GKD订阅、version=9，apps 覆盖 1654 个应用包名。根目录未找到 LICENSE。"
+    },
+    "author_statement_url": "https://github.com/xueheyunnd/gkd-sub#readme",
+    "source_chain_review": {
+      "checked_at": "2027-01-02",
+      "status": "upstream_based_subscription",
+      "summary": "README 明确说明该个人订阅合并了 id667（Lin-arm）规则；本目录仅链接作者自行托管的订阅入口，不复制或镜像规则文件。",
+      "sources": [
+        {
+          "name": "Lin-arm/GKD_subscription",
+          "repository": "https://github.com/Lin-arm/GKD_subscription",
+          "role": "README 声明的合并来源（id667）",
+          "license": "未找到明确许可证",
+          "author_notice": "作者声明禁止在国内平台传播、仅供学习交流",
+          "handling": "仅链接下游作者托管入口，不链接或镜像受限上游",
+          "evidence_url": "https://github.com/xueheyunnd/gkd-sub#readme"
+        }
+      ]
+    },
+    "verification_status": "verified",
+    "verification_note": "已核对作者 README 的公开导入地址与订阅元数据；仅确认入口与元数据，不代表规则安全、有效或兼容。",
+    "recommendation_status": "caution",
+    "recommendation_note": "覆盖面很大且合并了传播受限的 Lin-arm 上游规则、未找到许可证；请避免与其他综合订阅叠加并按需检查规则组。",
+    "special_badges": [
+      "整合上游规则",
+      "许可证待核验"
+    ]
+  },
+  {
+    "id": "rranbo-fanqie",
+    "name": "番茄免费小说去广告订阅（rranbo）",
+    "summary": "仅针对番茄免费小说的去广告订阅，含开屏与阅读页广告处理。",
+    "repository": "https://github.com/rranbo7777777/gkd-fanqie-subscription",
+    "category": "专项订阅",
+    "category_group": "专项订阅",
+    "kind": "personal",
+    "status": "listed",
+    "subscription_id": 20260919,
+    "subscription_version": 6,
+    "apps_count": 1,
+    "subscription_urls": [
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/rranbo7777777/gkd-fanqie-subscription/main/%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4%E5%8E%BB%E5%B9%BF%E5%91%8A.json5"
+      }
+    ],
+    "notes": "作者 README 提供 GitHub Raw 远程订阅地址（文件名含中文需使用百分号编码），也提供本地粘贴方式；订阅元数据为 ID 20260919、version 6，仅覆盖番茄免费小说（com.dragon.read）。README 说明规则源自 gkd-kit / AIsouler / Lin-arm 等公开社区订阅。仓库未找到 LICENSE。本站仅链接作者托管入口，不复制规则正文。",
+    "verified_from": "上游 README 与线上订阅元数据（2027-01-02 核对）",
+    "verified_at": "2027-01-02",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [
+        "个人自定义规则",
+        "规则源自公开社区上游"
+      ],
+      "risk_flags": [
+        "规则来自多个公开上游，上游许可与传播限制未逐项核实",
+        "仅适配番茄免费小说，App 更新后可能失效",
+        "未找到明确许可证"
+      ],
+      "evidence_note": "README 给出远程订阅地址与本地粘贴两种方式；订阅文件头部确认 id=20260919、name=番茄小说去广告、version=6，仅含 com.dragon.read。README 明确说明规则来源包括 gkd-kit、AIsouler 与 Lin-arm。根目录未找到 LICENSE。"
+    },
+    "author_statement_url": "https://github.com/rranbo7777777/gkd-fanqie-subscription#readme",
+    "source_chain_review": {
+      "checked_at": "2027-01-02",
+      "status": "derived_from_multiple_upstreams",
+      "summary": "README 说明规则来自 gkd-kit、AIsouler 与 Lin-arm 等公开社区订阅；其中部分上游限制传播。本目录仅链接作者自行托管的订阅入口，不复制规则正文。",
+      "sources": [
+        {
+          "name": "gkd-kit/subscription",
+          "repository": "https://github.com/gkd-kit/subscription",
+          "role": "README 声明的规则来源",
+          "license": "见官方仓库许可",
+          "author_notice": "官方订阅已停止维护",
+          "handling": "仅记录来源关系",
+          "evidence_url": "https://github.com/rranbo7777777/gkd-fanqie-subscription#readme"
+        },
+        {
+          "name": "AIsouler/GKD_subscription",
+          "repository": "https://github.com/AIsouler/GKD_subscription",
+          "role": "README 声明的规则来源",
+          "license": "未找到明确许可证",
+          "author_notice": "作者声明禁止在国内平台传播、仅供本人学习使用",
+          "handling": "仅记录来源关系，不链接该受限上游",
+          "evidence_url": "https://github.com/rranbo7777777/gkd-fanqie-subscription#readme"
+        },
+        {
+          "name": "Lin-arm/GKD_subscription",
+          "repository": "https://github.com/Lin-arm/GKD_subscription",
+          "role": "README 声明的规则来源",
+          "license": "未找到明确许可证",
+          "author_notice": "作者声明禁止在国内平台传播、仅供学习交流",
+          "handling": "仅记录来源关系，不链接该受限上游",
+          "evidence_url": "https://github.com/rranbo7777777/gkd-fanqie-subscription#readme"
+        }
+      ]
+    },
+    "verification_status": "verified",
+    "verification_note": "已核对作者 README 的公开导入地址与订阅元数据；仅确认入口与元数据，不代表规则安全、有效或兼容。",
+    "recommendation_status": "caution",
+    "recommendation_note": "仅适用于番茄免费小说且规则源自多个公开上游、未找到许可证；请与其他同类规则避免重复启用。",
+    "special_badges": [
+      "整合上游规则",
+      "许可证待核验"
+    ]
+  },
+  {
+    "id": "fengxuewu-auto-checkin",
+    "name": "fengxuewu 个人自动打卡订阅",
+    "summary": "云闪付、京东、网上国网 3 个应用的个人自动打卡规则。",
+    "repository": "https://github.com/fengxuewu-gif/GKD-rules",
+    "category": "专项功能订阅",
+    "category_group": "专项订阅",
+    "kind": "personal",
+    "status": "listed",
+    "subscription_id": 2026042701,
+    "subscription_version": 8,
+    "apps_count": 3,
+    "subscription_urls": [
+      {
+        "label": "GitHub Raw",
+        "url": "https://raw.githubusercontent.com/fengxuewu-gif/GKD-rules/main/gkd.json5"
+      }
+    ],
+    "notes": "作者 README 提供 GitHub Raw 订阅地址；订阅元数据为 ID 2026042701、name=本地自动打卡规则、version 8，覆盖云闪付、京东、网上国网 3 个应用的自动打卡/签到规则，含主动轮询与优先匹配参数。仓库未找到 LICENSE，最近推送为 2026-04-30，维护频率偏低。本站仅链接作者托管入口，不复制规则正文。",
+    "verified_from": "上游 README 与线上订阅元数据（2027-01-02 核对）",
+    "verified_at": "2027-01-02",
+    "review": {
+      "license_status": "not_found",
+      "license_label": "未找到明确许可证",
+      "author_restriction": "not_stated",
+      "source_transparency": "readme_links",
+      "behavior_flags": [
+        "含主动点击/签到动作",
+        "使用主动轮询"
+      ],
+      "risk_flags": [
+        "自动打卡/签到属于主动操作，启用前请逐组确认",
+        "最近推送 2026-04-30，维护频率偏低",
+        "未找到明确许可证"
+      ],
+      "evidence_note": "README 给出 Raw 订阅地址；gkd.json5 头部确认 id=2026042701、name=本地自动打卡规则、version=8，覆盖 3 个应用。README 说明为个人自动打卡订阅，云闪付规则使用主动轮询与优先匹配参数。根目录未找到 LICENSE。"
+    },
+    "author_statement_url": "https://github.com/fengxuewu-gif/GKD-rules#readme",
+    "source_chain_review": {
+      "checked_at": "2027-01-02",
+      "status": "no_external_rule_merge_disclosed",
+      "summary": "README 将项目描述为作者个人自动打卡订阅，未披露合并第三方订阅。",
+      "sources": []
+    },
+    "verification_status": "verified",
+    "verification_note": "已核对作者 README 的公开导入地址与订阅元数据；仅确认入口与元数据，不代表规则安全、有效或兼容。",
+    "recommendation_status": "caution",
+    "recommendation_note": "自动打卡属于主动操作且维护频率偏低、未找到许可证；仅适合确有需求并能自行核对规则的用户。",
+    "special_badges": [
+      "自动化动作",
+      "维护较慢",
+      "许可证待核验"
     ]
   }
 ]

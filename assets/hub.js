@@ -29,7 +29,7 @@
       title: "极简开屏跳过方案",
       badge: "零误触首选",
       desc: "仅保留 1 个高口碑主力综合订阅（默认只开开屏跳过），省电、无误触，适合第一次用 GKD 的用户。",
-      ids: ["aisouler-gkd"]
+      ids: ["ganlinte"]
     },
     {
       id: "daily-balanced",
@@ -43,7 +43,7 @@
       title: "小米 / HyperOS 专属组合",
       badge: "机型特化",
       desc: "主力综合订阅 + 小米 HyperOS 系统安全弹窗与安装器自动确认专项规则。",
-      ids: ["aisouler-gkd", "hastur-hyperos", "mxdexrazero-hyperos"]
+      ids: ["ganlinte", "hastur-hyperos", "mxdexrazero-hyperos"]
     }
   ];
 
@@ -85,6 +85,24 @@
       if (cdn) return cdn.url;
     }
     return applyMirror(list[0].url || "");
+  }
+
+  function isAvailable(src) {
+    return src.status === "listed" && (src.subscription_urls || []).length > 0;
+  }
+
+  function notesText(src) {
+    if (Array.isArray(src.notes)) return src.notes.join("；");
+    return typeof src.notes === "string" ? src.notes : "";
+  }
+
+  function statusLabel(src) {
+    if (src.status === "restricted") return { text: "仅档案记录", cls: "tag-warn" };
+    if (src.status === "needs_review") return { text: "待核验", cls: "tag-warn" };
+    if (src.status === "archived") return { text: "已归档", cls: "tag-warn" };
+    if (src.status === "broken") return { text: "已失效", cls: "tag-warn" };
+    if (src.recommendation_status === "recommended") return { text: "主力推荐", cls: "tag-ok" };
+    return { text: src.category || "订阅", cls: "tag-accent" };
   }
 
   function getMeta(id) {
@@ -151,11 +169,14 @@
     const q = state.query.trim().toLowerCase();
     return state.sources
       .filter((s) => {
-        if (state.category !== "ALL" && s.category !== state.category) return false;
+        if (state.category !== "ALL" && s.category_group !== state.category) return false;
         if (!q) return true;
-        return `${s.name} ${s.id} ${s.summary || ""} ${s.category || ""}`.toLowerCase().includes(q);
+        const hay = [s.name, s.id, s.summary, s.category, s.category_group, ...(s.special_badges || [])].join(" ");
+        return hay.toLowerCase().includes(q);
       })
       .sort((a, b) => {
+        const rank = (s) => (isAvailable(s) ? 0 : 1);
+        if (rank(a) !== rank(b)) return rank(a) - rank(b);
         if (state.sort === "name") return (a.name || "").localeCompare(b.name || "");
         if (state.sort === "updated") return (getMeta(b.id).pushed_at || "").localeCompare(getMeta(a.id).pushed_at || "");
         return (getMeta(b.id).stars || 0) - (getMeta(a.id).stars || 0);
@@ -165,28 +186,29 @@
   function renderSubCard(s) {
     const meta = getMeta(s.id);
     const stars = meta.stars ? `★ ${meta.stars.toLocaleString()}` : "";
-    const pushed = meta.pushed_at ? meta.pushed_at.slice(0, 10) : "活跃";
+    const pushed = meta.pushed_at ? `更新 ${meta.pushed_at.slice(0, 10)}` : "更新时间未知";
     const subUrl = bestSubUrl(s);
     const isFav = state.favs.has(s.id);
     const isCmp = state.compare.has(s.id);
-    const isRec = s.recommendation_status === "recommended";
+    const badge = statusLabel(s);
+    const lineCount = (s.subscription_urls || []).length;
 
     return `
       <article class="card">
         <div class="card-head">
           <h3 class="card-title">${esc(s.name)}</h3>
-          ${isRec ? '<span class="tag tag-ok">主力推荐</span>' : `<span class="tag tag-accent">${esc(s.category || "订阅")}</span>`}
+          <span class="tag ${badge.cls}">${esc(badge.text)}</span>
         </div>
         <p class="card-desc">${esc(s.summary || "GKD 社区规则订阅。")}</p>
         <div class="meta-row">
           ${stars ? `<span class="tag">${stars}</span>` : ""}
-          <span class="tag">更新 ${esc(pushed)}</span>
-          <span class="tag">${(s.subscription_urls || []).length} 条线路</span>
+          <span class="tag">${esc(pushed)}</span>
+          <span class="tag">${lineCount ? `${lineCount} 条线路` : "无导入入口"}</span>
         </div>
         <div class="card-actions">
           ${subUrl ? `<button class="btn btn-primary btn-sm" data-act="copy" data-url="${esc(subUrl)}">复制订阅</button>` : ""}
           ${subUrl ? `<a class="btn btn-soft btn-sm" href="gkd://import?url=${encodeURIComponent(subUrl)}">唤起 GKD</a>` : ""}
-          <button class="btn btn-sm" data-act="detail" data-id="${esc(s.id)}">多线路 / 测速</button>
+          <button class="btn btn-sm" data-act="detail" data-id="${esc(s.id)}">${subUrl ? "多线路 / 测速" : "查看说明"}</button>
           <button class="btn btn-sm ${isFav ? "btn-soft" : ""}" data-act="fav" data-id="${esc(s.id)}">${isFav ? "已收藏" : "收藏"}</button>
           <button class="btn btn-sm ${isCmp ? "btn-soft" : ""}" data-act="cmp" data-id="${esc(s.id)}">${isCmp ? "已对比" : "对比"}</button>
         </div>
@@ -197,7 +219,8 @@
   function renderDiscover() {
     const list = filteredSources();
     const countEl = document.getElementById("result-count");
-    if (countEl) countEl.textContent = `显示 ${list.length} / ${state.sources.length} 条活跃 GKD 订阅`;
+    const available = state.sources.filter(isAvailable).length;
+    if (countEl) countEl.textContent = `显示 ${list.length} / ${state.sources.length} 条记录 · 可用导入入口 ${available} 条`;
     const grid = document.getElementById("discover-grid");
     if (!grid) return;
     grid.innerHTML = list.length
@@ -232,7 +255,7 @@
   function renderDownloads() {
     const wrap = document.getElementById("downloads-list");
     if (!wrap) return;
-    const rels = state.releases?.releases || [];
+    const rels = (state.releases?.releases || []).filter((r) => !r.draft);
     if (!rels.length) {
       wrap.innerHTML = `<div class="panel">暂未加载到 GKD 官方版本数据，请前往 <a href="https://github.com/gkd-kit/gkd/releases" target="_blank" rel="noopener">GitHub Releases</a>。</div>`;
       return;
@@ -286,7 +309,10 @@
             <tr><td>Stars</td>${list.map((s) => `<td>${(getMeta(s.id).stars || 0).toLocaleString()}</td>`).join("")}</tr>
             <tr><td>最近更新</td>${list.map((s) => `<td>${esc((getMeta(s.id).pushed_at || "-").slice(0, 10))}</td>`).join("")}</tr>
             <tr><td>简介</td>${list.map((s) => `<td>${esc(s.summary || "-")}</td>`).join("")}</tr>
-            <tr><td>快捷导入</td>${list.map((s) => `<td><button class="btn btn-primary btn-sm" data-act="copy" data-url="${esc(bestSubUrl(s))}">复制链接</button></td>`).join("")}</tr>
+            <tr><td>快捷导入</td>${list.map((s) => {
+              const sub = bestSubUrl(s);
+              return `<td>${sub ? `<button class="btn btn-primary btn-sm" data-act="copy" data-url="${esc(sub)}">复制链接</button>` : "无导入入口"}</td>`;
+            }).join("")}</tr>
           </tbody>
         </table>
       </div>
@@ -298,7 +324,7 @@
     const ta = document.getElementById("fav-export-box");
     const list = state.sources.filter((s) => state.favs.has(s.id));
     if (ta) {
-      ta.value = list.map((s) => `# ${s.name}\n${bestSubUrl(s)}`).join("\n\n");
+      ta.value = list.filter((s) => bestSubUrl(s)).map((s) => `# ${s.name}\n${bestSubUrl(s)}`).join("\n\n");
     }
     if (!grid) return;
     grid.innerHTML = list.length
@@ -309,18 +335,32 @@
   function renderStatus() {
     const tbody = document.getElementById("status-tbody");
     const summary = document.getElementById("status-summary");
-    if (summary) summary.textContent = `最近自动巡检：${(state.checkedAt || "-").replace("T", " ").slice(0, 19)} UTC · 活跃收录 ${state.sources.length} 条（已剔除归档失效源）`;
+    if (summary) {
+      const available = state.sources.filter(isAvailable).length;
+      const archiveOnly = state.sources.filter((s) => s.status === "restricted").length;
+      summary.textContent = `最近自动巡检：${(state.checkedAt || "-").replace("T", " ").slice(0, 19)} UTC · 可用收录 ${available} 条 · 仅档案记录 ${archiveOnly} 条`;
+    }
     if (!tbody) return;
     tbody.innerHTML = state.sources.map((s) => {
       const m = getMeta(s.id);
+      const result = state.statusMap.get(s.id) || {};
+      const checks = result.checks || [];
+      let label = "未检查", cls = "tag-warn";
+      if (s.status === "restricted") { label = "仅档案记录"; }
+      else if (s.status === "needs_review") { label = "待核验"; }
+      else if (checks.length && result.all_checks_ok === true) { label = "正常"; cls = "tag-ok"; }
+      else if (checks.length) {
+        const failed = checks.filter((c) => !c.ok).length;
+        label = failed ? `异常 ${failed}` : "状态未知";
+      }
       return `
         <tr>
           <td><strong>${esc(s.name)}</strong></td>
-          <td>${esc(s.category)}</td>
-          <td><span class="tag tag-ok">正常</span></td>
+          <td>${esc(s.category_group || s.category || "-")}</td>
+          <td><span class="tag ${cls}">${esc(label)}</span></td>
           <td>${(m.stars || 0).toLocaleString()}</td>
           <td>${esc((m.pushed_at || "-").slice(0, 10))}</td>
-          <td><a href="${esc(s.repository || "#")}" target="_blank" rel="noopener">仓库 ↗</a></td>
+          <td>${s.repository ? `<a href="${esc(s.repository)}" target="_blank" rel="noopener">仓库 ↗</a>` : "仅档案"}</td>
         </tr>
       `;
     }).join("");
@@ -333,13 +373,17 @@
     const modal = document.getElementById("detail-modal");
     const body = document.getElementById("detail-body");
     const urls = s.subscription_urls || [];
+    const badge = statusLabel(s);
+    const noteText = notesText(s);
+    const badges = (s.special_badges || []).map((b) => `<span class="tag">${esc(b)}</span>`).join("");
 
     body.innerHTML = `
       <div class="card-head" style="margin-bottom:10px">
         <div>
           <h2 style="margin:0 0 4px">${esc(s.name)}</h2>
           <div class="meta-row">
-            <span class="tag tag-accent">${esc(s.category)}</span>
+            <span class="tag ${badge.cls}">${esc(badge.text)}</span>
+            <span class="tag tag-accent">${esc(s.category || "订阅")}</span>
             ${meta.stars ? `<span class="tag">★ ${meta.stars.toLocaleString()}</span>` : ""}
             ${meta.pushed_at ? `<span class="tag">更新 ${esc(meta.pushed_at.slice(0, 10))}</span>` : ""}
           </div>
@@ -347,9 +391,10 @@
         <button class="btn btn-sm" id="close-modal">关闭</button>
       </div>
       <p style="margin:8px 0 12px;color:var(--text-muted)">${esc(s.summary || "")}</p>
-      ${(s.notes || []).length ? `<p style="margin:0 0 12px;font-size:13.5px"><strong>使用说明：</strong>${esc(s.notes.join("；"))}</p>` : ""}
+      ${noteText ? `<p style="margin:0 0 12px;font-size:13.5px"><strong>使用说明：</strong>${esc(noteText)}</p>` : ""}
+      ${badges ? `<div class="meta-row" style="margin:0 0 12px">${badges}</div>` : ""}
       <h4 style="margin:12px 0 8px">可用订阅线路</h4>
-      ${urls.map((u, idx) => {
+      ${urls.length ? urls.map((u, idx) => {
         const finalUrl = applyMirror(u.url);
         return `
           <div class="url-item">
@@ -363,7 +408,7 @@
             </div>
           </div>
         `;
-      }).join("")}
+      }).join("") : `<div class="panel" style="margin:0;padding:14px">该条目当前没有可公开导入的订阅入口${s.status === "restricted" ? "（仅档案记录，请遵循作者声明）" : "（待补充核验）"}。</div>`}
       <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap">
         ${bestSubUrl(s) ? `<a class="btn btn-primary btn-sm" href="gkd://import?url=${encodeURIComponent(bestSubUrl(s))}">手机一键唤起 GKD 导入</a>` : ""}
         ${s.repository ? `<a class="btn btn-sm" href="${esc(s.repository)}" target="_blank" rel="noopener">访问 GitHub 仓库 ↗</a>` : ""}
@@ -395,12 +440,13 @@
   }
 
   function buildControls() {
-    const cats = ["ALL", ...new Set(state.sources.map((s) => s.category).filter(Boolean))];
+    const cats = ["ALL", ...new Set(state.sources.map((s) => s.category_group).filter(Boolean))];
     const catWrap = document.getElementById("cat-chips");
     if (catWrap) {
+      const countFor = (c) => c === "ALL" ? state.sources.length : state.sources.filter((s) => s.category_group === c).length;
       catWrap.innerHTML = cats.map((c) => `
         <button class="chip ${state.category === c ? "active" : ""}" data-cat="${esc(c)}">
-          ${c === "ALL" ? `全部订阅 (${state.sources.length})` : esc(c)}
+          ${c === "ALL" ? `全部 (${countFor(c)})` : `${esc(c)} (${countFor(c)})`}
         </button>
       `).join("");
     }
@@ -502,7 +548,7 @@
       (st.results || []).forEach((r) => state.statusMap.set(r.id, r));
       state.releases = await relRes.json();
 
-      document.getElementById("metric-total").textContent = String(state.sources.length);
+      document.getElementById("metric-total").textContent = String(state.sources.filter(isAvailable).length);
       document.getElementById("metric-gkd").textContent = state.releases?.latest_stable_tag || "-";
       document.getElementById("metric-checked").textContent = (state.checkedAt || "-").slice(0, 10);
 

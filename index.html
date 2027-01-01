@@ -36,10 +36,10 @@
       <div class="hero-grid">
         <div>
           <h1>GKD 订阅精选与本体下载工作台</h1>
-          <p class="hero-sub">剔除归档失效源，保留高活跃社区主力订阅与机型专项规则；支持一键切换 jsDelivr / GHProxy 加速线路、手机端 <code>gkd://</code> 一键唤起导入与官方 GKD 本体下载。</p>
+          <p class="hero-sub">剔除归档失效源与作者禁止传播项目，保留高活跃社区主力订阅与机型专项规则；支持一键切换 jsDelivr / GHProxy 加速线路、手机端 <code>gkd://</code> 一键唤起导入与官方 GKD 本体下载。</p>
         </div>
         <div class="hero-metrics">
-          <div class="metric-box"><div class="metric-val" id="metric-total">-</div><div class="metric-lbl">活跃收录订阅</div></div>
+          <div class="metric-box"><div class="metric-val" id="metric-total">-</div><div class="metric-lbl">可用收录订阅</div></div>
           <div class="metric-box"><div class="metric-val" id="metric-gkd">-</div><div class="metric-lbl">GKD 最新正式版</div></div>
           <div class="metric-box"><div class="metric-val" id="metric-checked">-</div><div class="metric-lbl">最近巡检日期</div></div>
         </div>
@@ -49,7 +49,7 @@
     <section id="view-discover" class="view-section">
       <div class="toolbar">
         <div class="toolbar-row">
-          <input id="search-input" class="input search-input" type="search" placeholder="搜索订阅名称、作者或适配场景（如 AIsouler、甘霖、HyperOS、京东、开屏）…" />
+          <input id="search-input" class="input search-input" type="search" placeholder="搜索订阅名称、作者或适配场景（如 甘霖、HyperOS、京东、开屏）…" />
           <select id="sort-select" class="select" aria-label="排序方式">
             <option value="stars">按 GitHub Stars 排序</option>
             <option value="updated">按最近更新时间排序</option>
@@ -106,7 +106,7 @@
       </div>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>名称</th><th>分类</th><th>状态</th><th>Stars</th><th>最近更新</th><th>上游</th></tr></thead>
+          <thead><tr><th>名称</th><th>分类组</th><th>状态</th><th>Stars</th><th>最近更新</th><th>上游</th></tr></thead>
           <tbody id="status-tbody"></tbody>
         </table>
       </div>

@@ -13,9 +13,29 @@ class GkdHubV2SiteTests(unittest.TestCase):
         st_ids = [r["id"] for r in status.get("results", [])]
         self.assertEqual(len(ids), len(set(ids)))
         self.assertEqual(set(ids), set(st_ids))
-        self.assertIn("aisouler-gkd", ids)
+        self.assertIn("aisouler-archive", ids)
+        self.assertNotIn("aisouler-gkd", ids)
         self.assertNotIn("adpro-team", ids)
         self.assertNotIn("lisrain", ids)
+        by_id = {s["id"]: s for s in sources}
+        archive = by_id["aisouler-archive"]
+        self.assertEqual(archive["status"], "restricted")
+        self.assertFalse(archive.get("subscription_urls"))
+        self.assertFalse(archive.get("repository"))
+        for source_id in (
+            "qingdian-gkd",
+            "joj-boop-gkd-rules",
+            "huang5307-custom-rules",
+            "nishishuine-speed-x2",
+            "xueheyunnd-gkd-sub",
+            "rranbo-fanqie",
+            "fengxuewu-auto-checkin",
+        ):
+            source = by_id[source_id]
+            self.assertEqual(source["status"], "listed", source_id)
+            self.assertTrue(source["subscription_urls"], source_id)
+            self.assertEqual(source["verification_status"], "verified", source_id)
+            self.assertEqual(source["recommendation_status"], "caution", source_id)
 
     def test_unified_v2_assets_and_redirects(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")

@@ -47,6 +47,7 @@ def validate():
         return ["data/sources.json must be an array"], warnings
 
     ids, repos = set(), set()
+    subscription_ids = {}
     for index, source in enumerate(sources):
         prefix = f"data/sources.json[{index}]"
         if not isinstance(source, dict):
@@ -80,8 +81,26 @@ def validate():
                 errors.append(f"{prefix}: restricted archive must carry 作者禁止传播/仅档案记录 badges")
             if source.get("author_statement_url") or source.get("license_url"):
                 errors.append(f"{prefix}: restricted archive must not publish direct links")
+            if source.get("repository"):
+                errors.append(f"{prefix}: restricted archive must not publish a repository link")
         if source.get("status") not in VALID_SOURCE_STATUS:
             errors.append(f"{prefix}: invalid status {source.get('status')}")
+        if source.get("status") == "listed":
+            if source.get("verification_status") != "verified":
+                errors.append(f"{prefix}: listed source must be marked verified")
+            if source.get("recommendation_status") not in {"recommended", "caution"}:
+                errors.append(f"{prefix}: listed source needs recommendation_status recommended or caution")
+        subscription_id = source.get("subscription_id")
+        if subscription_id is not None:
+            if not isinstance(subscription_id, int) or subscription_id <= 0:
+                errors.append(f"{prefix}: subscription_id must be a positive integer")
+            elif subscription_id in subscription_ids:
+                errors.append(
+                    f"{prefix}: duplicate subscription_id {subscription_id} "
+                    f"(already used by {subscription_ids[subscription_id]})"
+                )
+            else:
+                subscription_ids[subscription_id] = sid
         for field in ("license_url", "author_statement_url"):
             value = source.get(field)
             if value and not is_public_https_url(value):

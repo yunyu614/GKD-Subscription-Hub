@@ -2,55 +2,50 @@
 
 ## Product direction
 
-The interface uses a restrained editorial-workspace visual language: warm accent color, neutral surfaces, clear information hierarchy, and compact but touch-friendly controls. Avoid decorative gradients on every card, emoji-based iconography, and dense floating controls.
+The interface uses a clean workspace visual language: neutral surfaces, a clear information hierarchy and compact but touch-friendly controls. Every view lives in the single-page app (`index.html` + `assets/hub.css` + `assets/hub.js`) and is switched through the top navigation tabs.
 
 ## Core tokens
 
-The site has no theme colour. `assets/site-v11.css` loads last on every page and defines the live tokens; the older accent colours in the legacy stylesheets were reduced to neutral grays. These are the intended semantic roles:
+All tokens are defined in `assets/hub.css` under `:root` and `[data-theme="dark"]`; there are no other stylesheets.
 
-- Canvas: white, behind page content.
-- Surface: white, used for cards, navigation and input surfaces.
-- Surface muted: light gray (`#f4f5f7`), used for secondary grouping and selected states.
-- Ink: dark gray (`#262a2f`) for text; Brand is a neutral dark gray (`#3f464d`) reserved for primary buttons, selected filters and focus.
-- Meaningful colour only: green, amber and rose for line status, notices and source labels; green, amber and coral tiles for the sidebar navigation groups; a yellow outline star for the GitHub Star buttons.
-- Line: low-contrast neutral border.
-- Shadow: subtle elevation, not a substitute for spacing or hierarchy.
+- Canvas (`--bg`): page background, light gray in light theme and deep slate in dark theme.
+- Surface (`--surface`) and muted surface (`--surface-2`): cards, navigation, inputs and selected states.
+- Ink (`--text`, `--text-muted`): primary and secondary text.
+- Accent (`--accent`, `--accent-soft`, `--accent-hover`): primary buttons, selected tabs/filters and focus.
+- Meaningful colour only: `--ok` / `--ok-soft` (available, healthy) and `--warn` / `--warn-soft` (caution, archived, needs review).
+- Line (`--border`), radii (`--radius-sm/md/lg`), shadows (`--shadow-sm/md`) and font stacks (`--font-sans`, `--font-mono`).
 
-The brand mark is a frameless letter G: a dark ring with a coral crossbar.
-
-Use existing --w-* variables before adding page-specific colors. New components should inherit the workspace tokens rather than define a second palette.
+Use the existing CSS variables before adding page-specific colours. New components must inherit these tokens instead of defining a second palette.
 
 ## Layout and spacing
 
-- Keep the persistent sidebar as the primary navigation on desktop.
-- On mobile, use the labeled navigation drawer; do not add a second floating bottom dock.
-- Main content should use a consistent maximum width and responsive gutters.
-- Cards should group related information, not wrap every individual text fragment.
-- Prefer a two-column layout only when both columns remain readable; collapse to one column on narrow screens.
-- Long repository URLs, hashes, release notes and table cells must wrap or scroll within their own region rather than create page-level horizontal overflow.
+- The persistent top bar (`.topbar`) holds the brand, `aria-label="主导航"` tab list (发现订阅 / 防冲突组合 / GKD 下载 / 对比 / 收藏 / 健康巡检 / 上手指南) and the actions on the right (mirror selector, theme toggle).
+- On narrow screens the tab list scrolls horizontally; do not add a second floating bottom dock.
+- The main container uses a consistent max width and responsive gutters.
+- Cards group related information; do not wrap every text fragment in its own card.
+- Prefer two-column layouts only while both columns stay readable; collapse to one column on narrow screens.
+- Long repository URLs, hashes, release notes and table cells wrap or scroll inside `.table-wrap` rather than creating page-level horizontal overflow.
 
 ## Iconography
 
-- Use inline SVG with a 24 × 24 viewBox, currentColor, no filled background, and a consistent rounded stroke.
-- Navigation icons occupy a 24 × 24 slot; content icons should align to an 18–20px visual size.
-- Do not use Unicode symbols or emoji as primary navigation icons because glyph shape and baseline vary by operating system and font.
-- Decorative arrows may remain text where they are not the only affordance.
+- Use inline SVG with a 24 × 24 viewBox, `currentColor`, no filled background and a consistent rounded stroke.
+- Do not use emoji or Unicode symbols as primary navigation icons.
+- Decorative arrows may stay as text where they are not the only affordance.
 
 ## Interaction and accessibility
 
-- Every interactive control must have a visible label or accessible name.
-- Mobile navigation must expose aria-expanded and aria-controls, become inert while closed, trap keyboard focus while open, close on Escape, and return focus to its trigger.
-- Preserve visible :focus-visible indicators.
-- Disabled controls must look disabled and expose the native disabled state.
+- Every interactive control must have a visible label or accessible name (`aria-label` on selects/inputs, text on buttons).
+- Preserve visible `:focus-visible` indicators and respect `prefers-reduced-motion`.
 - Touch targets should generally be at least 40px high.
-- Respect prefers-reduced-motion; avoid motion that is necessary to understand state.
+- The detail dialog (`#detail-modal`) uses `role="dialog"` / `aria-modal` and restores focus to its trigger when closed.
+- Empty, unavailable and error states must be distinct: sources without an import entry show「无导入入口」, restricted archives show「仅档案记录」, unknown freshness shows「更新时间未知」.
+- Disabled controls must look disabled and expose the native disabled state.
 
 ## Shared browser services
 
-- Use assets/favorites-store.js for all favorite persistence and restore operations.
-- Use assets/clipboard.js for copy actions and fallback handling.
-- Keep page-specific rendering in page scripts or external assets; do not duplicate storage and clipboard logic.
-- External JavaScript assets must be covered by node --check in CI and by browser smoke tests when they control critical flows.
+- Favorites and comparison state persist in `localStorage` through helpers in `assets/hub.js` (`STORAGE_FAVS`, `localStorage.setItem`); export lists only sources that have importable URLs.
+- Copy actions and import links are handled by shared helpers in `assets/hub.js`; do not duplicate clipboard logic in another file.
+- Data is loaded from `data/*.json` and `status/*.json`; the UI must tolerate missing fields (for example string/array `notes`).
 
 ## Acceptance checklist
 
