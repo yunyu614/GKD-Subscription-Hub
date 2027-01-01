@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2027-01-01T21:36:50.807682+00:00",
+  "discovered_at": "2027-01-01T21:40:16.234809+00:00",
   "source": "https://api.github.com/search/repositories",
   "search_queries": [
     "topic:gkd-subscription",
@@ -55,10 +55,10 @@
   ],
   "search_errors": [],
   "total_candidates": 312,
-  "unique_repositories_found": 685,
+  "unique_repositories_found": 684,
   "excluded_known": 38,
   "excluded_archived": 7,
-  "excluded_low_signal": 266,
+  "excluded_low_signal": 265,
   "excluded_by_policy": 62,
   "included_policy_limited": 0,
   "note": "候选清单不代表已审核或推荐。作者明确限制公开展示/传播、或尚未确认允许公开展示的项目会从公开候选中排除；受限来源不会提供订阅直链。",
